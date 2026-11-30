@@ -198,16 +198,23 @@ def model_completeness(bike):
     return score
 
 
+INDEXABLE_CACHE = {}
+
+
 def model_is_indexable(bike):
     if not NOINDEX_BELOW_THRESHOLD:
         return True
+    bike_id = str(bike.get("id") or "")
+    if bike_id and bike_id in INDEXABLE_CACHE:
+        return INDEXABLE_CACHE[bike_id]
     score = model_completeness(bike)
-    if score >= MIN_MODEL_COMPLETENESS:
-        return True
+    result = score >= MIN_MODEL_COMPLETENESS
     # A unique hero image materially improves an otherwise thin fitment entry.
-    if bike.get("id") in BIKE_IMAGES and score >= MIN_IMAGE_MODEL_COMPLETENESS:
-        return True
-    return False
+    if not result:
+        result = bike.get("id") in BIKE_IMAGES and score >= MIN_IMAGE_MODEL_COMPLETENESS
+    if bike_id:
+        INDEXABLE_CACHE[bike_id] = result
+    return result
 
 
 def battery_value(bike):
@@ -261,7 +268,8 @@ def bike_url(bike):
 
 
 def bike_link(bike):
-    return f'<a href="{bike_url(bike)}">{esc(title(bike))}</a>'
+    rel = "" if model_is_indexable(bike) else ' rel="nofollow"'
+    return f'<a href="{bike_url(bike)}"{rel}>{esc(title(bike))}</a>'
 
 
 def spec_strip(bike):
@@ -1014,7 +1022,7 @@ def build_brand_pages(bikes):
     for make in sorted(by_make, key=str.lower):
         slug = make_slug(make)
         models = "".join(
-            f'<li><a href="{bike_url(bike)}">{esc(title(bike))}</a></li>'
+            f'<li>{bike_link(bike)}</li>'
             for bike in sorted(by_make[make], key=name)
         )
         model_groups.append(f'<h2 id="make-{slug}"><a href="brand-{slug}.html">{esc(make)}</a> <small>{len(by_make[make])} models</small></h2><ul>{models}</ul>')
@@ -2198,10 +2206,24 @@ def model_page(bike, related, guide_links, brand_href):
             break
     oil_quick = ""
     if oil_capacity:
-        oil_quick = f'<h2 class="section-heading">Engine oil capacity</h2><p class="data-note"><strong>Engine oil capacity:</strong> {esc(oil_capacity)}'
-        if oil_grade:
-            oil_quick += f' · <strong>Recommended grade:</strong> {esc(oil_grade)}'
-        oil_quick += "</p>"
+        year_label = str(bike.get("year") or "").strip()
+        oil_heading = "Engine oil capacity" + (f" — {esc(year_label)}" if year_label else "")
+        oil_grade_html = f' · Recommended grade: <strong>{esc(oil_grade)}</strong>' if oil_grade else ""
+        oil_filter_capacity = service(bike, "oil_capacity_filter")
+        oil_without_filter = service(bike, "oil_capacity_without_filter")
+        oil_extra_parts = []
+        if oil_filter_capacity:
+            oil_extra_parts.append(f"With filter: <strong>{esc(oil_filter_capacity)}</strong>")
+        if oil_without_filter:
+            oil_extra_parts.append(f"Without filter: <strong>{esc(oil_without_filter)}</strong>")
+        oil_extra_html = f'<p class="oil-quick-extra">{" · ".join(oil_extra_parts)}</p>' if oil_extra_parts else ""
+        oil_quick = f'''
+      <section class="oil-quick-answer" aria-label="Engine oil capacity">
+        <h2 class="section-heading">{oil_heading}</h2>
+        <p class="oil-quick-value"><strong>{esc(oil_capacity)}</strong>{oil_grade_html}</p>
+        {oil_extra_html}
+        <p class="data-note">Manufacturer oil-change fill. Check the owner's or workshop manual for oil-filter and engine-overhaul quantities. <a href="../guides/oil-capacity-chart.html">Compare oil capacities across models</a>.</p>
+      </section>'''
     subtitle_displacement = str(bike.get("displacement") or "").strip()
     if subtitle_displacement in {"—", "-", "–"}:
         subtitle_displacement = ""
@@ -2916,23 +2938,53 @@ def build_model_pages(bikes, brand_links):
         group = bike.get("model_group") or ""
         if group:
             by_group.setdefault(group, []).append(bike)
+    indexed_ids = {b["id"] for b in bikes if model_is_indexable(b)}
     for bike in bikes:
-        related = [b for b in by_group.get(bike.get("model_group") or "", []) if b["id"] != bike["id"]]
+        related = [
+            b for b in by_group.get(bike.get("model_group") or "", [])
+            if b["id"] != bike["id"] and b["id"] in indexed_ids
+        ]
         if not related:
-            related = [b for b in bikes if b["id"] != bike["id"] and b.get("make") == bike.get("make") and b.get("category") == bike.get("category")]
-        related.sort(key=lambda b: (-model_completeness(b), name(b)))
+            related = [
+                b for b in bikes
+                if b["id"] != bike["id"] and b["id"] in indexed_ids
+                and b.get("make") == bike.get("make")
+                and b.get("category") == bike.get("category")
+            ]
+        if not related:
+            related = [
+                b for b in bikes
+                if b["id"] != bike["id"] and b["id"] in indexed_ids
+                and b.get("make") == bike.get("make")
+            ]
+        if not related:
+            related = [
+                b for b in bikes
+                if b["id"] != bike["id"] and b["id"] in indexed_ids
+                and b.get("category") == bike.get("category")
+            ]
+        if not related:
+            related = [b for b in bikes if b["id"] != bike["id"] and b["id"] in indexed_ids]
+        related.sort(key=lambda b: (
+            0 if b.get("category") == bike.get("category") else 1,
+            abs(displacement(b) - displacement(bike)),
+            -model_completeness(b),
+            name(b),
+        ))
         related = related[:6]
         category = (bike.get("category") or "").lower()
         guides = [
+            ("oil-capacity-chart.html", "Motorcycle oil capacity chart"),
+            ("weight-chart.html", "Motorcycle weight chart"),
+            ("horsepower-chart.html", "Motorcycle horsepower chart"),
+            ("seat-height-chart.html", "Motorcycle seat height chart"),
+            ("torque-specs.html", "Motorcycle torque specs"),
             ("parts-fitment-codes.html", "Parts and fitment codes"),
             ("../reference/brake-pad-fitment.html", "Brake pad fitment table"),
-            ("oil-capacity-chart.html", "Motorcycle oil capacity chart"),
-            ("seat-height-chart.html", "Motorcycle seat height chart"),
             ("a2-motorcycles.html", "A2 motorcycles"),
-            ("best-beginner-motorcycles.html", "Best beginner motorcycles"),
-            ("torque-specs.html", "Motorcycle torque specs")
+            ("best-beginner-motorcycles.html", "Best beginner motorcycles")
         ]
-        comparisons = SEGMENT_LINKS.get(bike["id"], []) + COMPARISON_LINKS.get(bike["id"], [])
+        comparisons = (SEGMENT_LINKS.get(bike["id"], []) + COMPARISON_LINKS.get(bike["id"], []))[:3]
         if comparisons:
             guides = comparisons + guides
         if bike["id"] in MAINTENANCE_MODELS:
@@ -2947,7 +2999,7 @@ def build_model_pages(bikes, brand_links):
             guides.insert(0, ("best-commuter-motorcycles.html", "Best commuter motorcycles"))
         elif category in ("retro", "scrambler"):
             guides.insert(0, ("best-retro-motorcycles.html", "Best retro motorcycles"))
-        model_page(bike, related, guides[:7], brand_links.get(bike.get("make", ""), "../reference/brands.html"))
+        model_page(bike, related, guides[:10], brand_links.get(bike.get("make", ""), "../reference/brands.html"))
     return len(bikes)
 
 
@@ -3162,8 +3214,10 @@ def main():
     # Sitemap index with separate core, model, guide and reference files.
     indexed_models = [bike for bike in bikes if model_is_indexable(bike)]
     model_urls = [f"{SITE}/motorcycle/{quote(bike['id'])}.html" for bike in indexed_models]
-    page_urls = [f"{SITE}/pages.html?slug={quote(p.get('slug') or p['id'])}" for p in pages]
-    core_urls = [f"{SITE}/", f"{SITE}/pages.html"] + page_urls
+    # Wiki pages are client-rendered under pages.html?slug=… and canonicalise to
+    # pages.html; listing those query URLs here creates duplicate/alternate
+    # entries in Search Console. Keep the sitemap to the canonical page only.
+    core_urls = [f"{SITE}/", f"{SITE}/pages.html"]
     guide_urls = [url for url in urls if "/guides/" in url]
     reference_urls = [url for url in urls if "/reference/" in url]
     image_map = {}
