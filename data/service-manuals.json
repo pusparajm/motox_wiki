@@ -79610,6 +79610,2464 @@
       "published": true,
       "associationStatus": "pending",
       "url": "manuals/bmw-k1200lt-1c4cf664-service/index.html"
+    },
+    {
+      "id": "bmw-k1200lt-service-service",
+      "title": "BMW_K1200LT_Repair_Manual",
+      "manufacturer": "BMW",
+      "model": "K1200LT",
+      "years": "Unknown",
+      "language": "English",
+      "edition": "",
+      "source": "K1200LT.pdf",
+      "coverage": {
+        "years": "Unknown",
+        "motorcycleId": ""
+      },
+      "chapters": [
+        {
+          "id": "bmw-k1200lt-service-service--front-matter",
+          "title": "Front Matter",
+          "sourcePageStart": 4,
+          "sourcePageEnd": 15,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch00-front-matter",
+              "title": "Front Matter",
+              "sourcePages": [
+                4
+              ]
+            },
+            {
+              "id": "bmw-k1200lt-service-service--ch00-contents",
+              "title": "Contents",
+              "sourcePages": [
+                5,
+                6
+              ]
+            },
+            {
+              "id": "bmw-k1200lt-service-service--ch00-bmw-agmotorcycle-division-maintenance-schedule-k",
+              "title": "BMW AGMotorcycle Division Maintenance schedule K 1200 LT",
+              "sourcePages": [
+                7
+              ]
+            },
+            {
+              "id": "bmw-k1200lt-service-service--ch00-bmw-agmotorcycle-division-pre-delivery-check-k-1",
+              "title": "BMW AGMotorcycle Division Pre-delivery check K 1200 LT",
+              "sourcePages": [
+                8
+              ]
+            },
+            {
+              "id": "bmw-k1200lt-service-service--ch00-00-maintenance-and-general-instructions",
+              "title": "00 Maintenance and general instructions",
+              "sourcePages": [
+                9
+              ]
+            },
+            {
+              "id": "bmw-k1200lt-service-service--ch00-contents-2",
+              "title": "Contents",
+              "sourcePages": [
+                9
+              ]
+            },
+            {
+              "id": "bmw-k1200lt-service-service--ch00-pre-delivery-check-contents-pre-delivery-check",
+              "title": "Pre-delivery check Contents - Pre-delivery check",
+              "sourcePages": [
+                10
+              ]
+            },
+            {
+              "id": "bmw-k1200lt-service-service--ch00-contents-pre-delivery-check",
+              "title": "Contents - Pre-delivery check",
+              "sourcePages": [
+                11
+              ]
+            },
+            {
+              "id": "bmw-k1200lt-service-service--ch00-maintenance-contents-maintenance",
+              "title": "Maintenance Contents - Maintenance",
+              "sourcePages": [
+                12
+              ]
+            },
+            {
+              "id": "bmw-k1200lt-service-service--ch00-contents-maintenance",
+              "title": "Contents - Maintenance",
+              "sourcePages": [
+                13
+              ]
+            },
+            {
+              "id": "bmw-k1200lt-service-service--ch00-contents-maintenance-2",
+              "title": "Contents - Maintenance",
+              "sourcePages": [
+                14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch01",
+          "title": "Tightening torques",
+          "sourcePageStart": 15,
+          "sourcePageEnd": 27,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch01-overview",
+              "title": "Overview",
+              "sourcePages": [
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch02",
+          "title": "Table of operating fluids",
+          "sourcePageStart": 27,
+          "sourcePageEnd": 29,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch02-overview",
+              "title": "Overview",
+              "sourcePages": [
+                27
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch03",
+          "title": "Overview: K1200LT packing materials",
+          "sourcePageStart": 29,
+          "sourcePageEnd": 30,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch03-overview",
+              "title": "Overview",
+              "sourcePages": [
+                29
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch04",
+          "title": "Checking the shipping crate for damage",
+          "sourcePageStart": 30,
+          "sourcePageEnd": 31,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch04-overview",
+              "title": "Overview",
+              "sourcePages": [
+                30
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch05",
+          "title": "Unpacking the motorcycle",
+          "sourcePageStart": 31,
+          "sourcePageEnd": 32,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch05-overview",
+              "title": "Overview",
+              "sourcePages": [
+                31
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch06",
+          "title": "Installing the front wheel",
+          "sourcePageStart": 32,
+          "sourcePageEnd": 34,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch07",
+          "title": "General instructions",
+          "sourcePageStart": 34,
+          "sourcePageEnd": 34,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch08",
+          "title": "Inspecting motorcycle for damage",
+          "sourcePageStart": 34,
+          "sourcePageEnd": 34,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch09",
+          "title": "Checking that delivery is complete",
+          "sourcePageStart": 34,
+          "sourcePageEnd": 35,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch09-overview",
+              "title": "Overview",
+              "sourcePages": [
+                34
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch10",
+          "title": "Installing remaining items on \u0004motorcycle",
+          "sourcePageStart": 35,
+          "sourcePageEnd": 39,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch10-overview",
+              "title": "Overview",
+              "sourcePages": [
+                36,
+                37,
+                38
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch11",
+          "title": "Filling and charging the battery",
+          "sourcePageStart": 39,
+          "sourcePageEnd": 40,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch12",
+          "title": "Checking brake fluid level",
+          "sourcePageStart": 40,
+          "sourcePageEnd": 42,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch13",
+          "title": "Checking clutch fluid level",
+          "sourcePageStart": 42,
+          "sourcePageEnd": 42,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch14",
+          "title": "Checking tyre pressures",
+          "sourcePageStart": 42,
+          "sourcePageEnd": 42,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch15",
+          "title": "Checking tightness of rear wheel studs",
+          "sourcePageStart": 42,
+          "sourcePageEnd": 42,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch16",
+          "title": "Installing the aerial",
+          "sourcePageStart": 42,
+          "sourcePageEnd": 43,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch17",
+          "title": "Installing the windscreen",
+          "sourcePageStart": 43,
+          "sourcePageEnd": 43,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch18",
+          "title": "Checking and adjusting the \u0004motorcycle",
+          "sourcePageStart": 43,
+          "sourcePageEnd": 45,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch19",
+          "title": "Final inspection and function check",
+          "sourcePageStart": 45,
+          "sourcePageEnd": 45,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch20",
+          "title": "Final cleaning",
+          "sourcePageStart": 45,
+          "sourcePageEnd": 46,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch20-overview",
+              "title": "Overview",
+              "sourcePages": [
+                45
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch21",
+          "title": "Key to maintenance intervals",
+          "sourcePageStart": 46,
+          "sourcePageEnd": 47,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch22",
+          "title": "General instructions",
+          "sourcePageStart": 47,
+          "sourcePageEnd": 48,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch23",
+          "title": "Reading the fault code memory with the MoDiTeC",
+          "sourcePageStart": 48,
+          "sourcePageEnd": 48,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch24",
+          "title": "Checking throttle cable play, \u0004adjusting if necess",
+          "sourcePageStart": 48,
+          "sourcePageEnd": 50,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch25",
+          "title": "Changing engine oil, replacing oil filter element",
+          "sourcePageStart": 50,
+          "sourcePageEnd": 51,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch26",
+          "title": "Changing gearbox oil",
+          "sourcePageStart": 51,
+          "sourcePageEnd": 52,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch27",
+          "title": "Changing the oil in the rear wheel drive",
+          "sourcePageStart": 52,
+          "sourcePageEnd": 53,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch28",
+          "title": "Brake pads/brake discs",
+          "sourcePageStart": 53,
+          "sourcePageEnd": 56,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch28-overview",
+              "title": "Overview",
+              "sourcePages": [
+                54,
+                55
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch29",
+          "title": "Checking the front/rear brake fluid level",
+          "sourcePageStart": 56,
+          "sourcePageEnd": 59,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch29-overview",
+              "title": "Overview",
+              "sourcePages": [
+                58
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch30",
+          "title": "Changing brake fluid and bleeding brake system",
+          "sourcePageStart": 59,
+          "sourcePageEnd": 63,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch31",
+          "title": "Checking clutch fluid level",
+          "sourcePageStart": 63,
+          "sourcePageEnd": 64,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch32",
+          "title": "Changing the clutch fluid (every\u001140,\u0012000\u0011km/24,\u001200",
+          "sourcePageStart": 64,
+          "sourcePageEnd": 66,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch32-overview",
+              "title": "Overview",
+              "sourcePages": [
+                64,
+                65
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch33",
+          "title": "Replacing fuel filter (every\u001140,000\u0011km/24,000 mile",
+          "sourcePageStart": 66,
+          "sourcePageEnd": 68,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch34",
+          "title": "Checking and topping up, if \u0004necessary, coolant le",
+          "sourcePageStart": 68,
+          "sourcePageEnd": 69,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch34-overview",
+              "title": "Overview",
+              "sourcePages": [
+                68
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch35",
+          "title": "Changing coolant",
+          "sourcePageStart": 69,
+          "sourcePageEnd": 71,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch36",
+          "title": "Battery",
+          "sourcePageStart": 71,
+          "sourcePageEnd": 72,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch36-overview",
+              "title": "Overview",
+              "sourcePages": [
+                71
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch37",
+          "title": "Replacing intake air filter element",
+          "sourcePageStart": 72,
+          "sourcePageEnd": 72,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch38",
+          "title": "Checking function of side stand contact switch",
+          "sourcePageStart": 72,
+          "sourcePageEnd": 73,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch39",
+          "title": "Greasing the side stand",
+          "sourcePageStart": 73,
+          "sourcePageEnd": 73,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch40",
+          "title": "Checking the centre stand, greasing if necessary",
+          "sourcePageStart": 73,
+          "sourcePageEnd": 75,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch40-overview",
+              "title": "Overview",
+              "sourcePages": [
+                74
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch41",
+          "title": "Checking the steering damper",
+          "sourcePageStart": 75,
+          "sourcePageEnd": 75,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch42",
+          "title": "Checking tightness of rear wheel studs",
+          "sourcePageStart": 75,
+          "sourcePageEnd": 75,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch43",
+          "title": "Checking rear wheel bearing play by tilting wheel",
+          "sourcePageStart": 75,
+          "sourcePageEnd": 75,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch44",
+          "title": "Checking swinging arm bearings, adjusting if neces",
+          "sourcePageStart": 75,
+          "sourcePageEnd": 75,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch45",
+          "title": "Cleaning the inductive sensor on the rear wheel (e",
+          "sourcePageStart": 75,
+          "sourcePageEnd": 76,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch46",
+          "title": "Checking valve clearances, \u0004adjusting if necessary",
+          "sourcePageStart": 76,
+          "sourcePageEnd": 78,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch47",
+          "title": "Replacing the chain tensioning rail lining and cha",
+          "sourcePageStart": 78,
+          "sourcePageEnd": 79,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch48",
+          "title": "Replacing spark plugs",
+          "sourcePageStart": 79,
+          "sourcePageEnd": 79,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch49",
+          "title": "Final inspection with road safety and functional c",
+          "sourcePageStart": 79,
+          "sourcePageEnd": 91,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch49-11-motor",
+              "title": "11 Motor",
+              "sourcePages": [
+                81
+              ]
+            },
+            {
+              "id": "bmw-k1200lt-service-service--ch49-contents",
+              "title": "Contents",
+              "sourcePages": [
+                82,
+                83,
+                85,
+                86,
+                87,
+                88,
+                89,
+                90
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch50",
+          "title": "Cutaway drawing of engine, K 1200 LT",
+          "sourcePageStart": 91,
+          "sourcePageEnd": 93,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch50-overview",
+              "title": "Overview",
+              "sourcePages": [
+                91
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch51",
+          "title": "Preparatory work with engine installed",
+          "sourcePageStart": 93,
+          "sourcePageEnd": 94,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch52",
+          "title": "Removing/installing engine",
+          "sourcePageStart": 94,
+          "sourcePageEnd": 97,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch52-overview",
+              "title": "Overview",
+              "sourcePages": [
+                95,
+                96
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch53",
+          "title": "Disassembling engine",
+          "sourcePageStart": 97,
+          "sourcePageEnd": 117,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch53-overview",
+              "title": "Overview",
+              "sourcePages": [
+                97,
+                98,
+                99,
+                100,
+                101,
+                102,
+                103,
+                104,
+                105,
+                106,
+                107,
+                108,
+                109,
+                110,
+                111,
+                112,
+                113,
+                114,
+                115,
+                116
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch54",
+          "title": "Assembling engine",
+          "sourcePageStart": 117,
+          "sourcePageEnd": 135,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch54-overview",
+              "title": "Overview",
+              "sourcePages": [
+                117,
+                118,
+                119,
+                120,
+                121,
+                122,
+                123,
+                124,
+                125,
+                126,
+                127,
+                128,
+                129,
+                130
+              ]
+            },
+            {
+              "id": "bmw-k1200lt-service-service--ch54-12-engine-electrics",
+              "title": "12 Engine electrics",
+              "sourcePages": [
+                131,
+                133
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch55",
+          "title": "Removing and installing Hall-effect transmitters",
+          "sourcePageStart": 135,
+          "sourcePageEnd": 137,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch56",
+          "title": "Replacing spark plugs/ignition leads",
+          "sourcePageStart": 137,
+          "sourcePageEnd": 138,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch57",
+          "title": "Removing and installing coil",
+          "sourcePageStart": 138,
+          "sourcePageEnd": 139,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch58",
+          "title": "Timing the ignition",
+          "sourcePageStart": 139,
+          "sourcePageEnd": 141,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch59",
+          "title": "Replacing three-phase generator",
+          "sourcePageStart": 141,
+          "sourcePageEnd": 142,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch60",
+          "title": "Replacing starter motor",
+          "sourcePageStart": 142,
+          "sourcePageEnd": 149,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch60-overview",
+              "title": "Overview",
+              "sourcePages": [
+                143
+              ]
+            },
+            {
+              "id": "bmw-k1200lt-service-service--ch60-13-fuel-preparation-and-control",
+              "title": "13 Fuel preparation and control",
+              "sourcePages": [
+                145,
+                147
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch61",
+          "title": "Removing and installing Motronic control unit",
+          "sourcePageStart": 149,
+          "sourcePageEnd": 149,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch62",
+          "title": "Replacing intake air filter element",
+          "sourcePageStart": 149,
+          "sourcePageEnd": 149,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch63",
+          "title": "Replacing air temperature sensor",
+          "sourcePageStart": 149,
+          "sourcePageEnd": 150,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch64",
+          "title": "Removing and installing intake air silencer",
+          "sourcePageStart": 150,
+          "sourcePageEnd": 151,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch65",
+          "title": "Removing and installing fuel \u0004injection rail",
+          "sourcePageStart": 151,
+          "sourcePageEnd": 152,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch66",
+          "title": "Removing and installing pressure regulator",
+          "sourcePageStart": 152,
+          "sourcePageEnd": 152,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch67",
+          "title": "Removing and installing throttle valve rail",
+          "sourcePageStart": 152,
+          "sourcePageEnd": 154,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch67-overview",
+              "title": "Overview",
+              "sourcePages": [
+                153
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch68",
+          "title": "Removing and installing throttle valve actuator",
+          "sourcePageStart": 154,
+          "sourcePageEnd": 154,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch69",
+          "title": "Replacing and adjusting throttle valve potentiomet",
+          "sourcePageStart": 154,
+          "sourcePageEnd": 155,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch70",
+          "title": "Removing and installing intake stubs",
+          "sourcePageStart": 155,
+          "sourcePageEnd": 155,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch71",
+          "title": "Replacing fuel hoses",
+          "sourcePageStart": 155,
+          "sourcePageEnd": 156,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch72",
+          "title": "Removing and installing throttle cables",
+          "sourcePageStart": 156,
+          "sourcePageEnd": 159,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch73",
+          "title": "Checking fuel pressure",
+          "sourcePageStart": 159,
+          "sourcePageEnd": 159,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch74",
+          "title": "Removing and installing control unit of cruise-con",
+          "sourcePageStart": 159,
+          "sourcePageEnd": 159,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch75",
+          "title": "Checking throttle cable play, \u0004adjusting if necess",
+          "sourcePageStart": 159,
+          "sourcePageEnd": 165,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch75-16-fuel-tank-and-lines",
+              "title": "16 Fuel tank and lines",
+              "sourcePages": [
+                161,
+                163
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch76",
+          "title": "Removing and installing fuel tank",
+          "sourcePageStart": 165,
+          "sourcePageEnd": 166,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch77",
+          "title": "Renewing fuel filter",
+          "sourcePageStart": 166,
+          "sourcePageEnd": 168,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch77-overview",
+              "title": "Overview",
+              "sourcePages": [
+                166,
+                167
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch78",
+          "title": "Removing/installing immersion-tube sensor",
+          "sourcePageStart": 168,
+          "sourcePageEnd": 168,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch79",
+          "title": "Removing/installing roll-over valve",
+          "sourcePageStart": 168,
+          "sourcePageEnd": 173,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch79-overview",
+              "title": "Overview",
+              "sourcePages": [
+                171
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch80",
+          "title": "Coolant circuit",
+          "sourcePageStart": 173,
+          "sourcePageEnd": 175,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch80-overview",
+              "title": "Overview",
+              "sourcePages": [
+                173
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch81",
+          "title": "Removing and installing coolant hoses",
+          "sourcePageStart": 175,
+          "sourcePageEnd": 176,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch82",
+          "title": "Changing coolant",
+          "sourcePageStart": 176,
+          "sourcePageEnd": 176,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch83",
+          "title": "Checking cooling system for leaks",
+          "sourcePageStart": 176,
+          "sourcePageEnd": 176,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch84",
+          "title": "Removing and installing radiator with fan",
+          "sourcePageStart": 176,
+          "sourcePageEnd": 179,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch84-overview",
+              "title": "Overview",
+              "sourcePages": [
+                177,
+                178
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch85",
+          "title": "Removing and installing coolant stub pipe on engin",
+          "sourcePageStart": 179,
+          "sourcePageEnd": 179,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch86",
+          "title": "Removing and installing thermostat",
+          "sourcePageStart": 179,
+          "sourcePageEnd": 180,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch87",
+          "title": "Troubleshooting",
+          "sourcePageStart": 180,
+          "sourcePageEnd": 187,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch87-overview",
+              "title": "Overview",
+              "sourcePages": [
+                180,
+                181
+              ]
+            },
+            {
+              "id": "bmw-k1200lt-service-service--ch87-18-exhaust-system",
+              "title": "18 Exhaust system",
+              "sourcePages": [
+                183,
+                185
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch88",
+          "title": "Removing and installing exhaust heat shield",
+          "sourcePageStart": 187,
+          "sourcePageEnd": 187,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch89",
+          "title": "Removing and installing exhaust system",
+          "sourcePageStart": 187,
+          "sourcePageEnd": 193,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch89-overview",
+              "title": "Overview",
+              "sourcePages": [
+                191
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch90",
+          "title": "Removing and installing clutch",
+          "sourcePageStart": 193,
+          "sourcePageEnd": 197,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch90-overview",
+              "title": "Overview",
+              "sourcePages": [
+                193,
+                194,
+                195,
+                196
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch91",
+          "title": "Changing the clutch fluid/bleeding the clutch syst",
+          "sourcePageStart": 197,
+          "sourcePageEnd": 198,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch91-overview",
+              "title": "Overview",
+              "sourcePages": [
+                197
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch92",
+          "title": "Removing and installing clutch lines",
+          "sourcePageStart": 198,
+          "sourcePageEnd": 201,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch93",
+          "title": "Removing and installing clutch slave cylinder",
+          "sourcePageStart": 201,
+          "sourcePageEnd": 202,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch94",
+          "title": "Removing and installing clutch release rod",
+          "sourcePageStart": 202,
+          "sourcePageEnd": 207,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch94-overview",
+              "title": "Overview",
+              "sourcePages": [
+                205
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch95",
+          "title": "Gearbox – sectional drawing",
+          "sourcePageStart": 207,
+          "sourcePageEnd": 209,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch95-overview",
+              "title": "Overview",
+              "sourcePages": [
+                207
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch96",
+          "title": "Replacing the shaft sealing rings in the gearbox h",
+          "sourcePageStart": 209,
+          "sourcePageEnd": 211,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch96-overview",
+              "title": "Overview",
+              "sourcePages": [
+                209,
+                210
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch97",
+          "title": "Removing and installing actuating unit for reverse",
+          "sourcePageStart": 211,
+          "sourcePageEnd": 212,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch98",
+          "title": "Removing gearbox",
+          "sourcePageStart": 212,
+          "sourcePageEnd": 215,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch98-overview",
+              "title": "Overview",
+              "sourcePages": [
+                212,
+                213,
+                214
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch99",
+          "title": "Disassembling gearbox",
+          "sourcePageStart": 215,
+          "sourcePageEnd": 218,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch99-overview",
+              "title": "Overview",
+              "sourcePages": [
+                215,
+                216,
+                217
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch100",
+          "title": "Removing gearbox housing",
+          "sourcePageStart": 218,
+          "sourcePageEnd": 231,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch100-overview",
+              "title": "Overview",
+              "sourcePages": [
+                219,
+                220,
+                221,
+                222,
+                223,
+                224,
+                225,
+                226,
+                227,
+                228,
+                229,
+                230
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch101",
+          "title": "Assembling gearbox",
+          "sourcePageStart": 231,
+          "sourcePageEnd": 239,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch101-overview",
+              "title": "Overview",
+              "sourcePages": [
+                232,
+                233,
+                234,
+                235,
+                236,
+                237,
+                238
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch102",
+          "title": "Installing gearbox",
+          "sourcePageStart": 239,
+          "sourcePageEnd": 242,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch102-overview",
+              "title": "Overview",
+              "sourcePages": [
+                239,
+                240,
+                241
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch103",
+          "title": "Removing and installing gearshift lever and linkag",
+          "sourcePageStart": 242,
+          "sourcePageEnd": 242,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch104",
+          "title": "Removing and installing gearshift lever",
+          "sourcePageStart": 242,
+          "sourcePageEnd": 243,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch105",
+          "title": "Aligning rubber mounts",
+          "sourcePageStart": 243,
+          "sourcePageEnd": 249,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch105-31-front-fork",
+              "title": "31 Front fork",
+              "sourcePages": [
+                245,
+                246,
+                247
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch106",
+          "title": "Removing and installing telescopic forks and fork",
+          "sourcePageStart": 249,
+          "sourcePageEnd": 257,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch106-overview",
+              "title": "Overview",
+              "sourcePages": [
+                250,
+                251,
+                252,
+                253,
+                254,
+                255,
+                256
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch107",
+          "title": "Disassembling/assembling \u0004telescopic fork leg",
+          "sourcePageStart": 257,
+          "sourcePageEnd": 258,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch108",
+          "title": "Measuring telescopic fork",
+          "sourcePageStart": 258,
+          "sourcePageEnd": 259,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch109",
+          "title": "Removing and installing slider tube bridge",
+          "sourcePageStart": 259,
+          "sourcePageEnd": 261,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch110",
+          "title": "Removing and installing front \u0004suspension strut",
+          "sourcePageStart": 261,
+          "sourcePageEnd": 264,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch111",
+          "title": "Removing and installing leading link",
+          "sourcePageStart": 264,
+          "sourcePageEnd": 267,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch111-overview",
+              "title": "Overview",
+              "sourcePages": [
+                265,
+                266
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch112",
+          "title": "Measuring the leading link",
+          "sourcePageStart": 267,
+          "sourcePageEnd": 273,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch112-32-steering",
+              "title": "32 Steering",
+              "sourcePages": [
+                269,
+                271
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch113",
+          "title": "Removing and installing left grip tube",
+          "sourcePageStart": 273,
+          "sourcePageEnd": 274,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch114",
+          "title": "Removing and installing right grip tube",
+          "sourcePageStart": 274,
+          "sourcePageEnd": 275,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch115",
+          "title": "Removing and installing clutch lever fitting",
+          "sourcePageStart": 275,
+          "sourcePageEnd": 276,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch116",
+          "title": "Removing and installing brake lever fitting",
+          "sourcePageStart": 276,
+          "sourcePageEnd": 277,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch117",
+          "title": "Removing and installing handlebar",
+          "sourcePageStart": 277,
+          "sourcePageEnd": 279,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch118",
+          "title": "Removing and installing piston in brake-lever fitt",
+          "sourcePageStart": 279,
+          "sourcePageEnd": 280,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch119",
+          "title": "Removing and installing left and right handlebar l",
+          "sourcePageStart": 280,
+          "sourcePageEnd": 280,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch120",
+          "title": "Removing and installing throttle cables",
+          "sourcePageStart": 280,
+          "sourcePageEnd": 285,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch121",
+          "title": "Rear wheel drive – cutaway drawing",
+          "sourcePageStart": 285,
+          "sourcePageEnd": 287,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch121-overview",
+              "title": "Overview",
+              "sourcePages": [
+                285
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch122",
+          "title": "Removing, disassembling, \u0004reassembling and install",
+          "sourcePageStart": 287,
+          "sourcePageEnd": 300,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch122-overview",
+              "title": "Overview",
+              "sourcePages": [
+                288,
+                289,
+                290,
+                291,
+                292,
+                293,
+                294,
+                295,
+                296,
+                297,
+                298,
+                299
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch123",
+          "title": "Removing, disassembling, \u0004reassembling and install",
+          "sourcePageStart": 300,
+          "sourcePageEnd": 311,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch123-overview",
+              "title": "Overview",
+              "sourcePages": [
+                301,
+                302,
+                303,
+                304,
+                305
+              ]
+            },
+            {
+              "id": "bmw-k1200lt-service-service--ch123-34-brakes",
+              "title": "34 Brakes",
+              "sourcePages": [
+                307
+              ]
+            },
+            {
+              "id": "bmw-k1200lt-service-service--ch123-contents",
+              "title": "Contents",
+              "sourcePages": [
+                308,
+                309
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch124",
+          "title": "Front brake calliper",
+          "sourcePageStart": 311,
+          "sourcePageEnd": 313,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch125",
+          "title": "Rear brake calliper",
+          "sourcePageStart": 313,
+          "sourcePageEnd": 315,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch126",
+          "title": "Removing and installing front brake disc",
+          "sourcePageStart": 315,
+          "sourcePageEnd": 315,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch127",
+          "title": "Removing and installing rear brake disc",
+          "sourcePageStart": 315,
+          "sourcePageEnd": 316,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch128",
+          "title": "Removing and installing front ABS sensor",
+          "sourcePageStart": 316,
+          "sourcePageEnd": 316,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch129",
+          "title": "Removing front ABS sensor ring",
+          "sourcePageStart": 316,
+          "sourcePageEnd": 317,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch130",
+          "title": "Adjusting front ABS sensor",
+          "sourcePageStart": 317,
+          "sourcePageEnd": 318,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch131",
+          "title": "Removing and installing rear ABS sensor",
+          "sourcePageStart": 318,
+          "sourcePageEnd": 318,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch132",
+          "title": "Adjusting rear ABS sensor",
+          "sourcePageStart": 318,
+          "sourcePageEnd": 319,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch133",
+          "title": "Removing and installing rear brake master cylinder",
+          "sourcePageStart": 319,
+          "sourcePageEnd": 320,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch134",
+          "title": "Checking/adjusting play at piston rod",
+          "sourcePageStart": 320,
+          "sourcePageEnd": 321,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch135",
+          "title": "Removing and installing ABS \u0004control unit",
+          "sourcePageStart": 321,
+          "sourcePageEnd": 325,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch135-overview",
+              "title": "Overview",
+              "sourcePages": [
+                322,
+                323,
+                324
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch136",
+          "title": "Removing and installing front brake lines/hoses",
+          "sourcePageStart": 325,
+          "sourcePageEnd": 328,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch136-overview",
+              "title": "Overview",
+              "sourcePages": [
+                326,
+                327
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch137",
+          "title": "Removing and installing rear brake lines/hoses",
+          "sourcePageStart": 328,
+          "sourcePageEnd": 331,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch137-overview",
+              "title": "Overview",
+              "sourcePages": [
+                329,
+                330
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch138",
+          "title": "Checking brake pads for wear/ replacing brake pads",
+          "sourcePageStart": 331,
+          "sourcePageEnd": 331,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch139",
+          "title": "Checking brake fluid level",
+          "sourcePageStart": 331,
+          "sourcePageEnd": 331,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch140",
+          "title": "Replacing brake fluid and bleeding brake system",
+          "sourcePageStart": 331,
+          "sourcePageEnd": 337,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch140-36-wheels-and-tyres",
+              "title": "36 Wheels and tyres",
+              "sourcePages": [
+                333,
+                335
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch141",
+          "title": "Removing and installing front wheel",
+          "sourcePageStart": 337,
+          "sourcePageEnd": 338,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch142",
+          "title": "Removing and installing wheel \u0004bearings",
+          "sourcePageStart": 338,
+          "sourcePageEnd": 340,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch142-overview",
+              "title": "Overview",
+              "sourcePages": [
+                338,
+                339
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch143",
+          "title": "Removing/installing rear wheel",
+          "sourcePageStart": 340,
+          "sourcePageEnd": 341,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch144",
+          "title": "Static balancing of front and rear wheels",
+          "sourcePageStart": 341,
+          "sourcePageEnd": 342,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch144-overview",
+              "title": "Overview",
+              "sourcePages": [
+                341
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch145",
+          "title": "Checking front/rear wheel rim for run-out",
+          "sourcePageStart": 342,
+          "sourcePageEnd": 351,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch145-overview",
+              "title": "Overview",
+              "sourcePages": [
+                343
+              ]
+            },
+            {
+              "id": "bmw-k1200lt-service-service--ch145-46-frame",
+              "title": "46 Frame",
+              "sourcePages": [
+                345
+              ]
+            },
+            {
+              "id": "bmw-k1200lt-service-service--ch145-contents",
+              "title": "Contents",
+              "sourcePages": [
+                346,
+                347,
+                349
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch146",
+          "title": "Overview of fairing sections, K 1200 LT",
+          "sourcePageStart": 351,
+          "sourcePageEnd": 352,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch146-overview",
+              "title": "Overview",
+              "sourcePages": [
+                351
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch147",
+          "title": "Removing and installing fairing side section",
+          "sourcePageStart": 352,
+          "sourcePageEnd": 355,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch147-overview",
+              "title": "Overview",
+              "sourcePages": [
+                352,
+                353,
+                354
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch148",
+          "title": "Removing and installing tank cover",
+          "sourcePageStart": 355,
+          "sourcePageEnd": 356,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch148-overview",
+              "title": "Overview",
+              "sourcePages": [
+                355
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch149",
+          "title": "Removing and installing engine spoiler",
+          "sourcePageStart": 356,
+          "sourcePageEnd": 357,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch150",
+          "title": "Removing/installing components mounted on side sec",
+          "sourcePageStart": 357,
+          "sourcePageEnd": 358,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch150-overview",
+              "title": "Overview",
+              "sourcePages": [
+                357
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch151",
+          "title": "Removing and installing battery cover",
+          "sourcePageStart": 358,
+          "sourcePageEnd": 359,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch152",
+          "title": "Removing windscreen",
+          "sourcePageStart": 359,
+          "sourcePageEnd": 361,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch152-overview",
+              "title": "Overview",
+              "sourcePages": [
+                360
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch153",
+          "title": "Removing and installing instrument cover",
+          "sourcePageStart": 361,
+          "sourcePageEnd": 362,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch153-overview",
+              "title": "Overview",
+              "sourcePages": [
+                361
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch154",
+          "title": "Removing and installing upper \u0004section of fairing",
+          "sourcePageStart": 362,
+          "sourcePageEnd": 363,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch155",
+          "title": "Removing and installing left/right handlebar trim",
+          "sourcePageStart": 363,
+          "sourcePageEnd": 363,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch156",
+          "title": "Removing and installing fork bridge cover",
+          "sourcePageStart": 363,
+          "sourcePageEnd": 364,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch157",
+          "title": "Removing/installing interior trim",
+          "sourcePageStart": 364,
+          "sourcePageEnd": 364,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch158",
+          "title": "Removing and installing left/right wind deflectors",
+          "sourcePageStart": 364,
+          "sourcePageEnd": 365,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch158-overview",
+              "title": "Overview",
+              "sourcePages": [
+                364
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch159",
+          "title": "Removing and installing front \u0004mudguard",
+          "sourcePageStart": 365,
+          "sourcePageEnd": 366,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch160",
+          "title": "Removing and installing front \u0004footrests",
+          "sourcePageStart": 366,
+          "sourcePageEnd": 366,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch161",
+          "title": "Removing and installing front right footrest plate",
+          "sourcePageStart": 366,
+          "sourcePageEnd": 367,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch162",
+          "title": "Removing and installing front left footrest plate",
+          "sourcePageStart": 367,
+          "sourcePageEnd": 367,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch163",
+          "title": "Removing and installing left/right rear footrest p",
+          "sourcePageStart": 367,
+          "sourcePageEnd": 368,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch164",
+          "title": "Removing and installing rear \u0004footrests",
+          "sourcePageStart": 368,
+          "sourcePageEnd": 369,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch165",
+          "title": "Disassembling and assembling side stand",
+          "sourcePageStart": 369,
+          "sourcePageEnd": 369,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch166",
+          "title": "Removing and installing main \u0004(centre) stand",
+          "sourcePageStart": 369,
+          "sourcePageEnd": 369,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch167",
+          "title": "Removing and installing intake air pipe",
+          "sourcePageStart": 369,
+          "sourcePageEnd": 370,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch168",
+          "title": "Removing and installing skirt bracket",
+          "sourcePageStart": 370,
+          "sourcePageEnd": 371,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch169",
+          "title": "Removing and installing radiator holder",
+          "sourcePageStart": 371,
+          "sourcePageEnd": 371,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch170",
+          "title": "Removing and installing rear- mounted components",
+          "sourcePageStart": 371,
+          "sourcePageEnd": 379,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch170-overview",
+              "title": "Overview",
+              "sourcePages": [
+                373,
+                374,
+                375,
+                376,
+                377,
+                378
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch171",
+          "title": "Removing and installing front fairing bracket",
+          "sourcePageStart": 379,
+          "sourcePageEnd": 381,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch172",
+          "title": "Checking running gear",
+          "sourcePageStart": 381,
+          "sourcePageEnd": 383,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch172-overview",
+              "title": "Overview",
+              "sourcePages": [
+                381,
+                382
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch173",
+          "title": "Removing and installing frame",
+          "sourcePageStart": 383,
+          "sourcePageEnd": 393,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch173-overview",
+              "title": "Overview",
+              "sourcePages": [
+                383,
+                384,
+                385,
+                386,
+                387,
+                388,
+                389,
+                390
+              ]
+            },
+            {
+              "id": "bmw-k1200lt-service-service--ch173-51-equipment",
+              "title": "51 Equipment",
+              "sourcePages": [
+                391
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch174",
+          "title": "Removing and installing ignition switch/steering l",
+          "sourcePageStart": 393,
+          "sourcePageEnd": 394,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch175",
+          "title": "Disassembling/assembling fuel tank lock",
+          "sourcePageStart": 394,
+          "sourcePageEnd": 395,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch175-overview",
+              "title": "Overview",
+              "sourcePages": [
+                394
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch176",
+          "title": "Removing and installing lock barrel of fuel tank c",
+          "sourcePageStart": 395,
+          "sourcePageEnd": 396,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch177",
+          "title": "Removing and installing locking system for front s",
+          "sourcePageStart": 396,
+          "sourcePageEnd": 397,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch178",
+          "title": "Removing and installing lock barrel of side case",
+          "sourcePageStart": 397,
+          "sourcePageEnd": 397,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch179",
+          "title": "Removing and installing lock barrel of top case",
+          "sourcePageStart": 397,
+          "sourcePageEnd": 401,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch179-overview",
+              "title": "Overview",
+              "sourcePages": [
+                397
+              ]
+            },
+            {
+              "id": "bmw-k1200lt-service-service--ch179-52-seat",
+              "title": "52 Seat",
+              "sourcePages": [
+                399
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch180",
+          "title": "Removing and installing seat",
+          "sourcePageStart": 401,
+          "sourcePageEnd": 402,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch181",
+          "title": "Disassembling/assembling front seat",
+          "sourcePageStart": 402,
+          "sourcePageEnd": 407,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch181-overview",
+              "title": "Overview",
+              "sourcePages": [
+                405
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch182",
+          "title": "Wiring harness",
+          "sourcePageStart": 407,
+          "sourcePageEnd": 415,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch182-overview",
+              "title": "Overview",
+              "sourcePages": [
+                407,
+                408,
+                409,
+                410,
+                411,
+                412,
+                413,
+                414
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch183",
+          "title": "Replacing fuses",
+          "sourcePageStart": 415,
+          "sourcePageEnd": 416,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch184",
+          "title": "Removing and installing electronics box",
+          "sourcePageStart": 416,
+          "sourcePageEnd": 417,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch185",
+          "title": "Disassembling left multi-function switch",
+          "sourcePageStart": 417,
+          "sourcePageEnd": 418,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch186",
+          "title": "Disassembling right multi-function switch",
+          "sourcePageStart": 418,
+          "sourcePageEnd": 420,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch186-overview",
+              "title": "Overview",
+              "sourcePages": [
+                419
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch187",
+          "title": "Removing and installing control unit for reverser",
+          "sourcePageStart": 420,
+          "sourcePageEnd": 421,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch188",
+          "title": "Removing and installing inductive sensor for speed",
+          "sourcePageStart": 421,
+          "sourcePageEnd": 421,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch189",
+          "title": "Removing and installing water \u0004temperature sensor",
+          "sourcePageStart": 421,
+          "sourcePageEnd": 422,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch190",
+          "title": "Replacing side stand switch",
+          "sourcePageStart": 422,
+          "sourcePageEnd": 423,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch191",
+          "title": "Replacing and adjusting foot brake light switch",
+          "sourcePageStart": 423,
+          "sourcePageEnd": 424,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch192",
+          "title": "Removing and installing ignition switch/steering l",
+          "sourcePageStart": 424,
+          "sourcePageEnd": 424,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch193",
+          "title": "Removing and installing fanfare horn",
+          "sourcePageStart": 424,
+          "sourcePageEnd": 425,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch194",
+          "title": "Removing and installing switch for gear indicator",
+          "sourcePageStart": 425,
+          "sourcePageEnd": 425,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch195",
+          "title": "Removing and installing power socket",
+          "sourcePageStart": 425,
+          "sourcePageEnd": 426,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch196",
+          "title": "Removing and installing cable for oil pressure swi",
+          "sourcePageStart": 426,
+          "sourcePageEnd": 426,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch197",
+          "title": "Removing and installing battery",
+          "sourcePageStart": 426,
+          "sourcePageEnd": 426,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch198",
+          "title": "Removing and installing battery \u0004carrier",
+          "sourcePageStart": 426,
+          "sourcePageEnd": 426,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch199",
+          "title": "Removing and installing front and rear ABS sensors",
+          "sourcePageStart": 426,
+          "sourcePageEnd": 431,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch199-overview",
+              "title": "Overview",
+              "sourcePages": [
+                429
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch200",
+          "title": "Wiring colours",
+          "sourcePageStart": 431,
+          "sourcePageEnd": 432,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch200-overview",
+              "title": "Overview",
+              "sourcePages": [
+                431
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch201",
+          "title": "Removing and installing instrument panel",
+          "sourcePageStart": 432,
+          "sourcePageEnd": 433,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch202",
+          "title": "Replacing telltale/warning lights",
+          "sourcePageStart": 433,
+          "sourcePageEnd": 434,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch203",
+          "title": "Disassembling instrument cluster",
+          "sourcePageStart": 434,
+          "sourcePageEnd": 435,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch203-overview",
+              "title": "Overview",
+              "sourcePages": [
+                434
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch204",
+          "title": "Removing and installing wiring \u0004harness",
+          "sourcePageStart": 435,
+          "sourcePageEnd": 441,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch204-63-lights",
+              "title": "63 Lights",
+              "sourcePages": [
+                437,
+                439
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch205",
+          "title": "Removing and installing headlight",
+          "sourcePageStart": 441,
+          "sourcePageEnd": 441,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch206",
+          "title": "Renewing bulbs",
+          "sourcePageStart": 441,
+          "sourcePageEnd": 443,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch206-overview",
+              "title": "Overview",
+              "sourcePages": [
+                442
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch207",
+          "title": "Checking headlight beam angle, adjusting if necess",
+          "sourcePageStart": 443,
+          "sourcePageEnd": 447,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch207-65-radio-and-optional-extras",
+              "title": "65 Radio and optional extras",
+              "sourcePages": [
+                445
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch208",
+          "title": "Removing and installing speakers",
+          "sourcePageStart": 447,
+          "sourcePageEnd": 448,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch209",
+          "title": "Removing and installing radio/ cassette player",
+          "sourcePageStart": 448,
+          "sourcePageEnd": 450,
+          "sections": [
+            {
+              "id": "bmw-k1200lt-service-service--ch209-overview",
+              "title": "Overview",
+              "sourcePages": [
+                449
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch210",
+          "title": "Removing and installing radio remote control unit",
+          "sourcePageStart": 450,
+          "sourcePageEnd": 450,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch211",
+          "title": "Removing and installing aerial holder",
+          "sourcePageStart": 450,
+          "sourcePageEnd": 451,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch212",
+          "title": "Removing and installing on-board computer",
+          "sourcePageStart": 451,
+          "sourcePageEnd": 451,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch213",
+          "title": "Removing and installing \u0004temperature sensor on upp",
+          "sourcePageStart": 451,
+          "sourcePageEnd": 452,
+          "sections": []
+        },
+        {
+          "id": "bmw-k1200lt-service-service--ch214",
+          "title": "Removing and installing control unit of cruise-con",
+          "sourcePageStart": 452,
+          "sourcePageEnd": 453,
+          "sections": []
+        }
+      ],
+      "quickReference": [
+        {
+          "label": "Maintenance",
+          "topics": [
+            {
+              "id": "bmw-k1200lt-service-service--ch00-bmw-agmotorcycle-division-maintenance-schedule-k",
+              "title": "BMW AGMotorcycle Division Maintenance schedule K 1200 LT",
+              "chapter": "Front Matter",
+              "sourcePages": [
+                7
+              ]
+            },
+            {
+              "id": "bmw-k1200lt-service-service--ch00-00-maintenance-and-general-instructions",
+              "title": "00 Maintenance and general instructions",
+              "chapter": "Front Matter",
+              "sourcePages": [
+                9
+              ]
+            },
+            {
+              "id": "bmw-k1200lt-service-service--ch00-maintenance-contents-maintenance",
+              "title": "Maintenance Contents - Maintenance",
+              "chapter": "Front Matter",
+              "sourcePages": [
+                12
+              ]
+            },
+            {
+              "id": "bmw-k1200lt-service-service--ch00-contents-maintenance",
+              "title": "Contents - Maintenance",
+              "chapter": "Front Matter",
+              "sourcePages": [
+                13
+              ]
+            },
+            {
+              "id": "bmw-k1200lt-service-service--ch00-contents-maintenance-2",
+              "title": "Contents - Maintenance",
+              "chapter": "Front Matter",
+              "sourcePages": [
+                14
+              ]
+            }
+          ]
+        }
+      ],
+      "published": true,
+      "associationStatus": "pending",
+      "url": "manuals/bmw-k1200lt-service-service/index.html"
     }
   ]
 }
