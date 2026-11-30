@@ -118,6 +118,99 @@ const MotoX = (() => {
     return data.items || [];
   }
 
+  async function fetchManualMetadata(id) {
+    const safeId = encodeURIComponent(id);
+    const cacheKey = `manuals/${safeId}/manual.json`;
+    if (cache[cacheKey]) return structuredClone(cache[cacheKey]);
+    const fetchFn = typeof MotoXShield !== 'undefined' ? MotoXShield.guardedFetch.bind(MotoXShield) : fetch;
+    const res = await fetchFn(`${BASE}manuals/${safeId}/manual.json`, { cache: 'no-store' });
+    if (!res.ok) throw new Error(`Failed to load manual ${id}`);
+    const data = await res.json();
+    cache[cacheKey] = data;
+    return structuredClone(data);
+  }
+
+  async function loadServiceManuals() {
+    try {
+      const data = await fetchJSON('service-manuals.json');
+      return (data.manuals || []).filter(manual => manual?.id && manual.published !== false);
+    } catch {
+      return [];
+    }
+  }
+
+  async function loadWikiAssociations() {
+    try {
+      const data = await fetchJSON('wiki-associations.json');
+      return (data.associations || []).filter(association =>
+        association?.id && association?.manualId && association?.motorcycleId &&
+        ['primary', 'shared', 'variant'].includes(association.relation)
+      );
+    } catch {
+      return [];
+    }
+  }
+
+  async function getServiceManualsForMotorcycle(motorcycleId) {
+    if (!motorcycleId) return [];
+    const [manuals, associations] = await Promise.all([
+      loadServiceManuals(),
+      loadWikiAssociations()
+    ]);
+    const manualById = new Map(manuals.map(manual => [manual.id, manual]));
+    const relationRank = { primary: 0, shared: 1, variant: 2 };
+    const candidates = associations
+      .filter(association => association.motorcycleId === motorcycleId && manualById.has(association.manualId))
+      .sort((a, b) => {
+        const aOrder = Number.isFinite(Number(a.order)) ? Number(a.order) : 0;
+        const bOrder = Number.isFinite(Number(b.order)) ? Number(b.order) : 0;
+        return aOrder - bOrder ||
+          (relationRank[a.relation] ?? 99) - (relationRank[b.relation] ?? 99) ||
+          String(a.id).localeCompare(String(b.id));
+      });
+
+    const selected = new Map();
+    candidates.forEach(association => {
+      if (!selected.has(association.manualId)) selected.set(association.manualId, association);
+    });
+
+    return Promise.all([...selected.values()].map(async association => {
+      const registered = manualById.get(association.manualId) || {};
+      let manual = registered;
+      if (!manual.title) {
+        try {
+          manual = { ...await fetchManualMetadata(association.manualId), ...registered };
+        } catch { /* A registry summary is still usable if package metadata is unavailable. */ }
+      }
+      return {
+        id: association.manualId,
+        title: manual.title || association.manualId,
+        manufacturer: manual.manufacturer || '',
+        model: manual.model || '',
+        years: manual.years || '',
+        language: manual.language || '',
+        edition: manual.edition || '',
+        coverage: manual.coverage || '',
+        relation: association.relation
+      };
+    }));
+  }
+
+  async function renderServiceManualLinks(motorcycleId) {
+    const manuals = await getServiceManualsForMotorcycle(motorcycleId);
+    if (!manuals.length) return '';
+    const links = manuals.map(manual => {
+      const years = Array.isArray(manual.years) ? manual.years.join(', ') : String(manual.years || '');
+      const meta = [manual.manufacturer, years].filter(Boolean).join(' · ');
+      const href = `${BASE}manuals/${encodeURIComponent(manual.id)}/index.html`;
+      return `<a href="${href}" data-service-manual-id="${MotoX.escapeHtml(manual.id)}" data-relation="${MotoX.escapeHtml(manual.relation)}">${shieldEnc(manual.title)}${meta ? `<span class="service-manual-link-meta">${shieldEnc(meta)}</span>` : ''}</a>`;
+    }).join('');
+    return `<section class="${mx('related-section')} service-manual-links" data-service-manual-links>
+      <h2 class="${mx('related-title')}">Service manuals</h2>
+      <p class="${mx('home-guide-links')} service-manual-link-list">${links}</p>
+    </section>`;
+  }
+
   /** @deprecated Use loadMotorcycleIndex or loadMotorcycle for public pages. */
   async function loadMotorcycles() {
     try {
@@ -567,9 +660,10 @@ const MotoX = (() => {
     </section>`;
   }
 
-  function renderMotorcycleDetail(bike, settings) {
+  function renderMotorcycleDetail(bike, settings, options = {}) {
     const sections = bike.sections || {};
     const sectionHtml = renderAllSpecSections(sections);
+    const serviceManualLinks = options.serviceManualLinks || '';
 
     const customHtml = (bike.custom_sections || []).map(cs => `
       <div class="${mx('custom-section')}">
@@ -601,8 +695,9 @@ const MotoX = (() => {
           ${customHtml}
           ${renderBikeFaq(bike)}
           ${renderRelatedGuides(bike)}
+          ${serviceManualLinks}
           ${adBottom ? `<div class="${mx('ad-slot')}">${adBottom}</div>` : ''}
-          ${(bike.sections?.service || bike.sections?.engine_oil) ? '' : `<p class="${mx('data-note')} ${mx('service-pending')}">Service data for this model is still being compiled. Use the owner's or workshop manual for oil capacity, fluid grades and torque values.</p>`}
+          ${(bike.sections?.service || bike.sections?.engine_oil || serviceManualLinks) ? '' : `<p class="${mx('data-note')} ${mx('service-pending')}">Service data for this model is still being compiled. Use the owner's or workshop manual for oil capacity, fluid grades and torque values.</p>`}
           <p class="${mx('data-note')}">Specifications are manufacturer-claimed and can vary by model year and market. Always confirm service limits and torque values against the owner's or workshop manual before working on your motorcycle.</p>
         </main>
         <aside class="${mx('sidebar-ad')}">${sidebarAd}</aside>
@@ -774,6 +869,10 @@ const MotoX = (() => {
     loadPagesIndex,
     loadPage,
     loadSearchIndex,
+    loadServiceManuals,
+    loadWikiAssociations,
+    getServiceManualsForMotorcycle,
+    renderServiceManualLinks,
     loadMotorcycles,
     loadPages,
     loadAllSearchData,

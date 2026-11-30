@@ -4,20 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="description" content="Motorcycle specifications, torque values, oil capacity, seat height and weight on MotoX Wiki.">
-  <meta name="robots" content="index,follow,max-image-preview:large">
-  <link rel="canonical" href="https://motoxref.com/">
+  <meta name="robots" content="noindex,follow">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="MotoX Wiki">
   <meta property="og:title" content="Motorcycle Specifications — MotoX Wiki">
   <meta property="og:description" content="Specifications, torque values, oil capacity, seat height and weight.">
-  <meta property="og:url" content="https://motoxref.com/">
+  <meta property="og:url" content="https://motoxref.com/motorcycle.html">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Motorcycle Specifications — MotoX Wiki">
   <meta name="twitter:description" content="Specifications, torque values, oil capacity, seat height and weight.">
   <meta name="theme-color" content="#c2410c">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <title>Motorcycle Specifications — MotoX Wiki</title>
-  <link rel="stylesheet" href="css/site.min.css?v=12" id="mx-main-css" data-mx-shield-css="css/main.css?v=39" fetchpriority="high">
+  <link rel="stylesheet" href="css/site.min.css?v=13" id="mx-main-css" data-mx-shield-css="css/main.css?v=39" fetchpriority="high">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3716738858398465"
      crossorigin="anonymous"></script>
 <!-- MX-HEAD-START -->
@@ -171,7 +170,8 @@
         `${bike.make} ${bike.model} specs: ${descBits.join(', ')}. Torque values, service data and dimensions.`;
       setStructuredData(bike);
 
-      const detailHtml = MotoX.renderMotorcycleDetail(bike, settings);
+      const serviceManualLinks = await MotoX.renderServiceManualLinks(bike.id);
+      const detailHtml = MotoX.renderMotorcycleDetail(bike, settings, { serviceManualLinks });
       const relatedHtml = MotoX.renderRelatedModels(bike, index);
       MotoX.setContainerHtml(MotoX.ref('main-content'), `${detailHtml}${relatedHtml}`);
     }

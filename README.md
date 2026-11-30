@@ -29,6 +29,7 @@ Manufacturers covered include Aprilia, Ather, Bajaj, Benelli, BMW, BSA, CFMOTO, 
 - **Expandable specs** — JSON-driven sections for key-value fields, tables and custom HTML blocks.
 - **Related models** — each detail page links to other variants and models in the same family.
 - **SEO pages** — static model specification pages under `motorcycle/` and oil capacity, seat height, weight, horsepower, parts fitment, A2, beginner and comparison guides under `guides/`.
+- **Service manuals** — static manual readers with nested contents, in-manual search, source-page badges, model associations, and search/sitemap integration.
 - **Advertisements** — configurable ad slots (placeholder, custom HTML, Google AdSense).
 - **Responsive** — mobile-friendly layout with collapsible spec sections.
 - **SEO** — generated sitemap, per-model canonical URLs and Motorcycle structured data.
@@ -55,6 +56,12 @@ To rebuild the static SEO guides and sitemap as well:
 
 ```bash
 npm run build:seo
+```
+
+To rebuild service-manual readers and their model/search/sitemap links:
+
+```bash
+npm run build:manuals
 ```
 
 Or run the full pipeline:
@@ -145,9 +152,11 @@ motox_wiki/              # This repo (public, GitHub Pages)
 ├── search.html          # Full search results
 ├── guides/              # Static SEO charts, buying guides and comparisons
 ├── motorcycle/          # Static, crawlable model specification pages
+├── manuals/             # Published service-manual packages and readers
 ├── sitemap.xml
 ├── robots.txt
 ├── css/main.css
+├── css/service-manual.css
 ├── js/
 │   ├── core.js
 │   ├── search.js
@@ -155,6 +164,7 @@ motox_wiki/              # This repo (public, GitHub Pages)
 ├── scripts/
 │   ├── build-data.py    # Generate derived JSON from motorcycles.json
 │   ├── build-seo-pages.py # Generate static guides and sitemap
+│   ├── build-service-manuals.py # Build manual readers and associations
 │   └── build-web.mjs    # Obfuscate public JS into js/dist/
 └── data/
     ├── motorcycles.json
@@ -163,6 +173,43 @@ motox_wiki/              # This repo (public, GitHub Pages)
     ├── pages.json
     └── settings.json
 ```
+
+## Service Manuals
+
+Service-manual registries contain metadata only; full manual bodies stay in HTML packages:
+
+```text
+manuals/<manual-id>/
+├── content.html
+├── manual.json
+└── assets/figures/
+```
+
+Register a published package in `data/service-manuals.json` and link it to a model in `data/wiki-associations.json`:
+
+```json
+{
+  "version": 1,
+  "manuals": [{ "id": "example-service-manual", "published": true }]
+}
+```
+
+```json
+{
+  "version": 1,
+  "associations": [{
+    "id": "example-model-manual",
+    "manualId": "example-service-manual",
+    "motorcycleId": "example-model-2021",
+    "relation": "primary",
+    "order": 1,
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-11-30T00:00:00Z"
+  }]
+}
+```
+
+`relation` is `primary`, `shared`, or `variant`. Each chapter and section ID in `manual.json` must have a matching HTML `id` in `content.html`. An optional `quickReference` array renders compact topic links above the full Contents list; its topic IDs must match the exporter's prefixed section IDs. Run `npm run build:manuals` after changing a package or either registry. The build is idempotent and safe to run with empty registries.
 
 ## Data Model
 
