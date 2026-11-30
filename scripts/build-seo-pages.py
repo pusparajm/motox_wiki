@@ -363,6 +363,7 @@ def guide_page(slug, page_title, description, h1, subtitle, content, breadcrumb,
       </div>
       <nav class="site-nav" aria-label="Main navigation">
         <a href="index.html" class="active">Guides</a>
+        <a href="../manuals/index.html">Service manuals</a>
         <a href="../pages.html">Reference</a>
       </nav>
     </div>
@@ -476,6 +477,7 @@ def reference_page(slug, page_title, description, h1, subtitle, content, breadcr
       </div>
       <nav class="site-nav" aria-label="Main navigation">
         <a href="../guides/index.html">Guides</a>
+        <a href="../manuals/index.html">Service manuals</a>
         <a href="../pages.html" class="active">Reference</a>
       </nav>
     </div>
@@ -2313,6 +2315,7 @@ def model_page(bike, related, guide_links, brand_href):
       <div class="header-row"><a class="brand" href="../index.html"><span class="brand-icon">⚙</span><span>MotoX Wiki</span></a></div>
       <nav class="site-nav" aria-label="Main navigation">
         <a href="../guides/index.html">Guides</a>
+        <a href="../manuals/index.html">Service manuals</a>
         <a href="../pages.html">Reference</a>
       </nav>
     </div>
