@@ -22,7 +22,14 @@ from urllib.parse import quote, urlsplit
 ROOT = Path(__file__).resolve().parent.parent
 ID_PATTERN = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
 ASSOCIATION_ID_PATTERN = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._:-]*$")
-LANGUAGE_PATTERN = re.compile(r"^[A-Za-z]{2,8}(?:-[A-Za-z0-9]{1,8})*$")
+LANGUAGE_PATTERN = re.compile(r"^[A-Za-z]{2,20}(?:[- ][A-Za-z0-9]{1,20})*$")
+LANGUAGE_TAGS = {
+    "English": "en", "German": "de", "French": "fr", "Italian": "it",
+    "Spanish": "es", "Dutch": "nl", "Portuguese": "pt", "Japanese": "ja",
+    "Chinese": "zh", "Korean": "ko", "Russian": "ru", "Polish": "pl",
+    "Czech": "cs", "Swedish": "sv", "Danish": "da", "Norwegian": "no",
+    "Finnish": "fi", "Turkish": "tr", "Multilingual": "mul", "Unknown": "und",
+}
 RELATIONS = {"primary", "shared", "variant"}
 RELATION_RANK = {"primary": 0, "shared": 1, "variant": 2}
 SITE_CSS_VERSION = 13
@@ -214,6 +221,13 @@ MANUAL_SEARCH_SCRIPT = r"""<script>
 
 def esc(value: Any) -> str:
     return html.escape(str(value if value is not None else ""), quote=True)
+
+
+def language_tag(value: str) -> str:
+    name = str(value or "").strip()
+    if name in LANGUAGE_TAGS:
+        return LANGUAGE_TAGS[name]
+    return name if LANGUAGE_PATTERN.fullmatch(name) else "und"
 
 
 def read_json(path: Path, default: Any = None) -> Any:
@@ -674,7 +688,7 @@ def render_manual_page(
   </main>"""
 
     return STATIC_TEMPLATE.substitute(
-        language=esc(metadata["language"]),
+        language=esc(language_tag(metadata["language"])),
         title=title,
         description=esc(description),
         canonical=esc(canonical),

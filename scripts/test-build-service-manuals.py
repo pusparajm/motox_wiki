@@ -209,6 +209,17 @@ class ServiceManualBuildTests(unittest.TestCase):
         builder.build(self.root)
         self.assertEqual(before, {path: path.read_bytes() for path in tracked})
 
+    def test_multilingual_language_name_is_accepted(self) -> None:
+        self.add_manual()
+        metadata_path = self.root / "manuals" / "demo-manual" / "manual.json"
+        metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
+        metadata["language"] = "Multilingual"
+        write_json(metadata_path, metadata)
+        builder.build(self.root)
+        page = (self.root / "manuals" / "demo-manual" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('<html lang="mul"', page)
+        self.assertIn("Multilingual", page)
+
     def test_quick_reference_is_optional(self) -> None:
         self.add_manual()
         metadata_path = self.root / "manuals" / "demo-manual" / "manual.json"
