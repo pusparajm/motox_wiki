@@ -525,8 +525,7 @@ def reference_page(slug, page_title, description, h1, subtitle, content, breadcr
     <div class="bike-header">
       <div class="breadcrumb"><a href="../index.html">Home</a> / <a href="../pages.html">Reference</a> / {esc(breadcrumb)}</div>
       <h1>{h1}</h1>
-      <p class="bike-subtitle">{subtitle}</p>
-      {hero_html}
+      <p class="bike-subtitle">{subtitle}</p>{hero_html}
     </div>
     <article class="page-content article-content">
       {content}
