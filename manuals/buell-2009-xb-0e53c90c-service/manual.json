@@ -1,0 +1,3913 @@
+{
+  "id": "buell-2009-xb-0e53c90c-service",
+  "title": "Buell_2009_xb_service_manual",
+  "manufacturer": "Buell",
+  "model": "2009 xb",
+  "years": "2009",
+  "language": "English",
+  "edition": "",
+  "source": "2009 xb.pdf",
+  "coverage": {
+    "years": "2009",
+    "motorcycleId": ""
+  },
+  "chapters": [
+    {
+      "id": "buell-2009-xb-0e53c90c-service--front-matter",
+      "title": "Front Matter",
+      "sourcePageStart": 4,
+      "sourcePageEnd": 23,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch00-front-matter",
+          "title": "Front Matter",
+          "sourcePages": [
+            4
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch00-reader-comments",
+          "title": "Reader Comments",
+          "sourcePages": [
+            5
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch00-about-this-manual",
+          "title": "About This Manual",
+          "sourcePages": [
+            7,
+            8
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch00-maintenance",
+          "title": "Maintenance",
+          "sourcePages": [
+            9
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch00-chassis",
+          "title": "Chassis",
+          "sourcePages": [
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch00-fuel-system",
+          "title": "Fuel System",
+          "sourcePages": [
+            15
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch00-drive-transmission",
+          "title": "Drive/Transmission",
+          "sourcePages": [
+            16
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch00-electrical",
+          "title": "Electrical",
+          "sourcePages": [
+            16,
+            17
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch00-appendix-a-connector-repair",
+          "title": "Appendix a Connector Repair",
+          "sourcePages": [
+            18
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch00-appendix-b-wiring",
+          "title": "Appendix B Wiring",
+          "sourcePages": [
+            19
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch00-appendix-e-active-intake-japanese-models",
+          "title": "Appendix E Active Intake (japanese Models)",
+          "sourcePages": [
+            20
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch00-appendix-c-conversions",
+          "title": "Appendix C Conversions",
+          "sourcePages": [
+            20
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch00-appendix-f-glossary",
+          "title": "Appendix F Glossary",
+          "sourcePages": [
+            20
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch00-reference-material",
+          "title": "Reference Material",
+          "sourcePages": [
+            20
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch00-appendix-d-hose-and-wire-routing",
+          "title": "Appendix D Hose and Wire Routing",
+          "sourcePages": [
+            20,
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch01",
+      "title": "1.1 Fastener Torque Values",
+      "sourcePageStart": 23,
+      "sourcePageEnd": 25,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch01-fastener-torque-values",
+          "title": "Fastener Torque Values",
+          "sourcePages": [
+            23,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch02",
+      "title": "1.2 General",
+      "sourcePageStart": 25,
+      "sourcePageEnd": 29,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch02-general",
+          "title": "General",
+          "sourcePages": [
+            25,
+            26,
+            27,
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch03",
+      "title": "1.3 Fuel and Oil",
+      "sourcePageStart": 29,
+      "sourcePageEnd": 31,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch03-fuel-and-oil",
+          "title": "Fuel and Oil",
+          "sourcePages": [
+            29,
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch04",
+      "title": "1.4 Maintenance Schedule",
+      "sourcePageStart": 31,
+      "sourcePageEnd": 33,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch04-maintenance-schedule",
+          "title": "Maintenance Schedule",
+          "sourcePages": [
+            31,
+            32
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch05",
+      "title": "1.5 Battery Maintenance",
+      "sourcePageStart": 33,
+      "sourcePageEnd": 37,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch05-battery-maintenance",
+          "title": "Battery Maintenance",
+          "sourcePages": [
+            33,
+            34,
+            35,
+            36
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch06",
+      "title": "1.6 Engine Oil and Filter",
+      "sourcePageStart": 37,
+      "sourcePageEnd": 40,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch06-engine-oil-and-filter",
+          "title": "Engine Oil and Filter",
+          "sourcePages": [
+            37,
+            38,
+            39
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch07",
+      "title": "1.7 Brake System Maintenance",
+      "sourcePageStart": 40,
+      "sourcePageEnd": 47,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch07-brake-system-maintenance",
+          "title": "Brake System Maintenance",
+          "sourcePages": [
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch08",
+      "title": "1.8 Tires and Wheels",
+      "sourcePageStart": 47,
+      "sourcePageEnd": 49,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch08-tires-and-wheels",
+          "title": "Tires and Wheels",
+          "sourcePages": [
+            47,
+            48
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch09",
+      "title": "1.9 Clutch/Transmission/Primary Fluid",
+      "sourcePageStart": 49,
+      "sourcePageEnd": 52,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch09-clutch-transmission-primary-fluid",
+          "title": "Clutch/Transmission/Primary Fluid",
+          "sourcePages": [
+            49,
+            50,
+            51
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch10",
+      "title": "1.10 Drive Belt Maintenance",
+      "sourcePageStart": 52,
+      "sourcePageEnd": 55,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch10-drive-belt-maintenance",
+          "title": "Drive Belt Maintenance",
+          "sourcePages": [
+            52,
+            53,
+            54
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch11",
+      "title": "1.11 Primary Chain",
+      "sourcePageStart": 55,
+      "sourcePageEnd": 57,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch11-primary-chain",
+          "title": "Primary Chain",
+          "sourcePages": [
+            55,
+            56
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch12",
+      "title": "1.12 Steering Head Bearings",
+      "sourcePageStart": 57,
+      "sourcePageEnd": 58,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch12-steering-head-bearings",
+          "title": "Steering Head Bearings",
+          "sourcePages": [
+            57
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch13",
+      "title": "1.13 Spark Plugs",
+      "sourcePageStart": 58,
+      "sourcePageEnd": 60,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch13-spark-plugs",
+          "title": "Spark Plugs",
+          "sourcePages": [
+            58,
+            59
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch14",
+      "title": "1.14 Air Cleaner and Exhaust System",
+      "sourcePageStart": 60,
+      "sourcePageEnd": 63,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch14-air-cleaner-and-exhaust-system",
+          "title": "Air Cleaner and Exhaust System",
+          "sourcePages": [
+            60,
+            61,
+            62
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch15",
+      "title": "1.15 Throttle Cable",
+      "sourcePageStart": 63,
+      "sourcePageEnd": 64,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch15-throttle-cable",
+          "title": "Throttle Cable",
+          "sourcePages": [
+            63
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch16",
+      "title": "1.16 Interactive Exhaust Cable",
+      "sourcePageStart": 64,
+      "sourcePageEnd": 66,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch16-interactive-exhaust-cable",
+          "title": "Interactive Exhaust Cable",
+          "sourcePages": [
+            64,
+            65
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch17",
+      "title": "1.17 Headlamp",
+      "sourcePageStart": 66,
+      "sourcePageEnd": 69,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch17-headlamp",
+          "title": "Headlamp",
+          "sourcePages": [
+            66,
+            67,
+            68
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch18",
+      "title": "1.18 Windshield Maintenance",
+      "sourcePageStart": 69,
+      "sourcePageEnd": 70,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch18-windshield-maintenance",
+          "title": "Windshield Maintenance",
+          "sourcePages": [
+            69
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch19",
+      "title": "1.19 Storage",
+      "sourcePageStart": 70,
+      "sourcePageEnd": 71,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch19-storage",
+          "title": "Storage",
+          "sourcePages": [
+            70
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch20",
+      "title": "1.20 Troubleshooting",
+      "sourcePageStart": 71,
+      "sourcePageEnd": 79,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch20-troubleshooting",
+          "title": "Troubleshooting",
+          "sourcePages": [
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch21",
+      "title": "2.1 Fastener Torque Values",
+      "sourcePageStart": 79,
+      "sourcePageEnd": 89,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch21-fastener-torque-values",
+          "title": "Fastener Torque Values",
+          "sourcePages": [
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch22",
+      "title": "2.2 Specifications",
+      "sourcePageStart": 89,
+      "sourcePageEnd": 97,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch22-specifications",
+          "title": "Specifications",
+          "sourcePages": [
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch23",
+      "title": "2.3 Vehicle Identification Number (vin)",
+      "sourcePageStart": 97,
+      "sourcePageEnd": 99,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch23-vehicle-identification-number-vin",
+          "title": "Vehicle Identification Number (vin)",
+          "sourcePages": [
+            97
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch23-4mzax03d3933-00456",
+          "title": "4MZAX03D3933 00456",
+          "sourcePages": [
+            97,
+            98
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch24",
+      "title": "2.4 Wheels",
+      "sourcePageStart": 99,
+      "sourcePageEnd": 101,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch24-overview",
+          "title": "Overview",
+          "sourcePages": [
+            99,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch25",
+      "title": "2.5 Front Wheel",
+      "sourcePageStart": 101,
+      "sourcePageEnd": 109,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch25-front-wheel",
+          "title": "Front Wheel",
+          "sourcePages": [
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch26",
+      "title": "2.6 Rear Wheel",
+      "sourcePageStart": 109,
+      "sourcePageEnd": 113,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch26-rear-wheel",
+          "title": "Rear Wheel",
+          "sourcePages": [
+            109,
+            110,
+            111,
+            112
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch27",
+      "title": "2.7 Tires",
+      "sourcePageStart": 113,
+      "sourcePageEnd": 117,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch27-overview",
+          "title": "Overview",
+          "sourcePages": [
+            113,
+            114,
+            115,
+            116
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch28",
+      "title": "2.8 Checking Cast Rim Runout",
+      "sourcePageStart": 117,
+      "sourcePageEnd": 118,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch28-checking-cast-rim-runout",
+          "title": "Checking Cast Rim Runout",
+          "sourcePages": [
+            117
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch29",
+      "title": "2.9 Front Brake: Eight Piston Caliper",
+      "sourcePageStart": 118,
+      "sourcePageEnd": 126,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch29-front-brake-eight-piston-caliper",
+          "title": "Front Brake: Eight Piston Caliper",
+          "sourcePages": [
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch30",
+      "title": "2.10 Front Brake: Six Piston Caliper",
+      "sourcePageStart": 126,
+      "sourcePageEnd": 134,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch30-front-brake-six-piston-caliper",
+          "title": "Front Brake: Six Piston Caliper",
+          "sourcePages": [
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch31",
+      "title": "2.11 Brake Pedal",
+      "sourcePageStart": 134,
+      "sourcePageEnd": 135,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch31-brake-pedal",
+          "title": "Brake Pedal",
+          "sourcePages": [
+            134
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch32",
+      "title": "2.12 Rear Brake Master Cylinder",
+      "sourcePageStart": 135,
+      "sourcePageEnd": 141,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch32-rear-brake-master-cylinder",
+          "title": "Rear Brake Master Cylinder",
+          "sourcePages": [
+            135,
+            136,
+            137,
+            138,
+            139,
+            140
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch33",
+      "title": "2.13 Rear Brake Line",
+      "sourcePageStart": 141,
+      "sourcePageEnd": 146,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch33-rear-brake-line",
+          "title": "Rear Brake Line",
+          "sourcePages": [
+            141,
+            142,
+            143,
+            144,
+            145
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch34",
+      "title": "2.14 Rear Brake Caliper",
+      "sourcePageStart": 146,
+      "sourcePageEnd": 149,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch34-rear-brake-caliper",
+          "title": "Rear Brake Caliper",
+          "sourcePages": [
+            146,
+            147,
+            148
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch35",
+      "title": "2.15 Fenders",
+      "sourcePageStart": 149,
+      "sourcePageEnd": 151,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch35-fenders",
+          "title": "Fenders",
+          "sourcePages": [
+            149,
+            150
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch36",
+      "title": "2.16 Front Forks: All Models",
+      "sourcePageStart": 151,
+      "sourcePageEnd": 158,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch36-front-forks-all-models",
+          "title": "Front Forks: All Models",
+          "sourcePages": [
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch37",
+      "title": "2.17 Fork Clamps: Upper and Lower",
+      "sourcePageStart": 158,
+      "sourcePageEnd": 161,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch37-fork-clamps-upper-and-lower",
+          "title": "Fork Clamps: Upper and Lower",
+          "sourcePages": [
+            158,
+            159,
+            160
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch38",
+      "title": "2.18 Steering Head Bearings",
+      "sourcePageStart": 161,
+      "sourcePageEnd": 164,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch38-steering-head-bearings",
+          "title": "Steering Head Bearings",
+          "sourcePages": [
+            161,
+            162,
+            163
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch39",
+      "title": "2.19 Swingarm and Brace",
+      "sourcePageStart": 164,
+      "sourcePageEnd": 168,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch39-swingarm-and-brace",
+          "title": "Swingarm and Brace",
+          "sourcePages": [
+            164,
+            165,
+            166,
+            167
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch40",
+      "title": "2.20 Front and Rear Isolators",
+      "sourcePageStart": 168,
+      "sourcePageEnd": 169,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch40-front-and-rear-isolators",
+          "title": "Front and Rear Isolators",
+          "sourcePages": [
+            168
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch41",
+      "title": "2.21 Frame Pucks",
+      "sourcePageStart": 169,
+      "sourcePageEnd": 170,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch41-frame-pucks",
+          "title": "Frame Pucks",
+          "sourcePages": [
+            169
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch42",
+      "title": "2.22 Frame",
+      "sourcePageStart": 170,
+      "sourcePageEnd": 171,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch42-overview",
+          "title": "Overview",
+          "sourcePages": [
+            170
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch43",
+      "title": "2.23 Rear Shock Absorber",
+      "sourcePageStart": 171,
+      "sourcePageEnd": 177,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch43-rear-shock-absorber",
+          "title": "Rear Shock Absorber",
+          "sourcePages": [
+            171,
+            172,
+            173,
+            174,
+            175,
+            176
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch44",
+      "title": "2.24 Throttle Control",
+      "sourcePageStart": 177,
+      "sourcePageEnd": 180,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch44-throttle-control",
+          "title": "Throttle Control",
+          "sourcePages": [
+            177,
+            178,
+            179
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch45",
+      "title": "2.25 Clutch Control",
+      "sourcePageStart": 180,
+      "sourcePageEnd": 184,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch45-clutch-control",
+          "title": "Clutch Control",
+          "sourcePages": [
+            180,
+            181,
+            182,
+            183
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch46",
+      "title": "2.26 Headlamp Assembly and Support Bracket",
+      "sourcePageStart": 184,
+      "sourcePageEnd": 190,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch46-headlamp-assembly-and-support-bracket",
+          "title": "Headlamp Assembly and Support Bracket",
+          "sourcePages": [
+            184,
+            185,
+            186,
+            187,
+            188,
+            189
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch47",
+      "title": "2.27 Fairing Support Bracket: Firebolt",
+      "sourcePageStart": 190,
+      "sourcePageEnd": 192,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch47-fairing-support-bracket-firebolt",
+          "title": "Fairing Support Bracket: Firebolt",
+          "sourcePages": [
+            190,
+            191
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch48",
+      "title": "2.28 Deflectors: XB9SX/XB12X/XB12XT/XB12XP",
+      "sourcePageStart": 192,
+      "sourcePageEnd": 193,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch48-deflectors-xb9sx-xb12x-xb12xt-xb12xp",
+          "title": "Deflectors: XB9SX/XB12X/XB12XT/XB12XP",
+          "sourcePages": [
+            192
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch49",
+      "title": "2.29 Grille: XB9SX/XB12X/XB12XP",
+      "sourcePageStart": 193,
+      "sourcePageEnd": 194,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch49-grille-xb9sx-xb12x-xb12xp",
+          "title": "Grille: XB9SX/XB12X/XB12XP",
+          "sourcePages": [
+            193
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch50",
+      "title": "2.30 Front Modules: Lightning/Ulysses",
+      "sourcePageStart": 194,
+      "sourcePageEnd": 196,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch50-front-modules-lightning-ulysses",
+          "title": "Front Modules: Lightning/Ulysses",
+          "sourcePages": [
+            194,
+            195
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch51",
+      "title": "2.31 Handlebars: Firebolt",
+      "sourcePageStart": 196,
+      "sourcePageEnd": 197,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch51-handlebars-firebolt",
+          "title": "Handlebars: Firebolt",
+          "sourcePages": [
+            196
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch52",
+      "title": "2.32 Handlebars: Lightning/Ulysses",
+      "sourcePageStart": 197,
+      "sourcePageEnd": 199,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch52-handlebars-lightning-ulysses",
+          "title": "Handlebars: Lightning/Ulysses",
+          "sourcePages": [
+            197,
+            198
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch53",
+      "title": "2.33 Mirrors",
+      "sourcePageStart": 199,
+      "sourcePageEnd": 200,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch53-mirrors",
+          "title": "Mirrors",
+          "sourcePages": [
+            199
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch54",
+      "title": "2.34 Footpeg, Heel Guard and Mount: Firebolt/Lightning",
+      "sourcePageStart": 200,
+      "sourcePageEnd": 202,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch54-footpeg-heel-guard-and-mount-firebolt-lightning",
+          "title": "Footpeg, Heel Guard and Mount: Firebolt/Lightning",
+          "sourcePages": [
+            200,
+            201
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch55",
+      "title": "2.35 Heel Guard and Footpeg Mounts: Ulysses Models",
+      "sourcePageStart": 202,
+      "sourcePageEnd": 204,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch55-heel-guard-and-footpeg-mounts-ulysses-models",
+          "title": "Heel Guard and Footpeg Mounts: Ulysses Models",
+          "sourcePages": [
+            202,
+            203
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch56",
+      "title": "2.36 Sprocket Cover",
+      "sourcePageStart": 204,
+      "sourcePageEnd": 205,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch56-sprocket-cover",
+          "title": "Sprocket Cover",
+          "sourcePages": [
+            204
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch57",
+      "title": "2.37 Belt Guards",
+      "sourcePageStart": 205,
+      "sourcePageEnd": 206,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch57-belt-guards",
+          "title": "Belt Guards",
+          "sourcePages": [
+            205
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch58",
+      "title": "2.38 Intake Cover",
+      "sourcePageStart": 206,
+      "sourcePageEnd": 208,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch58-intake-cover",
+          "title": "Intake Cover",
+          "sourcePages": [
+            206,
+            207
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch59",
+      "title": "2.39 Subframe Tail Assembly and Body Work: Firebolt",
+      "sourcePageStart": 208,
+      "sourcePageEnd": 213,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch59-subframe-tail-assembly-and-body-work-firebolt",
+          "title": "Subframe Tail Assembly and Body Work: Firebolt",
+          "sourcePages": [
+            208,
+            209,
+            210,
+            211,
+            212
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch60",
+      "title": "2.40 Left Tail Section and Battery Pan: Lightning",
+      "sourcePageStart": 213,
+      "sourcePageEnd": 217,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch60-left-tail-section-and-battery-pan-lightning",
+          "title": "Left Tail Section and Battery Pan: Lightning",
+          "sourcePages": [
+            213,
+            214,
+            215,
+            216
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch61",
+      "title": "2.41 Center Tail Section: Lightning",
+      "sourcePageStart": 217,
+      "sourcePageEnd": 218,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch61-center-tail-section-lightning",
+          "title": "Center Tail Section: Lightning",
+          "sourcePages": [
+            217
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch62",
+      "title": "2.42 Right Tail Section: Lightning",
+      "sourcePageStart": 218,
+      "sourcePageEnd": 219,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch62-right-tail-section-lightning",
+          "title": "Right Tail Section: Lightning",
+          "sourcePages": [
+            218
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch63",
+      "title": "2.43 Left Tail Section and Battery Pan: Ulysses Models",
+      "sourcePageStart": 219,
+      "sourcePageEnd": 223,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch63-left-tail-section-and-battery-pan-ulysses-models",
+          "title": "Left Tail Section and Battery Pan: Ulysses Models",
+          "sourcePages": [
+            219,
+            220,
+            221,
+            222
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch64",
+      "title": "2.44 Center Tail Loop: Ulysses Models",
+      "sourcePageStart": 223,
+      "sourcePageEnd": 225,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch64-center-tail-loop-ulysses-models",
+          "title": "Center Tail Loop: Ulysses Models",
+          "sourcePages": [
+            223,
+            224
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch65",
+      "title": "2.45 Right Tail Section: Ulysses Models",
+      "sourcePageStart": 225,
+      "sourcePageEnd": 227,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch65-right-tail-section-ulysses-models",
+          "title": "Right Tail Section: Ulysses Models",
+          "sourcePages": [
+            225,
+            226
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch66",
+      "title": "2.46 Sidestand",
+      "sourcePageStart": 227,
+      "sourcePageEnd": 229,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch66-sidestand",
+          "title": "Sidestand",
+          "sourcePages": [
+            227,
+            228
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch67",
+      "title": "2.47 Front Fairing, Windshield, and Mirrors: Firebolt",
+      "sourcePageStart": 229,
+      "sourcePageEnd": 230,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch67-front-fairing-windshield-and-mirrors-firebolt",
+          "title": "Front Fairing,windshield, and Mirrors: Firebolt",
+          "sourcePages": [
+            229
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch68",
+      "title": "2.48 Windshield and Windscreen: Lightning and Ulysses",
+      "sourcePageStart": 230,
+      "sourcePageEnd": 234,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch68-windshield-and-windscreen-lightning-and-ulysses",
+          "title": "Windshield and Windscreen: Lightning and Ulysses",
+          "sourcePages": [
+            230,
+            231,
+            232,
+            233
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch69",
+      "title": "2.49 Air Scoops",
+      "sourcePageStart": 234,
+      "sourcePageEnd": 236,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch69-air-scoops",
+          "title": "Air Scoops",
+          "sourcePages": [
+            234,
+            235
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch70",
+      "title": "2.50 Chin Fairing",
+      "sourcePageStart": 236,
+      "sourcePageEnd": 237,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch70-chin-fairing",
+          "title": "Chin Fairing",
+          "sourcePages": [
+            236
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch71",
+      "title": "2.51 Seat",
+      "sourcePageStart": 237,
+      "sourcePageEnd": 241,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch71-overview",
+          "title": "Overview",
+          "sourcePages": [
+            237,
+            238,
+            239,
+            240
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch72",
+      "title": "2.52 Seat Locks",
+      "sourcePageStart": 241,
+      "sourcePageEnd": 245,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch72-seat-locks",
+          "title": "Seat Locks",
+          "sourcePages": [
+            241,
+            242,
+            243,
+            244
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch73",
+      "title": "2.53 Triple Tail: Ulysses",
+      "sourcePageStart": 245,
+      "sourcePageEnd": 247,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch73-triple-tail-ulysses",
+          "title": "Triple Tail: Ulysses",
+          "sourcePages": [
+            245,
+            246
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch74",
+      "title": "2.54 Luggage: XB12XT",
+      "sourcePageStart": 247,
+      "sourcePageEnd": 251,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch74-luggage-xb12xt",
+          "title": "Luggage: XB12XT",
+          "sourcePages": [
+            247,
+            248,
+            249,
+            250
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch75",
+      "title": "2.55 Luggage: XB12XP",
+      "sourcePageStart": 251,
+      "sourcePageEnd": 255,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch75-luggage-xb12xp",
+          "title": "Luggage: XB12XP",
+          "sourcePages": [
+            251,
+            252,
+            253,
+            254
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch76",
+      "title": "3.1 Fastener Torque Values",
+      "sourcePageStart": 255,
+      "sourcePageEnd": 257,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch76-fastener-torque-values",
+          "title": "Fastener Torque Values",
+          "sourcePages": [
+            255,
+            256
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch77",
+      "title": "3.2 Specifications",
+      "sourcePageStart": 257,
+      "sourcePageEnd": 261,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch77-specifications",
+          "title": "Specifications",
+          "sourcePages": [
+            257,
+            258,
+            259,
+            260
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch78",
+      "title": "3.3 Engine",
+      "sourcePageStart": 261,
+      "sourcePageEnd": 263,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch78-overview",
+          "title": "Overview",
+          "sourcePages": [
+            261,
+            262
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch79",
+      "title": "3.4 Engine Rotation for Service",
+      "sourcePageStart": 263,
+      "sourcePageEnd": 268,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch79-engine-rotation-for-service",
+          "title": "Engine Rotation for Service",
+          "sourcePages": [
+            263,
+            264,
+            265,
+            266,
+            267
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch80",
+      "title": "3.5 Engine Removal",
+      "sourcePageStart": 268,
+      "sourcePageEnd": 278,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch80-engine-removal",
+          "title": "Engine Removal",
+          "sourcePages": [
+            268,
+            269,
+            270,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch81",
+      "title": "3.6 Engine Installation",
+      "sourcePageStart": 278,
+      "sourcePageEnd": 289,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch81-engine-installation",
+          "title": "Engine Installation",
+          "sourcePages": [
+            278,
+            279,
+            280,
+            281,
+            282,
+            283,
+            284,
+            285,
+            286,
+            287,
+            288
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch82",
+      "title": "3.7 Cylinder Head",
+      "sourcePageStart": 289,
+      "sourcePageEnd": 305,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch82-cylinder-head",
+          "title": "Cylinder Head",
+          "sourcePages": [
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303,
+            304
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch83",
+      "title": "3.8 Cylinder and Piston",
+      "sourcePageStart": 305,
+      "sourcePageEnd": 314,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch83-cylinder-and-piston",
+          "title": "Cylinder and Piston",
+          "sourcePages": [
+            305,
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312,
+            313
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch84",
+      "title": "3.9 Oiling System",
+      "sourcePageStart": 314,
+      "sourcePageEnd": 315,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch84-oiling-system",
+          "title": "Oiling System",
+          "sourcePages": [
+            314
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch85",
+      "title": "3.10 Oil Pump",
+      "sourcePageStart": 315,
+      "sourcePageEnd": 321,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch85-oil-pump",
+          "title": "Oil Pump",
+          "sourcePages": [
+            315,
+            316,
+            317,
+            318,
+            319,
+            320
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch86",
+      "title": "3.11 Oil Reservoir and Oil Hose Routing",
+      "sourcePageStart": 321,
+      "sourcePageEnd": 323,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch86-oil-reservoir-and-oil-hose-routing",
+          "title": "Oil Reservoir and Oil Hose Routing",
+          "sourcePages": [
+            321,
+            322
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch87",
+      "title": "3.12 Oil Line Fittings",
+      "sourcePageStart": 323,
+      "sourcePageEnd": 325,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch87-oil-line-fittings",
+          "title": "Oil Line Fittings",
+          "sourcePages": [
+            323,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch88",
+      "title": "3.13 Oil Cooler",
+      "sourcePageStart": 325,
+      "sourcePageEnd": 326,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch88-oil-cooler",
+          "title": "Oil Cooler",
+          "sourcePages": [
+            325
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch89",
+      "title": "3.14 Oil Pressure Indicator Switch",
+      "sourcePageStart": 326,
+      "sourcePageEnd": 328,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch89-oil-pressure-indicator-switch",
+          "title": "Oil Pressure Indicator Switch",
+          "sourcePages": [
+            326,
+            327
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch90",
+      "title": "3.15 Crankcase Breathing System",
+      "sourcePageStart": 328,
+      "sourcePageEnd": 330,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch90-crankcase-breathing-system",
+          "title": "Crankcase Breathing System",
+          "sourcePages": [
+            328,
+            329
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch91",
+      "title": "3.16 Hydraulic Lifters",
+      "sourcePageStart": 330,
+      "sourcePageEnd": 332,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch91-hydraulic-lifters",
+          "title": "Hydraulic Lifters",
+          "sourcePages": [
+            330,
+            331
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch92",
+      "title": "3.17 Gearcase and Cam Gears",
+      "sourcePageStart": 332,
+      "sourcePageEnd": 336,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch92-gearcase-and-cam-gears",
+          "title": "Gearcase and Cam Gears",
+          "sourcePages": [
+            332,
+            333,
+            334,
+            335
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch93",
+      "title": "3.18 Crankcase",
+      "sourcePageStart": 336,
+      "sourcePageEnd": 353,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch93-crankcase",
+          "title": "Crankcase",
+          "sourcePages": [
+            336,
+            337,
+            338,
+            339,
+            340,
+            341,
+            342,
+            343,
+            344,
+            345,
+            346,
+            347,
+            348,
+            349,
+            350,
+            351,
+            352
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch94",
+      "title": "4.1 Fastener Torque Values",
+      "sourcePageStart": 353,
+      "sourcePageEnd": 355,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch94-fastener-torque-values",
+          "title": "Fastener Torque Values",
+          "sourcePages": [
+            353,
+            354
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch95",
+      "title": "4.2 Specifications",
+      "sourcePageStart": 355,
+      "sourcePageEnd": 356,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch95-specifications",
+          "title": "Specifications",
+          "sourcePages": [
+            355
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch96",
+      "title": "4.3 Air Cleaner Assembly",
+      "sourcePageStart": 356,
+      "sourcePageEnd": 359,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch96-air-cleaner-assembly",
+          "title": "Air Cleaner Assembly",
+          "sourcePages": [
+            356,
+            357,
+            358
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch97",
+      "title": "4.4 Electronic Control Module (ecm)",
+      "sourcePageStart": 359,
+      "sourcePageEnd": 362,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch97-electronic-control-module-ecm",
+          "title": "Electronic Control Module (ecm)",
+          "sourcePages": [
+            359,
+            360,
+            361
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch98",
+      "title": "4.5 Throttle Position Sensor (tps)",
+      "sourcePageStart": 362,
+      "sourcePageEnd": 363,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch98-throttle-position-sensor-tps",
+          "title": "Throttle Position Sensor (tps)",
+          "sourcePages": [
+            362
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch99",
+      "title": "4.6 Ignition Coil",
+      "sourcePageStart": 363,
+      "sourcePageEnd": 364,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch99-ignition-coil",
+          "title": "Ignition Coil",
+          "sourcePages": [
+            363
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch100",
+      "title": "4.7 Oxygen Sensor",
+      "sourcePageStart": 364,
+      "sourcePageEnd": 365,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch100-oxygen-sensor",
+          "title": "Oxygen Sensor",
+          "sourcePages": [
+            364
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch101",
+      "title": "4.8 Engine Temperature Sensor (et)",
+      "sourcePageStart": 365,
+      "sourcePageEnd": 367,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch101-engine-temperature-sensor-et",
+          "title": "Engine Temperature Sensor (et)",
+          "sourcePages": [
+            365,
+            366
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch102",
+      "title": "4.9 Bank Angle Sensor (bas)",
+      "sourcePageStart": 367,
+      "sourcePageEnd": 370,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch102-bank-angle-sensor-bas",
+          "title": "Bank Angle Sensor (bas)",
+          "sourcePages": [
+            367,
+            368,
+            369
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch103",
+      "title": "4.10 Intake Air Temperature Sensor (iat)",
+      "sourcePageStart": 370,
+      "sourcePageEnd": 371,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch103-intake-air-temperature-sensor-iat",
+          "title": "Intake Air Temperature Sensor (iat)",
+          "sourcePages": [
+            370
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch104",
+      "title": "4.11 Cooling Fan",
+      "sourcePageStart": 371,
+      "sourcePageEnd": 372,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch104-cooling-fan",
+          "title": "Cooling Fan",
+          "sourcePages": [
+            371
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch105",
+      "title": "4.12 Fuel Tank Vent Valve",
+      "sourcePageStart": 372,
+      "sourcePageEnd": 373,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch105-fuel-tank-vent-valve",
+          "title": "Fuel Tank Vent Valve",
+          "sourcePages": [
+            372
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch106",
+      "title": "4.13 Fuel Cap Retaining Ring",
+      "sourcePageStart": 373,
+      "sourcePageEnd": 374,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch106-fuel-cap-retaining-ring",
+          "title": "Fuel Cap Retaining Ring",
+          "sourcePages": [
+            373
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch107",
+      "title": "4.14 Fuel Pump",
+      "sourcePageStart": 374,
+      "sourcePageEnd": 381,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch107-fuel-pump",
+          "title": "Fuel Pump",
+          "sourcePages": [
+            374,
+            375,
+            376,
+            377,
+            378,
+            379,
+            380
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch108",
+      "title": "4.15 Throttle Body",
+      "sourcePageStart": 381,
+      "sourcePageEnd": 386,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch108-throttle-body",
+          "title": "Throttle Body",
+          "sourcePages": [
+            381,
+            382,
+            383,
+            384,
+            385
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch109",
+      "title": "4.16 Fuel Pressure Test",
+      "sourcePageStart": 386,
+      "sourcePageEnd": 388,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch109-fuel-pressure-test",
+          "title": "Fuel Pressure Test",
+          "sourcePages": [
+            386,
+            387
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch110",
+      "title": "4.17 Intake Leak Test",
+      "sourcePageStart": 388,
+      "sourcePageEnd": 390,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch110-intake-leak-test",
+          "title": "Intake Leak Test",
+          "sourcePages": [
+            388,
+            389
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch111",
+      "title": "4.18 Exhaust System",
+      "sourcePageStart": 390,
+      "sourcePageEnd": 394,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch111-exhaust-system",
+          "title": "Exhaust System",
+          "sourcePages": [
+            390,
+            391,
+            392,
+            393
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch112",
+      "title": "4.19 Evaporative Emissions Control (ca Models)",
+      "sourcePageStart": 394,
+      "sourcePageEnd": 399,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch112-evaporative-emissions-control-ca-models",
+          "title": "Evaporative Emissions Control (ca Models)",
+          "sourcePages": [
+            394,
+            395,
+            396,
+            397,
+            398
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch113",
+      "title": "5.1 Fastener Torque Values",
+      "sourcePageStart": 399,
+      "sourcePageEnd": 401,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch113-fastener-torque-values",
+          "title": "Fastener Torque Values",
+          "sourcePages": [
+            399,
+            400
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch114",
+      "title": "5.2 Specifications",
+      "sourcePageStart": 401,
+      "sourcePageEnd": 402,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch114-specifications",
+          "title": "Specifications",
+          "sourcePages": [
+            401
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch115",
+      "title": "5.3 Primary Cover",
+      "sourcePageStart": 402,
+      "sourcePageEnd": 406,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch115-primary-cover",
+          "title": "Primary Cover",
+          "sourcePages": [
+            402,
+            403,
+            404,
+            405
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch116",
+      "title": "5.4 Clutch Release Mechanism",
+      "sourcePageStart": 406,
+      "sourcePageEnd": 408,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch116-clutch-release-mechanism",
+          "title": "Clutch Release Mechanism",
+          "sourcePages": [
+            406,
+            407
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch117",
+      "title": "5.5 Clutch",
+      "sourcePageStart": 408,
+      "sourcePageEnd": 415,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch117-overview",
+          "title": "Overview",
+          "sourcePages": [
+            408,
+            409,
+            410,
+            411,
+            412,
+            413,
+            414
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch118",
+      "title": "5.6 Primary Chain",
+      "sourcePageStart": 415,
+      "sourcePageEnd": 421,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch118-primary-chain",
+          "title": "Primary Chain",
+          "sourcePages": [
+            415,
+            416,
+            417,
+            418,
+            419,
+            420
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch119",
+      "title": "5.7 Drive Belt and Idler Pulley",
+      "sourcePageStart": 421,
+      "sourcePageEnd": 425,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch119-drive-belt-and-idler-pulley",
+          "title": "Drive Belt and Idler Pulley",
+          "sourcePages": [
+            421,
+            422,
+            423,
+            424
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch120",
+      "title": "5.8 Transmission",
+      "sourcePageStart": 425,
+      "sourcePageEnd": 426,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch120-transmission",
+          "title": "Transmission",
+          "sourcePages": [
+            425
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch121",
+      "title": "5.9 Case Disassembly for Transmission Removal",
+      "sourcePageStart": 426,
+      "sourcePageEnd": 429,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch121-case-disassembly-for-transmission-removal",
+          "title": "Case Disassembly for Transmission Removal",
+          "sourcePages": [
+            426,
+            427,
+            428
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch122",
+      "title": "5.10 Transmission Disassembly",
+      "sourcePageStart": 429,
+      "sourcePageEnd": 436,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch122-transmission-disassembly",
+          "title": "Transmission Disassembly",
+          "sourcePages": [
+            429,
+            430,
+            431,
+            432,
+            433,
+            434,
+            435
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch123",
+      "title": "5.11 Transmission Assembly",
+      "sourcePageStart": 436,
+      "sourcePageEnd": 438,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch123-transmission-assembly",
+          "title": "Transmission Assembly",
+          "sourcePages": [
+            436,
+            437
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch124",
+      "title": "5.12 Main Drive Gear and Bearing",
+      "sourcePageStart": 438,
+      "sourcePageEnd": 445,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch124-main-drive-gear-and-bearing",
+          "title": "Main Drive Gear and Bearing",
+          "sourcePages": [
+            438,
+            439,
+            440,
+            441,
+            442,
+            443,
+            444
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch125",
+      "title": "5.13 Transmission Right Case Bearings",
+      "sourcePageStart": 445,
+      "sourcePageEnd": 447,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch125-transmission-right-case-bearings",
+          "title": "Transmission Right Case Bearings",
+          "sourcePages": [
+            445,
+            446
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch126",
+      "title": "5.14 Transmission Left Case Bearings",
+      "sourcePageStart": 447,
+      "sourcePageEnd": 449,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch126-transmission-left-case-bearings",
+          "title": "Transmission Left Case Bearings",
+          "sourcePages": [
+            447,
+            448
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch127",
+      "title": "5.15 Transmission Installation",
+      "sourcePageStart": 449,
+      "sourcePageEnd": 453,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch127-transmission-installation",
+          "title": "Transmission Installation",
+          "sourcePages": [
+            449,
+            450,
+            451,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch128",
+      "title": "5.16 Shifter Shaft",
+      "sourcePageStart": 453,
+      "sourcePageEnd": 455,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch128-shifter-shaft",
+          "title": "Shifter Shaft",
+          "sourcePages": [
+            453,
+            454
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch129",
+      "title": "5.17 Transmission Sprocket",
+      "sourcePageStart": 455,
+      "sourcePageEnd": 461,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch129-transmission-sprocket",
+          "title": "Transmission Sprocket",
+          "sourcePages": [
+            455,
+            456,
+            457,
+            458,
+            459,
+            460
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch130",
+      "title": "6.1 Fastener Torque Values",
+      "sourcePageStart": 461,
+      "sourcePageEnd": 464,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch130-fastener-torque-values",
+          "title": "Fastener Torque Values",
+          "sourcePages": [
+            461,
+            462,
+            463
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch131",
+      "title": "6.2 Specifications",
+      "sourcePageStart": 464,
+      "sourcePageEnd": 466,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch131-specifications",
+          "title": "Specifications",
+          "sourcePages": [
+            464,
+            465
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch132",
+      "title": "6.3 Ignition System",
+      "sourcePageStart": 466,
+      "sourcePageEnd": 468,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch132-ignition-system",
+          "title": "Ignition System",
+          "sourcePages": [
+            466,
+            467
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch133",
+      "title": "6.4 Ignition/Headlamp Key Switch",
+      "sourcePageStart": 468,
+      "sourcePageEnd": 476,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch133-ignition-headlamp-key-switch",
+          "title": "Ignition/Headlamp Key Switch",
+          "sourcePages": [
+            468,
+            469,
+            470,
+            471,
+            472,
+            473,
+            474,
+            475
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch134",
+      "title": "6.5 Spark Plug Cables",
+      "sourcePageStart": 476,
+      "sourcePageEnd": 478,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch134-spark-plug-cables",
+          "title": "Spark Plug Cables",
+          "sourcePages": [
+            476,
+            477
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch135",
+      "title": "6.6 Charging System",
+      "sourcePageStart": 478,
+      "sourcePageEnd": 481,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch135-charging-system",
+          "title": "Charging System",
+          "sourcePages": [
+            478,
+            479,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch136",
+      "title": "6.7 Battery Cables",
+      "sourcePageStart": 481,
+      "sourcePageEnd": 484,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch136-battery-cables",
+          "title": "Battery Cables",
+          "sourcePages": [
+            481,
+            482,
+            483
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch137",
+      "title": "6.8 Starter",
+      "sourcePageStart": 484,
+      "sourcePageEnd": 488,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch137-starter",
+          "title": "Starter",
+          "sourcePages": [
+            484,
+            485,
+            486,
+            487
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch138",
+      "title": "6.9 Starter Solenoid",
+      "sourcePageStart": 488,
+      "sourcePageEnd": 491,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch138-starter-solenoid",
+          "title": "Starter Solenoid",
+          "sourcePages": [
+            488,
+            489,
+            490
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch139",
+      "title": "6.10 Voltage Regulator",
+      "sourcePageStart": 491,
+      "sourcePageEnd": 493,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch139-voltage-regulator",
+          "title": "Voltage Regulator",
+          "sourcePages": [
+            491,
+            492
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch140",
+      "title": "6.11 Alternator",
+      "sourcePageStart": 493,
+      "sourcePageEnd": 495,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch140-alternator",
+          "title": "Alternator",
+          "sourcePages": [
+            493,
+            494
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch141",
+      "title": "6.12 Heated Hand Grips: Ulysses Models",
+      "sourcePageStart": 495,
+      "sourcePageEnd": 498,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch141-heated-hand-grips-ulysses-models",
+          "title": "Heated Hand Grips: Ulysses Models",
+          "sourcePages": [
+            495,
+            496,
+            497
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch142",
+      "title": "6.13 Horn",
+      "sourcePageStart": 498,
+      "sourcePageEnd": 500,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch142-overview",
+          "title": "Overview",
+          "sourcePages": [
+            498,
+            499
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch143",
+      "title": "6.14 Turn Signal Flasher",
+      "sourcePageStart": 500,
+      "sourcePageEnd": 502,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch143-turn-signal-flasher",
+          "title": "Turn Signal Flasher",
+          "sourcePages": [
+            500,
+            501
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch144",
+      "title": "6.15 Front Turn Signals",
+      "sourcePageStart": 502,
+      "sourcePageEnd": 504,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch144-front-turn-signals",
+          "title": "Front Turn Signals",
+          "sourcePages": [
+            502,
+            503
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch145",
+      "title": "6.16 Rear Turn Signals",
+      "sourcePageStart": 504,
+      "sourcePageEnd": 510,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch145-rear-turn-signals",
+          "title": "Rear Turn Signals",
+          "sourcePages": [
+            504,
+            505,
+            506,
+            507,
+            508,
+            509
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch146",
+      "title": "6.17 Interactive Exhaust System",
+      "sourcePageStart": 510,
+      "sourcePageEnd": 514,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch146-interactive-exhaust-system",
+          "title": "Interactive Exhaust System",
+          "sourcePages": [
+            510,
+            511,
+            512,
+            513
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch147",
+      "title": "6.18 Headlight",
+      "sourcePageStart": 514,
+      "sourcePageEnd": 519,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch147-headlight",
+          "title": "Headlight",
+          "sourcePages": [
+            514,
+            515,
+            516,
+            517,
+            518
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch148",
+      "title": "6.19 Tail Lamp",
+      "sourcePageStart": 519,
+      "sourcePageEnd": 521,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch148-tail-lamp",
+          "title": "Tail Lamp",
+          "sourcePages": [
+            519,
+            520
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch149",
+      "title": "6.20 License Plate Lamp Assembly",
+      "sourcePageStart": 521,
+      "sourcePageEnd": 523,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch149-license-plate-lamp-assembly",
+          "title": "License Plate Lamp Assembly",
+          "sourcePages": [
+            521,
+            522
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch150",
+      "title": "6.21 Main Fuse and Fuses",
+      "sourcePageStart": 523,
+      "sourcePageEnd": 526,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch150-main-fuse-and-fuses",
+          "title": "Main Fuse and Fuses",
+          "sourcePages": [
+            523,
+            524,
+            525
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch151",
+      "title": "6.22 Neutral Indicator Switch",
+      "sourcePageStart": 526,
+      "sourcePageEnd": 527,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch151-neutral-indicator-switch",
+          "title": "Neutral Indicator Switch",
+          "sourcePages": [
+            526
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch152",
+      "title": "6.23 Sidestand Switch (hdi)",
+      "sourcePageStart": 527,
+      "sourcePageEnd": 528,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch152-sidestand-switch-hdi",
+          "title": "Sidestand Switch (hdi)",
+          "sourcePages": [
+            527
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch153",
+      "title": "6.24 Crankshaft Position Sensor (ckp)",
+      "sourcePageStart": 528,
+      "sourcePageEnd": 530,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch153-crankshaft-position-sensor-ckp",
+          "title": "Crankshaft Position Sensor (ckp)",
+          "sourcePages": [
+            528,
+            529
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch154",
+      "title": "6.25 Vehicle Speed Sensor (vss)",
+      "sourcePageStart": 530,
+      "sourcePageEnd": 531,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch154-vehicle-speed-sensor-vss",
+          "title": "Vehicle Speed Sensor (vss)",
+          "sourcePages": [
+            530
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch155",
+      "title": "6.26 Instrument Module",
+      "sourcePageStart": 531,
+      "sourcePageEnd": 534,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch155-instrument-module",
+          "title": "Instrument Module",
+          "sourcePages": [
+            531,
+            532,
+            533
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch156",
+      "title": "6.27 Main Wire Harness",
+      "sourcePageStart": 534,
+      "sourcePageEnd": 550,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch156-main-wire-harness",
+          "title": "Main Wire Harness",
+          "sourcePages": [
+            534,
+            535,
+            536,
+            537,
+            538,
+            539,
+            540,
+            541,
+            542,
+            543,
+            544,
+            545,
+            546,
+            547,
+            548,
+            549
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch157",
+      "title": "6.28 Auxiliary Harness: XB12XP",
+      "sourcePageStart": 550,
+      "sourcePageEnd": 554,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch157-auxiliary-harness-xb12xp",
+          "title": "Auxiliary Harness: XB12XP",
+          "sourcePages": [
+            550,
+            551,
+            552,
+            553
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch158",
+      "title": "6.29 Interactive Exhaust Harness: XB12 Models",
+      "sourcePageStart": 554,
+      "sourcePageEnd": 558,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch158-interactive-exhaust-harness-xb12-models",
+          "title": "Interactive Exhaust Harness: XB12 Models",
+          "sourcePages": [
+            554,
+            555,
+            556,
+            557
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch159",
+      "title": "6.30 Sprocket Cover Wiring",
+      "sourcePageStart": 558,
+      "sourcePageEnd": 559,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch159-sprocket-cover-wiring",
+          "title": "Sprocket Cover Wiring",
+          "sourcePages": [
+            558
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch160",
+      "title": "6.31 Auxiliary Power Outlets: Ulysses Models",
+      "sourcePageStart": 559,
+      "sourcePageEnd": 563,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch160-auxiliary-power-outlets-ulysses-models",
+          "title": "Auxiliary Power Outlets: Ulysses Models",
+          "sourcePages": [
+            559,
+            560,
+            561,
+            562
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch161",
+      "title": "A.1 Amp Multilock Connectors",
+      "sourcePageStart": 563,
+      "sourcePageEnd": 567,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch161-amp-multilock-connectors",
+          "title": "Amp Multilock Connectors",
+          "sourcePages": [
+            563,
+            564,
+            565,
+            566
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch162",
+      "title": "A.2 Autofuse Electrical Connectors",
+      "sourcePageStart": 567,
+      "sourcePageEnd": 568,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch162-autofuse-electrical-connectors",
+          "title": "Autofuse Electrical Connectors",
+          "sourcePages": [
+            567
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch163",
+      "title": "A.3 Delphi Connectors",
+      "sourcePageStart": 568,
+      "sourcePageEnd": 570,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch163-delphi-connectors",
+          "title": "Delphi Connectors",
+          "sourcePages": [
+            568,
+            569
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch164",
+      "title": "A.4 Deutsch Electrical Connectors",
+      "sourcePageStart": 570,
+      "sourcePageEnd": 574,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch164-deutsch-electrical-connectors",
+          "title": "Deutsch Electrical Connectors",
+          "sourcePages": [
+            570,
+            571,
+            572,
+            573
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch165",
+      "title": "A.5 Deutsch Standard Terminal Repair",
+      "sourcePageStart": 574,
+      "sourcePageEnd": 575,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch165-deutsch-standard-terminal-repair",
+          "title": "Deutsch Standard Terminal Repair",
+          "sourcePages": [
+            574
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch166",
+      "title": "A.6 Deutsch Solid Barrel Mini Terminal Repair",
+      "sourcePageStart": 575,
+      "sourcePageEnd": 577,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch166-deutsch-solid-barrel-mini-terminal-repair",
+          "title": "Deutsch Solid Barrel Mini Terminal Repair",
+          "sourcePages": [
+            575,
+            576
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch167",
+      "title": "A.7 Deutsch Mini Terminal Repair",
+      "sourcePageStart": 577,
+      "sourcePageEnd": 578,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch167-deutsch-mini-terminal-repair",
+          "title": "Deutsch Mini Terminal Repair",
+          "sourcePages": [
+            577
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch168",
+      "title": "A.8 Molex Connectors",
+      "sourcePageStart": 578,
+      "sourcePageEnd": 582,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch168-molex-connectors",
+          "title": "Molex Connectors",
+          "sourcePages": [
+            578,
+            579,
+            580,
+            581
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch169",
+      "title": "A.9 Packard 150 Metri-pack Connectors",
+      "sourcePageStart": 582,
+      "sourcePageEnd": 584,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch169-packard-150-metri-pack-connectors",
+          "title": "Packard 150 Metri-pack Connectors",
+          "sourcePages": [
+            582,
+            583
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch170",
+      "title": "A.10 Packard 280 Metri-pack Relay and Fuse Block Connectors",
+      "sourcePageStart": 584,
+      "sourcePageEnd": 585,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch170-packard-280-metri-pack-relay-and-fuse-block-conn",
+          "title": "Packard 280 Metri-pack Relay and Fuse Block Connectors",
+          "sourcePages": [
+            584
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch171",
+      "title": "A.11 Packard 480 Metri-pack Connectors",
+      "sourcePageStart": 585,
+      "sourcePageEnd": 586,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch171-packard-480-metri-pack-connectors",
+          "title": "Packard 480 Metri-pack Connectors",
+          "sourcePages": [
+            585
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch172",
+      "title": "A.12 Packard 630 Metri-pack Connectors",
+      "sourcePageStart": 586,
+      "sourcePageEnd": 587,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch172-packard-630-metri-pack-connectors",
+          "title": "Packard 630 Metri-pack Connectors",
+          "sourcePages": [
+            586
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch173",
+      "title": "A.13 Packard Metri-pack Terminals",
+      "sourcePageStart": 587,
+      "sourcePageEnd": 589,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch173-packard-metri-pack-terminals",
+          "title": "Packard Metri-pack Terminals",
+          "sourcePages": [
+            587,
+            588
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch174",
+      "title": "A.14 Packard Ecm Connector",
+      "sourcePageStart": 589,
+      "sourcePageEnd": 591,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch174-packard-ecm-connector",
+          "title": "Packard Ecm Connector",
+          "sourcePages": [
+            589,
+            590
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch175",
+      "title": "A.15 Packard MICRO-64 Connectors",
+      "sourcePageStart": 591,
+      "sourcePageEnd": 594,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch175-packard-micro-64-connectors",
+          "title": "Packard MICRO-64 Connectors",
+          "sourcePages": [
+            591,
+            592,
+            593
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch176",
+      "title": "A.16 Sealed Splice Connectors",
+      "sourcePageStart": 594,
+      "sourcePageEnd": 599,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch176-sealed-splice-connectors",
+          "title": "Sealed Splice Connectors",
+          "sourcePages": [
+            594,
+            595,
+            596,
+            597,
+            598
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch177",
+      "title": "B.1 Connectors",
+      "sourcePageStart": 599,
+      "sourcePageEnd": 601,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch177-connectors",
+          "title": "Connectors",
+          "sourcePages": [
+            599,
+            600
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch178",
+      "title": "B.2 Wiring Diagrams",
+      "sourcePageStart": 601,
+      "sourcePageEnd": 621,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch178-wiring-diagrams",
+          "title": "Wiring Diagrams",
+          "sourcePages": [
+            601,
+            602,
+            603,
+            604,
+            605,
+            606,
+            607,
+            608,
+            609,
+            610,
+            611,
+            612,
+            613,
+            614,
+            615,
+            616,
+            617,
+            618,
+            619,
+            620
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch179",
+      "title": "C.1 Length Conversion",
+      "sourcePageStart": 621,
+      "sourcePageEnd": 622,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch179-length-conversion",
+          "title": "Length Conversion",
+          "sourcePages": [
+            621
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch180",
+      "title": "C.2 Fluid Conversion",
+      "sourcePageStart": 622,
+      "sourcePageEnd": 623,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch180-fluid-conversion",
+          "title": "Fluid Conversion",
+          "sourcePages": [
+            622
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch181",
+      "title": "C.3 Torque Conversion",
+      "sourcePageStart": 623,
+      "sourcePageEnd": 627,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch181-overview",
+          "title": "Overview",
+          "sourcePages": [
+            623,
+            624,
+            625,
+            626
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch182",
+      "title": "D.1 Appendix D: Hose and Wire Routing",
+      "sourcePageStart": 627,
+      "sourcePageEnd": 667,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch182-appendix-d-hose-and-wire-routing",
+          "title": "Appendix D: Hose and Wire Routing",
+          "sourcePages": [
+            627,
+            628,
+            629,
+            630,
+            631,
+            632,
+            633,
+            634,
+            635,
+            636,
+            637,
+            638,
+            639,
+            640,
+            641,
+            642,
+            643,
+            644,
+            645,
+            646,
+            647,
+            648,
+            649,
+            650,
+            651,
+            652,
+            653,
+            654,
+            655,
+            656,
+            657,
+            658,
+            659,
+            660,
+            661,
+            662,
+            663,
+            664,
+            665,
+            666
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch183",
+      "title": "E.1 Active Intake System (japanese Models Only)",
+      "sourcePageStart": 667,
+      "sourcePageEnd": 675,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch183-active-intake-system-japanese-models-only",
+          "title": "Active Intake System (japanese Models Only)",
+          "sourcePages": [
+            667,
+            668,
+            669,
+            670,
+            671,
+            672,
+            673,
+            674
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2009-xb-0e53c90c-service--ch184",
+      "title": "F.1 Glossary",
+      "sourcePageStart": 675,
+      "sourcePageEnd": 713,
+      "sections": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch184-glossary",
+          "title": "Glossary",
+          "sourcePages": [
+            675,
+            676,
+            677,
+            678,
+            679,
+            680,
+            681,
+            682,
+            683,
+            684,
+            685,
+            686,
+            687,
+            688,
+            689,
+            690,
+            691,
+            692,
+            693,
+            694,
+            695,
+            696,
+            697,
+            698,
+            699,
+            700,
+            701,
+            702,
+            703,
+            704,
+            705,
+            706,
+            707,
+            708,
+            709,
+            710,
+            711,
+            712
+          ]
+        }
+      ]
+    }
+  ],
+  "quickReference": [
+    {
+      "label": "Specifications",
+      "topics": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch22-specifications",
+          "title": "Specifications",
+          "chapter": "2.2 Specifications",
+          "sourcePages": [
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch77-specifications",
+          "title": "Specifications",
+          "chapter": "3.2 Specifications",
+          "sourcePages": [
+            257,
+            258,
+            259,
+            260
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch95-specifications",
+          "title": "Specifications",
+          "chapter": "4.2 Specifications",
+          "sourcePages": [
+            355
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch114-specifications",
+          "title": "Specifications",
+          "chapter": "5.2 Specifications",
+          "sourcePages": [
+            401
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch131-specifications",
+          "title": "Specifications",
+          "chapter": "6.2 Specifications",
+          "sourcePages": [
+            464,
+            465
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Torque & Tightening",
+      "topics": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch01-fastener-torque-values",
+          "title": "Fastener Torque Values",
+          "chapter": "1.1 Fastener Torque Values",
+          "sourcePages": [
+            23,
+            24
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch21-fastener-torque-values",
+          "title": "Fastener Torque Values",
+          "chapter": "2.1 Fastener Torque Values",
+          "sourcePages": [
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch76-fastener-torque-values",
+          "title": "Fastener Torque Values",
+          "chapter": "3.1 Fastener Torque Values",
+          "sourcePages": [
+            255,
+            256
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch94-fastener-torque-values",
+          "title": "Fastener Torque Values",
+          "chapter": "4.1 Fastener Torque Values",
+          "sourcePages": [
+            353,
+            354
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch113-fastener-torque-values",
+          "title": "Fastener Torque Values",
+          "chapter": "5.1 Fastener Torque Values",
+          "sourcePages": [
+            399,
+            400
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch130-fastener-torque-values",
+          "title": "Fastener Torque Values",
+          "chapter": "6.1 Fastener Torque Values",
+          "sourcePages": [
+            461,
+            462,
+            463
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Fluids & Consumables",
+      "topics": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch03-fuel-and-oil",
+          "title": "Fuel and Oil",
+          "chapter": "1.3 Fuel and Oil",
+          "sourcePages": [
+            29,
+            30
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch06-engine-oil-and-filter",
+          "title": "Engine Oil and Filter",
+          "chapter": "1.6 Engine Oil and Filter",
+          "sourcePages": [
+            37,
+            38,
+            39
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch09-clutch-transmission-primary-fluid",
+          "title": "Clutch/Transmission/Primary Fluid",
+          "chapter": "1.9 Clutch/Transmission/Primary Fluid",
+          "sourcePages": [
+            49,
+            50,
+            51
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch84-oiling-system",
+          "title": "Oiling System",
+          "chapter": "3.9 Oiling System",
+          "sourcePages": [
+            314
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch85-oil-pump",
+          "title": "Oil Pump",
+          "chapter": "3.10 Oil Pump",
+          "sourcePages": [
+            315,
+            316,
+            317,
+            318,
+            319,
+            320
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch86-oil-reservoir-and-oil-hose-routing",
+          "title": "Oil Reservoir and Oil Hose Routing",
+          "chapter": "3.11 Oil Reservoir and Oil Hose Routing",
+          "sourcePages": [
+            321,
+            322
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch87-oil-line-fittings",
+          "title": "Oil Line Fittings",
+          "chapter": "3.12 Oil Line Fittings",
+          "sourcePages": [
+            323,
+            324
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch88-oil-cooler",
+          "title": "Oil Cooler",
+          "chapter": "3.13 Oil Cooler",
+          "sourcePages": [
+            325
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch89-oil-pressure-indicator-switch",
+          "title": "Oil Pressure Indicator Switch",
+          "chapter": "3.14 Oil Pressure Indicator Switch",
+          "sourcePages": [
+            326,
+            327
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch99-ignition-coil",
+          "title": "Ignition Coil",
+          "chapter": "4.6 Ignition Coil",
+          "sourcePages": [
+            363
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch180-fluid-conversion",
+          "title": "Fluid Conversion",
+          "chapter": "C.2 Fluid Conversion",
+          "sourcePages": [
+            622
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Maintenance",
+      "topics": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch00-maintenance",
+          "title": "Maintenance",
+          "chapter": "Front Matter",
+          "sourcePages": [
+            9
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch04-maintenance-schedule",
+          "title": "Maintenance Schedule",
+          "chapter": "1.4 Maintenance Schedule",
+          "sourcePages": [
+            31,
+            32
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch05-battery-maintenance",
+          "title": "Battery Maintenance",
+          "chapter": "1.5 Battery Maintenance",
+          "sourcePages": [
+            33,
+            34,
+            35,
+            36
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch07-brake-system-maintenance",
+          "title": "Brake System Maintenance",
+          "chapter": "1.7 Brake System Maintenance",
+          "sourcePages": [
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch10-drive-belt-maintenance",
+          "title": "Drive Belt Maintenance",
+          "chapter": "1.10 Drive Belt Maintenance",
+          "sourcePages": [
+            52,
+            53,
+            54
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch18-windshield-maintenance",
+          "title": "Windshield Maintenance",
+          "chapter": "1.18 Windshield Maintenance",
+          "sourcePages": [
+            69
+          ]
+        }
+      ]
+    },
+    {
+      "label": "DTCs & Diagnostics",
+      "topics": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch98-throttle-position-sensor-tps",
+          "title": "Throttle Position Sensor (tps)",
+          "chapter": "4.5 Throttle Position Sensor (tps)",
+          "sourcePages": [
+            362
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch100-oxygen-sensor",
+          "title": "Oxygen Sensor",
+          "chapter": "4.7 Oxygen Sensor",
+          "sourcePages": [
+            364
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch101-engine-temperature-sensor-et",
+          "title": "Engine Temperature Sensor (et)",
+          "chapter": "4.8 Engine Temperature Sensor (et)",
+          "sourcePages": [
+            365,
+            366
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch102-bank-angle-sensor-bas",
+          "title": "Bank Angle Sensor (bas)",
+          "chapter": "4.9 Bank Angle Sensor (bas)",
+          "sourcePages": [
+            367,
+            368,
+            369
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch103-intake-air-temperature-sensor-iat",
+          "title": "Intake Air Temperature Sensor (iat)",
+          "chapter": "4.10 Intake Air Temperature Sensor (iat)",
+          "sourcePages": [
+            370
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch153-crankshaft-position-sensor-ckp",
+          "title": "Crankshaft Position Sensor (ckp)",
+          "chapter": "6.24 Crankshaft Position Sensor (ckp)",
+          "sourcePages": [
+            528,
+            529
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch154-vehicle-speed-sensor-vss",
+          "title": "Vehicle Speed Sensor (vss)",
+          "chapter": "6.25 Vehicle Speed Sensor (vss)",
+          "sourcePages": [
+            530
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Wiring & Connectors",
+      "topics": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch00-appendix-a-connector-repair",
+          "title": "Appendix a Connector Repair",
+          "chapter": "Front Matter",
+          "sourcePages": [
+            18
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch00-appendix-b-wiring",
+          "title": "Appendix B Wiring",
+          "chapter": "Front Matter",
+          "sourcePages": [
+            19
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch159-sprocket-cover-wiring",
+          "title": "Sprocket Cover Wiring",
+          "chapter": "6.30 Sprocket Cover Wiring",
+          "sourcePages": [
+            558
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch161-amp-multilock-connectors",
+          "title": "Amp Multilock Connectors",
+          "chapter": "A.1 Amp Multilock Connectors",
+          "sourcePages": [
+            563,
+            564,
+            565,
+            566
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch162-autofuse-electrical-connectors",
+          "title": "Autofuse Electrical Connectors",
+          "chapter": "A.2 Autofuse Electrical Connectors",
+          "sourcePages": [
+            567
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch163-delphi-connectors",
+          "title": "Delphi Connectors",
+          "chapter": "A.3 Delphi Connectors",
+          "sourcePages": [
+            568,
+            569
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch164-deutsch-electrical-connectors",
+          "title": "Deutsch Electrical Connectors",
+          "chapter": "A.4 Deutsch Electrical Connectors",
+          "sourcePages": [
+            570,
+            571,
+            572,
+            573
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch168-molex-connectors",
+          "title": "Molex Connectors",
+          "chapter": "A.8 Molex Connectors",
+          "sourcePages": [
+            578,
+            579,
+            580,
+            581
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch169-packard-150-metri-pack-connectors",
+          "title": "Packard 150 Metri-pack Connectors",
+          "chapter": "A.9 Packard 150 Metri-pack Connectors",
+          "sourcePages": [
+            582,
+            583
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch170-packard-280-metri-pack-relay-and-fuse-block-conn",
+          "title": "Packard 280 Metri-pack Relay and Fuse Block Connectors",
+          "chapter": "A.10 Packard 280 Metri-pack Relay and Fuse Block Connectors",
+          "sourcePages": [
+            584
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch171-packard-480-metri-pack-connectors",
+          "title": "Packard 480 Metri-pack Connectors",
+          "chapter": "A.11 Packard 480 Metri-pack Connectors",
+          "sourcePages": [
+            585
+          ]
+        },
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch172-packard-630-metri-pack-connectors",
+          "title": "Packard 630 Metri-pack Connectors",
+          "chapter": "A.12 Packard 630 Metri-pack Connectors",
+          "sourcePages": [
+            586
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Troubleshooting",
+      "topics": [
+        {
+          "id": "buell-2009-xb-0e53c90c-service--ch20-troubleshooting",
+          "title": "Troubleshooting",
+          "chapter": "1.20 Troubleshooting",
+          "sourcePages": [
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "chapters": 185,
+    "sections": 200,
+    "pages": 712,
+    "figures": 606,
+    "tables": 169,
+    "words": 126291
+  },
+  "generatedAt": "2026-12-01T08:33:26",
+  "generator": "docforge-wiki-export"
+}
