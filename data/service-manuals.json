@@ -101297,6 +101297,1385 @@
       "published": true,
       "associationStatus": "pending",
       "url": "manuals/bmw-r1150gs-service-service/index.html"
+    },
+    {
+      "id": "bmw-r1200c-fb2589bb-service",
+      "title": "BMW R1200C Repair Manual",
+      "manufacturer": "BMW",
+      "model": "R1200C",
+      "years": "Unknown",
+      "language": "English",
+      "edition": "",
+      "source": "R1200C.pdf",
+      "coverage": {
+        "years": "Unknown",
+        "motorcycleId": ""
+      },
+      "chapters": [
+        {
+          "id": "bmw-r1200c-fb2589bb-service--front-matter",
+          "title": "Front Matter",
+          "sourcePageStart": 5,
+          "sourcePageEnd": 11,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch00-bmw-agmotorcycle-division-maintenance-schedule-r",
+              "title": "BMW AGMotorcycle Division Maintenance schedule R 1100 S / R 850/1200 C / R 1150 GS",
+              "sourcePages": [
+                5
+              ]
+            },
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch00-bmw-agmotorcycle-division-pre-delivery-check-r-1",
+              "title": "BMW AGMotorcycle Division Pre-delivery check R 1100 S / R 850/1200 C / R 1150 GS",
+              "sourcePages": [
+                6
+              ]
+            },
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch00-contents",
+              "title": "Contents",
+              "sourcePages": [
+                7,
+                8
+              ]
+            },
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch00-00-maintenance-and-general-instructions",
+              "title": "00 Maintenance and general instructions",
+              "sourcePages": [
+                9
+              ]
+            },
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch00-contents-2",
+              "title": "Contents",
+              "sourcePages": [
+                9
+              ]
+            },
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch00-contents-3",
+              "title": "Contents",
+              "sourcePages": [
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch01",
+          "title": "Tightening torques",
+          "sourcePageStart": 11,
+          "sourcePageEnd": 17,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch01-overview",
+              "title": "Overview",
+              "sourcePages": [
+                11,
+                12,
+                13,
+                14,
+                15,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch02",
+          "title": "Table of operating fluids",
+          "sourcePageStart": 17,
+          "sourcePageEnd": 19,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch02-overview",
+              "title": "Overview",
+              "sourcePages": [
+                17
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch03",
+          "title": "Key to maintenance intervals",
+          "sourcePageStart": 19,
+          "sourcePageEnd": 19,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch04",
+          "title": "Reading out MoDiTeC fault memory",
+          "sourcePageStart": 19,
+          "sourcePageEnd": 19,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch05",
+          "title": "Checking throttle cable play, adjusting if necessa",
+          "sourcePageStart": 19,
+          "sourcePageEnd": 20,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch06",
+          "title": "Changing engine oil, renew oil filter element",
+          "sourcePageStart": 20,
+          "sourcePageEnd": 21,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch07",
+          "title": "Changing oil in gearbox",
+          "sourcePageStart": 21,
+          "sourcePageEnd": 21,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch08",
+          "title": "Changing oil in rear wheel drive; cleaning inducti",
+          "sourcePageStart": 21,
+          "sourcePageEnd": 22,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch09",
+          "title": "Renewing fuel filter",
+          "sourcePageStart": 22,
+          "sourcePageEnd": 24,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch09-overview",
+              "title": "Overview",
+              "sourcePages": [
+                22,
+                23
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch10",
+          "title": "Checking battery acid level/topping up if necessar",
+          "sourcePageStart": 24,
+          "sourcePageEnd": 24,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch11",
+          "title": "Renewing intake air cleaner element",
+          "sourcePageStart": 24,
+          "sourcePageEnd": 25,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch12",
+          "title": "Renewing Poly-V belt",
+          "sourcePageStart": 25,
+          "sourcePageEnd": 29,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch12-overview",
+              "title": "Overview",
+              "sourcePages": [
+                26,
+                27,
+                28
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch13",
+          "title": "Renewing brake fluid and bleeding brake system",
+          "sourcePageStart": 29,
+          "sourcePageEnd": 32,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch13-overview",
+              "title": "Overview",
+              "sourcePages": [
+                29,
+                30,
+                31
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch14",
+          "title": "Checking clutch operating fluid level",
+          "sourcePageStart": 32,
+          "sourcePageEnd": 33,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch15",
+          "title": "Checking tightness of rear wheel studs",
+          "sourcePageStart": 33,
+          "sourcePageEnd": 33,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch16",
+          "title": "Checking rear wheel bearing play by tilting wheel",
+          "sourcePageStart": 33,
+          "sourcePageEnd": 33,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch17",
+          "title": "Checking swinging arm bearings, adjusting if neces",
+          "sourcePageStart": 33,
+          "sourcePageEnd": 33,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch18",
+          "title": "Greasing the side (prop) stand pivot",
+          "sourcePageStart": 33,
+          "sourcePageEnd": 33,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch19",
+          "title": "Checking function of side (prop) stand contact swi",
+          "sourcePageStart": 33,
+          "sourcePageEnd": 34,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch20",
+          "title": "Tightening cylinder heads",
+          "sourcePageStart": 34,
+          "sourcePageEnd": 34,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch21",
+          "title": "Checking/adjusting valve operating clearances",
+          "sourcePageStart": 34,
+          "sourcePageEnd": 35,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch22",
+          "title": "Checking/renewing spark plugs",
+          "sourcePageStart": 35,
+          "sourcePageEnd": 35,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch23",
+          "title": "Check synchronising",
+          "sourcePageStart": 35,
+          "sourcePageEnd": 36,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch24",
+          "title": "Final inspection with road safety and functional c",
+          "sourcePageStart": 36,
+          "sourcePageEnd": 47,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch24-overview",
+              "title": "Overview",
+              "sourcePages": [
+                41,
+                42,
+                43,
+                44,
+                45,
+                46
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch25",
+          "title": "Sectioned drawing of engine",
+          "sourcePageStart": 47,
+          "sourcePageEnd": 48,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch25-overview",
+              "title": "Overview",
+              "sourcePages": [
+                47
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch26",
+          "title": "Lubricating oil circuit",
+          "sourcePageStart": 48,
+          "sourcePageEnd": 49,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch26-overview",
+              "title": "Overview",
+              "sourcePages": [
+                48
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch27",
+          "title": "Coolant circuit",
+          "sourcePageStart": 49,
+          "sourcePageEnd": 51,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch27-overview",
+              "title": "Overview",
+              "sourcePages": [
+                49
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch28",
+          "title": "Removing engine",
+          "sourcePageStart": 51,
+          "sourcePageEnd": 54,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch28-overview",
+              "title": "Overview",
+              "sourcePages": [
+                51,
+                52,
+                53
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch29",
+          "title": "Dismantling engine",
+          "sourcePageStart": 54,
+          "sourcePageEnd": 81,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch29-overview",
+              "title": "Overview",
+              "sourcePages": [
+                54,
+                55,
+                56,
+                57,
+                58,
+                61,
+                62,
+                63,
+                64,
+                65,
+                66,
+                67,
+                68,
+                69,
+                70,
+                71,
+                72,
+                73,
+                74,
+                75,
+                76,
+                77,
+                78,
+                79,
+                80
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch30",
+          "title": "Assembling engine",
+          "sourcePageStart": 81,
+          "sourcePageEnd": 99,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch30-overview",
+              "title": "Overview",
+              "sourcePages": [
+                82,
+                83,
+                84,
+                85,
+                86,
+                87,
+                88,
+                89,
+                90,
+                91,
+                92,
+                93,
+                94,
+                95,
+                96,
+                97,
+                98
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch31",
+          "title": "Installing engine",
+          "sourcePageStart": 99,
+          "sourcePageEnd": 105,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch31-12-engine-electrics",
+              "title": "12 Engine electrics",
+              "sourcePages": [
+                101,
+                103
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch32",
+          "title": "Removing and installing coil and ignition lead",
+          "sourcePageStart": 105,
+          "sourcePageEnd": 106,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch32-overview",
+              "title": "Overview",
+              "sourcePages": [
+                105
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch33",
+          "title": "Removing and installing alternator",
+          "sourcePageStart": 106,
+          "sourcePageEnd": 107,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch34",
+          "title": "Dismantling/reassembling alternator",
+          "sourcePageStart": 107,
+          "sourcePageEnd": 108,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch35",
+          "title": "Removing and installing starter motor",
+          "sourcePageStart": 108,
+          "sourcePageEnd": 109,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch36",
+          "title": "Dismantling/reassembling starter motor",
+          "sourcePageStart": 109,
+          "sourcePageEnd": 110,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch37",
+          "title": "Removing and installing magnetic gate",
+          "sourcePageStart": 110,
+          "sourcePageEnd": 117,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch37-overview",
+              "title": "Overview",
+              "sourcePages": [
+                111
+              ]
+            },
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch37-13-fuel-preparation-and-control",
+              "title": "13 Fuel preparation and control",
+              "sourcePages": [
+                113,
+                115
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch38",
+          "title": "Removing and installing air cleaner",
+          "sourcePageStart": 117,
+          "sourcePageEnd": 117,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch39",
+          "title": "Removing and installing throttle stub pipe",
+          "sourcePageStart": 117,
+          "sourcePageEnd": 117,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch40",
+          "title": "Removing and installing throttle potentiometer",
+          "sourcePageStart": 117,
+          "sourcePageEnd": 118,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch40-overview",
+              "title": "Overview",
+              "sourcePages": [
+                117
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch41",
+          "title": "Removing and installing throttle positioner",
+          "sourcePageStart": 118,
+          "sourcePageEnd": 118,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch42",
+          "title": "Removing and installing throttle potentiometer",
+          "sourcePageStart": 118,
+          "sourcePageEnd": 118,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch43",
+          "title": "Removing and installing injectors",
+          "sourcePageStart": 118,
+          "sourcePageEnd": 119,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch43-overview",
+              "title": "Overview",
+              "sourcePages": [
+                118
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch44",
+          "title": "Removing and installing Motronic control unit",
+          "sourcePageStart": 119,
+          "sourcePageEnd": 125,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch44-overview",
+              "title": "Overview",
+              "sourcePages": [
+                119
+              ]
+            },
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch44-16-fuel-tank-and-lines",
+              "title": "16 Fuel tank and lines",
+              "sourcePages": [
+                121,
+                123
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch45",
+          "title": "Removing and installing fuel tank",
+          "sourcePageStart": 125,
+          "sourcePageEnd": 126,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch46",
+          "title": "Removing and installing fuel filter, fuel pump and",
+          "sourcePageStart": 126,
+          "sourcePageEnd": 127,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch46-overview",
+              "title": "Overview",
+              "sourcePages": [
+                126
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch47",
+          "title": "Removing and installing fuel distributor and press",
+          "sourcePageStart": 127,
+          "sourcePageEnd": 131,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch47-18-exhaust-system",
+              "title": "18 Exhaust system",
+              "sourcePages": [
+                129
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch48",
+          "title": "Removing and installing exhaust system",
+          "sourcePageStart": 131,
+          "sourcePageEnd": 138,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch48-21-clutch",
+              "title": "21 Clutch",
+              "sourcePages": [
+                133,
+                135,
+                137
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch49",
+          "title": "Removing and installing clutch hydraulic line",
+          "sourcePageStart": 138,
+          "sourcePageEnd": 138,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch50",
+          "title": "Removing and installing clutch slave cylinder",
+          "sourcePageStart": 138,
+          "sourcePageEnd": 139,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch51",
+          "title": "Filling/bleeding clutch line",
+          "sourcePageStart": 139,
+          "sourcePageEnd": 137,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch52",
+          "title": "Removing and installing clutch",
+          "sourcePageStart": 137,
+          "sourcePageEnd": 145,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch52-overview",
+              "title": "Overview",
+              "sourcePages": [
+                138,
+                139
+              ]
+            },
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch52-23-gearbox",
+              "title": "23 Gearbox",
+              "sourcePages": [
+                141,
+                143
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch53",
+          "title": "Removing and installing gear pedal",
+          "sourcePageStart": 145,
+          "sourcePageEnd": 145,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch54",
+          "title": "Removing gearbox",
+          "sourcePageStart": 145,
+          "sourcePageEnd": 149,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch54-overview",
+              "title": "Overview",
+              "sourcePages": [
+                146,
+                147,
+                148
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch55",
+          "title": "Dismantling gearbox",
+          "sourcePageStart": 149,
+          "sourcePageEnd": 162,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch55-overview",
+              "title": "Overview",
+              "sourcePages": [
+                150,
+                151,
+                152,
+                153,
+                154,
+                155,
+                156,
+                157,
+                158,
+                159,
+                160,
+                161
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch56",
+          "title": "Assembling gearbox",
+          "sourcePageStart": 162,
+          "sourcePageEnd": 171,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch56-overview",
+              "title": "Overview",
+              "sourcePages": [
+                163,
+                164,
+                165
+              ]
+            },
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch56-31-front-fork",
+              "title": "31 Front fork",
+              "sourcePages": [
+                167,
+                169
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch57",
+          "title": "Removing and installing telescopic fork",
+          "sourcePageStart": 171,
+          "sourcePageEnd": 176,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch57-overview",
+              "title": "Overview",
+              "sourcePages": [
+                173,
+                174,
+                175
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch58",
+          "title": "Dismantling/reassembling telescopic fork",
+          "sourcePageStart": 176,
+          "sourcePageEnd": 177,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch59",
+          "title": "Measuring telescopic fork",
+          "sourcePageStart": 177,
+          "sourcePageEnd": 178,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch60",
+          "title": "Removing and installing leading link",
+          "sourcePageStart": 178,
+          "sourcePageEnd": 178,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch61",
+          "title": "Dismantling/reassembling leading link",
+          "sourcePageStart": 178,
+          "sourcePageEnd": 178,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch62",
+          "title": "Removing and installing front suspension strut",
+          "sourcePageStart": 178,
+          "sourcePageEnd": 183,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch62-overview",
+              "title": "Overview",
+              "sourcePages": [
+                181
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch63",
+          "title": "Removing and installing left handlebar fitting",
+          "sourcePageStart": 183,
+          "sourcePageEnd": 184,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch64",
+          "title": "Removing and installing right handlebar fitting",
+          "sourcePageStart": 184,
+          "sourcePageEnd": 185,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch65",
+          "title": "Removing and installing handlebar",
+          "sourcePageStart": 185,
+          "sourcePageEnd": 186,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch66",
+          "title": "Removing/installing throttle cable",
+          "sourcePageStart": 186,
+          "sourcePageEnd": 191,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch66-overview",
+              "title": "Overview",
+              "sourcePages": [
+                189
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch67",
+          "title": "Removing, dismantling, reassembling and installing",
+          "sourcePageStart": 191,
+          "sourcePageEnd": 201,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch67-overview",
+              "title": "Overview",
+              "sourcePages": [
+                191,
+                192,
+                193,
+                194,
+                195,
+                196,
+                197,
+                198,
+                199,
+                200
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch68",
+          "title": "Removing/installing rear swinging fork",
+          "sourcePageStart": 201,
+          "sourcePageEnd": 205,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch68-overview",
+              "title": "Overview",
+              "sourcePages": [
+                201,
+                202,
+                203,
+                204
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch69",
+          "title": "Removing and installing suspension strut",
+          "sourcePageStart": 205,
+          "sourcePageEnd": 211,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch69-34-brakes",
+              "title": "34 Brakes",
+              "sourcePages": [
+                207
+              ]
+            },
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch69-contents",
+              "title": "Contents",
+              "sourcePages": [
+                208,
+                209
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch70",
+          "title": "Removing and installing front brake caliper",
+          "sourcePageStart": 211,
+          "sourcePageEnd": 212,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch71",
+          "title": "Dismantling and assembling front brake caliper",
+          "sourcePageStart": 212,
+          "sourcePageEnd": 213,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch72",
+          "title": "Removing and installing rear brake caliper",
+          "sourcePageStart": 213,
+          "sourcePageEnd": 214,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch73",
+          "title": "Dismantling and assembling rear brake caliper",
+          "sourcePageStart": 214,
+          "sourcePageEnd": 215,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch74",
+          "title": "Removing and installing front brake disc",
+          "sourcePageStart": 215,
+          "sourcePageEnd": 216,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch75",
+          "title": "Removing/installing rear brake disc",
+          "sourcePageStart": 216,
+          "sourcePageEnd": 217,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch76",
+          "title": "Removing and installing front ABS sensor",
+          "sourcePageStart": 217,
+          "sourcePageEnd": 218,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch77",
+          "title": "Adjusting front ABS sensor gap",
+          "sourcePageStart": 218,
+          "sourcePageEnd": 219,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch78",
+          "title": "Removing and installing rear ABS sensor",
+          "sourcePageStart": 219,
+          "sourcePageEnd": 220,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch79",
+          "title": "Adjusting rear ABS sensor gap",
+          "sourcePageStart": 220,
+          "sourcePageEnd": 221,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch80",
+          "title": "Removing and installing rear brake master cylinder",
+          "sourcePageStart": 221,
+          "sourcePageEnd": 221,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch81",
+          "title": "Removing and installing brake pedal",
+          "sourcePageStart": 221,
+          "sourcePageEnd": 222,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch82",
+          "title": "Removing and installing ABS unit",
+          "sourcePageStart": 222,
+          "sourcePageEnd": 224,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch82-overview",
+              "title": "Overview",
+              "sourcePages": [
+                222,
+                223
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch83",
+          "title": "Removing and installing ABS relay and relay base",
+          "sourcePageStart": 224,
+          "sourcePageEnd": 226,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch83-overview",
+              "title": "Overview",
+              "sourcePages": [
+                224,
+                225
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch84",
+          "title": "Removing and installing brake lines",
+          "sourcePageStart": 226,
+          "sourcePageEnd": 233,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch84-overview",
+              "title": "Overview",
+              "sourcePages": [
+                226,
+                227,
+                228
+              ]
+            },
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch84-36-wheels-and-tyres",
+              "title": "36 Wheels and tyres",
+              "sourcePages": [
+                229,
+                231
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch85",
+          "title": "Removing and installing front wheel",
+          "sourcePageStart": 233,
+          "sourcePageEnd": 236,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch85-overview",
+              "title": "Overview",
+              "sourcePages": [
+                234,
+                235
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch86",
+          "title": "Removing/installing rear wheel",
+          "sourcePageStart": 236,
+          "sourcePageEnd": 237,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch87",
+          "title": "Static balancing of front wheel/rear wheel",
+          "sourcePageStart": 237,
+          "sourcePageEnd": 238,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch87-overview",
+              "title": "Overview",
+              "sourcePages": [
+                237
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch88",
+          "title": "Checking front/rear wheel rim for runout",
+          "sourcePageStart": 238,
+          "sourcePageEnd": 239,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch89",
+          "title": "Removing/installing spokes",
+          "sourcePageStart": 239,
+          "sourcePageEnd": 239,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch90",
+          "title": "Centering the wheel rim",
+          "sourcePageStart": 239,
+          "sourcePageEnd": 245,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch90-46-frame",
+              "title": "46 Frame",
+              "sourcePages": [
+                241,
+                243
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch91",
+          "title": "Removing and installing rear mudguard",
+          "sourcePageStart": 245,
+          "sourcePageEnd": 245,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch92",
+          "title": "Removing/installing front mudguard",
+          "sourcePageStart": 245,
+          "sourcePageEnd": 246,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch93",
+          "title": "Removing and installing front frame",
+          "sourcePageStart": 246,
+          "sourcePageEnd": 248,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch93-overview",
+              "title": "Overview",
+              "sourcePages": [
+                246,
+                247
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch94",
+          "title": "Removing and installing rear frame",
+          "sourcePageStart": 248,
+          "sourcePageEnd": 250,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch94-overview",
+              "title": "Overview",
+              "sourcePages": [
+                248,
+                249
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch95",
+          "title": "Removing/installing footrest supports",
+          "sourcePageStart": 250,
+          "sourcePageEnd": 250,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch96",
+          "title": "Removing and installing side (prop) stand",
+          "sourcePageStart": 250,
+          "sourcePageEnd": 251,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch97",
+          "title": "Checking running gear",
+          "sourcePageStart": 251,
+          "sourcePageEnd": 255,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch97-overview",
+              "title": "Overview",
+              "sourcePages": [
+                252
+              ]
+            },
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch97-51-equipment",
+              "title": "51 Equipment",
+              "sourcePages": [
+                253
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch98",
+          "title": "Removing and installing ignition switch/steering l",
+          "sourcePageStart": 255,
+          "sourcePageEnd": 256,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch99",
+          "title": "Removing and installing lock barrel for fuel tank",
+          "sourcePageStart": 256,
+          "sourcePageEnd": 259,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch99-overview",
+              "title": "Overview",
+              "sourcePages": [
+                256,
+                257
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch100",
+          "title": "Removing and installing seat",
+          "sourcePageStart": 259,
+          "sourcePageEnd": 265,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch100-overview",
+              "title": "Overview",
+              "sourcePages": [
+                259
+              ]
+            },
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch100-61-general-electrical-equipment",
+              "title": "61 General electrical equipment",
+              "sourcePages": [
+                261,
+                263
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch101",
+          "title": "Removing and installing central electrical equipme",
+          "sourcePageStart": 265,
+          "sourcePageEnd": 266,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch101-overview",
+              "title": "Overview",
+              "sourcePages": [
+                265
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch102",
+          "title": "Relay positions (central electrical equipment box)",
+          "sourcePageStart": 266,
+          "sourcePageEnd": 267,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch103",
+          "title": "Frame wiring harness",
+          "sourcePageStart": 267,
+          "sourcePageEnd": 281,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch103-overview",
+              "title": "Overview",
+              "sourcePages": [
+                268,
+                269,
+                270,
+                272,
+                273,
+                274,
+                275
+              ]
+            },
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch103-62-instruments",
+              "title": "62 Instruments",
+              "sourcePages": [
+                277,
+                279
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch104",
+          "title": "Removing and installing instrument cluster",
+          "sourcePageStart": 281,
+          "sourcePageEnd": 281,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch105",
+          "title": "Dismantling and assembling instrument cluster",
+          "sourcePageStart": 281,
+          "sourcePageEnd": 287,
+          "sections": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch105-overview",
+              "title": "Overview",
+              "sourcePages": [
+                281
+              ]
+            },
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch105-63-lights",
+              "title": "63 Lights",
+              "sourcePages": [
+                283,
+                285
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1200c-fb2589bb-service--ch106",
+          "title": "Removing and installing headlight",
+          "sourcePageStart": 287,
+          "sourcePageEnd": 289,
+          "sections": []
+        }
+      ],
+      "quickReference": [
+        {
+          "label": "Maintenance",
+          "topics": [
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch00-bmw-agmotorcycle-division-maintenance-schedule-r",
+              "title": "BMW AGMotorcycle Division Maintenance schedule R 1100 S / R 850/1200 C / R 1150 GS",
+              "chapter": "Front Matter",
+              "sourcePages": [
+                5
+              ]
+            },
+            {
+              "id": "bmw-r1200c-fb2589bb-service--ch00-00-maintenance-and-general-instructions",
+              "title": "00 Maintenance and general instructions",
+              "chapter": "Front Matter",
+              "sourcePages": [
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "published": true,
+      "associationStatus": "pending",
+      "url": "manuals/bmw-r1200c-fb2589bb-service/index.html"
     }
   ]
 }
