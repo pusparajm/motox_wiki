@@ -812,23 +812,28 @@ def bust_site_css_cache(text: str) -> str:
 
 def inject_manual_links(root: Path, groups: dict[str, list[tuple[Manual, Association]]]) -> int:
     changed = 0
-    for motorcycle_id, items in groups.items():
-        page = safe_child(root / "motorcycle", f"{motorcycle_id}.html")
+    motorcycle_root = root / "motorcycle"
+    for page in sorted(motorcycle_root.glob("*.html")):
+        motorcycle_id = page.stem
         try:
             original = page.read_text(encoding="utf-8")
         except OSError as exc:
             raise BuildError(f"Could not read {page}: {exc}") from exc
+        items = groups.get(motorcycle_id, [])
+        if not items and "data-service-manual-links" not in original:
+            continue
         updated = bust_site_css_cache(MANUAL_SECTION_PATTERN.sub("", original))
-        insertion = re.search(r"</article\s*>", updated, re.IGNORECASE)
-        if insertion is None:
-            insertion = re.search(r"</main\s*>", updated, re.IGNORECASE)
-        if insertion is None:
-            raise BuildError(f"No article/main insertion point in {page}")
-        prefix = updated[:insertion.start()]
-        separator = "" if not prefix or prefix.endswith(("\n", "\r")) else "\n"
-        updated = (
-            prefix + separator + render_manual_links_section(items) + updated[insertion.start():]
-        )
+        if items:
+            insertion = re.search(r"</article\s*>", updated, re.IGNORECASE)
+            if insertion is None:
+                insertion = re.search(r"</main\s*>", updated, re.IGNORECASE)
+            if insertion is None:
+                raise BuildError(f"No article/main insertion point in {page}")
+            prefix = updated[:insertion.start()]
+            separator = "" if not prefix or prefix.endswith(("\n", "\r")) else "\n"
+            updated = (
+                prefix + separator + render_manual_links_section(items) + updated[insertion.start():]
+            )
         if updated != original:
             write_text_if_changed(page, updated)
             changed += 1
