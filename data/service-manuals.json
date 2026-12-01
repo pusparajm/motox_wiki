@@ -94275,6 +94275,1762 @@
       "published": true,
       "associationStatus": "pending",
       "url": "manuals/bmw-r1100s-service-service/index.html"
+    },
+    {
+      "id": "bmw-r1150gs-2000-200a0cc4-service",
+      "title": "BMW_R1150_GS_Repair_Manual",
+      "manufacturer": "BMW",
+      "model": "R1150GS 2000",
+      "years": "2000",
+      "language": "English",
+      "edition": "",
+      "source": "R1150GS 2000.pdf",
+      "coverage": {
+        "years": "2000",
+        "motorcycleId": ""
+      },
+      "chapters": [
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--front-matter",
+          "title": "Front Matter",
+          "sourcePageStart": 4,
+          "sourcePageEnd": 13,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch00-bmw-motorrad-maintenance-schedule-r-1100-s-r-850",
+              "title": "BMW Motorrad Maintenance schedule R 1100 S / R 850/1200 C / R 1150 GS",
+              "sourcePages": [
+                4
+              ]
+            },
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch00-bmw-motorrad-pre-delivery-check-r-1100-s-r-850-1",
+              "title": "BMW Motorrad Pre-delivery check R 1100 S / R 850/1200 C / R 1150 GS",
+              "sourcePages": [
+                5
+              ]
+            },
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch00-bmw-motorrad-service-data-r-1150-gs",
+              "title": "BMW Motorrad Service data R 1150 GS",
+              "sourcePages": [
+                6
+              ]
+            },
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch00-general-table-of-contents",
+              "title": "General table of contents",
+              "sourcePages": [
+                7
+              ]
+            },
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch00-back",
+              "title": "<< Back",
+              "sourcePages": [
+                7
+              ]
+            },
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch00-next",
+              "title": ">> Next",
+              "sourcePages": [
+                8
+              ]
+            },
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch00-00-maintenance-and-general-instructions",
+              "title": "00 Maintenance and general instructions",
+              "sourcePages": [
+                9
+              ]
+            },
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch00-contents",
+              "title": "Contents",
+              "sourcePages": [
+                9
+              ]
+            },
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch00-pre-delivery-check-contents-pre-delivery-check",
+              "title": "Pre-delivery check Contents - Pre-delivery check",
+              "sourcePages": [
+                10
+              ]
+            },
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch00-maintenance-contents-maintenance",
+              "title": "Maintenance Contents - Maintenance",
+              "sourcePages": [
+                11
+              ]
+            },
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch00-contents-maintenance",
+              "title": "Contents - Maintenance",
+              "sourcePages": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch01",
+          "title": "Tightening torques",
+          "sourcePageStart": 13,
+          "sourcePageEnd": 20,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch01-overview",
+              "title": "Overview",
+              "sourcePages": [
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch02",
+          "title": "Table of operating fluids",
+          "sourcePageStart": 20,
+          "sourcePageEnd": 21,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch02-overview",
+              "title": "Overview",
+              "sourcePages": [
+                20
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch03",
+          "title": "Pre-delivery check",
+          "sourcePageStart": 21,
+          "sourcePageEnd": 21,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch04",
+          "title": "General view of crated motorcycle",
+          "sourcePageStart": 21,
+          "sourcePageEnd": 22,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch04-overview",
+              "title": "Overview",
+              "sourcePages": [
+                21
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch05",
+          "title": "Check the shipping crate for \u0004damage",
+          "sourcePageStart": 22,
+          "sourcePageEnd": 22,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch06",
+          "title": "Unpacking the motorcycle",
+          "sourcePageStart": 22,
+          "sourcePageEnd": 23,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch07",
+          "title": "Inspecting motorcycle for damage",
+          "sourcePageStart": 23,
+          "sourcePageEnd": 23,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch08",
+          "title": "Checking that delivery is complete",
+          "sourcePageStart": 23,
+          "sourcePageEnd": 24,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch08-overview",
+              "title": "Overview",
+              "sourcePages": [
+                23
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch09",
+          "title": "Installing remaining items on \u0004motorcycle",
+          "sourcePageStart": 24,
+          "sourcePageEnd": 26,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch09-overview",
+              "title": "Overview",
+              "sourcePages": [
+                24,
+                25
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch10",
+          "title": "Filling and charging the battery",
+          "sourcePageStart": 26,
+          "sourcePageEnd": 27,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch11",
+          "title": "Checking engine oil when engine is cold, topping up if necessary",
+          "sourcePageStart": 27,
+          "sourcePageEnd": 28,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch12",
+          "title": "Checking headlight beam angle, adjusting if necessary",
+          "sourcePageStart": 28,
+          "sourcePageEnd": 28,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch13",
+          "title": "Checking tightness of rear wheel studs",
+          "sourcePageStart": 28,
+          "sourcePageEnd": 28,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch14",
+          "title": "Checking tyre pressures",
+          "sourcePageStart": 28,
+          "sourcePageEnd": 28,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch15",
+          "title": "Attaching adhesive label",
+          "sourcePageStart": 28,
+          "sourcePageEnd": 29,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch16",
+          "title": "Final inspection and function check",
+          "sourcePageStart": 29,
+          "sourcePageEnd": 29,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch17",
+          "title": "Final cleaning",
+          "sourcePageStart": 29,
+          "sourcePageEnd": 29,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch18",
+          "title": "Handing over the motorcycle",
+          "sourcePageStart": 29,
+          "sourcePageEnd": 30,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch18-overview",
+              "title": "Overview",
+              "sourcePages": [
+                29
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch19",
+          "title": "Maintenance",
+          "sourcePageStart": 30,
+          "sourcePageEnd": 30,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch20",
+          "title": "Key to maintenance intervals",
+          "sourcePageStart": 30,
+          "sourcePageEnd": 30,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch21",
+          "title": "Reading out MoDiTeC fault memory",
+          "sourcePageStart": 30,
+          "sourcePageEnd": 30,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch22",
+          "title": "Changing engine oil, replacing oil filter element",
+          "sourcePageStart": 30,
+          "sourcePageEnd": 31,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch23",
+          "title": "Changing oil in gearbox",
+          "sourcePageStart": 31,
+          "sourcePageEnd": 31,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch24",
+          "title": "Changing the oil in the rear wheel drive",
+          "sourcePageStart": 31,
+          "sourcePageEnd": 32,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch25",
+          "title": "Replacing fuel filter",
+          "sourcePageStart": 32,
+          "sourcePageEnd": 34,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch25-overview",
+              "title": "Overview",
+              "sourcePages": [
+                32,
+                33
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch26",
+          "title": "Checking battery fluid level and \u0004topping up if necessary; cleaning and greasing the battery posts",
+          "sourcePageStart": 34,
+          "sourcePageEnd": 34,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch27",
+          "title": "Replacing intake air filter element",
+          "sourcePageStart": 34,
+          "sourcePageEnd": 35,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch28",
+          "title": "Replacing Poly-V belt",
+          "sourcePageStart": 35,
+          "sourcePageEnd": 36,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch29",
+          "title": "Checking brake system for correct operation and freedom from leaks; repairing/replacing if necessary",
+          "sourcePageStart": 36,
+          "sourcePageEnd": 36,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch30",
+          "title": "Checking brake fluid level",
+          "sourcePageStart": 36,
+          "sourcePageEnd": 37,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch31",
+          "title": "Checking brake pads and discs for wear/replacing",
+          "sourcePageStart": 37,
+          "sourcePageEnd": 39,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch31-overview",
+              "title": "Overview",
+              "sourcePages": [
+                38
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch32",
+          "title": "Changing brake fluid and bleeding brake system",
+          "sourcePageStart": 39,
+          "sourcePageEnd": 42,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch33",
+          "title": "Checking clutch operating fluid level",
+          "sourcePageStart": 42,
+          "sourcePageEnd": 42,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch34",
+          "title": "Changing the clutch fluid",
+          "sourcePageStart": 42,
+          "sourcePageEnd": 43,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch35",
+          "title": "Checking tightness of rear wheel studs",
+          "sourcePageStart": 43,
+          "sourcePageEnd": 43,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch36",
+          "title": "Checking rear wheel bearing play by tilting wheel",
+          "sourcePageStart": 43,
+          "sourcePageEnd": 43,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch37",
+          "title": "Checking swinging arm bearings, adjusting if necessary\u0004",
+          "sourcePageStart": 43,
+          "sourcePageEnd": 44,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch38",
+          "title": "Greasing the side stand pivot",
+          "sourcePageStart": 44,
+          "sourcePageEnd": 44,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch39",
+          "title": "Checking function of side stand contact switch",
+          "sourcePageStart": 44,
+          "sourcePageEnd": 44,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch40",
+          "title": "Checking/replacing spark plugs",
+          "sourcePageStart": 44,
+          "sourcePageEnd": 45,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch41",
+          "title": "Tightening cylinder heads",
+          "sourcePageStart": 45,
+          "sourcePageEnd": 45,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch42",
+          "title": "Checking/adjusting valve \u0004clearances",
+          "sourcePageStart": 45,
+          "sourcePageEnd": 46,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch43",
+          "title": "Checking freedom of throttle cable, checking for chaffing and kinks, replacing if necessary Check",
+          "sourcePageStart": 46,
+          "sourcePageEnd": 47,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch44",
+          "title": "Final inspection with road safety and functional check",
+          "sourcePageStart": 47,
+          "sourcePageEnd": 59,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch44-overview",
+              "title": "Overview",
+              "sourcePages": [
+                52,
+                53,
+                54,
+                55,
+                56,
+                57,
+                58
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch45",
+          "title": "Cutaway drawing of engine",
+          "sourcePageStart": 59,
+          "sourcePageEnd": 60,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch45-overview",
+              "title": "Overview",
+              "sourcePages": [
+                59
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch46",
+          "title": "Lubricating-oil circuit",
+          "sourcePageStart": 60,
+          "sourcePageEnd": 61,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch46-overview",
+              "title": "Overview",
+              "sourcePages": [
+                60
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch47",
+          "title": "Cooling-oil circuit",
+          "sourcePageStart": 61,
+          "sourcePageEnd": 62,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch47-overview",
+              "title": "Overview",
+              "sourcePages": [
+                61
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch48",
+          "title": "Removing engine",
+          "sourcePageStart": 62,
+          "sourcePageEnd": 66,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch48-overview",
+              "title": "Overview",
+              "sourcePages": [
+                62,
+                63,
+                64,
+                65
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch49",
+          "title": "Disassembling engine",
+          "sourcePageStart": 66,
+          "sourcePageEnd": 92,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch49-overview",
+              "title": "Overview",
+              "sourcePages": [
+                66,
+                67,
+                68,
+                69,
+                70,
+                71,
+                72,
+                73,
+                74,
+                75,
+                76,
+                77,
+                78,
+                79,
+                80,
+                81,
+                82,
+                83,
+                84,
+                85,
+                86,
+                87,
+                88,
+                89,
+                90,
+                91
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch50",
+          "title": "Assembling engine",
+          "sourcePageStart": 92,
+          "sourcePageEnd": 111,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch50-overview",
+              "title": "Overview",
+              "sourcePages": [
+                93,
+                94,
+                95,
+                96,
+                97,
+                98,
+                99,
+                100,
+                101,
+                102,
+                103,
+                104,
+                105,
+                106,
+                107,
+                108,
+                109,
+                110
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch51",
+          "title": "Installing engine",
+          "sourcePageStart": 111,
+          "sourcePageEnd": 116,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch51-overview",
+              "title": "Overview",
+              "sourcePages": [
+                114
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch52",
+          "title": "Removing and installing coil and ignition lead",
+          "sourcePageStart": 116,
+          "sourcePageEnd": 117,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch52-overview",
+              "title": "Overview",
+              "sourcePages": [
+                116
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch53",
+          "title": "Removing and installing alternator",
+          "sourcePageStart": 117,
+          "sourcePageEnd": 118,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch54",
+          "title": "Disassembling/assembling \u0004alternator",
+          "sourcePageStart": 118,
+          "sourcePageEnd": 119,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch54-overview",
+              "title": "Overview",
+              "sourcePages": [
+                118
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch55",
+          "title": "Disassembling/assembling \u0004alternator (Option 50 A)",
+          "sourcePageStart": 119,
+          "sourcePageEnd": 120,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch56",
+          "title": "Removing and installing starter motor",
+          "sourcePageStart": 120,
+          "sourcePageEnd": 121,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch57",
+          "title": "Disassembling/assembling starter motor",
+          "sourcePageStart": 121,
+          "sourcePageEnd": 122,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch58",
+          "title": "Removing and installing magnetic gate",
+          "sourcePageStart": 122,
+          "sourcePageEnd": 128,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch58-overview",
+              "title": "Overview",
+              "sourcePages": [
+                123
+              ]
+            },
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch58-13-fuel-preparation-and-control",
+              "title": "13 Fuel preparation and control",
+              "sourcePages": [
+                124,
+                126
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch59",
+          "title": "Removing and installing air filter housing",
+          "sourcePageStart": 128,
+          "sourcePageEnd": 129,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch60",
+          "title": "Removing and installing \u0004\u0004\u0004trottle- valve stub pipe",
+          "sourcePageStart": 129,
+          "sourcePageEnd": 130,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch61",
+          "title": "Removing and installing throttle- valve potentiometer",
+          "sourcePageStart": 130,
+          "sourcePageEnd": 130,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch62",
+          "title": "Removing and installing Motronic control unit",
+          "sourcePageStart": 130,
+          "sourcePageEnd": 135,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch62-overview",
+              "title": "Overview",
+              "sourcePages": [
+                130
+              ]
+            },
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch62-16-fuel-tank-and-lines",
+              "title": "16 Fuel tank and lines",
+              "sourcePages": [
+                131,
+                133
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch63",
+          "title": "Removing and installing fuel tank",
+          "sourcePageStart": 135,
+          "sourcePageEnd": 136,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch64",
+          "title": "Removing and installing roll-over valve",
+          "sourcePageStart": 136,
+          "sourcePageEnd": 137,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch64-overview",
+              "title": "Overview",
+              "sourcePages": [
+                136
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch65",
+          "title": "Removing and installing fuel filter, fuel pump and fuel level sensor",
+          "sourcePageStart": 137,
+          "sourcePageEnd": 138,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch66",
+          "title": "Removing and installing fuel \u0004distributor and pressure regulator",
+          "sourcePageStart": 138,
+          "sourcePageEnd": 141,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch67",
+          "title": "Removing and installing exhaust system",
+          "sourcePageStart": 141,
+          "sourcePageEnd": 147,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch67-overview",
+              "title": "Overview",
+              "sourcePages": [
+                142
+              ]
+            },
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch67-21-clutch",
+              "title": "21 Clutch",
+              "sourcePages": [
+                143,
+                145
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch68",
+          "title": "Removing and installing clutch",
+          "sourcePageStart": 147,
+          "sourcePageEnd": 150,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch68-overview",
+              "title": "Overview",
+              "sourcePages": [
+                147,
+                148,
+                149
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch69",
+          "title": "Removing and installing clutch hydraulic line",
+          "sourcePageStart": 150,
+          "sourcePageEnd": 150,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch70",
+          "title": "Removing and installing clutch slave cylinder",
+          "sourcePageStart": 150,
+          "sourcePageEnd": 151,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch71",
+          "title": "Filling/bleeding clutch line",
+          "sourcePageStart": 151,
+          "sourcePageEnd": 156,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch72",
+          "title": "Gearbox - sectional drawing",
+          "sourcePageStart": 156,
+          "sourcePageEnd": 158,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch72-overview",
+              "title": "Overview",
+              "sourcePages": [
+                156
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch73",
+          "title": "Removing and installing gear-shift lever",
+          "sourcePageStart": 158,
+          "sourcePageEnd": 158,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch74",
+          "title": "Removing/installing gearbox",
+          "sourcePageStart": 158,
+          "sourcePageEnd": 162,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch74-overview",
+              "title": "Overview",
+              "sourcePages": [
+                159,
+                160,
+                161
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch75",
+          "title": "Disassembling gearbox",
+          "sourcePageStart": 162,
+          "sourcePageEnd": 174,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch75-overview",
+              "title": "Overview",
+              "sourcePages": [
+                163,
+                164,
+                165,
+                166,
+                167,
+                168,
+                169,
+                170,
+                171,
+                172,
+                173
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch76",
+          "title": "Assembling gearbox",
+          "sourcePageStart": 174,
+          "sourcePageEnd": 183,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch76-overview",
+              "title": "Overview",
+              "sourcePages": [
+                175,
+                176,
+                177,
+                178
+              ]
+            },
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch76-31-front-forks",
+              "title": "31 Front forks",
+              "sourcePages": [
+                179,
+                181
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch77",
+          "title": "Removing and installing telescopic fork",
+          "sourcePageStart": 183,
+          "sourcePageEnd": 187,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch77-overview",
+              "title": "Overview",
+              "sourcePages": [
+                183,
+                184,
+                185,
+                186
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch78",
+          "title": "Disassembling/assembling \u0004telescopic fork",
+          "sourcePageStart": 187,
+          "sourcePageEnd": 188,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch79",
+          "title": "Measuring telescopic fork",
+          "sourcePageStart": 188,
+          "sourcePageEnd": 189,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch80",
+          "title": "Removing and installing leading link",
+          "sourcePageStart": 189,
+          "sourcePageEnd": 189,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch81",
+          "title": "Disassembling/assembling leading link",
+          "sourcePageStart": 189,
+          "sourcePageEnd": 189,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch82",
+          "title": "Removing and installing front spring strut",
+          "sourcePageStart": 189,
+          "sourcePageEnd": 194,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch82-overview",
+              "title": "Overview",
+              "sourcePages": [
+                192
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch83",
+          "title": "Removing and installing left \u0004handlebar fitting",
+          "sourcePageStart": 194,
+          "sourcePageEnd": 195,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch84",
+          "title": "Removing and installing right \u0004handlebar fitting",
+          "sourcePageStart": 195,
+          "sourcePageEnd": 196,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch85",
+          "title": "Removing and installing brake piston in handlebar fitting",
+          "sourcePageStart": 196,
+          "sourcePageEnd": 197,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch86",
+          "title": "Removing and installing clutch piston in handlebar fitting",
+          "sourcePageStart": 197,
+          "sourcePageEnd": 199,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch86-overview",
+              "title": "Overview",
+              "sourcePages": [
+                198
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch87",
+          "title": "Removing and installing handlebar",
+          "sourcePageStart": 199,
+          "sourcePageEnd": 200,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch88",
+          "title": "Removing and installing \u0004Bowden- cable divider, Bowden cable for throttle actuation and \u0004starting",
+          "sourcePageStart": 200,
+          "sourcePageEnd": 201,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch89",
+          "title": "Disassembling Bowden-cable \u0004divider",
+          "sourcePageStart": 201,
+          "sourcePageEnd": 206,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch89-overview",
+              "title": "Overview",
+              "sourcePages": [
+                203,
+                204
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch90",
+          "title": "Removing, disassembling, \u0004reassembling and installing rear wheel drive",
+          "sourcePageStart": 206,
+          "sourcePageEnd": 219,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch90-overview",
+              "title": "Overview",
+              "sourcePages": [
+                206,
+                207,
+                208,
+                209,
+                210,
+                211,
+                212,
+                213,
+                214,
+                215,
+                216,
+                217,
+                218
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch91",
+          "title": "Removing and installing \u0004spring strut",
+          "sourcePageStart": 219,
+          "sourcePageEnd": 220,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch92",
+          "title": "Removing and installing rear \u0004swinging arm",
+          "sourcePageStart": 220,
+          "sourcePageEnd": 226,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch92-overview",
+              "title": "Overview",
+              "sourcePages": [
+                220,
+                221,
+                222
+              ]
+            },
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch92-34-brakes",
+              "title": "34 Brakes",
+              "sourcePages": [
+                223
+              ]
+            },
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch92-contents",
+              "title": "Contents",
+              "sourcePages": [
+                224,
+                225
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch93",
+          "title": "Removing and installing front brake caliper",
+          "sourcePageStart": 226,
+          "sourcePageEnd": 227,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch94",
+          "title": "Disassembling and assembling front brake caliper",
+          "sourcePageStart": 227,
+          "sourcePageEnd": 229,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch95",
+          "title": "Removing and installing rear brake caliper",
+          "sourcePageStart": 229,
+          "sourcePageEnd": 230,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch96",
+          "title": "Disassembling and assembling rear brake caliper",
+          "sourcePageStart": 230,
+          "sourcePageEnd": 231,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch97",
+          "title": "Removing and installing front brake disc",
+          "sourcePageStart": 231,
+          "sourcePageEnd": 232,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch98",
+          "title": "Removing and installing rear brake disc (mounted on\u0004 rear-wheel hub)",
+          "sourcePageStart": 232,
+          "sourcePageEnd": 233,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch99",
+          "title": "Removing and installing front ABS sensor",
+          "sourcePageStart": 233,
+          "sourcePageEnd": 234,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch100",
+          "title": "ABS sensor gap, front: adjusting",
+          "sourcePageStart": 234,
+          "sourcePageEnd": 235,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch101",
+          "title": "Removing and installing rear ABS sensor",
+          "sourcePageStart": 235,
+          "sourcePageEnd": 236,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch102",
+          "title": "Adjusting rear ABS sensor gap",
+          "sourcePageStart": 236,
+          "sourcePageEnd": 237,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch103",
+          "title": "Removing and installing rear brake master cylinder",
+          "sourcePageStart": 237,
+          "sourcePageEnd": 238,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch104",
+          "title": "Removing and installing footbrake lever",
+          "sourcePageStart": 238,
+          "sourcePageEnd": 239,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch105",
+          "title": "Removing and installing ABS unit",
+          "sourcePageStart": 239,
+          "sourcePageEnd": 240,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch105-overview",
+              "title": "Overview",
+              "sourcePages": [
+                239
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch106",
+          "title": "Removing and installing ABS relay and relay socket",
+          "sourcePageStart": 240,
+          "sourcePageEnd": 243,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch106-overview",
+              "title": "Overview",
+              "sourcePages": [
+                241,
+                242
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch107",
+          "title": "Removing and installing brake line (with\u0011ABS)",
+          "sourcePageStart": 243,
+          "sourcePageEnd": 249,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch107-overview",
+              "title": "Overview",
+              "sourcePages": [
+                243,
+                244
+              ]
+            },
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch107-36-wheels-and-tyres",
+              "title": "36 Wheels and tyres",
+              "sourcePages": [
+                245,
+                247
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch108",
+          "title": "Removing and installing front wheel",
+          "sourcePageStart": 249,
+          "sourcePageEnd": 252,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch108-overview",
+              "title": "Overview",
+              "sourcePages": [
+                250,
+                251
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch109",
+          "title": "Removing/installing rear wheel",
+          "sourcePageStart": 252,
+          "sourcePageEnd": 253,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch110",
+          "title": "Static balancing of front wheel/rear wheel",
+          "sourcePageStart": 253,
+          "sourcePageEnd": 254,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch110-overview",
+              "title": "Overview",
+              "sourcePages": [
+                253
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch111",
+          "title": "Checking front/rear wheel rim for runout",
+          "sourcePageStart": 254,
+          "sourcePageEnd": 255,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch112",
+          "title": "Removing/installing spokes",
+          "sourcePageStart": 255,
+          "sourcePageEnd": 255,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch113",
+          "title": "Centering the wheel rim",
+          "sourcePageStart": 255,
+          "sourcePageEnd": 260,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch113-overview",
+              "title": "Overview",
+              "sourcePages": [
+                258
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch114",
+          "title": "Overall view, frame",
+          "sourcePageStart": 260,
+          "sourcePageEnd": 261,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch114-overview",
+              "title": "Overview",
+              "sourcePages": [
+                260
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch115",
+          "title": "Removing and installing main \u0004(centre) stand",
+          "sourcePageStart": 261,
+          "sourcePageEnd": 262,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch116",
+          "title": "Removing and installing side stand",
+          "sourcePageStart": 262,
+          "sourcePageEnd": 263,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch117",
+          "title": "Removing and installing front \u0004mudguard",
+          "sourcePageStart": 263,
+          "sourcePageEnd": 265,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch117-overview",
+              "title": "Overview",
+              "sourcePages": [
+                264
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch118",
+          "title": "Removing and installing windscreen",
+          "sourcePageStart": 265,
+          "sourcePageEnd": 266,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch118-overview",
+              "title": "Overview",
+              "sourcePages": [
+                265
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch119",
+          "title": "Removing and installing fairing bracket",
+          "sourcePageStart": 266,
+          "sourcePageEnd": 267,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch120",
+          "title": "Removing and installing luggage rack",
+          "sourcePageStart": 267,
+          "sourcePageEnd": 268,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch120-overview",
+              "title": "Overview",
+              "sourcePages": [
+                267
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch121",
+          "title": "Removing and installing \u0004number- plate carrier",
+          "sourcePageStart": 268,
+          "sourcePageEnd": 269,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch121-overview",
+              "title": "Overview",
+              "sourcePages": [
+                268
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch122",
+          "title": "Removing/installing rear mudguard",
+          "sourcePageStart": 269,
+          "sourcePageEnd": 270,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch122-overview",
+              "title": "Overview",
+              "sourcePages": [
+                269
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch123",
+          "title": "Removing and installing rear \u0004footrest plate",
+          "sourcePageStart": 270,
+          "sourcePageEnd": 271,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch124",
+          "title": "Removing and installing front \u0004footrest plate",
+          "sourcePageStart": 271,
+          "sourcePageEnd": 273,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch125",
+          "title": "Removing/installing frame",
+          "sourcePageStart": 273,
+          "sourcePageEnd": 274,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch126",
+          "title": "Removing and installing frame tail section",
+          "sourcePageStart": 274,
+          "sourcePageEnd": 275,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch127",
+          "title": "Checking running gear",
+          "sourcePageStart": 275,
+          "sourcePageEnd": 280,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch127-overview",
+              "title": "Overview",
+              "sourcePages": [
+                275,
+                276,
+                277
+              ]
+            },
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch127-51-equipment",
+              "title": "51 Equipment",
+              "sourcePages": [
+                278
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch128",
+          "title": "Removing and installing ignition switch/steering lock",
+          "sourcePageStart": 280,
+          "sourcePageEnd": 281,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch129",
+          "title": "Removing and installing lock barrel for fuel tank filler cap",
+          "sourcePageStart": 281,
+          "sourcePageEnd": 282,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch129-overview",
+              "title": "Overview",
+              "sourcePages": [
+                281
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch130",
+          "title": "Removing and installing seat lock",
+          "sourcePageStart": 282,
+          "sourcePageEnd": 282,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch131",
+          "title": "Removing and installing helmet lock",
+          "sourcePageStart": 282,
+          "sourcePageEnd": 285,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch131-overview",
+              "title": "Overview",
+              "sourcePages": [
+                282,
+                283
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch132",
+          "title": "Disassembling/assembling seat",
+          "sourcePageStart": 285,
+          "sourcePageEnd": 290,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch132-overview",
+              "title": "Overview",
+              "sourcePages": [
+                285
+              ]
+            },
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch132-61-general-electrical-equipment",
+              "title": "61 General electrical equipment",
+              "sourcePages": [
+                286,
+                288
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch133",
+          "title": "Removing and installing central electrical equipment box",
+          "sourcePageStart": 290,
+          "sourcePageEnd": 290,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch134",
+          "title": "Disassembling/assembling central electrical equipment box",
+          "sourcePageStart": 290,
+          "sourcePageEnd": 291,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch134-overview",
+              "title": "Overview",
+              "sourcePages": [
+                290
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch135",
+          "title": "Relay positions/fuse assignments (central electrical equipment box)",
+          "sourcePageStart": 291,
+          "sourcePageEnd": 292,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch136",
+          "title": "Wiring-harness routing, frame [ABS]",
+          "sourcePageStart": 292,
+          "sourcePageEnd": 302,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch136-overview",
+              "title": "Overview",
+              "sourcePages": [
+                293,
+                294,
+                295,
+                296,
+                297,
+                298,
+                299,
+                301
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch137",
+          "title": "Removing and installing battery holder",
+          "sourcePageStart": 302,
+          "sourcePageEnd": 306,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch137-overview",
+              "title": "Overview",
+              "sourcePages": [
+                302
+              ]
+            },
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch137-62-instruments",
+              "title": "62 Instruments",
+              "sourcePages": [
+                303,
+                305
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch138",
+          "title": "Removing and installing instrument panel",
+          "sourcePageStart": 306,
+          "sourcePageEnd": 310,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch138-overview",
+              "title": "Overview",
+              "sourcePages": [
+                306
+              ]
+            },
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch138-63-lights",
+              "title": "63 Lights",
+              "sourcePages": [
+                307,
+                309
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch139",
+          "title": "Removing and installing headlight",
+          "sourcePageStart": 310,
+          "sourcePageEnd": 311,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch139-overview",
+              "title": "Overview",
+              "sourcePages": [
+                310
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1150gs-2000-200a0cc4-service--ch140",
+          "title": "Removing and installing front \u0004indicators",
+          "sourcePageStart": 311,
+          "sourcePageEnd": 312,
+          "sections": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch140-overview",
+              "title": "Overview",
+              "sourcePages": [
+                311
+              ]
+            }
+          ]
+        }
+      ],
+      "quickReference": [
+        {
+          "label": "Maintenance",
+          "topics": [
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch00-bmw-motorrad-maintenance-schedule-r-1100-s-r-850",
+              "title": "BMW Motorrad Maintenance schedule R 1100 S / R 850/1200 C / R 1150 GS",
+              "chapter": "Front Matter",
+              "sourcePages": [
+                4
+              ]
+            },
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch00-00-maintenance-and-general-instructions",
+              "title": "00 Maintenance and general instructions",
+              "chapter": "Front Matter",
+              "sourcePages": [
+                9
+              ]
+            },
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch00-maintenance-contents-maintenance",
+              "title": "Maintenance Contents - Maintenance",
+              "chapter": "Front Matter",
+              "sourcePages": [
+                11
+              ]
+            },
+            {
+              "id": "bmw-r1150gs-2000-200a0cc4-service--ch00-contents-maintenance",
+              "title": "Contents - Maintenance",
+              "chapter": "Front Matter",
+              "sourcePages": [
+                12
+              ]
+            }
+          ]
+        }
+      ],
+      "published": true,
+      "associationStatus": "pending",
+      "url": "manuals/bmw-r1150gs-2000-200a0cc4-service/index.html"
     }
   ]
 }
