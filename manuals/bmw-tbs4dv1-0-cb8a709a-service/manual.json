@@ -1,0 +1,103 @@
+{
+  "id": "bmw-tbs4dv1-0-cb8a709a-service",
+  "title": "BMW - TBS4Dv1.0",
+  "manufacturer": "BMW",
+  "model": "TBS4Dv1.0",
+  "years": "Unknown",
+  "language": "English",
+  "edition": "",
+  "source": "TBS4Dv1.0.pdf",
+  "coverage": {
+    "years": "Unknown",
+    "motorcycleId": ""
+  },
+  "chapters": [
+    {
+      "id": "bmw-tbs4dv1-0-cb8a709a-service--ch01",
+      "title": "BMW - TBS4Dv1.0",
+      "sourcePageStart": 1,
+      "sourcePageEnd": 23,
+      "sections": [
+        {
+          "id": "bmw-tbs4dv1-0-cb8a709a-service--ch01-overview",
+          "title": "Overview",
+          "sourcePages": [
+            1
+          ]
+        },
+        {
+          "id": "bmw-tbs4dv1-0-cb8a709a-service--ch01-chapter-two",
+          "title": "Chapter Two",
+          "sourcePages": [
+            1
+          ]
+        },
+        {
+          "id": "bmw-tbs4dv1-0-cb8a709a-service--ch01-oilhead-throttle-body-synching-for-dummies",
+          "title": "Oilhead Throttle Body Synching for Dummies",
+          "sourcePages": [
+            1
+          ]
+        },
+        {
+          "id": "bmw-tbs4dv1-0-cb8a709a-service--ch01-are-ya-skeered-yet",
+          "title": "Are Ya Skeered Yet?",
+          "sourcePages": [
+            2,
+            3
+          ]
+        },
+        {
+          "id": "bmw-tbs4dv1-0-cb8a709a-service--ch01-geez-now-we-gotta-get-all-geeky",
+          "title": "Geez, Now We Gotta Get All Geeky?",
+          "sourcePages": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ]
+        }
+      ]
+    }
+  ],
+  "quickReference": [
+    {
+      "label": "Fluids & Consumables",
+      "topics": [
+        {
+          "id": "bmw-tbs4dv1-0-cb8a709a-service--ch01-oilhead-throttle-body-synching-for-dummies",
+          "title": "Oilhead Throttle Body Synching for Dummies",
+          "chapter": "BMW - TBS4Dv1.0",
+          "sourcePages": [
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "chapters": 1,
+    "sections": 5,
+    "pages": 22,
+    "figures": 11,
+    "tables": 0,
+    "words": 7531
+  },
+  "generatedAt": "2026-12-01T06:22:27",
+  "generator": "docforge-wiki-export"
+}
