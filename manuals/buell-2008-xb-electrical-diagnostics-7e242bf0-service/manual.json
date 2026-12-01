@@ -1,0 +1,1636 @@
+{
+  "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service",
+  "title": "Buell_2008_xb_electrical_diagnostics_manual",
+  "manufacturer": "Buell",
+  "model": "2008 xb electrical diagnostics",
+  "years": "2008",
+  "language": "English",
+  "edition": "",
+  "source": "2008 xb electrical diagnostics.pdf",
+  "coverage": {
+    "years": "2008",
+    "motorcycleId": ""
+  },
+  "chapters": [
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--front-matter",
+      "title": "Front Matter",
+      "sourcePageStart": 4,
+      "sourcePageEnd": 15,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch00-front-matter",
+          "title": "Front Matter",
+          "sourcePages": [
+            4
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch00-reader-comments",
+          "title": "Reader Comments",
+          "sourcePages": [
+            5
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch00-about-this-manual",
+          "title": "About This Manual",
+          "sourcePages": [
+            7,
+            8
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch00-starting-charging",
+          "title": "Starting / Charging",
+          "sourcePages": [
+            9
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch00-engine-management",
+          "title": "Engine Management",
+          "sourcePages": [
+            9,
+            10
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch00-appendix-a-connector-repair",
+          "title": "Appendix a Connector Repair",
+          "sourcePages": [
+            11
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch00-appendix-c-conversions",
+          "title": "Appendix C Conversions",
+          "sourcePages": [
+            12
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch00-appendix-d-glossary",
+          "title": "Appendix D Glossary",
+          "sourcePages": [
+            12
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch00-reference-material",
+          "title": "Reference Material",
+          "sourcePages": [
+            12
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch00-appendix-b-wiring-diagrams",
+          "title": "Appendix B Wiring Diagrams",
+          "sourcePages": [
+            12,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch01",
+      "title": "1.1 Specifications",
+      "sourcePageStart": 15,
+      "sourcePageEnd": 16,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch01-specifications",
+          "title": "Specifications",
+          "sourcePages": [
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch02",
+      "title": "1.2 Electric Starter System",
+      "sourcePageStart": 16,
+      "sourcePageEnd": 18,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch02-electric-starter-system",
+          "title": "Electric Starter System",
+          "sourcePages": [
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch03",
+      "title": "1.3 Starting System Diagnosis",
+      "sourcePageStart": 18,
+      "sourcePageEnd": 28,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch03-starting-system-diagnosis",
+          "title": "Starting System Diagnosis",
+          "sourcePages": [
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch04",
+      "title": "1.4 Starter Activation Circuits",
+      "sourcePageStart": 28,
+      "sourcePageEnd": 29,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch04-starter-activation-circuits",
+          "title": "Starter Activation Circuits",
+          "sourcePages": [
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch05",
+      "title": "1.5 Diagnostics/Troubleshooting",
+      "sourcePageStart": 29,
+      "sourcePageEnd": 30,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch05-diagnostics-troubleshooting",
+          "title": "Diagnostics/Troubleshooting",
+          "sourcePages": [
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch06",
+      "title": "1.6 Starter Troubleshooting",
+      "sourcePageStart": 30,
+      "sourcePageEnd": 32,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch06-starter-troubleshooting",
+          "title": "Starter Troubleshooting",
+          "sourcePages": [
+            30,
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch07",
+      "title": "1.7 Testing Starter on Motorcycle",
+      "sourcePageStart": 32,
+      "sourcePageEnd": 36,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch07-testing-starter-on-motorcycle",
+          "title": "Testing Starter on Motorcycle",
+          "sourcePages": [
+            32,
+            33,
+            34,
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch08",
+      "title": "1.8 Testing Starter on Bench",
+      "sourcePageStart": 36,
+      "sourcePageEnd": 39,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch08-testing-starter-on-bench",
+          "title": "Testing Starter on Bench",
+          "sourcePages": [
+            36,
+            37,
+            38
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch09",
+      "title": "1.9 Charging System",
+      "sourcePageStart": 39,
+      "sourcePageEnd": 47,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch09-charging-system",
+          "title": "Charging System",
+          "sourcePages": [
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch10",
+      "title": "1.10 Battery Testing",
+      "sourcePageStart": 47,
+      "sourcePageEnd": 51,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch10-battery-testing",
+          "title": "Battery Testing",
+          "sourcePages": [
+            47,
+            48,
+            49,
+            50
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch11",
+      "title": "2.1 Specifications",
+      "sourcePageStart": 51,
+      "sourcePageEnd": 52,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch11-specifications",
+          "title": "Specifications",
+          "sourcePages": [
+            51
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch12",
+      "title": "2.2 Dynamic Digital Fuel Injection (ddfi)",
+      "sourcePageStart": 52,
+      "sourcePageEnd": 55,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch12-dynamic-digital-fuel-injection-ddfi",
+          "title": "Dynamic Digital Fuel Injection (ddfi)",
+          "sourcePages": [
+            52,
+            53,
+            54
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch13",
+      "title": "2.3 Diagnostic Introduction",
+      "sourcePageStart": 55,
+      "sourcePageEnd": 56,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch13-diagnostic-introduction",
+          "title": "Diagnostic Introduction",
+          "sourcePages": [
+            55
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch14",
+      "title": "2.4 Checking for Trouble Codes",
+      "sourcePageStart": 56,
+      "sourcePageEnd": 59,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch14-checking-for-trouble-codes",
+          "title": "Checking for Trouble Codes",
+          "sourcePages": [
+            56,
+            57,
+            58
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch15",
+      "title": "2.5 Check Engine Lamp Diagnostics",
+      "sourcePageStart": 59,
+      "sourcePageEnd": 61,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch15-check-engine-lamp-diagnostics",
+          "title": "Check Engine Lamp Diagnostics",
+          "sourcePages": [
+            59,
+            60
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch16",
+      "title": "2.6 Breakout Box",
+      "sourcePageStart": 61,
+      "sourcePageEnd": 63,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch16-breakout-box",
+          "title": "Breakout Box",
+          "sourcePages": [
+            61,
+            62
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch17",
+      "title": "2.7 Wiggle Test",
+      "sourcePageStart": 63,
+      "sourcePageEnd": 64,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch17-wiggle-test",
+          "title": "Wiggle Test",
+          "sourcePages": [
+            63
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch18",
+      "title": "2.8 Initial Diagnostic Check",
+      "sourcePageStart": 64,
+      "sourcePageEnd": 71,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch18-initial-diagnostic-check",
+          "title": "Initial Diagnostic Check",
+          "sourcePages": [
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch19",
+      "title": "2.9 Intake Leak Test",
+      "sourcePageStart": 71,
+      "sourcePageEnd": 73,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch19-intake-leak-test",
+          "title": "Intake Leak Test",
+          "sourcePages": [
+            71,
+            72
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch20",
+      "title": "2.10 Check Engine Lamp Not Illuminated At Key on",
+      "sourcePageStart": 73,
+      "sourcePageEnd": 77,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch20-check-engine-lamp-not-illuminated-at-key-on",
+          "title": "Check Engine Lamp Not Illuminated At Key on",
+          "sourcePages": [
+            73,
+            74,
+            75,
+            76
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch21",
+      "title": "2.11 Check Engine Lamp on Continuously",
+      "sourcePageStart": 77,
+      "sourcePageEnd": 81,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch21-check-engine-lamp-on-continuously",
+          "title": "Check Engine Lamp on Continuously",
+          "sourcePages": [
+            77,
+            78,
+            79,
+            80
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch22",
+      "title": "2.12 Engine Cranks But Will Not Start",
+      "sourcePageStart": 81,
+      "sourcePageEnd": 86,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch22-engine-cranks-but-will-not-start",
+          "title": "Engine Cranks But Will Not Start",
+          "sourcePages": [
+            81,
+            82,
+            83,
+            84,
+            85
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch23",
+      "title": "2.13 No Ecm Power",
+      "sourcePageStart": 86,
+      "sourcePageEnd": 89,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch23-no-ecm-power",
+          "title": "No Ecm Power",
+          "sourcePages": [
+            86,
+            87,
+            88
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch24",
+      "title": "2.14 Starts, Then Stalls",
+      "sourcePageStart": 89,
+      "sourcePageEnd": 92,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch24-starts-then-stalls",
+          "title": "Starts,then Stalls",
+          "sourcePages": [
+            89,
+            90,
+            91
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch25",
+      "title": "2.15 Fuel Pressure Test",
+      "sourcePageStart": 92,
+      "sourcePageEnd": 100,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch25-fuel-pressure-test",
+          "title": "Fuel Pressure Test",
+          "sourcePages": [
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch26",
+      "title": "2.16 Misfire",
+      "sourcePageStart": 100,
+      "sourcePageEnd": 104,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch26-misfire",
+          "title": "Misfire",
+          "sourcePages": [
+            100,
+            101,
+            102,
+            103
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch27",
+      "title": "2.17 DTC P0112 (15), P0113 (15)",
+      "sourcePageStart": 104,
+      "sourcePageEnd": 108,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch27-dtc-p0112-15-p0113-15",
+          "title": "DTC P0112 (15), P0113 (15)",
+          "sourcePages": [
+            104,
+            105,
+            106,
+            107
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch28",
+      "title": "2.18 DTC P0117 (14), P0118 (14)",
+      "sourcePageStart": 108,
+      "sourcePageEnd": 112,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch28-dtc-p0117-14-p0118-14",
+          "title": "DTC P0117 (14), P0118 (14)",
+          "sourcePages": [
+            108,
+            109,
+            110,
+            111
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch29",
+      "title": "2.19 DTC P0122 (11), P0123 (11)",
+      "sourcePageStart": 112,
+      "sourcePageEnd": 116,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch29-dtc-p0122-11-p0123-11",
+          "title": "DTC P0122 (11), P0123 (11)",
+          "sourcePages": [
+            112,
+            113,
+            114,
+            115
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch30",
+      "title": "2.20 DTC P0151 (13), P0152 (11), P0154 (13)",
+      "sourcePageStart": 116,
+      "sourcePageEnd": 120,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch30-dtc-p0151-13-p0152-11-p0154-13",
+          "title": "DTC P0151 (13), P0152 (11), P0154 (13)",
+          "sourcePages": [
+            116,
+            117,
+            118,
+            119
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch31",
+      "title": "2.21 DTC P0261 (23), P0262 (23), P0264 (32), P0265 (32)",
+      "sourcePageStart": 120,
+      "sourcePageEnd": 124,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch31-dtc-p0261-23-p0262-23-p0264-32-p0265-32",
+          "title": "DTC P0261 (23), P0262 (23), P0264 (32), P0265 (32)",
+          "sourcePages": [
+            120,
+            121,
+            122,
+            123
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch32",
+      "title": "2.22 DTC P0339 (56)",
+      "sourcePageStart": 124,
+      "sourcePageEnd": 127,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch32-dtc-p0339-56",
+          "title": "DTC P0339 (56)",
+          "sourcePages": [
+            124,
+            125,
+            126
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch33",
+      "title": "2.23 DTC P0502 (43), P0503 (43), P0608 (37)",
+      "sourcePageStart": 127,
+      "sourcePageEnd": 134,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch33-dtc-p0502-43-p0503-43-p0608-37",
+          "title": "DTC P0502 (43), P0503 (43), P0608 (37)",
+          "sourcePages": [
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch34",
+      "title": "2.24 DTC P0506 (34), P0507 (34), P0511 (34)",
+      "sourcePageStart": 134,
+      "sourcePageEnd": 138,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch34-dtc-p0506-34-p0507-34-p0511-34",
+          "title": "DTC P0506 (34), P0507 (34), P0511 (34)",
+          "sourcePages": [
+            134,
+            135,
+            136,
+            137
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch35",
+      "title": "2.25 DTC P0562 (16), P0563 (16)",
+      "sourcePageStart": 138,
+      "sourcePageEnd": 143,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch35-dtc-p0562-16-p0563-16",
+          "title": "DTC P0562 (16), P0563 (16)",
+          "sourcePages": [
+            138,
+            139,
+            140,
+            141,
+            142
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch36",
+      "title": "2.26 DTC P0603 (54), P0604 (52), P0605 (53), P0607 (55)",
+      "sourcePageStart": 143,
+      "sourcePageEnd": 144,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch36-dtc-p0603-54-p0604-52-p0605-53-p0607-55",
+          "title": "DTC P0603 (54), P0604 (52), P0605 (53), P0607 (55)",
+          "sourcePages": [
+            143
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch37",
+      "title": "2.27 DTC P0617 (46)",
+      "sourcePageStart": 144,
+      "sourcePageEnd": 149,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch37-dtc-p0617-46",
+          "title": "DTC P0617 (46)",
+          "sourcePages": [
+            144,
+            145,
+            146,
+            147,
+            148
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch38",
+      "title": "2.28 DTC P0628 (33), P0629 (33)",
+      "sourcePageStart": 149,
+      "sourcePageEnd": 154,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch38-dtc-p0628-33-p0629-33",
+          "title": "DTC P0628 (33), P0629 (33)",
+          "sourcePages": [
+            149,
+            150,
+            151,
+            152,
+            153
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch39",
+      "title": "2.29 DTC P0691 (36), P0692 (36)",
+      "sourcePageStart": 154,
+      "sourcePageEnd": 159,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch39-dtc-p0691-36-p0692-36",
+          "title": "DTC P0691 (36), P0692 (36)",
+          "sourcePages": [
+            154,
+            155,
+            156,
+            157,
+            158
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch40",
+      "title": "2.30 DTC P1110 (22), P1111 (22), P1112 (22) (japanese Models Only)",
+      "sourcePageStart": 159,
+      "sourcePageEnd": 165,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch40-dtc-p1110-22-p1111-22-p1112-22-japanese-models-o",
+          "title": "DTC P1110 (22), P1111 (22), P1112 (22) (japanese Models Only)",
+          "sourcePages": [
+            159,
+            160,
+            161,
+            162,
+            163,
+            164
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch41",
+      "title": "2.31 DTC P1151 (44), P1152 (44)",
+      "sourcePageStart": 165,
+      "sourcePageEnd": 169,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch41-dtc-p1151-44-p1152-44",
+          "title": "DTC P1151 (44), P1152 (44)",
+          "sourcePages": [
+            165,
+            166,
+            167,
+            168
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch42",
+      "title": "2.32 DTC P1154 (26), P1155 (27)",
+      "sourcePageStart": 169,
+      "sourcePageEnd": 174,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch42-dtc-p1154-26-p1155-27",
+          "title": "DTC P1154 (26), P1155 (27)",
+          "sourcePages": [
+            169,
+            170,
+            171,
+            172,
+            173
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch43",
+      "title": "2.33 DTC P1470 (21), P1471 (21), P1477 (21), P1478 (21)",
+      "sourcePageStart": 174,
+      "sourcePageEnd": 180,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch43-dtc-p1470-21-p1471-21-p1477-21-p1478-21",
+          "title": "DTC P1470 (21), P1471 (21), P1477 (21), P1478 (21)",
+          "sourcePages": [
+            174,
+            175,
+            176,
+            177,
+            178,
+            179
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch44",
+      "title": "2.34 DTC P1501 (45), P1502 (45), P1503 (45)",
+      "sourcePageStart": 180,
+      "sourcePageEnd": 185,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch44-dtc-p1501-45-p1502-45-p1503-45",
+          "title": "DTC P1501 (45), P1502 (45), P1503 (45)",
+          "sourcePages": [
+            180,
+            181,
+            182,
+            183,
+            184
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch45",
+      "title": "2.35 DTC P1601 (47)",
+      "sourcePageStart": 185,
+      "sourcePageEnd": 189,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch45-dtc-p1601-47",
+          "title": "DTC P1601 (47)",
+          "sourcePages": [
+            185,
+            186,
+            187,
+            188
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch46",
+      "title": "2.36 DTC P1653 (35), P1654 (35)",
+      "sourcePageStart": 189,
+      "sourcePageEnd": 193,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch46-dtc-p1653-35-p1654-35",
+          "title": "DTC P1653 (35), P1654 (35)",
+          "sourcePages": [
+            189,
+            190,
+            191,
+            192
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch47",
+      "title": "2.37 DTC P2300 (24), P2301 (24), P2303 (25), P2304 (25)",
+      "sourcePageStart": 193,
+      "sourcePageEnd": 196,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch47-dtc-p2300-24-p2301-24-p2303-25-p2304-25",
+          "title": "DTC P2300 (24), P2301 (24), P2303 (25), P2304 (25)",
+          "sourcePages": [
+            193,
+            194,
+            195
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch48",
+      "title": "2.38 Heated Handlebar Grips",
+      "sourcePageStart": 196,
+      "sourcePageEnd": 203,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch48-heated-handlebar-grips",
+          "title": "Heated Handlebar Grips",
+          "sourcePages": [
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch49",
+      "title": "A.1 Amp Multilock Connectors",
+      "sourcePageStart": 203,
+      "sourcePageEnd": 207,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch49-amp-multilock-connectors",
+          "title": "Amp Multilock Connectors",
+          "sourcePages": [
+            203,
+            204,
+            205,
+            206
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch50",
+      "title": "A.2 Delphi Connectors",
+      "sourcePageStart": 207,
+      "sourcePageEnd": 209,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch50-delphi-connectors",
+          "title": "Delphi Connectors",
+          "sourcePages": [
+            207,
+            208
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch51",
+      "title": "A.3 Deutsch Electrical Connectors",
+      "sourcePageStart": 209,
+      "sourcePageEnd": 213,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch51-deutsch-electrical-connectors",
+          "title": "Deutsch Electrical Connectors",
+          "sourcePages": [
+            209,
+            210,
+            211,
+            212
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch52",
+      "title": "A.4 Deutsch Standard Terminals",
+      "sourcePageStart": 213,
+      "sourcePageEnd": 214,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch52-deutsch-standard-terminals",
+          "title": "Deutsch Standard Terminals",
+          "sourcePages": [
+            213
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch53",
+      "title": "A.5 Metri-pack Terminals",
+      "sourcePageStart": 214,
+      "sourcePageEnd": 216,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch53-metri-pack-terminals",
+          "title": "Metri-pack Terminals",
+          "sourcePages": [
+            214,
+            215
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch54",
+      "title": "A.6 150 Metri-pack Connectors",
+      "sourcePageStart": 216,
+      "sourcePageEnd": 218,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch54-150-metri-pack-connectors",
+          "title": "150 Metri-pack Connectors",
+          "sourcePages": [
+            216,
+            217
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch55",
+      "title": "A.7 280 Metri-pack Connectors",
+      "sourcePageStart": 218,
+      "sourcePageEnd": 220,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch55-280-metri-pack-connectors",
+          "title": "280 Metri-pack Connectors",
+          "sourcePages": [
+            218,
+            219
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch56",
+      "title": "A.8 480 Metri-pack Connectors",
+      "sourcePageStart": 220,
+      "sourcePageEnd": 221,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch56-480-metri-pack-connectors",
+          "title": "480 Metri-pack Connectors",
+          "sourcePages": [
+            220
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch57",
+      "title": "A.9 630 Metri-pack Connectors",
+      "sourcePageStart": 221,
+      "sourcePageEnd": 222,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch57-630-metri-pack-connectors",
+          "title": "630 Metri-pack Connectors",
+          "sourcePages": [
+            221
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch58",
+      "title": "A.10 Sealed Splice Connectors",
+      "sourcePageStart": 222,
+      "sourcePageEnd": 227,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch58-sealed-splice-connectors",
+          "title": "Sealed Splice Connectors",
+          "sourcePages": [
+            222,
+            223,
+            224,
+            225,
+            226
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch59",
+      "title": "B.1 Connectors",
+      "sourcePageStart": 227,
+      "sourcePageEnd": 229,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch59-connectors",
+          "title": "Connectors",
+          "sourcePages": [
+            227,
+            228
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch60",
+      "title": "B.2 Wiring Diagrams",
+      "sourcePageStart": 229,
+      "sourcePageEnd": 269,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch60-wiring-diagrams",
+          "title": "Wiring Diagrams",
+          "sourcePages": [
+            229,
+            230,
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            264,
+            265,
+            266,
+            267,
+            268
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch61",
+      "title": "C.1 Metric Conversion",
+      "sourcePageStart": 269,
+      "sourcePageEnd": 270,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch61-metric-conversion",
+          "title": "Metric Conversion",
+          "sourcePages": [
+            269
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch62",
+      "title": "C.2 Fluid Conversions",
+      "sourcePageStart": 270,
+      "sourcePageEnd": 271,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch62-fluid-conversions",
+          "title": "Fluid Conversions",
+          "sourcePages": [
+            270
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch63",
+      "title": "C.3 Torque Conversions",
+      "sourcePageStart": 271,
+      "sourcePageEnd": 275,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch63-overview",
+          "title": "Overview",
+          "sourcePages": [
+            271,
+            272,
+            273,
+            274
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch64",
+      "title": "D.1 Glossary",
+      "sourcePageStart": 275,
+      "sourcePageEnd": 289,
+      "sections": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch64-glossary",
+          "title": "Glossary",
+          "sourcePages": [
+            275,
+            276,
+            277,
+            278,
+            279,
+            280,
+            281,
+            282,
+            283,
+            284,
+            285,
+            286
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch64-inside-back-cover-goes-here",
+          "title": "Inside Back Cover Goes Here",
+          "sourcePages": [
+            287,
+            288
+          ]
+        }
+      ]
+    }
+  ],
+  "quickReference": [
+    {
+      "label": "Specifications",
+      "topics": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch01-specifications",
+          "title": "Specifications",
+          "chapter": "1.1 Specifications",
+          "sourcePages": [
+            15
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch11-specifications",
+          "title": "Specifications",
+          "chapter": "2.1 Specifications",
+          "sourcePages": [
+            51
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Fluids & Consumables",
+      "topics": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch62-fluid-conversions",
+          "title": "Fluid Conversions",
+          "chapter": "C.2 Fluid Conversions",
+          "sourcePages": [
+            270
+          ]
+        }
+      ]
+    },
+    {
+      "label": "DTCs & Diagnostics",
+      "topics": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch03-starting-system-diagnosis",
+          "title": "Starting System Diagnosis",
+          "chapter": "1.3 Starting System Diagnosis",
+          "sourcePages": [
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch05-diagnostics-troubleshooting",
+          "title": "Diagnostics/Troubleshooting",
+          "chapter": "1.5 Diagnostics/Troubleshooting",
+          "sourcePages": [
+            29
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch13-diagnostic-introduction",
+          "title": "Diagnostic Introduction",
+          "chapter": "2.3 Diagnostic Introduction",
+          "sourcePages": [
+            55
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch15-check-engine-lamp-diagnostics",
+          "title": "Check Engine Lamp Diagnostics",
+          "chapter": "2.5 Check Engine Lamp Diagnostics",
+          "sourcePages": [
+            59,
+            60
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch18-initial-diagnostic-check",
+          "title": "Initial Diagnostic Check",
+          "chapter": "2.8 Initial Diagnostic Check",
+          "sourcePages": [
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch27-dtc-p0112-15-p0113-15",
+          "title": "DTC P0112 (15), P0113 (15)",
+          "chapter": "2.17 DTC P0112 (15), P0113 (15)",
+          "sourcePages": [
+            104,
+            105,
+            106,
+            107
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch28-dtc-p0117-14-p0118-14",
+          "title": "DTC P0117 (14), P0118 (14)",
+          "chapter": "2.18 DTC P0117 (14), P0118 (14)",
+          "sourcePages": [
+            108,
+            109,
+            110,
+            111
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch29-dtc-p0122-11-p0123-11",
+          "title": "DTC P0122 (11), P0123 (11)",
+          "chapter": "2.19 DTC P0122 (11), P0123 (11)",
+          "sourcePages": [
+            112,
+            113,
+            114,
+            115
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch30-dtc-p0151-13-p0152-11-p0154-13",
+          "title": "DTC P0151 (13), P0152 (11), P0154 (13)",
+          "chapter": "2.20 DTC P0151 (13), P0152 (11), P0154 (13)",
+          "sourcePages": [
+            116,
+            117,
+            118,
+            119
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch31-dtc-p0261-23-p0262-23-p0264-32-p0265-32",
+          "title": "DTC P0261 (23), P0262 (23), P0264 (32), P0265 (32)",
+          "chapter": "2.21 DTC P0261 (23), P0262 (23), P0264 (32), P0265 (32)",
+          "sourcePages": [
+            120,
+            121,
+            122,
+            123
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch32-dtc-p0339-56",
+          "title": "DTC P0339 (56)",
+          "chapter": "2.22 DTC P0339 (56)",
+          "sourcePages": [
+            124,
+            125,
+            126
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch33-dtc-p0502-43-p0503-43-p0608-37",
+          "title": "DTC P0502 (43), P0503 (43), P0608 (37)",
+          "chapter": "2.23 DTC P0502 (43), P0503 (43), P0608 (37)",
+          "sourcePages": [
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Wiring & Connectors",
+      "topics": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch00-appendix-a-connector-repair",
+          "title": "Appendix a Connector Repair",
+          "chapter": "Front Matter",
+          "sourcePages": [
+            11
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch00-appendix-b-wiring-diagrams",
+          "title": "Appendix B Wiring Diagrams",
+          "chapter": "Front Matter",
+          "sourcePages": [
+            12,
+            13
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch49-amp-multilock-connectors",
+          "title": "Amp Multilock Connectors",
+          "chapter": "A.1 Amp Multilock Connectors",
+          "sourcePages": [
+            203,
+            204,
+            205,
+            206
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch50-delphi-connectors",
+          "title": "Delphi Connectors",
+          "chapter": "A.2 Delphi Connectors",
+          "sourcePages": [
+            207,
+            208
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch51-deutsch-electrical-connectors",
+          "title": "Deutsch Electrical Connectors",
+          "chapter": "A.3 Deutsch Electrical Connectors",
+          "sourcePages": [
+            209,
+            210,
+            211,
+            212
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch54-150-metri-pack-connectors",
+          "title": "150 Metri-pack Connectors",
+          "chapter": "A.6 150 Metri-pack Connectors",
+          "sourcePages": [
+            216,
+            217
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch55-280-metri-pack-connectors",
+          "title": "280 Metri-pack Connectors",
+          "chapter": "A.7 280 Metri-pack Connectors",
+          "sourcePages": [
+            218,
+            219
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch56-480-metri-pack-connectors",
+          "title": "480 Metri-pack Connectors",
+          "chapter": "A.8 480 Metri-pack Connectors",
+          "sourcePages": [
+            220
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch57-630-metri-pack-connectors",
+          "title": "630 Metri-pack Connectors",
+          "chapter": "A.9 630 Metri-pack Connectors",
+          "sourcePages": [
+            221
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch58-sealed-splice-connectors",
+          "title": "Sealed Splice Connectors",
+          "chapter": "A.10 Sealed Splice Connectors",
+          "sourcePages": [
+            222,
+            223,
+            224,
+            225,
+            226
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch59-connectors",
+          "title": "Connectors",
+          "chapter": "B.1 Connectors",
+          "sourcePages": [
+            227,
+            228
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch60-wiring-diagrams",
+          "title": "Wiring Diagrams",
+          "chapter": "B.2 Wiring Diagrams",
+          "sourcePages": [
+            229,
+            230,
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            264,
+            265,
+            266,
+            267,
+            268
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Troubleshooting",
+      "topics": [
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch05-diagnostics-troubleshooting",
+          "title": "Diagnostics/Troubleshooting",
+          "chapter": "1.5 Diagnostics/Troubleshooting",
+          "sourcePages": [
+            29
+          ]
+        },
+        {
+          "id": "buell-2008-xb-electrical-diagnostics-7e242bf0-service--ch06-starter-troubleshooting",
+          "title": "Starter Troubleshooting",
+          "chapter": "1.6 Starter Troubleshooting",
+          "sourcePages": [
+            30,
+            31
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "chapters": 65,
+    "sections": 75,
+    "pages": 288,
+    "figures": 265,
+    "tables": 94,
+    "words": 41247
+  },
+  "generatedAt": "2026-12-01T08:24:42",
+  "generator": "docforge-wiki-export"
+}
