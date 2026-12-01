@@ -92685,6 +92685,1596 @@
       "published": true,
       "associationStatus": "pending",
       "url": "manuals/bmw-r1100s-2156197f-service/index.html"
+    },
+    {
+      "id": "bmw-r1100s-service-service",
+      "title": "BMW_R1100S Repair Manual",
+      "manufacturer": "BMW",
+      "model": "R1100S",
+      "years": "Unknown",
+      "language": "English",
+      "edition": "",
+      "source": "R1100S.pdf",
+      "coverage": {
+        "years": "Unknown",
+        "motorcycleId": ""
+      },
+      "chapters": [
+        {
+          "id": "bmw-r1100s-service-service--front-matter",
+          "title": "Front Matter",
+          "sourcePageStart": 5,
+          "sourcePageEnd": 13,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch00-contents",
+              "title": "Contents",
+              "sourcePages": [
+                5,
+                6
+              ]
+            },
+            {
+              "id": "bmw-r1100s-service-service--ch00-bmw-agmotorcycle-division-maintenance-schedule-r",
+              "title": "BMW AGMotorcycle Division Maintenance schedule R 1100 S",
+              "sourcePages": [
+                7
+              ]
+            },
+            {
+              "id": "bmw-r1100s-service-service--ch00-bmw-agmotorcycle-division-pre-delivery-check-r-1",
+              "title": "BMW AGMotorcycle Division Pre-delivery check R 1100 S",
+              "sourcePages": [
+                8
+              ]
+            },
+            {
+              "id": "bmw-r1100s-service-service--ch00-00-maintenance-and-general-instructions",
+              "title": "00 Maintenance and general instructions",
+              "sourcePages": [
+                9
+              ]
+            },
+            {
+              "id": "bmw-r1100s-service-service--ch00-contents-2",
+              "title": "Contents",
+              "sourcePages": [
+                9
+              ]
+            },
+            {
+              "id": "bmw-r1100s-service-service--ch00-pre-delivery-check-contents-pre-delivery-check",
+              "title": "Pre-delivery check Contents - Pre-delivery check",
+              "sourcePages": [
+                10
+              ]
+            },
+            {
+              "id": "bmw-r1100s-service-service--ch00-maintenance",
+              "title": "Maintenance",
+              "sourcePages": [
+                11
+              ]
+            },
+            {
+              "id": "bmw-r1100s-service-service--ch00-contents-maintenance",
+              "title": "Contents - Maintenance",
+              "sourcePages": [
+                11
+              ]
+            },
+            {
+              "id": "bmw-r1100s-service-service--ch00-contents-maintenance-2",
+              "title": "Contents - Maintenance",
+              "sourcePages": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch01",
+          "title": "Tightening torques",
+          "sourcePageStart": 13,
+          "sourcePageEnd": 19,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch01-overview",
+              "title": "Overview",
+              "sourcePages": [
+                13,
+                14,
+                15,
+                16,
+                17,
+                18
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch02",
+          "title": "Table of consumables",
+          "sourcePageStart": 19,
+          "sourcePageEnd": 21,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch02-overview",
+              "title": "Overview",
+              "sourcePages": [
+                19
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch03",
+          "title": "Pre-delivery check",
+          "sourcePageStart": 21,
+          "sourcePageEnd": 21,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch04",
+          "title": "General view of crated motorcycle",
+          "sourcePageStart": 21,
+          "sourcePageEnd": 22,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch04-overview",
+              "title": "Overview",
+              "sourcePages": [
+                21
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch05",
+          "title": "Checking the crate for damage",
+          "sourcePageStart": 22,
+          "sourcePageEnd": 22,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch06",
+          "title": "Unpacking the motorcycle",
+          "sourcePageStart": 22,
+          "sourcePageEnd": 22,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch07",
+          "title": "Installing remaining items on motorcycle",
+          "sourcePageStart": 22,
+          "sourcePageEnd": 22,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch08",
+          "title": "Inspecting motorcycle for damage",
+          "sourcePageStart": 22,
+          "sourcePageEnd": 22,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch09",
+          "title": "Checking that delivery is complete",
+          "sourcePageStart": 22,
+          "sourcePageEnd": 23,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch09-overview",
+              "title": "Overview",
+              "sourcePages": [
+                22
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch10",
+          "title": "Filling and charging the battery",
+          "sourcePageStart": 23,
+          "sourcePageEnd": 24,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch11",
+          "title": "Checking engine oil level when cold, adding oil if",
+          "sourcePageStart": 24,
+          "sourcePageEnd": 25,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch12",
+          "title": "Checking clutch fluid level",
+          "sourcePageStart": 25,
+          "sourcePageEnd": 25,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch13",
+          "title": "Checking brake fluid level",
+          "sourcePageStart": 25,
+          "sourcePageEnd": 26,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch14",
+          "title": "Checking headlight beam angle, adjusting if necess",
+          "sourcePageStart": 26,
+          "sourcePageEnd": 26,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch15",
+          "title": "Checking tightness of rear wheel studs",
+          "sourcePageStart": 26,
+          "sourcePageEnd": 26,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch16",
+          "title": "Checking tyre pressures",
+          "sourcePageStart": 26,
+          "sourcePageEnd": 27,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch17",
+          "title": "Final inspection and function check",
+          "sourcePageStart": 27,
+          "sourcePageEnd": 27,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch18",
+          "title": "Final cleaning",
+          "sourcePageStart": 27,
+          "sourcePageEnd": 27,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch19",
+          "title": "Handing over the motorcycle",
+          "sourcePageStart": 27,
+          "sourcePageEnd": 28,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch19-overview",
+              "title": "Overview",
+              "sourcePages": [
+                27
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch20",
+          "title": "Maintenance",
+          "sourcePageStart": 28,
+          "sourcePageEnd": 28,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch21",
+          "title": "Key to maintenance intervals",
+          "sourcePageStart": 28,
+          "sourcePageEnd": 28,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch22",
+          "title": "Reading out MoDiTeC fault memory",
+          "sourcePageStart": 28,
+          "sourcePageEnd": 28,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch23",
+          "title": "Changing engine oil, replacing oil filter element",
+          "sourcePageStart": 28,
+          "sourcePageEnd": 29,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch24",
+          "title": "Changing oil in gearbox",
+          "sourcePageStart": 29,
+          "sourcePageEnd": 30,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch25",
+          "title": "Changing oil in rear wheel drive; cleaning inducti",
+          "sourcePageStart": 30,
+          "sourcePageEnd": 31,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch26",
+          "title": "Replacing fuel filter",
+          "sourcePageStart": 31,
+          "sourcePageEnd": 33,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch26-overview",
+              "title": "Overview",
+              "sourcePages": [
+                31,
+                32
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch27",
+          "title": "Checking battery fluid level and topping up if nec",
+          "sourcePageStart": 33,
+          "sourcePageEnd": 33,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch28",
+          "title": "Replacing intake air filter element",
+          "sourcePageStart": 33,
+          "sourcePageEnd": 34,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch29",
+          "title": "Replacing Poly-V belt",
+          "sourcePageStart": 34,
+          "sourcePageEnd": 35,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch30",
+          "title": "Checking brake fluid level",
+          "sourcePageStart": 35,
+          "sourcePageEnd": 36,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch31",
+          "title": "Checking brake pads and discs for wear/replacing",
+          "sourcePageStart": 36,
+          "sourcePageEnd": 38,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch31-overview",
+              "title": "Overview",
+              "sourcePages": [
+                37
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch32",
+          "title": "Changing brake fluid and bleeding brake system",
+          "sourcePageStart": 38,
+          "sourcePageEnd": 41,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch33",
+          "title": "Checking clutch fluid level",
+          "sourcePageStart": 41,
+          "sourcePageEnd": 41,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch34",
+          "title": "Changing the clutch fluid",
+          "sourcePageStart": 41,
+          "sourcePageEnd": 42,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch35",
+          "title": "Checking tightness of rear wheel studs",
+          "sourcePageStart": 42,
+          "sourcePageEnd": 42,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch36",
+          "title": "Checking rear wheel bearing play by tilting wheel",
+          "sourcePageStart": 42,
+          "sourcePageEnd": 42,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch37",
+          "title": "Checking swinging arm bearings, adjusting if neces",
+          "sourcePageStart": 42,
+          "sourcePageEnd": 43,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch38",
+          "title": "Greasing the side stand pivot",
+          "sourcePageStart": 43,
+          "sourcePageEnd": 43,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch39",
+          "title": "Checking function of side stand switch",
+          "sourcePageStart": 43,
+          "sourcePageEnd": 43,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch40",
+          "title": "Checking/replacing spark plugs",
+          "sourcePageStart": 43,
+          "sourcePageEnd": 44,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch41",
+          "title": "Tightening cylinder heads",
+          "sourcePageStart": 44,
+          "sourcePageEnd": 44,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch42",
+          "title": "Checking/adjusting valve clearances",
+          "sourcePageStart": 44,
+          "sourcePageEnd": 45,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch43",
+          "title": "Checking throttle cable for ease of movement, abra",
+          "sourcePageStart": 45,
+          "sourcePageEnd": 46,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch44",
+          "title": "Final inspection with road safety and functional c",
+          "sourcePageStart": 46,
+          "sourcePageEnd": 57,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch44-overview",
+              "title": "Overview",
+              "sourcePages": [
+                51,
+                52,
+                53,
+                54,
+                55,
+                56
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch45",
+          "title": "Cutaway drawing of engine Lubricating-oil circuit",
+          "sourcePageStart": 57,
+          "sourcePageEnd": 59,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch45-overview",
+              "title": "Overview",
+              "sourcePages": [
+                57,
+                58
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch46",
+          "title": "Cooling-oil circuit",
+          "sourcePageStart": 59,
+          "sourcePageEnd": 61,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch46-overview",
+              "title": "Overview",
+              "sourcePages": [
+                59
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch47",
+          "title": "Removing engine",
+          "sourcePageStart": 61,
+          "sourcePageEnd": 63,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch47-overview",
+              "title": "Overview",
+              "sourcePages": [
+                61,
+                62
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch48",
+          "title": "Disassembling engine",
+          "sourcePageStart": 63,
+          "sourcePageEnd": 89,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch48-overview",
+              "title": "Overview",
+              "sourcePages": [
+                63,
+                64,
+                65,
+                66,
+                67,
+                68,
+                69,
+                70,
+                71,
+                72,
+                73,
+                74,
+                75,
+                76,
+                77,
+                78,
+                79,
+                80,
+                81,
+                82,
+                83,
+                84,
+                85,
+                86,
+                87,
+                88
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch49",
+          "title": "Assembling engine",
+          "sourcePageStart": 89,
+          "sourcePageEnd": 108,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch49-overview",
+              "title": "Overview",
+              "sourcePages": [
+                90,
+                91,
+                92,
+                93,
+                94,
+                95,
+                96,
+                97,
+                98,
+                99,
+                100,
+                101,
+                102,
+                103,
+                104,
+                105,
+                106,
+                107
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch50",
+          "title": "Installing engine",
+          "sourcePageStart": 108,
+          "sourcePageEnd": 113,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch50-overview",
+              "title": "Overview",
+              "sourcePages": [
+                111
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch51",
+          "title": "Removing and installing coil and ignition leads",
+          "sourcePageStart": 113,
+          "sourcePageEnd": 114,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch51-overview",
+              "title": "Overview",
+              "sourcePages": [
+                113
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch52",
+          "title": "Removing and installing alternator",
+          "sourcePageStart": 114,
+          "sourcePageEnd": 115,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch53",
+          "title": "Disassembling/assembling alternator",
+          "sourcePageStart": 115,
+          "sourcePageEnd": 116,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch53-overview",
+              "title": "Overview",
+              "sourcePages": [
+                115
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch54",
+          "title": "Disassembling/assembling alternator",
+          "sourcePageStart": 116,
+          "sourcePageEnd": 116,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch55",
+          "title": "(Option 50 A)",
+          "sourcePageStart": 116,
+          "sourcePageEnd": 117,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch56",
+          "title": "Removing and installing starter motor",
+          "sourcePageStart": 117,
+          "sourcePageEnd": 118,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch57",
+          "title": "Disassembling/assembling starter motor",
+          "sourcePageStart": 118,
+          "sourcePageEnd": 119,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch58",
+          "title": "Removing and installing magnetic gate",
+          "sourcePageStart": 119,
+          "sourcePageEnd": 125,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch58-overview",
+              "title": "Overview",
+              "sourcePages": [
+                120
+              ]
+            },
+            {
+              "id": "bmw-r1100s-service-service--ch58-13-fuel-preparation-and-control",
+              "title": "13 Fuel preparation and control",
+              "sourcePages": [
+                121,
+                123
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch59",
+          "title": "Removing and installing air filter housing",
+          "sourcePageStart": 125,
+          "sourcePageEnd": 126,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch60",
+          "title": "Removing and installing throttle- valve stub pipe",
+          "sourcePageStart": 126,
+          "sourcePageEnd": 127,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch61",
+          "title": "Removing and installing throttle-valve potentiomet",
+          "sourcePageStart": 127,
+          "sourcePageEnd": 127,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch62",
+          "title": "Removing and installing Motronic control unit",
+          "sourcePageStart": 127,
+          "sourcePageEnd": 133,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch62-overview",
+              "title": "Overview",
+              "sourcePages": [
+                127
+              ]
+            },
+            {
+              "id": "bmw-r1100s-service-service--ch62-16-fuel-tank-and-lines",
+              "title": "16 Fuel tank and lines",
+              "sourcePages": [
+                129,
+                131
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch63",
+          "title": "Removing and installing fuel tank",
+          "sourcePageStart": 133,
+          "sourcePageEnd": 134,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch64",
+          "title": "Removing and installing fuel filter, fuel pump and",
+          "sourcePageStart": 134,
+          "sourcePageEnd": 135,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch64-overview",
+              "title": "Overview",
+              "sourcePages": [
+                134
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch65",
+          "title": "Removing and installing fuel distributor and press",
+          "sourcePageStart": 135,
+          "sourcePageEnd": 139,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch65-18-exhaust-system",
+              "title": "18 Exhaust system",
+              "sourcePages": [
+                137
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch66",
+          "title": "Removing and installing exhaust system",
+          "sourcePageStart": 139,
+          "sourcePageEnd": 146,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch66-21-clutch",
+              "title": "21 Clutch",
+              "sourcePages": [
+                141,
+                143,
+                145
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch67",
+          "title": "Removing and installing clutch hydraulic line",
+          "sourcePageStart": 146,
+          "sourcePageEnd": 146,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch68",
+          "title": "Removing and installing clutch slave cylinder",
+          "sourcePageStart": 146,
+          "sourcePageEnd": 147,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch69",
+          "title": "Filling/bleeding clutch line",
+          "sourcePageStart": 147,
+          "sourcePageEnd": 145,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch70",
+          "title": "Removing and installing clutch",
+          "sourcePageStart": 145,
+          "sourcePageEnd": 153,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch70-overview",
+              "title": "Overview",
+              "sourcePages": [
+                146,
+                147
+              ]
+            },
+            {
+              "id": "bmw-r1100s-service-service--ch70-23-gearbox",
+              "title": "23 Gearbox",
+              "sourcePages": [
+                149,
+                151
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch71",
+          "title": "Removing and installing gear-shift lever",
+          "sourcePageStart": 153,
+          "sourcePageEnd": 153,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch72",
+          "title": "Removing gearbox",
+          "sourcePageStart": 153,
+          "sourcePageEnd": 157,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch72-overview",
+              "title": "Overview",
+              "sourcePages": [
+                154,
+                155,
+                156
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch73",
+          "title": "Disassembling gearbox",
+          "sourcePageStart": 157,
+          "sourcePageEnd": 170,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch73-overview",
+              "title": "Overview",
+              "sourcePages": [
+                158,
+                159,
+                160,
+                161,
+                162,
+                163,
+                164,
+                165,
+                166,
+                167,
+                168,
+                169
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch74",
+          "title": "Assembling gearbox",
+          "sourcePageStart": 170,
+          "sourcePageEnd": 179,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch74-overview",
+              "title": "Overview",
+              "sourcePages": [
+                171,
+                172,
+                173
+              ]
+            },
+            {
+              "id": "bmw-r1100s-service-service--ch74-31-front-fork",
+              "title": "31 Front fork",
+              "sourcePages": [
+                175,
+                177
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch75",
+          "title": "Removing and installing telescopic fork",
+          "sourcePageStart": 179,
+          "sourcePageEnd": 181,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch76",
+          "title": "Disassembling/assembling telescopic fork",
+          "sourcePageStart": 181,
+          "sourcePageEnd": 182,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch77",
+          "title": "Measuring telescopic fork",
+          "sourcePageStart": 182,
+          "sourcePageEnd": 183,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch78",
+          "title": "Removing and installing leading link",
+          "sourcePageStart": 183,
+          "sourcePageEnd": 183,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch79",
+          "title": "Disassembling/assembling leading link",
+          "sourcePageStart": 183,
+          "sourcePageEnd": 184,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch80",
+          "title": "Removing and installing front suspension strut",
+          "sourcePageStart": 184,
+          "sourcePageEnd": 189,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch80-overview",
+              "title": "Overview",
+              "sourcePages": [
+                187
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch81",
+          "title": "Removing and installing left handlebar fitting",
+          "sourcePageStart": 189,
+          "sourcePageEnd": 190,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch82",
+          "title": "Removing and installing right handlebar fitting",
+          "sourcePageStart": 190,
+          "sourcePageEnd": 191,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch83",
+          "title": "Removing and installing handlebar",
+          "sourcePageStart": 191,
+          "sourcePageEnd": 192,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch84",
+          "title": "Removing and installing Bowden- cable divider, Bow",
+          "sourcePageStart": 192,
+          "sourcePageEnd": 193,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch84-overview",
+              "title": "Overview",
+              "sourcePages": [
+                192
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch85",
+          "title": "Disassembling Bowden-cable divider",
+          "sourcePageStart": 193,
+          "sourcePageEnd": 199,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch85-33-rear-wheel-drive",
+              "title": "33 Rear wheel drive",
+              "sourcePages": [
+                195,
+                197
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch86",
+          "title": "Removing, disassembling, reassembling and installi",
+          "sourcePageStart": 199,
+          "sourcePageEnd": 209,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch86-overview",
+              "title": "Overview",
+              "sourcePages": [
+                199,
+                200,
+                201,
+                202,
+                203,
+                204,
+                205,
+                206,
+                207,
+                208
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch87",
+          "title": "Removing and installing rear swinging arm",
+          "sourcePageStart": 209,
+          "sourcePageEnd": 213,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch87-overview",
+              "title": "Overview",
+              "sourcePages": [
+                209,
+                210,
+                211,
+                212
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch88",
+          "title": "Removing and installing suspension strut",
+          "sourcePageStart": 213,
+          "sourcePageEnd": 219,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch88-34-brakes",
+              "title": "34 Brakes",
+              "sourcePages": [
+                215
+              ]
+            },
+            {
+              "id": "bmw-r1100s-service-service--ch88-contents",
+              "title": "Contents",
+              "sourcePages": [
+                216,
+                217
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch89",
+          "title": "Removing and installing front brake caliper",
+          "sourcePageStart": 219,
+          "sourcePageEnd": 220,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch90",
+          "title": "Disassembling and assembling front brake caliper",
+          "sourcePageStart": 220,
+          "sourcePageEnd": 221,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch91",
+          "title": "Removing and installing rear brake caliper",
+          "sourcePageStart": 221,
+          "sourcePageEnd": 222,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch92",
+          "title": "Disassembling and assembling rear brake caliper",
+          "sourcePageStart": 222,
+          "sourcePageEnd": 223,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch93",
+          "title": "Removing and installing front brake disc",
+          "sourcePageStart": 223,
+          "sourcePageEnd": 224,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch94",
+          "title": "Removing and installing rear brake disc",
+          "sourcePageStart": 224,
+          "sourcePageEnd": 225,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch95",
+          "title": "Removing and installing front ABS sensor",
+          "sourcePageStart": 225,
+          "sourcePageEnd": 226,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch96",
+          "title": "Adjusting front ABS sensor gap",
+          "sourcePageStart": 226,
+          "sourcePageEnd": 227,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch97",
+          "title": "Removing and installing rear ABS sensor",
+          "sourcePageStart": 227,
+          "sourcePageEnd": 228,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch98",
+          "title": "Adjusting rear ABS sensor gap",
+          "sourcePageStart": 228,
+          "sourcePageEnd": 229,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch99",
+          "title": "Removing and installing rear brake master cylinder",
+          "sourcePageStart": 229,
+          "sourcePageEnd": 230,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch100",
+          "title": "Removing and installing footbrake lever",
+          "sourcePageStart": 230,
+          "sourcePageEnd": 231,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch101",
+          "title": "Removing and installing ABS unit",
+          "sourcePageStart": 231,
+          "sourcePageEnd": 233,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch101-overview",
+              "title": "Overview",
+              "sourcePages": [
+                231,
+                232
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch102",
+          "title": "Removing and installing ABS relay and relay socket",
+          "sourcePageStart": 233,
+          "sourcePageEnd": 235,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch102-overview",
+              "title": "Overview",
+              "sourcePages": [
+                233,
+                234
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch103",
+          "title": "Removing and installing brake line",
+          "sourcePageStart": 235,
+          "sourcePageEnd": 243,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch103-overview",
+              "title": "Overview",
+              "sourcePages": [
+                235,
+                236,
+                237
+              ]
+            },
+            {
+              "id": "bmw-r1100s-service-service--ch103-36-wheels-and-tyres",
+              "title": "36 Wheels and tyres",
+              "sourcePages": [
+                239,
+                241
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch104",
+          "title": "Removing and installing front wheel",
+          "sourcePageStart": 243,
+          "sourcePageEnd": 246,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch104-overview",
+              "title": "Overview",
+              "sourcePages": [
+                244,
+                245
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch105",
+          "title": "Removing and installing rear wheel",
+          "sourcePageStart": 246,
+          "sourcePageEnd": 247,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch106",
+          "title": "Static balancing of front and rear wheels",
+          "sourcePageStart": 247,
+          "sourcePageEnd": 248,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch106-overview",
+              "title": "Overview",
+              "sourcePages": [
+                247
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch107",
+          "title": "Checking front/rear wheel rim for runout",
+          "sourcePageStart": 248,
+          "sourcePageEnd": 253,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch107-overview",
+              "title": "Overview",
+              "sourcePages": [
+                251
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch108",
+          "title": "Exploded view of fairing sections",
+          "sourcePageStart": 253,
+          "sourcePageEnd": 254,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch108-overview",
+              "title": "Overview",
+              "sourcePages": [
+                253
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch109",
+          "title": "Removing and installing fairing",
+          "sourcePageStart": 254,
+          "sourcePageEnd": 256,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch109-overview",
+              "title": "Overview",
+              "sourcePages": [
+                255
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch110",
+          "title": "Removing and installing rear mudguard",
+          "sourcePageStart": 256,
+          "sourcePageEnd": 256,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch111",
+          "title": "Removing and installing number-plate carrier",
+          "sourcePageStart": 256,
+          "sourcePageEnd": 257,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch111-overview",
+              "title": "Overview",
+              "sourcePages": [
+                256
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch112",
+          "title": "Removing and installing front mudguard",
+          "sourcePageStart": 257,
+          "sourcePageEnd": 258,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch113",
+          "title": "Removing and installing fairing bracket",
+          "sourcePageStart": 258,
+          "sourcePageEnd": 259,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch114",
+          "title": "Removing and installing front frame",
+          "sourcePageStart": 259,
+          "sourcePageEnd": 261,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch114-overview",
+              "title": "Overview",
+              "sourcePages": [
+                259,
+                260
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch115",
+          "title": "Removing and installing main frame",
+          "sourcePageStart": 261,
+          "sourcePageEnd": 264,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch115-overview",
+              "title": "Overview",
+              "sourcePages": [
+                261,
+                262,
+                263
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch116",
+          "title": "Removing and installing frame tail section",
+          "sourcePageStart": 264,
+          "sourcePageEnd": 265,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch117",
+          "title": "Removing and installing side stand",
+          "sourcePageStart": 265,
+          "sourcePageEnd": 266,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch118",
+          "title": "Checking running gear",
+          "sourcePageStart": 266,
+          "sourcePageEnd": 271,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch118-overview",
+              "title": "Overview",
+              "sourcePages": [
+                267
+              ]
+            },
+            {
+              "id": "bmw-r1100s-service-service--ch118-51-equipment",
+              "title": "51 Equipment",
+              "sourcePages": [
+                269
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch119",
+          "title": "Removing and installing ignition switch/steering l",
+          "sourcePageStart": 271,
+          "sourcePageEnd": 271,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch120",
+          "title": "Removing and installing dualseat lock",
+          "sourcePageStart": 271,
+          "sourcePageEnd": 272,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch121",
+          "title": "Removing and installing lock barrel for fuel tank",
+          "sourcePageStart": 272,
+          "sourcePageEnd": 275,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch121-overview",
+              "title": "Overview",
+              "sourcePages": [
+                272
+              ]
+            },
+            {
+              "id": "bmw-r1100s-service-service--ch121-52-seat",
+              "title": "52 Seat",
+              "sourcePages": [
+                273
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch122",
+          "title": "Removing and installing seat",
+          "sourcePageStart": 275,
+          "sourcePageEnd": 281,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch122-overview",
+              "title": "Overview",
+              "sourcePages": [
+                275
+              ]
+            },
+            {
+              "id": "bmw-r1100s-service-service--ch122-61-general-electrical-equipment",
+              "title": "61 General electrical equipment",
+              "sourcePages": [
+                277,
+                279
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch123",
+          "title": "Relay positions (central electrical equipment box)",
+          "sourcePageStart": 281,
+          "sourcePageEnd": 282,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch124",
+          "title": "Frame wiring harness",
+          "sourcePageStart": 282,
+          "sourcePageEnd": 295,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch124-overview",
+              "title": "Overview",
+              "sourcePages": [
+                283,
+                284,
+                285,
+                286,
+                287,
+                288,
+                289,
+                290
+              ]
+            },
+            {
+              "id": "bmw-r1100s-service-service--ch124-62-instruments",
+              "title": "62 Instruments",
+              "sourcePages": [
+                291,
+                293
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch125",
+          "title": "Removing and installing instrument panel",
+          "sourcePageStart": 295,
+          "sourcePageEnd": 295,
+          "sections": []
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch126",
+          "title": "Disassembling and assembling instrument panel",
+          "sourcePageStart": 295,
+          "sourcePageEnd": 301,
+          "sections": [
+            {
+              "id": "bmw-r1100s-service-service--ch126-overview",
+              "title": "Overview",
+              "sourcePages": [
+                295
+              ]
+            },
+            {
+              "id": "bmw-r1100s-service-service--ch126-63-lights",
+              "title": "63 Lights",
+              "sourcePages": [
+                297,
+                299
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bmw-r1100s-service-service--ch127",
+          "title": "Removing and installing headlight",
+          "sourcePageStart": 301,
+          "sourcePageEnd": 303,
+          "sections": []
+        }
+      ],
+      "quickReference": [
+        {
+          "label": "Maintenance",
+          "topics": [
+            {
+              "id": "bmw-r1100s-service-service--ch00-bmw-agmotorcycle-division-maintenance-schedule-r",
+              "title": "BMW AGMotorcycle Division Maintenance schedule R 1100 S",
+              "chapter": "Front Matter",
+              "sourcePages": [
+                7
+              ]
+            },
+            {
+              "id": "bmw-r1100s-service-service--ch00-00-maintenance-and-general-instructions",
+              "title": "00 Maintenance and general instructions",
+              "chapter": "Front Matter",
+              "sourcePages": [
+                9
+              ]
+            },
+            {
+              "id": "bmw-r1100s-service-service--ch00-maintenance",
+              "title": "Maintenance",
+              "chapter": "Front Matter",
+              "sourcePages": [
+                11
+              ]
+            },
+            {
+              "id": "bmw-r1100s-service-service--ch00-contents-maintenance",
+              "title": "Contents - Maintenance",
+              "chapter": "Front Matter",
+              "sourcePages": [
+                11
+              ]
+            },
+            {
+              "id": "bmw-r1100s-service-service--ch00-contents-maintenance-2",
+              "title": "Contents - Maintenance",
+              "chapter": "Front Matter",
+              "sourcePages": [
+                12
+              ]
+            }
+          ]
+        }
+      ],
+      "published": true,
+      "associationStatus": "pending",
+      "url": "manuals/bmw-r1100s-service-service/index.html"
     }
   ]
 }
