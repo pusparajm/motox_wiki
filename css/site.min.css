@@ -1579,6 +1579,79 @@ html.mx-lock body {
   visibility: hidden;
 }
 
+/* Reference page hero, quick facts and in-page menu */
+.reference-hero {
+  margin: 0.9rem 0 1rem;
+  border-radius: 0.55rem;
+  overflow: hidden;
+  border: 1px solid var(--motox-border);
+}
+
+.reference-hero img {
+  display: block;
+  width: 100%;
+  max-height: 340px;
+  object-fit: cover;
+}
+
+.reference-page-menu {
+  margin: 0 0 1rem;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--motox-border);
+  border-radius: 0.5rem;
+  background: var(--pico-card-sectioning-background-color);
+}
+
+.reference-page-menu strong {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--pico-muted-color);
+}
+
+.reference-page-menu ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.reference-quick-facts {
+  margin: 0 0 1rem;
+  padding: 0.75rem 0.95rem;
+  border-left: 4px solid var(--pico-primary, #c2410c);
+  border-radius: 0.45rem;
+  background: var(--pico-card-sectioning-background-color);
+}
+
+.reference-quick-facts h2 {
+  margin: 0 0 0.45rem;
+  font-size: 1rem;
+}
+
+.reference-quick-facts dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: 0.55rem 1rem;
+  margin: 0;
+}
+
+.reference-quick-facts dt {
+  font-size: 0.7rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--pico-muted-color);
+}
+
+.reference-quick-facts dd {
+  margin: 0.1rem 0 0;
+  font-weight: 600;
+}
+
 /* MotoX Wiki — shared, manufacturer-neutral service manual reader. */
 
 .service-manual-page {

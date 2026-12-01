@@ -413,7 +413,45 @@ def reference_page(slug, page_title, description, h1, subtitle, content, breadcr
     h1 = override.get("h1") or h1
     subtitle = override.get("subtitle") or subtitle
     breadcrumb = override.get("breadcrumb") or breadcrumb
-    content = f"{override.get('intro') or ''}{content}{override.get('footer') or ''}"
+    hero_image = str(override.get("heroImage") or "").strip()
+    hero_alt = str(override.get("heroAlt") or h1 or "").strip()
+    if hero_image.startswith("//"):
+        hero_image = "https:" + hero_image
+    elif hero_image and not hero_image.startswith(("http://", "https://", "/")):
+        hero_image = "/" + hero_image
+    hero_url = hero_image if hero_image.startswith(("http://", "https://")) else (SITE + hero_image if hero_image else "")
+    hero_html = (
+        f'<figure class="reference-hero"><img src="{esc(hero_image)}" alt="{esc(hero_alt)}" '
+        'loading="eager" fetchpriority="high"></figure>'
+        if hero_image else ""
+    )
+    quick_facts = [
+        item for item in (override.get("quickFacts") or [])
+        if isinstance(item, dict) and str(item.get("label") or "").strip() and str(item.get("value") or "").strip()
+    ]
+    quick_html = ""
+    if quick_facts:
+        quick_html = '<aside class="reference-quick-facts"><h2>Quick reference</h2><dl>' + "".join(
+            f'<div><dt>{esc(str(item["label"]).strip())}</dt><dd>{esc(str(item["value"]).strip())}</dd></div>'
+            for item in quick_facts
+        ) + '</dl></aside>'
+    menu_items = [
+        item for item in (override.get("menu") or [])
+        if isinstance(item, dict) and str(item.get("label") or "").strip() and str(item.get("anchor") or "").strip()
+    ]
+    menu_html = ""
+    if menu_items:
+        links = []
+        for item in menu_items:
+            anchor = str(item["anchor"]).strip()
+            if not anchor.startswith("#"):
+                anchor = "#" + anchor
+            links.append(f'<li><a href="{esc(anchor)}">{esc(str(item["label"]).strip())}</a></li>')
+        menu_html = '<nav class="reference-page-menu" aria-label="On this page"><strong>On this page</strong><ul>' + "".join(links) + '</ul></nav>'
+    body = str(override.get("body") or "")
+    content = f"{menu_html}{quick_html}{override.get('intro') or ''}{body}{content}{override.get('footer') or ''}"
+    og_image_meta = f'\n  <meta property="og:image" content="{esc(hero_url)}">' if hero_url else ""
+    twitter_card = "summary_large_image" if hero_url else "summary"
     REFERENCE_PAGE_META[slug] = {
         "slug": slug,
         "title": page_title,
@@ -459,8 +497,8 @@ def reference_page(slug, page_title, description, h1, subtitle, content, breadcr
   <meta property="og:site_name" content="MotoX Wiki">
   <meta property="og:title" content="{esc(page_title)} | MotoX Wiki">
   <meta property="og:description" content="{esc(description)}">
-  <meta property="og:url" content="{canonical}">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:url" content="{canonical}">{og_image_meta}
+  <meta name="twitter:card" content="{twitter_card}">
   <meta name="twitter:title" content="{esc(page_title)} | MotoX Wiki">
   <meta name="twitter:description" content="{esc(description)}">
   <meta name="theme-color" content="#c2410c">
@@ -488,6 +526,7 @@ def reference_page(slug, page_title, description, h1, subtitle, content, breadcr
       <div class="breadcrumb"><a href="../index.html">Home</a> / <a href="../pages.html">Reference</a> / {esc(breadcrumb)}</div>
       <h1>{h1}</h1>
       <p class="bike-subtitle">{subtitle}</p>
+      {hero_html}
     </div>
     <article class="page-content article-content">
       {content}
