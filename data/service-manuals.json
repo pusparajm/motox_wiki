@@ -243840,6 +243840,764 @@
       "published": true,
       "associationStatus": "pending",
       "url": "manuals/honda-honda-99-04-trx400ex-svc-2a051769-service/index.html"
+    },
+    {
+      "id": "honda-vfr-750f-90-96-785843c5-service",
+      "title": "Honda_VFR_750f_(90-96)_service_manual",
+      "manufacturer": "Honda",
+      "model": "VFR 750f (90-96)",
+      "years": "Unknown",
+      "language": "English",
+      "edition": "",
+      "source": "VFR 750f (90-96).pdf",
+      "coverage": {
+        "years": "Unknown",
+        "motorcycleId": ""
+      },
+      "chapters": [
+        {
+          "id": "honda-vfr-750f-90-96-785843c5-service--front-matter",
+          "title": "Front Matter",
+          "sourcePageStart": 4,
+          "sourcePageEnd": 52,
+          "sections": [
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch00-front-matter",
+              "title": "Front Matter",
+              "sourcePages": [
+                4,
+                5,
+                6,
+                8,
+                9
+              ]
+            },
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch00-a-vehicle-identification-number",
+              "title": "A) Vehicle Identification Number",
+              "sourcePages": [
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31,
+                32,
+                33,
+                34,
+                35,
+                36,
+                37
+              ]
+            },
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch00-20-21-frame-connector",
+              "title": "20) (21) Frame Connector",
+              "sourcePages": [
+                38
+              ]
+            },
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch00-switch-16-shock-absorber-15-reservoir",
+              "title": "Switch (16) Shock Absorber (15) Reservoir",
+              "sourcePages": [
+                39,
+                40,
+                41,
+                42,
+                43,
+                44
+              ]
+            },
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch00-12-ground-fuel",
+              "title": "(12) Ground \\ Fuel",
+              "sourcePages": [
+                45
+              ]
+            },
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch00-8-starter-relay",
+              "title": "| (8) Starter Relay |",
+              "sourcePages": [
+                45,
+                46,
+                47
+              ]
+            },
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch00-9-evap-cav-control-18-to-evap-purge",
+              "title": "(9) Evap Cav Control (18) to Evap Purge",
+              "sourcePages": [
+                48,
+                49,
+                50,
+                51
+              ]
+            }
+          ]
+        },
+        {
+          "id": "honda-vfr-750f-90-96-785843c5-service--ch01",
+          "title": "2.Body Panels/Exhaust System/Sub Frame",
+          "sourcePageStart": 52,
+          "sourcePageEnd": 76,
+          "sections": [
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch01-overview",
+              "title": "Overview",
+              "sourcePages": [
+                52,
+                53,
+                54,
+                55,
+                56,
+                57,
+                58,
+                59,
+                60,
+                61,
+                63,
+                64,
+                65,
+                66,
+                67,
+                68,
+                69,
+                70
+              ]
+            },
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch01-s-40-4-0-29",
+              "title": "S 40 (4.0, 29)",
+              "sourcePages": [
+                71,
+                72,
+                73,
+                74
+              ]
+            }
+          ]
+        },
+        {
+          "id": "honda-vfr-750f-90-96-785843c5-service--ch02",
+          "title": "3.Maintenance",
+          "sourcePageStart": 76,
+          "sourcePageEnd": 92,
+          "sections": [
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch02-overview",
+              "title": "Overview",
+              "sourcePages": [
+                76,
+                77,
+                78,
+                79,
+                80,
+                81,
+                82,
+                83,
+                84,
+                85,
+                86,
+                87,
+                88,
+                89,
+                90
+              ]
+            }
+          ]
+        },
+        {
+          "id": "honda-vfr-750f-90-96-785843c5-service--ch03",
+          "title": "4.Lubrication System",
+          "sourcePageStart": 92,
+          "sourcePageEnd": 98,
+          "sections": [
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch03-overview",
+              "title": "Overview",
+              "sourcePages": [
+                92,
+                93,
+                94,
+                95,
+                96
+              ]
+            }
+          ]
+        },
+        {
+          "id": "honda-vfr-750f-90-96-785843c5-service--ch04",
+          "title": "5.Cooling System",
+          "sourcePageStart": 98,
+          "sourcePageEnd": 106,
+          "sections": [
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch04-overview",
+              "title": "Overview",
+              "sourcePages": [
+                98,
+                99,
+                100,
+                101,
+                102,
+                103
+              ]
+            },
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch04-vy-shaft",
+              "title": "Vy. Shaft",
+              "sourcePages": [
+                104
+              ]
+            }
+          ]
+        },
+        {
+          "id": "honda-vfr-750f-90-96-785843c5-service--ch05",
+          "title": "6.Fuel System",
+          "sourcePageStart": 106,
+          "sourcePageEnd": 132,
+          "sections": [
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch05-overview",
+              "title": "Overview",
+              "sourcePages": [
+                106,
+                107,
+                108,
+                109,
+                110,
+                111,
+                112,
+                113,
+                114,
+                115,
+                116,
+                117,
+                118,
+                119,
+                121,
+                122,
+                123,
+                124,
+                125,
+                127,
+                128,
+                129,
+                130
+              ]
+            }
+          ]
+        },
+        {
+          "id": "honda-vfr-750f-90-96-785843c5-service--ch06",
+          "title": "7.Engine Removal/Installation",
+          "sourcePageStart": 132,
+          "sourcePageEnd": 138,
+          "sections": [
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch06-overview",
+              "title": "Overview",
+              "sourcePages": [
+                132,
+                133,
+                134,
+                135,
+                136
+              ]
+            }
+          ]
+        },
+        {
+          "id": "honda-vfr-750f-90-96-785843c5-service--ch07",
+          "title": "8.Cylinder Heads/Valves",
+          "sourcePageStart": 138,
+          "sourcePageEnd": 154,
+          "sections": [
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch07-overview",
+              "title": "Overview",
+              "sourcePages": [
+                138,
+                139,
+                140,
+                141,
+                142,
+                143,
+                144
+              ]
+            },
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch07-mark-nn",
+              "title": "Mark Nn",
+              "sourcePages": [
+                145,
+                146,
+                147
+              ]
+            },
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch07-4-exhaust-sh-3-intake",
+              "title": "(4) Exhaust Sh) (3) Intake",
+              "sourcePages": [
+                148
+              ]
+            },
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch07-2-intake-side",
+              "title": "| (2) Intake Side",
+              "sourcePages": [
+                149,
+                150,
+                151,
+                152
+              ]
+            }
+          ]
+        },
+        {
+          "id": "honda-vfr-750f-90-96-785843c5-service--ch08",
+          "title": "9.Clutch System",
+          "sourcePageStart": 154,
+          "sourcePageEnd": 162,
+          "sections": [
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch08-overview",
+              "title": "Overview",
+              "sourcePages": [
+                154
+              ]
+            },
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch08-longer-en",
+              "title": "Longer En",
+              "sourcePages": [
+                155,
+                156,
+                157,
+                158,
+                159,
+                160,
+                161
+              ]
+            }
+          ]
+        },
+        {
+          "id": "honda-vfr-750f-90-96-785843c5-service--ch09",
+          "title": "10.Gear Linkage",
+          "sourcePageStart": 162,
+          "sourcePageEnd": 168,
+          "sections": [
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch09-overview",
+              "title": "Overview",
+              "sourcePages": [
+                162,
+                163,
+                164,
+                165,
+                166
+              ]
+            }
+          ]
+        },
+        {
+          "id": "honda-vfr-750f-90-96-785843c5-service--ch10",
+          "title": "11.Crankshaft/Piston/Transmission",
+          "sourcePageStart": 168,
+          "sourcePageEnd": 186,
+          "sections": [
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch10-overview",
+              "title": "Overview",
+              "sourcePages": [
+                168,
+                169,
+                170,
+                171,
+                172,
+                173,
+                174,
+                175,
+                176,
+                177,
+                178
+              ]
+            },
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch10-4-shifter-gear",
+              "title": "4:: Shifter Gear",
+              "sourcePages": [
+                179
+              ]
+            },
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch10-4-gear-sliding",
+              "title": "4:: Gear Sliding",
+              "sourcePages": [
+                179,
+                180,
+                181,
+                182,
+                183,
+                184,
+                185
+              ]
+            }
+          ]
+        },
+        {
+          "id": "honda-vfr-750f-90-96-785843c5-service--ch11",
+          "title": "12.Front Wheel/Suspension/Steering",
+          "sourcePageStart": 186,
+          "sourcePageEnd": 206,
+          "sections": [
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch11-overview",
+              "title": "Overview",
+              "sourcePages": [
+                186,
+                187,
+                188,
+                189,
+                191,
+                192,
+                193,
+                194,
+                195,
+                196,
+                197,
+                198,
+                199,
+                200,
+                201,
+                202,
+                203,
+                204
+              ]
+            }
+          ]
+        },
+        {
+          "id": "honda-vfr-750f-90-96-785843c5-service--ch12",
+          "title": "13.Rear Wheel/Suspension",
+          "sourcePageStart": 206,
+          "sourcePageEnd": 232,
+          "sections": [
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch12-overview",
+              "title": "Overview",
+              "sourcePages": [
+                206
+              ]
+            },
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch12-2-s-110-11-0-80",
+              "title": "(2) S 110 (11.0, 80)",
+              "sourcePages": [
+                207,
+                208,
+                209,
+                210,
+                211,
+                212,
+                213,
+                214,
+                215,
+                216,
+                217,
+                218,
+                219,
+                220,
+                221,
+                222,
+                223,
+                224,
+                225,
+                226,
+                227,
+                228,
+                229,
+                230
+              ]
+            }
+          ]
+        },
+        {
+          "id": "honda-vfr-750f-90-96-785843c5-service--ch13",
+          "title": "14.Brakes",
+          "sourcePageStart": 232,
+          "sourcePageEnd": 246,
+          "sections": [
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch13-overview",
+              "title": "Overview",
+              "sourcePages": [
+                232,
+                233,
+                234,
+                235,
+                236,
+                237,
+                238
+              ]
+            },
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch13-s-27-2-7-20",
+              "title": "S 27 (2.7, 20)",
+              "sourcePages": [
+                239,
+                240,
+                241,
+                242,
+                243,
+                244
+              ]
+            }
+          ]
+        },
+        {
+          "id": "honda-vfr-750f-90-96-785843c5-service--ch14",
+          "title": "15.Charging System/Alternator",
+          "sourcePageStart": 246,
+          "sourcePageEnd": 254,
+          "sections": [
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch14-overview",
+              "title": "Overview",
+              "sourcePages": [
+                246,
+                247,
+                248,
+                249,
+                250,
+                251,
+                252,
+                253
+              ]
+            }
+          ]
+        },
+        {
+          "id": "honda-vfr-750f-90-96-785843c5-service--ch15",
+          "title": "16.Ignition System",
+          "sourcePageStart": 254,
+          "sourcePageEnd": 264,
+          "sections": [
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch15-overview",
+              "title": "Overview",
+              "sourcePages": [
+                254,
+                255,
+                256,
+                257,
+                258,
+                259,
+                260,
+                261,
+                262,
+                263
+              ]
+            }
+          ]
+        },
+        {
+          "id": "honda-vfr-750f-90-96-785843c5-service--ch16",
+          "title": "17.Electric Starter/Starter Clutch",
+          "sourcePageStart": 264,
+          "sourcePageEnd": 276,
+          "sections": [
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch16-overview",
+              "title": "Overview",
+              "sourcePages": [
+                264,
+                265,
+                266,
+                267,
+                268,
+                269,
+                270,
+                271,
+                272,
+                273,
+                274,
+                275
+              ]
+            }
+          ]
+        },
+        {
+          "id": "honda-vfr-750f-90-96-785843c5-service--ch17",
+          "title": "18.Lights/Meters/Switches",
+          "sourcePageStart": 276,
+          "sourcePageEnd": 298,
+          "sections": [
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch17-overview",
+              "title": "Overview",
+              "sourcePages": [
+                276
+              ]
+            },
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch17-15-clutch-7",
+              "title": "(15) Clutch | 7",
+              "sourcePages": [
+                277
+              ]
+            },
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch17-14-headlight",
+              "title": "(14) Headlight",
+              "sourcePages": [
+                277,
+                278,
+                279,
+                280,
+                281,
+                282,
+                283,
+                284,
+                285,
+                286,
+                287,
+                288,
+                289,
+                290,
+                291,
+                292,
+                293,
+                294,
+                295,
+                296
+              ]
+            }
+          ]
+        },
+        {
+          "id": "honda-vfr-750f-90-96-785843c5-service--ch18",
+          "title": "19. Wiring Diagram",
+          "sourcePageStart": 298,
+          "sourcePageEnd": 300,
+          "sections": [
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch18-overview",
+              "title": "Overview",
+              "sourcePages": [
+                298
+              ]
+            },
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch18-coolant-temperature-gauge-j",
+              "title": "Coolant Temperature Gauge | |, + J |",
+              "sourcePages": [
+                298
+              ]
+            },
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch18-204-headlight",
+              "title": "\\ © 204 (headlight)",
+              "sourcePages": [
+                298,
+                299
+              ]
+            }
+          ]
+        },
+        {
+          "id": "honda-vfr-750f-90-96-785843c5-service--ch19",
+          "title": "20.Troubleshooting",
+          "sourcePageStart": 300,
+          "sourcePageEnd": 304,
+          "sections": [
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch19-overview",
+              "title": "Overview",
+              "sourcePages": [
+                300,
+                301,
+                302,
+                303
+              ]
+            }
+          ]
+        },
+        {
+          "id": "honda-vfr-750f-90-96-785843c5-service--ch20",
+          "title": "21.Index",
+          "sourcePageStart": 304,
+          "sourcePageEnd": 307,
+          "sections": [
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch20-overview",
+              "title": "Overview",
+              "sourcePages": [
+                304,
+                305
+              ]
+            },
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch20-vfr750f",
+              "title": "VFR750F",
+              "sourcePages": [
+                306
+              ]
+            }
+          ]
+        }
+      ],
+      "quickReference": [
+        {
+          "label": "Fluids & Consumables",
+          "topics": [
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch18-coolant-temperature-gauge-j",
+              "title": "Coolant Temperature Gauge | |, + J |",
+              "chapter": "19. Wiring Diagram",
+              "sourcePages": [
+                298
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Wiring & Connectors",
+          "topics": [
+            {
+              "id": "honda-vfr-750f-90-96-785843c5-service--ch00-20-21-frame-connector",
+              "title": "20) (21) Frame Connector",
+              "chapter": "Front Matter",
+              "sourcePages": [
+                38
+              ]
+            }
+          ]
+        }
+      ],
+      "published": true,
+      "associationStatus": "pending",
+      "url": "manuals/honda-vfr-750f-90-96-785843c5-service/index.html"
     }
   ]
 }
