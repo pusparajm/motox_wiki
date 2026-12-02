@@ -300361,6 +300361,1017 @@
       "published": true,
       "associationStatus": "pending",
       "url": "manuals/mbk-yql50-1763d1f6-service/index.html"
+    },
+    {
+      "id": "mv-agusta-f3-48f84e07-service",
+      "title": "MV f3",
+      "manufacturer": "MV Agusta",
+      "model": "f3",
+      "years": "Unknown",
+      "language": "English",
+      "edition": "",
+      "source": "f3.pdf",
+      "coverage": {
+        "years": "Unknown",
+        "motorcycleId": ""
+      },
+      "chapters": [
+        {
+          "id": "mv-agusta-f3-48f84e07-service--front-matter",
+          "title": "Front Matter",
+          "sourcePageStart": 4,
+          "sourcePageEnd": 17,
+          "sections": [
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch00-statement",
+              "title": "Statement",
+              "sourcePages": [
+                4
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch00-useful-advice",
+              "title": "Useful advice",
+              "sourcePages": [
+                4
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch00-freni",
+              "title": "Freni",
+              "sourcePages": [
+                5
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch00-general-index",
+              "title": "General Index",
+              "sourcePages": [
+                5
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch00-section-a",
+              "title": "Section a",
+              "sourcePages": [
+                7
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch00-general-description",
+              "title": "General description",
+              "sourcePages": [
+                8
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch00-general-description-2",
+              "title": "General description",
+              "sourcePages": [
+                9
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch00-general-description-3",
+              "title": "General description",
+              "sourcePages": [
+                10
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch00-general-description-4",
+              "title": "General description",
+              "sourcePages": [
+                11
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch00-general-description-5",
+              "title": "General description",
+              "sourcePages": [
+                12
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch00-general-description-6",
+              "title": "General description",
+              "sourcePages": [
+                13
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch00-general-description-7",
+              "title": "General description",
+              "sourcePages": [
+                14
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch00-general-description-8",
+              "title": "General description",
+              "sourcePages": [
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mv-agusta-f3-48f84e07-service--ch01",
+          "title": "B - Maintenance",
+          "sourcePageStart": 17,
+          "sourcePageEnd": 115,
+          "sections": [
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch01-overview",
+              "title": "Overview",
+              "sourcePages": [
+                17
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch01-section-b",
+              "title": "Section B",
+              "sourcePages": [
+                17
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch01-maintenance",
+              "title": "Maintenance",
+              "sourcePages": [
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31,
+                32,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38,
+                39,
+                40,
+                41,
+                42,
+                43,
+                44,
+                45,
+                46,
+                47,
+                48,
+                49,
+                50,
+                51,
+                52,
+                53,
+                54,
+                55,
+                56,
+                57,
+                58,
+                59,
+                60,
+                61,
+                62,
+                63,
+                64,
+                65,
+                66,
+                67,
+                68,
+                69,
+                70,
+                71,
+                72,
+                73,
+                74,
+                75,
+                76,
+                77,
+                78,
+                79,
+                80,
+                81,
+                82,
+                83,
+                84,
+                85,
+                86,
+                87,
+                88,
+                89,
+                90,
+                91,
+                92,
+                93,
+                94,
+                95,
+                96,
+                97,
+                98,
+                99,
+                100,
+                101,
+                102,
+                103,
+                104,
+                105,
+                106,
+                107,
+                108,
+                109,
+                110,
+                111,
+                112,
+                113,
+                114
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mv-agusta-f3-48f84e07-service--ch02",
+          "title": "C - Bodywork",
+          "sourcePageStart": 115,
+          "sourcePageEnd": 141,
+          "sections": [
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch02-overview",
+              "title": "Overview",
+              "sourcePages": [
+                115
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch02-section-c",
+              "title": "Section C",
+              "sourcePages": [
+                115
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch02-bodywork",
+              "title": "Bodywork",
+              "sourcePages": [
+                116,
+                117,
+                118,
+                119,
+                120,
+                121,
+                122,
+                123,
+                124,
+                125,
+                126,
+                127,
+                128,
+                129,
+                130,
+                131,
+                132,
+                133,
+                134,
+                135,
+                136,
+                137,
+                138,
+                139,
+                140
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mv-agusta-f3-48f84e07-service--ch03",
+          "title": "D - Air intake injection system",
+          "sourcePageStart": 141,
+          "sourcePageEnd": 161,
+          "sections": [
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch03-overview",
+              "title": "Overview",
+              "sourcePages": [
+                141
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch03-section-d",
+              "title": "Section D",
+              "sourcePages": [
+                141
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch03-air-intake-injection-system",
+              "title": "Air intake injection system",
+              "sourcePages": [
+                142,
+                143,
+                144,
+                145,
+                146,
+                147,
+                148,
+                149,
+                150,
+                151,
+                152,
+                153,
+                154,
+                155,
+                156,
+                157,
+                158,
+                159,
+                160
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mv-agusta-f3-48f84e07-service--ch04",
+          "title": "E - Electrical system",
+          "sourcePageStart": 161,
+          "sourcePageEnd": 209,
+          "sections": [
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch04-overview",
+              "title": "Overview",
+              "sourcePages": [
+                161
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch04-section-e",
+              "title": "Section E",
+              "sourcePages": [
+                161
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch04-electrical-system",
+              "title": "Electrical system",
+              "sourcePages": [
+                162,
+                163,
+                164,
+                165,
+                166,
+                167,
+                168,
+                169,
+                170,
+                171,
+                172,
+                173,
+                174,
+                175,
+                176,
+                177,
+                178,
+                179,
+                180,
+                181,
+                182,
+                183,
+                184,
+                185,
+                186,
+                187,
+                188,
+                189,
+                190,
+                191,
+                192,
+                193,
+                194,
+                195,
+                196,
+                197,
+                198,
+                199,
+                200,
+                201,
+                202,
+                203,
+                204,
+                205,
+                206,
+                207,
+                208
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mv-agusta-f3-48f84e07-service--ch05",
+          "title": "F - Suspension and wheels",
+          "sourcePageStart": 209,
+          "sourcePageEnd": 293,
+          "sections": [
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch05-overview",
+              "title": "Overview",
+              "sourcePages": [
+                209
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch05-section-f",
+              "title": "Section F",
+              "sourcePages": [
+                209
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch05-suspension-and-wheels",
+              "title": "Suspension and wheels",
+              "sourcePages": [
+                210,
+                211
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch05-sospensioni-e-ruote",
+              "title": "Sospensioni e ruote",
+              "sourcePages": [
+                212
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch05-suspension-and-wheels-2",
+              "title": "Suspension and wheels",
+              "sourcePages": [
+                213,
+                214,
+                215,
+                216,
+                217,
+                218,
+                219,
+                220,
+                221,
+                222,
+                223,
+                224,
+                225,
+                226,
+                227,
+                228,
+                229,
+                230,
+                231,
+                232,
+                233,
+                234,
+                235,
+                236,
+                237,
+                238,
+                239,
+                240,
+                241,
+                242,
+                243,
+                244,
+                245,
+                246,
+                247,
+                248,
+                249,
+                250,
+                251,
+                252,
+                253,
+                254,
+                255,
+                256,
+                257,
+                258,
+                259,
+                260,
+                261,
+                262,
+                263,
+                264,
+                265,
+                266,
+                267,
+                268,
+                269,
+                270,
+                271,
+                272,
+                273,
+                274,
+                275,
+                276,
+                277,
+                278,
+                279,
+                280,
+                281,
+                282,
+                283,
+                284,
+                285,
+                286,
+                287,
+                288,
+                289,
+                290,
+                291,
+                292
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mv-agusta-f3-48f84e07-service--ch06",
+          "title": "G - Frame",
+          "sourcePageStart": 293,
+          "sourcePageEnd": 339,
+          "sections": [
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch06-overview",
+              "title": "Overview",
+              "sourcePages": [
+                293
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch06-section-g",
+              "title": "Section G",
+              "sourcePages": [
+                293
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch06-frame",
+              "title": "Frame",
+              "sourcePages": [
+                294,
+                295,
+                296,
+                297,
+                298,
+                299,
+                300,
+                301,
+                302,
+                303,
+                304,
+                305,
+                306,
+                307,
+                308,
+                309,
+                310,
+                311,
+                312,
+                313,
+                314,
+                315,
+                316,
+                317,
+                318,
+                319,
+                320,
+                321,
+                322,
+                323,
+                324,
+                325,
+                326,
+                327,
+                328,
+                329,
+                330,
+                331,
+                332,
+                333,
+                334,
+                335,
+                336,
+                337,
+                338
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mv-agusta-f3-48f84e07-service--ch07",
+          "title": "H - Brakes",
+          "sourcePageStart": 339,
+          "sourcePageEnd": 371,
+          "sections": [
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch07-overview",
+              "title": "Overview",
+              "sourcePages": [
+                339
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch07-section-h",
+              "title": "Section H",
+              "sourcePages": [
+                339
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch07-brakes",
+              "title": "Brakes",
+              "sourcePages": [
+                340,
+                341,
+                342,
+                343,
+                344,
+                345,
+                346,
+                347,
+                348,
+                349,
+                350,
+                351,
+                352,
+                353,
+                354,
+                355,
+                356,
+                357,
+                358,
+                359,
+                360,
+                361,
+                362,
+                363,
+                364,
+                365,
+                366,
+                367,
+                368,
+                369,
+                370
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mv-agusta-f3-48f84e07-service--ch08",
+          "title": "L - Cooling system",
+          "sourcePageStart": 371,
+          "sourcePageEnd": 401,
+          "sections": [
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch08-overview",
+              "title": "Overview",
+              "sourcePages": [
+                371
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch08-section-l",
+              "title": "Section L",
+              "sourcePages": [
+                371
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch08-cooling-system",
+              "title": "Cooling system",
+              "sourcePages": [
+                372,
+                373,
+                374,
+                375,
+                376,
+                377,
+                378,
+                379,
+                380,
+                381,
+                382,
+                383,
+                384,
+                385,
+                386,
+                387,
+                388,
+                389,
+                390,
+                391,
+                392,
+                393,
+                394,
+                395,
+                396,
+                397,
+                398,
+                399,
+                400
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mv-agusta-f3-48f84e07-service--ch09",
+          "title": "M - Special tools",
+          "sourcePageStart": 401,
+          "sourcePageEnd": 409,
+          "sections": [
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch09-overview",
+              "title": "Overview",
+              "sourcePages": [
+                401
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch09-section-m",
+              "title": "Section M",
+              "sourcePages": [
+                401
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch09-special-tools",
+              "title": "Special tools",
+              "sourcePages": [
+                402,
+                403,
+                405,
+                406,
+                407,
+                408
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mv-agusta-f3-48f84e07-service--ch10",
+          "title": "N - Tightening torques",
+          "sourcePageStart": 409,
+          "sourcePageEnd": 415,
+          "sections": [
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch10-overview",
+              "title": "Overview",
+              "sourcePages": [
+                409
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch10-wn-sel",
+              "title": "Wn Sel +",
+              "sourcePages": [
+                410,
+                411
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch10-wn-ol",
+              "title": "+ & Wn Ol",
+              "sourcePages": [
+                412,
+                413,
+                414
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mv-agusta-f3-48f84e07-service--ch11",
+          "title": "O - Diagnostic",
+          "sourcePageStart": 415,
+          "sourcePageEnd": 423,
+          "sections": [
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch11-overview",
+              "title": "Overview",
+              "sourcePages": [
+                415
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch11-section-o",
+              "title": "Section O",
+              "sourcePages": [
+                415
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch11-diagnostic",
+              "title": "Diagnostic",
+              "sourcePages": [
+                416,
+                417,
+                418,
+                419,
+                420,
+                421,
+                422
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mv-agusta-f3-48f84e07-service--ch12",
+          "title": "P - Analytical index",
+          "sourcePageStart": 423,
+          "sourcePageEnd": 429,
+          "sections": [
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch12-overview",
+              "title": "Overview",
+              "sourcePages": [
+                423
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch12-section-p",
+              "title": "Section P",
+              "sourcePages": [
+                423
+              ]
+            },
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch12-analytical-index",
+              "title": "Analytical index",
+              "sourcePages": [
+                424,
+                425,
+                426,
+                428
+              ]
+            }
+          ]
+        }
+      ],
+      "quickReference": [
+        {
+          "label": "Maintenance",
+          "topics": [
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch01-maintenance",
+              "title": "Maintenance",
+              "chapter": "B - Maintenance",
+              "sourcePages": [
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31,
+                32,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38,
+                39,
+                40,
+                41,
+                42,
+                43,
+                44,
+                45,
+                46,
+                47,
+                48,
+                49,
+                50,
+                51,
+                52,
+                53,
+                54,
+                55,
+                56,
+                57,
+                58,
+                59,
+                60,
+                61,
+                62,
+                63,
+                64,
+                65,
+                66,
+                67,
+                68,
+                69,
+                70,
+                71,
+                72,
+                73,
+                74,
+                75,
+                76,
+                77,
+                78,
+                79,
+                80,
+                81,
+                82,
+                83,
+                84,
+                85,
+                86,
+                87,
+                88,
+                89,
+                90,
+                91,
+                92,
+                93,
+                94,
+                95,
+                96,
+                97,
+                98,
+                99,
+                100,
+                101,
+                102,
+                103,
+                104,
+                105,
+                106,
+                107,
+                108,
+                109,
+                110,
+                111,
+                112,
+                113,
+                114
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Special Tools",
+          "topics": [
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch09-special-tools",
+              "title": "Special tools",
+              "chapter": "M - Special tools",
+              "sourcePages": [
+                402,
+                403,
+                405,
+                406,
+                407,
+                408
+              ]
+            }
+          ]
+        },
+        {
+          "label": "DTCs & Diagnostics",
+          "topics": [
+            {
+              "id": "mv-agusta-f3-48f84e07-service--ch11-diagnostic",
+              "title": "Diagnostic",
+              "chapter": "O - Diagnostic",
+              "sourcePages": [
+                416,
+                417,
+                418,
+                419,
+                420,
+                421,
+                422
+              ]
+            }
+          ]
+        }
+      ],
+      "published": true,
+      "associationStatus": "pending",
+      "url": "manuals/mv-agusta-f3-48f84e07-service/index.html"
     }
   ]
 }
