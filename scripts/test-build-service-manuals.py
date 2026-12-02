@@ -131,7 +131,9 @@ class ServiceManualBuildTests(unittest.TestCase):
         self.assertIn("No service manuals have been published yet.", index)
         self.assertIn("https://example.test/manuals/", index)
         self.assertIn('href="../css/site.min.css?v=13"', index)
-        self.assertIn('href="../css/service-manual.css?v=2"', index)
+        self.assertIn(
+            f'href="../css/service-manual.css?v={builder.SERVICE_MANUAL_CSS_VERSION}"', index
+        )
         sitemap_index = (self.root / "sitemap.xml").read_text()
         self.assertIn("https://example.test/sitemap-manuals.xml", sitemap_index)
         self.assertNotIn("example.testsitemap-manuals.xml", sitemap_index)
@@ -151,7 +153,9 @@ class ServiceManualBuildTests(unittest.TestCase):
         self.assertEqual(result, {"manuals": 1, "motorcycles": 1, "searchEntries": 4})
         page = (self.root / "manuals" / "demo-manual" / "index.html").read_text(encoding="utf-8")
         self.assertIn('href="../../css/site.min.css?v=13"', page)
-        self.assertIn('href="../../css/service-manual.css?v=2"', page)
+        self.assertIn(
+            f'href="../../css/service-manual.css?v={builder.SERVICE_MANUAL_CSS_VERSION}"', page
+        )
         self.assertIn('href="../../index.html"', page)
         self.assertIn('class="service-manual service-manual-body"', page)
         self.assertIn("Demo Service Manual", page)
@@ -166,7 +170,8 @@ class ServiceManualBuildTests(unittest.TestCase):
         )
         self.assertEqual(page.count('class="service-manual-contents"'), 1)
         self.assertIn("data-service-manual-search", page)
-        self.assertIn("reader?.closest('.service-manual')", page)
+        self.assertIn('class="service-manual-sidebar-scroll"', page)
+        self.assertIn("reader?.closest('.service-manual-page')", page)
         self.assertIn("https://example.test/manuals/demo-manual/index.html", page)
 
         model = (self.root / "motorcycle" / "demo-bike.html").read_text(encoding="utf-8")

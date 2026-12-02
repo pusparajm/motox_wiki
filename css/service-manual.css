@@ -125,15 +125,21 @@
 .service-manual .service-manual-quick-group ul {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.18rem;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 0.15rem;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.service-manual-quick-group li {
+.service-manual .service-manual-quick-group li,
+.service-manual .service-manual-quick-group li + li {
+  display: flex;
+  align-self: flex-start;
   margin: 0;
   padding: 0;
+  line-height: 1;
 }
 
 .service-manual-quick-group a {
