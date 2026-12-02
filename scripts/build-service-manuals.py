@@ -33,7 +33,7 @@ LANGUAGE_TAGS = {
 RELATIONS = {"primary", "shared", "variant"}
 RELATION_RANK = {"primary": 0, "shared": 1, "variant": 2}
 SITE_CSS_VERSION = 13
-SERVICE_MANUAL_CSS_VERSION = 2
+SERVICE_MANUAL_CSS_VERSION = 3
 SITE_CSS_HREF_PATTERN = re.compile(
     r"(?P<prefix>\bhref\s*=\s*(?P<quote>[\"']))"
     r"(?P<url>[^\"'?]*css/site\.min\.css)(?:\?[^\"']*)?(?P=quote)",
@@ -111,7 +111,7 @@ $scripts
 MANUAL_SEARCH_SCRIPT = r"""<script>
   (() => {
     const reader = document.querySelector('[data-service-manual-reader]');
-    const shell = reader?.closest('.service-manual') || reader;
+    const shell = reader?.closest('.service-manual-page') || reader;
     if (!shell) return;
 
     const form = shell.querySelector('[data-service-manual-search-form]');
@@ -667,9 +667,11 @@ def render_manual_page(
     <div class="service-manual">
       <div class="service-manual-layout">
         <aside class="service-manual-sidebar">
-          {render_quick_reference(manual)}
-          <p class="service-manual-sidebar-title">Contents</p>
-          <nav aria-label="Manual contents">{render_contents(manual)}</nav>
+          <div class="service-manual-sidebar-scroll">
+            {render_quick_reference(manual)}
+            <p class="service-manual-sidebar-title">Contents</p>
+            <nav aria-label="Manual contents">{render_contents(manual)}</nav>
+          </div>
           <form class="service-manual-search" role="search" data-service-manual-search-form>
             <label for="service-manual-search">Search this manual</label>
             <input id="service-manual-search" type="search" data-service-manual-search autocomplete="off" placeholder="Search headings and text…" enterkeyhint="search">
