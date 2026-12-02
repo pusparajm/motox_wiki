@@ -443,13 +443,16 @@ def load_manuals(root: Path) -> list[Manual]:
 
         package = safe_child(root / "manuals", manual_id)
         if not package.is_dir():
-            raise BuildError(f"Missing manual package: {package}")
+            print(f"WARNING: skipping missing manual package: {package}", file=sys.stderr)
+            continue
         metadata_path = safe_child(package, "manual.json")
         content_path = safe_child(package, "content.html")
         if not metadata_path.is_file():
-            raise BuildError(f"Missing manual metadata: {metadata_path}")
+            print(f"WARNING: skipping manual without metadata: {metadata_path}", file=sys.stderr)
+            continue
         if not content_path.is_file():
-            raise BuildError(f"Missing manual content: {content_path}")
+            print(f"WARNING: skipping manual without content: {content_path}", file=sys.stderr)
+            continue
 
         metadata = validate_manual_metadata(read_json(metadata_path), manual_id)
         try:
@@ -481,7 +484,8 @@ def load_associations(root: Path, manuals: list[Manual]) -> list[Association]:
         manual_id = validate_id(entry["manualId"], f"{label}.manualId")
         motorcycle_id = validate_id(entry["motorcycleId"], f"{label}.motorcycleId")
         if manual_id not in manual_ids:
-            raise BuildError(f"{label} references an unpublished or unknown manual: {manual_id}")
+            print(f"WARNING: skipping association for missing manual: {manual_id}", file=sys.stderr)
+            continue
         relation = entry["relation"]
         if relation not in RELATIONS:
             raise BuildError(f"{label}.relation must be primary, shared, or variant")

@@ -220,6 +220,19 @@ class ServiceManualBuildTests(unittest.TestCase):
         self.assertIn('<html lang="mul"', page)
         self.assertIn("Multilingual", page)
 
+    def test_missing_manual_package_is_skipped(self) -> None:
+        self.add_manual()
+        write_json(self.root / "data" / "service-manuals.json", {
+            "version": 1,
+            "manuals": [
+                {"id": "demo-manual", "published": True},
+                {"id": "broken-manual", "published": True},
+            ],
+        })
+        builder.build(self.root)
+        self.assertTrue((self.root / "manuals" / "demo-manual" / "index.html").exists())
+        self.assertFalse((self.root / "manuals" / "broken-manual").exists())
+
     def test_quick_reference_is_optional(self) -> None:
         self.add_manual()
         metadata_path = self.root / "manuals" / "demo-manual" / "manual.json"
