@@ -378802,6 +378802,95 @@
       "published": true,
       "associationStatus": "pending",
       "url": "manuals/unknown-gy6-50cc-38044e8e-service/index.html"
+    },
+    {
+      "id": "unknown-jawa-555-d0f2298f-service",
+      "title": "Classic-Jawa-555_Workshop_Manual",
+      "manufacturer": "Unknown",
+      "model": "Jawa-555",
+      "years": "Unknown",
+      "language": "Unknown",
+      "edition": "",
+      "source": "Jawa-555.pdf",
+      "coverage": {
+        "years": "Unknown",
+        "motorcycleId": ""
+      },
+      "chapters": [
+        {
+          "id": "unknown-jawa-555-d0f2298f-service--ch01",
+          "title": "Classic-Jawa-555_Workshop_Manual",
+          "sourcePageStart": 1,
+          "sourcePageEnd": 35,
+          "sections": [
+            {
+              "id": "unknown-jawa-555-d0f2298f-service--ch01-overview",
+              "title": "Overview",
+              "sourcePages": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                9,
+                10,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                22,
+                23
+              ]
+            },
+            {
+              "id": "unknown-jawa-555-d0f2298f-service--ch01-bv-15-15-w",
+              "title": "Bv = 15/15 W",
+              "sourcePages": [
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                32
+              ]
+            },
+            {
+              "id": "unknown-jawa-555-d0f2298f-service--ch01-service-tools",
+              "title": "Service Tools",
+              "sourcePages": [
+                33,
+                34
+              ]
+            }
+          ]
+        }
+      ],
+      "quickReference": [
+        {
+          "label": "Special Tools",
+          "topics": [
+            {
+              "id": "unknown-jawa-555-d0f2298f-service--ch01-service-tools",
+              "title": "Service Tools",
+              "chapter": "Classic-Jawa-555_Workshop_Manual",
+              "sourcePages": [
+                33,
+                34
+              ]
+            }
+          ]
+        }
+      ],
+      "published": true,
+      "associationStatus": "pending",
+      "url": "manuals/unknown-jawa-555-d0f2298f-service/index.html"
     }
   ]
 }
