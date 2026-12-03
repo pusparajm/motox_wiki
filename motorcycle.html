@@ -4,7 +4,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="description" content="Motorcycle specifications, torque values, oil capacity, seat height and weight on MotoX Wiki.">
-  <meta name="robots" content="noindex,follow">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="MotoX Wiki">
   <meta property="og:title" content="Motorcycle Specifications — MotoX Wiki">
@@ -15,7 +14,19 @@
   <meta name="twitter:description" content="Specifications, torque values, oil capacity, seat height and weight.">
   <meta name="theme-color" content="#c2410c">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://motoxref.com/">
   <title>Motorcycle Specifications — MotoX Wiki</title>
+  <script>
+    // Legacy ?id= URLs now point at the static model page so search engines
+    // consolidate them instead of crawling a client-rendered duplicate.
+    (function () {
+      var id = (new URLSearchParams(window.location.search).get('id') || '').trim();
+      var target = id ? 'motorcycle/' + encodeURIComponent(id) + '.html' : 'index.html#browse';
+      var canonical = document.querySelector('link[rel="canonical"]');
+      if (canonical) canonical.href = new URL(target, window.location.href).href;
+      window.location.replace(target);
+    })();
+  </script>
   <link rel="stylesheet" href="css/site.min.css?v=13" id="mx-main-css" data-mx-shield-css="css/main.css?v=39" fetchpriority="high">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3716738858398465"
      crossorigin="anonymous"></script>

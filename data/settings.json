@@ -104,7 +104,8 @@
     "indexing": {
       "minModelCompleteness": 8,
       "minImageModelCompleteness": 6,
-      "noindexBelowThreshold": true
+      "indexThinPages": true,
+      "canonicalizeDuplicates": true
     }
   },
   "third_party": {

@@ -10,6 +10,7 @@ popular model comparisons.
 """
 from __future__ import annotations
 
+import hashlib
 import html
 import json
 import os
@@ -50,7 +51,13 @@ try:
     MIN_IMAGE_MODEL_COMPLETENESS = max(0, int(INDEX_OPTIONS.get("minImageModelCompleteness", 6)))
 except (TypeError, ValueError):
     MIN_IMAGE_MODEL_COMPLETENESS = 6
-NOINDEX_BELOW_THRESHOLD = bool(INDEX_OPTIONS.get("noindexBelowThreshold", True))
+# "indexThinPages" keeps unique-but-light model pages in the index. The legacy
+# "noindexBelowThreshold" switch is honoured when the newer key is absent.
+if "indexThinPages" in INDEX_OPTIONS:
+    INDEX_THIN_PAGES = bool(INDEX_OPTIONS.get("indexThinPages"))
+else:
+    INDEX_THIN_PAGES = not bool(INDEX_OPTIONS.get("noindexBelowThreshold", True))
+CANONICALISE_DUPLICATES = bool(INDEX_OPTIONS.get("canonicalizeDuplicates", True))
 THIRD_PARTY = SETTINGS.get("third_party") or {}
 REFERENCE_OVERRIDES = read_json("reference-pages.json", {}).get("pages", {})
 REFERENCE_PAGE_META = {}
@@ -198,22 +205,96 @@ def model_completeness(bike):
     return score
 
 
-INDEXABLE_CACHE = {}
+INDEX_STATE: dict[str, str] = {}
+CANONICAL_TARGET: dict[str, str] = {}
+
+
+def model_has_content(bike) -> bool:
+    """True when the page publishes at least one specification or table row."""
+    for section in (bike.get("sections") or {}).values():
+        section = section or {}
+        if any(item.get("value") for item in section.get("fields") or []):
+            return True
+        if section.get("table"):
+            return True
+    return False
+
+
+def model_content_signature(bike) -> str:
+    """Fingerprint of the published data so identical pages can be consolidated."""
+    parts = []
+    for key in sorted((bike.get("sections") or {})):
+        section = (bike.get("sections") or {})[key] or {}
+        for item in section.get("fields") or []:
+            parts.append(f"{key}.{item.get('key')}={item.get('value')}")
+        for row in section.get("table") or []:
+            parts.append(f"{key}.row={json.dumps(row, sort_keys=True, ensure_ascii=False)}")
+    return hashlib.sha1("\n".join(parts).encode("utf-8")).hexdigest()
+
+
+def build_index_policy(bikes) -> dict[str, str]:
+    """Decide how every model page is presented to search engines.
+
+    - ``index``    – unique content, self referencing canonical, listed in the sitemap.
+    - ``canonical``– identical published data as a stronger sibling, so the page
+                     points at that sibling with ``rel=canonical`` instead of being
+                     hidden behind a noindex tag.
+    - ``noindex``  – no published content at all, or explicitly excluded by policy.
+    """
+    INDEX_STATE.clear()
+    CANONICAL_TARGET.clear()
+    groups: dict[str, list[dict]] = {}
+    for bike in bikes:
+        groups.setdefault(model_content_signature(bike), []).append(bike)
+    for members in groups.values():
+        makes = {member.get("make") for member in members}
+        shareable = CANONICALISE_DUPLICATES and len(members) > 1 and len(makes) == 1
+        if shareable:
+            primary = min(members, key=lambda item: (-model_completeness(item), item["id"]))
+            for member in members:
+                if member["id"] == primary["id"]:
+                    INDEX_STATE[member["id"]] = "index"
+                else:
+                    INDEX_STATE[member["id"]] = "canonical"
+                    CANONICAL_TARGET[member["id"]] = primary["id"]
+        else:
+            for member in members:
+                INDEX_STATE[member["id"]] = "index"
+    for bike in bikes:
+        state = INDEX_STATE.setdefault(bike["id"], "index")
+        if state != "index":
+            continue
+        if not model_has_content(bike):
+            INDEX_STATE[bike["id"]] = "noindex"
+        elif not INDEX_THIN_PAGES and not model_is_indexable(bike):
+            INDEX_STATE[bike["id"]] = "noindex"
+    return INDEX_STATE
+
+
+def model_index_state(bike) -> str:
+    return INDEX_STATE.get(bike.get("id") or "", "index")
+
+
+def model_canonical_id(bike) -> str:
+    return CANONICAL_TARGET.get(bike.get("id") or "", bike.get("id") or "")
 
 
 def model_is_indexable(bike):
-    if not NOINDEX_BELOW_THRESHOLD:
-        return True
-    bike_id = str(bike.get("id") or "")
-    if bike_id and bike_id in INDEXABLE_CACHE:
-        return INDEXABLE_CACHE[bike_id]
+    """A page is indexable unless policy excludes it or it has no content."""
+    if model_index_state(bike) == "noindex":
+        return False
+    if not model_has_content(bike):
+        return False
+    if not INDEX_THIN_PAGES and not model_is_indexable_by_score(bike):
+        return False
+    return True
+
+
+def model_is_indexable_by_score(bike):
     score = model_completeness(bike)
     result = score >= MIN_MODEL_COMPLETENESS
-    # A unique hero image materially improves an otherwise thin fitment entry.
     if not result:
         result = bike.get("id") in BIKE_IMAGES and score >= MIN_IMAGE_MODEL_COMPLETENESS
-    if bike_id:
-        INDEXABLE_CACHE[bike_id] = result
     return result
 
 
@@ -934,7 +1015,6 @@ def build_brake_redirect():
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Brake Pad Cross-Reference — Moved | MotoX Wiki</title>
-  <meta name="robots" content="noindex,follow">
   <link rel="canonical" href="{SITE}/reference/brake-pad-fitment.html">
   <meta http-equiv="refresh" content="0; url={target}">
   {ADSENSE_HEAD}
@@ -2163,8 +2243,9 @@ def maintenance_page(bike):
 
 def model_page(bike, related, guide_links, brand_href):
     url = f"{SITE}/motorcycle/{quote(bike['id'])}.html"
-    indexable = model_is_indexable(bike)
-    robots = "index,follow,max-image-preview:large" if indexable else "noindex,follow"
+    state = model_index_state(bike)
+    canonical_url = f"{SITE}/motorcycle/{quote(model_canonical_id(bike))}.html"
+    robots = "noindex,follow" if state == "noindex" else "index,follow,max-image-preview:large"
     oil_capacity = service(bike, "oil_capacity")
     oil_grade = service(bike, "oil_grade")
     front_pads = service(bike, "front_brake_pads")
@@ -2281,8 +2362,8 @@ def model_page(bike, related, guide_links, brand_href):
         "headline": title(bike),
         "name": title(bike),
         "description": summary_text or description,
-        "url": url,
-        "mainEntityOfPage": url,
+        "url": canonical_url,
+        "mainEntityOfPage": canonical_url,
         "dateModified": LAST_MOD,
         "datePublished": LAST_MOD,
         "inLanguage": "en",
@@ -2300,7 +2381,7 @@ def model_page(bike, related, guide_links, brand_href):
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
             {"@type": "ListItem", "position": 2, "name": "Browse", "item": SITE + "/#browse"},
             {"@type": "ListItem", "position": 3, "name": bike.get("make", ""), "item": f"{SITE}/reference/brand-{make_slug(bike.get('make', ''))}.html"},
-            {"@type": "ListItem", "position": 4, "name": title(bike), "item": url}
+            {"@type": "ListItem", "position": 4, "name": title(bike), "item": canonical_url}
         ]
     }]
     if og_image:
@@ -2334,12 +2415,12 @@ def model_page(bike, related, guide_links, brand_href):
   <title>{esc(seo_title)} | MotoX Wiki</title>
   <meta name="description" content="{esc(description)}">
   <meta name="robots" content="{robots}">
-  <link rel="canonical" href="{url}">
+  <link rel="canonical" href="{canonical_url}">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="MotoX Wiki">
   <meta property="og:title" content="{esc(seo_title)} | MotoX Wiki">
   <meta property="og:description" content="{esc(description)}">
-  <meta property="og:url" content="{url}">{og_image_meta}
+  <meta property="og:url" content="{canonical_url}">{og_image_meta}
   <meta name="twitter:card" content="{twitter_card}">{twitter_image_meta}
   <meta name="theme-color" content="#c2410c">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -3155,6 +3236,7 @@ def write_sitemap_index(filename, sitemap_names):
 def main():
     global bikes
     bikes, pages = load()
+    build_index_policy(bikes)
     os.makedirs(GUIDES, exist_ok=True)
     for entry in os.listdir(GUIDES):
         if entry.endswith(".html"):
@@ -3253,7 +3335,12 @@ def main():
     sync_reference_index(bikes, pages)
 
     # Sitemap index with separate core, model, guide and reference files.
-    indexed_models = [bike for bike in bikes if model_is_indexable(bike)]
+    # Only self-canonical pages belong in the sitemap. Pages that point at a
+    # stronger sibling with rel=canonical are left out so Google does not see
+    # a sitemap entry that disagrees with the canonical tag.
+    indexed_models = [bike for bike in bikes if model_index_state(bike) == "index"]
+    canonical_models = sum(1 for bike in bikes if model_index_state(bike) == "canonical")
+    noindex_models = sum(1 for bike in bikes if model_index_state(bike) == "noindex")
     model_urls = [f"{SITE}/motorcycle/{quote(bike['id'])}.html" for bike in indexed_models]
     # Wiki pages are client-rendered under pages.html?slug=… and canonicalise to
     # pages.html; listing those query URLs here creates duplicate/alternate
@@ -3287,7 +3374,7 @@ def main():
         f"Generated {total_sitemap_urls} sitemap URLs in {len(sitemap_counts)} files, "
         f"{len(os.listdir(GUIDES))} guide files, {len(os.listdir(REFERENCE))} reference pages, "
         f"{model_count} model pages ({len(indexed_models)} indexable, "
-        f"{model_count - len(indexed_models)} noindex)"
+        f"{canonical_models} canonicalised, {noindex_models} noindex)"
     )
     if injected:
         print(f"Injected third-party code into {injected} pages")
