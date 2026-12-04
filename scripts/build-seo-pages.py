@@ -25,6 +25,7 @@ DATA = os.path.join(ROOT, "data")
 GUIDES = os.path.join(ROOT, "guides")
 REFERENCE = os.path.join(ROOT, "reference")
 MODELS = os.path.join(ROOT, "motorcycle")
+WIKI_PAGES = os.path.join(ROOT, "pages")
 SITE = "https://motoxref.com"
 LAST_MOD = "2026-11-22"
 
@@ -1032,6 +1033,118 @@ def make_slug(make):
     return re.sub(r"[^a-z0-9]+", "-", str(make).lower()).strip("-")
 
 
+def build_wiki_pages(pages) -> list[str]:
+    """Render the wiki pages as static, indexable HTML.
+
+    They used to exist only inside the single-page app under
+    ``pages.html?slug=…``, which search engines treat as a duplicate of the
+    Reference index. Each page now has its own canonical URL.
+    """
+    os.makedirs(WIKI_PAGES, exist_ok=True)
+    for entry in os.listdir(WIKI_PAGES):
+        if entry.endswith(".html"):
+            os.remove(os.path.join(WIKI_PAGES, entry))
+    urls = []
+    slugs = []
+    for page in pages:
+        if page.get("published") is False:
+            continue
+        slug = str(page.get("slug") or page.get("id") or "").strip()
+        title = str(page.get("title") or slug).strip()
+        summary = str(page.get("summary") or "").strip()
+        content = str(page.get("content") or "")
+        if not slug or not content.strip():
+            continue
+        slugs.append(slug)
+        canonical = f"{SITE}/pages/{quote(slug)}.html"
+        description = summary or f"{title} reference guide on MotoX Wiki."
+        graph = [{
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": title,
+            "description": description,
+            "url": canonical,
+            "dateModified": LAST_MOD,
+            "author": {"@type": "Organization", "name": "MotoX Wiki", "url": SITE},
+            "publisher": {"@type": "Organization", "name": "MotoX Wiki", "url": SITE},
+        }, {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
+                {"@type": "ListItem", "position": 2, "name": "Reference", "item": SITE + "/pages.html"},
+                {"@type": "ListItem", "position": 3, "name": title, "item": canonical},
+            ],
+        }]
+        template = f"""<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>{esc(title)} | MotoX Wiki</title>
+  <meta name="description" content="{esc(description)}">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="{canonical}">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="MotoX Wiki">
+  <meta property="og:title" content="{esc(title)} | MotoX Wiki">
+  <meta property="og:description" content="{esc(description)}">
+  <meta property="og:url" content="{canonical}">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{esc(title)} | MotoX Wiki">
+  <meta name="twitter:description" content="{esc(description)}">
+  <meta name="theme-color" content="#c2410c">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/site.min.css?v=12" id="mx-main-css" data-mx-shield-css="../css/main.css?v=39" fetchpriority="high">
+  <script type="application/ld+json">{json.dumps(graph, ensure_ascii=False)}</script>
+  {ADSENSE_HEAD}
+</head>
+<body>
+  <header class="site-header static-header">
+    <div class="container">
+      <div class="header-row">
+        <a class="brand" href="../index.html"><span class="brand-icon">⚙</span><span>MotoX Wiki</span></a>
+      </div>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="../guides/index.html">Guides</a>
+        <a href="../manuals/index.html">Service manuals</a>
+        <a href="../pages.html" class="active">Reference</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="bike-header">
+      <div class="breadcrumb"><a href="../index.html">Home</a> / <a href="../pages.html">Reference</a> / {esc(title)}</div>
+      <h1>{esc(title)}</h1>
+      {f'<p class="bike-subtitle">{esc(summary)}</p>' if summary else ''}
+    </div>
+    <article class="page-content article-content">
+      {content}
+    </article>
+    <p class="data-note">Reference values are general guidance. Confirm torque and service limits against your owner's or workshop manual. Data updated {LAST_MOD}.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer-inner">
+      <span class="footer-text">© 2026 MotoX Wiki. Community-maintained motorcycle technical reference.</span>
+    </div>
+  </footer>
+</body>
+</html>
+"""
+        with open(os.path.join(WIKI_PAGES, f"{slug}.html"), "w", encoding="utf-8") as handle:
+            handle.write(template)
+        urls.append(canonical)
+    slug_list = os.path.join(ROOT, "js", "page-slugs.js")
+    with open(slug_list, "w", encoding="utf-8") as handle:
+        handle.write(
+            "/* Generated by scripts/build-seo-pages.py - wiki page slugs for the legacy redirect. */\n"
+            f"window.__MOTOX_PAGE_SLUGS__={json.dumps(sorted(slugs), separators=(',', ':'))};\n"
+        )
+    return urls
+
+
 def sync_reference_index(bikes, pages):
     """Keep the static Reference index in sync with generated brand and reference pages."""
     path = os.path.join(ROOT, "pages.html")
@@ -1051,7 +1164,7 @@ def sync_reference_index(bikes, pages):
     )
 
     general_cards = "\n".join(
-        f'      <a class="page-item" href="pages.html?slug={quote(page.get("slug") or page["id"])}">'
+        f'      <a class="page-item" href="pages/{quote(page.get("slug") or page["id"])}.html">'
         f'<h2>{esc(page.get("title", ""))}</h2><p>{esc(page.get("summary", ""))}</p></a>'
         for page in sorted(pages, key=lambda item: (item.get("order", 0), item.get("title", "")))
     )
@@ -3361,10 +3474,11 @@ def main():
     canonical_models = sum(1 for bike in bikes if model_index_state(bike) == "canonical")
     noindex_models = sum(1 for bike in bikes if model_index_state(bike) == "noindex")
     model_urls = [f"{SITE}/motorcycle/{quote(bike['id'])}.html" for bike in indexed_models]
-    # Wiki pages are client-rendered under pages.html?slug=… and canonicalise to
-    # pages.html; listing those query URLs here creates duplicate/alternate
-    # entries in Search Console. Keep the sitemap to the canonical page only.
-    core_urls = [f"{SITE}/", f"{SITE}/pages.html"]
+    # Wiki pages are static under pages/<slug>.html; the legacy
+    # pages.html?slug=… URLs redirect there, so only the canonical URLs belong
+    # in the sitemap.
+    wiki_urls = build_wiki_pages(pages)
+    core_urls = [f"{SITE}/", f"{SITE}/pages.html"] + wiki_urls
     guide_urls = [url for url in urls if "/guides/" in url]
     reference_urls = [url for url in urls if "/reference/" in url]
     image_map = {}

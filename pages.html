@@ -18,6 +18,20 @@
   <meta http-equiv="Expires" content="0">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <title>Motorcycle Reference — MotoX Wiki</title>
+  <script src="js/page-slugs.js?v=1"></script>
+  <script>
+    // Legacy ?slug= URLs now point at the static wiki page so search engines
+    // index the page itself instead of treating it as a duplicate of this index.
+    (function () {
+      var slug = (new URLSearchParams(window.location.search).get('slug') || '').trim();
+      var known = window.__MOTOX_PAGE_SLUGS__ || [];
+      if (!slug || known.indexOf(slug) < 0) return;
+      var target = 'pages/' + encodeURIComponent(slug) + '.html';
+      var canonical = document.querySelector('link[rel="canonical"]');
+      if (canonical) canonical.href = new URL(target, window.location.href).href;
+      window.location.replace(target);
+    })();
+  </script>
   <link rel="stylesheet" href="css/site.min.css?v=12" id="mx-main-css" data-mx-shield-css="css/main.css?v=39" fetchpriority="high">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3716738858398465"
      crossorigin="anonymous"></script>
@@ -190,19 +204,19 @@
     <h2>General reference</h2>
     <div class="page-list">
       <!-- GENERAL-REFERENCE:START -->
-      <a class="page-item" href="pages.html?slug=torque-conversion"><h2>Torque Unit Conversion</h2><p>Quick reference for converting between Nm, kgf·m, ft·lb, and in·lb.</p></a>
-      <a class="page-item" href="pages.html?slug=oil-grades"><h2>Motorcycle Oil Grades Explained</h2><p>Understanding SAE viscosity ratings, JASO MA/MA2, and API classifications.</p></a>
-      <a class="page-item" href="pages.html?slug=fastener-torque"><h2>Metric Fastener Torque Guide</h2><p>Typical dry torque values for common metric bolts and nuts by property class.</p></a>
-      <a class="page-item" href="pages.html?slug=contributing"><h2>Contributing to MotoX Wiki</h2><p>How to add or update motorcycle specifications.</p></a>
+      <a class="page-item" href="pages/torque-conversion.html"><h2>Torque Unit Conversion</h2><p>Quick reference for converting between Nm, kgf·m, ft·lb, and in·lb.</p></a>
+      <a class="page-item" href="pages/oil-grades.html"><h2>Motorcycle Oil Grades Explained</h2><p>Understanding SAE viscosity ratings, JASO MA/MA2, and API classifications.</p></a>
+      <a class="page-item" href="pages/fastener-torque.html"><h2>Metric Fastener Torque Guide</h2><p>Typical dry torque values for common metric bolts and nuts by property class.</p></a>
+      <a class="page-item" href="pages/contributing.html"><h2>Contributing to MotoX Wiki</h2><p>How to add or update motorcycle specifications.</p></a>
       <!-- GENERAL-REFERENCE:END -->
     </div>
   </main>
 
   <footer data-mx-ref="site-footer" class="site-footer"></footer>
 
-  <script defer src="js/dist/shield.js?v=19"></script>
-  <script defer src="js/dist/core.js?v=35"></script>
-  <script defer src="js/dist/search.js?v=12"></script>
+  <script defer src="js/dist/shield.js?v=20"></script>
+  <script defer src="js/dist/core.js?v=36"></script>
+  <script defer src="js/dist/search.js?v=13"></script>
   <script>
     async function init() {
       const settings = await MotoX.initLayout('pages.html');

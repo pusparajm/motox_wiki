@@ -147,7 +147,7 @@ const MotoXSearch = (() => {
         model_group: '',
         aliases: [],
         meta: page.summary || 'Wiki page',
-        url: `pages.html?slug=${encodeURIComponent(page.slug || page.id)}`,
+        url: `pages/${encodeURIComponent(page.slug || page.id)}.html`,
         searchText: `${page.title} ${page.summary || ''} ${stripHtml(page.content || '')}`
       });
     });
