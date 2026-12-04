@@ -16,12 +16,16 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="canonical" href="https://motoxref.com/">
   <title>Motorcycle Specifications — MotoX Wiki</title>
+  <script src="js/model-ids.js?v=1"></script>
   <script>
     // Legacy ?id= URLs now point at the static model page so search engines
     // consolidate them instead of crawling a client-rendered duplicate.
     (function () {
-      var id = (new URLSearchParams(window.location.search).get('id') || '').trim();
-      var target = id ? 'motorcycle/' + encodeURIComponent(id) + '.html' : 'index.html#browse';
+      var id = (new URLSearchParams(window.location.search).get('id') || '').trim().toLowerCase();
+      var known = window.__MOTOX_MODEL_IDS__ || [];
+      var target = (id && known.indexOf(id) >= 0)
+        ? 'motorcycle/' + encodeURIComponent(id) + '.html'
+        : 'index.html#browse';
       var canonical = document.querySelector('link[rel="canonical"]');
       if (canonical) canonical.href = new URL(target, window.location.href).href;
       window.location.replace(target);
