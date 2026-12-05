@@ -44,6 +44,11 @@ def fit_title(page_title, suffix=SITE_SUFFIX, max_len=TITLE_MAX):
     full = f"{text}{suffix}"
     if len(full) <= max_len:
         return full
+    # If the title itself fits, keep the full name and drop the site suffix
+    # instead of cutting a model name in half (which can make two pages share
+    # the same title).
+    if len(text) <= max_len:
+        return text
     budget = max_len - len(suffix)
     if budget <= 0:
         return full[:max_len]

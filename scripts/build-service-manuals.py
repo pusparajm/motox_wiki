@@ -45,6 +45,9 @@ def fit_title(page_title: str, suffix: str = " | MotoX Wiki", max_len: int = TIT
     full = f"{text}{suffix}"
     if len(full) <= max_len:
         return full
+    # Keep a full title and drop the site suffix before cutting it in half.
+    if len(text) <= max_len:
+        return text
     budget = max_len - len(suffix)
     if budget <= 0:
         return full[:max_len]
@@ -369,6 +372,63 @@ def display_value(value: Any) -> str:
     return str(value if value is not None else "")
 
 
+MANUAL_STOPWORDS = frozenset({
+    "workshop", "manual", "manuals", "service", "repair", "shop",
+    "pdf", "the", "and", "for",
+})
+
+
+def display_manual_title(metadata: dict[str, Any]) -> str:
+    """Return a human-readable manual title.
+
+    Source PDFs often carry file-style names (``BMW_K1200LT_Repair_Manual``)
+    or a boilerplate title that only repeats the manufacturer. The former is
+    normalised; the latter is rebuilt from the model so the title is unique.
+    """
+    raw = re.sub(r"[_\s]+", " ", str(metadata.get("title") or "")).strip(" -–—")
+    if not raw:
+        return raw
+    manufacturer = str(metadata.get("manufacturer") or "").strip()
+    model = str(metadata.get("model") or "").strip()
+    words = re.findall(r"[a-z0-9]+", raw.lower())
+    brand_tokens = set(re.findall(r"[a-z0-9]+", manufacturer.lower()))
+    informative = [w for w in words if w not in MANUAL_STOPWORDS and w not in brand_tokens]
+    if not informative and manufacturer and model:
+        years = str(metadata.get("years") or "").strip()
+        year_suffix = "" if years.lower() in {"", "unknown", "-", "—", "–"} else f" ({years})"
+        return f"{manufacturer} {model} Workshop Manual{year_suffix}"
+    return raw
+
+
+def manual_signature(manual: "Manual") -> str:
+    """Stable key for spotting re-ingested copies of the same source file."""
+    metadata = manual.metadata
+    stats = metadata.get("stats") or {}
+    parts = [
+        str(metadata.get(key) or "").strip().lower()
+        for key in ("manufacturer", "model", "years", "language", "source")
+    ]
+    parts.extend([str(stats.get("pages") or ""), str(stats.get("words") or "")])
+    return "|".join(parts)
+
+
+def duplicate_manual_targets(manuals: list["Manual"]) -> dict[str, str]:
+    """Map duplicate manual ids to the canonical manual id for their source."""
+    groups: dict[str, list[Manual]] = {}
+    for manual in manuals:
+        groups.setdefault(manual_signature(manual), []).append(manual)
+    targets: dict[str, str] = {}
+    for items in groups.values():
+        if len(items) < 2:
+            continue
+        primary = min(items, key=lambda item: (len(item.id), item.id))
+        for manual in items:
+            if manual.id != primary.id:
+                targets[manual.id] = primary.id
+    return targets
+
+
+
 def validate_registry(path: Path, collection: str) -> list[dict[str, Any]]:
     payload = require_object(read_json(path), str(path))
     version = payload.get("version")
@@ -669,11 +729,12 @@ def render_contents(manual: Manual) -> str:
 
 def manual_jsonld(manual: Manual, canonical: str, base_url: str) -> dict[str, Any]:
     metadata = manual.metadata
+    display_title = display_manual_title(metadata)
     graph = [
         {
             "@type": "TechArticle",
-            "headline": metadata["title"],
-            "name": metadata["title"],
+            "headline": display_title,
+            "name": display_title,
             "description": display_value(metadata["coverage"]),
             "url": canonical,
             "mainEntityOfPage": canonical,
@@ -692,7 +753,7 @@ def manual_jsonld(manual: Manual, canonical: str, base_url: str) -> dict[str, An
             "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "Home", "item": base_url},
                 {"@type": "ListItem", "position": 2, "name": "Service manuals", "item": f"{base_url}manuals/"},
-                {"@type": "ListItem", "position": 3, "name": metadata["title"], "item": canonical},
+                {"@type": "ListItem", "position": 3, "name": display_title, "item": canonical},
             ],
         },
     ]
@@ -704,16 +765,18 @@ def render_manual_page(
     site_title: str,
     footer_text: str,
     base_url: str,
+    canonical_id: str | None = None,
 ) -> str:
     metadata = manual.metadata
-    canonical = f"{base_url}manuals/{quote(manual.id)}/index.html"
+    display_title = display_manual_title(metadata)
+    canonical = f"{base_url}manuals/{quote(canonical_id or manual.id)}/index.html"
     stats = metadata.get("stats") or {}
     year_text = display_value(metadata.get("years") or "").strip()
     year_phrase = "" if year_text.lower() in {"", "unknown", "-", "—", "–"} else f" ({year_text})"
     manufacturer = display_value(metadata.get("manufacturer") or "").strip()
     model = display_value(metadata.get("model") or "").strip()
     subject = f"{manufacturer} {model}".strip()
-    title_text = str(metadata["title"]).lower()
+    title_text = display_title.lower()
     if model and model.lower() in title_text:
         subject = "" if manufacturer and manufacturer.lower() in title_text else manufacturer
     detail_bits = []
@@ -724,7 +787,7 @@ def render_manual_page(
     if stats.get("figures"):
         detail_bits.append(f'{stats["figures"]} figures')
     detail = f' {", ".join(detail_bits)} of maintenance, repair and torque data.' if detail_bits else ''
-    title_raw = str(metadata["title"]).strip()
+    title_raw = display_title.strip()
     lead = title_raw if title_text.endswith(("manual", "manuals")) else f"{title_raw} service manual"
     description = fit_description(
         f'{lead} for {subject or "this motorcycle"}{year_phrase}.{detail}'
@@ -735,7 +798,7 @@ def render_manual_page(
         raise BuildError(f"Could not read content for {manual.id}: {exc}") from exc
 
     content = demote_headings(content)
-    title = esc(fit_title(metadata["title"], suffix=f" | {site_title}"))
+    title = esc(fit_title(display_title, suffix=f" | {site_title}"))
     main = f"""  <main class="container service-manual-page">
     <div class="service-manual">
       <div class="service-manual-layout">
@@ -756,7 +819,7 @@ def render_manual_page(
           <nav class="service-manual-breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> / <a href="../index.html">Service manuals</a> / {esc(metadata["manufacturer"])} {esc(metadata["model"])}</nav>
           <header>
             <p class="service-manual-kicker">Service manual</p>
-            <h1 class="service-manual-title">{esc(metadata["title"])}</h1>
+            <h1 class="service-manual-title">{esc(display_title)}</h1>
             <p class="service-manual-subtitle">{esc(metadata["manufacturer"])} {esc(metadata["model"])} · {esc(display_value(metadata["years"]))}</p>
           </header>
           {render_metadata(manual)}
@@ -797,7 +860,7 @@ def render_manuals_index(
         coverage = display_value(metadata["coverage"])
         cards.append(f"""          <a class="service-manual-card" href="{quote(manual.id)}/index.html">
             <span class="service-manual-card-manufacturer">{esc(metadata["manufacturer"])}</span>
-            <span class="service-manual-card-title">{esc(metadata["title"])}</span>
+            <span class="service-manual-card-title">{esc(display_manual_title(metadata))}</span>
             <span class="service-manual-card-meta">{esc(metadata["model"])} · {esc(display_value(metadata["years"]))}{f' · {esc(metadata["edition"])}' if metadata["edition"] else ''}</span>
             <span class="service-manual-card-coverage">{esc(coverage)}</span>
           </a>""")
@@ -871,7 +934,7 @@ def render_manual_links_section(items: list[tuple[Manual, Association]]) -> str:
         links.append(
             f'<a href="../manuals/{quote(manual.id)}/index.html" '
             f'data-service-manual-id="{esc(manual.id)}" data-relation="{esc(association.relation)}">'
-            f'{esc(metadata["title"])}<span class="service-manual-link-meta">{esc(display_value(metadata["years"]))}</span></a>'
+            f'{esc(display_manual_title(metadata))}<span class="service-manual-link-meta">{esc(display_value(metadata["years"]))}</span></a>'
         )
     return (
         '      <section class="service-manual-links related-section" data-service-manual-links>\n'
@@ -935,7 +998,7 @@ def manual_search_entries(manuals: list[Manual]) -> list[dict[str, Any]]:
     for manual in manuals:
         metadata = manual.metadata
         base = [
-            "service manual", metadata["title"], metadata["manufacturer"], metadata["model"],
+            "service manual", display_manual_title(metadata), metadata["manufacturer"], metadata["model"],
             metadata["years"], metadata["language"], metadata["edition"],
         ]
         for chapter in metadata["chapters"]:
@@ -950,7 +1013,7 @@ def manual_search_entries(manuals: list[Manual]) -> list[dict[str, Any]]:
                     "type": "manual",
                     "id": f"manual:{manual.id}:{anchor_id}",
                     "manualId": manual.id,
-                    "title": f'{metadata["title"]}: {title_suffix}',
+                    "title": f'{display_manual_title(metadata)}: {title_suffix}',
                     "meta": (
                         f'{metadata["manufacturer"]} {metadata["model"]} · '
                         f'{display_value(metadata["years"])} · Service manual'
@@ -985,12 +1048,18 @@ def update_search_index(root: Path, manuals: list[Manual]) -> int:
     return len(generated)
 
 
-def render_manuals_sitemap(manuals: list[Manual], base_url: str) -> str:
+def render_manuals_sitemap(
+    manuals: list[Manual],
+    base_url: str,
+    duplicates: dict[str, str] | None = None,
+) -> str:
     lastmod = date.today().isoformat()
+    duplicates = duplicates or {}
     urls = [(f"{base_url}manuals/", "0.8")]
     urls.extend(
         (f"{base_url}manuals/{quote(manual.id)}/index.html", "0.7")
         for manual in manuals
+        if manual.id not in duplicates
     )
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
@@ -1051,12 +1120,16 @@ def build(root: Path = ROOT) -> dict[str, int]:
         or "© 2026 MotoX Wiki. Community-maintained motorcycle technical reference."
     )
     base_url = site_url(root)
+    duplicates = duplicate_manual_targets(manuals)
 
     for manual in manuals:
         page = manual.package / "index.html"
         write_text_if_changed(
             page,
-            render_manual_page(manual, site_title, footer_text, base_url),
+            render_manual_page(
+                manual, site_title, footer_text, base_url,
+                canonical_id=duplicates.get(manual.id),
+            ),
         )
     write_text_if_changed(
         root / "manuals" / "index.html",
@@ -1067,7 +1140,7 @@ def build(root: Path = ROOT) -> dict[str, int]:
     search_entries = update_search_index(root, manuals)
     write_text_if_changed(
         root / "sitemap-manuals.xml",
-        render_manuals_sitemap(manuals, base_url),
+        render_manuals_sitemap(manuals, base_url, duplicates),
     )
     update_sitemap_index(root, base_url)
 
