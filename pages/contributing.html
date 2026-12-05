@@ -4,23 +4,23 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Contributing to MotoX Wiki | MotoX Wiki</title>
-  <meta name="description" content="How to add or update motorcycle specifications.">
+  <meta name="description" content="How to add or update motorcycle specifications, verify data against a source, run the build and open a pull request.">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://motoxref.com/pages/contributing.html">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="MotoX Wiki">
   <meta property="og:title" content="Contributing to MotoX Wiki | MotoX Wiki">
-  <meta property="og:description" content="How to add or update motorcycle specifications.">
+  <meta property="og:description" content="How to add or update motorcycle specifications, verify data against a source, run the build and open a pull request.">
   <meta property="og:url" content="https://motoxref.com/pages/contributing.html">
   <meta property="og:image" content="https://motoxref.com/images/og-default.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Contributing to MotoX Wiki | MotoX Wiki">
-  <meta name="twitter:description" content="How to add or update motorcycle specifications.">
+  <meta name="twitter:description" content="How to add or update motorcycle specifications, verify data against a source, run the build and open a pull request.">
   <meta name="twitter:image" content="https://motoxref.com/images/og-default.png">
   <meta name="theme-color" content="#c2410c">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/site.min.css?v=12" id="mx-main-css" data-mx-shield-css="../css/main.css?v=39" fetchpriority="high">
-  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "Contributing to MotoX Wiki", "description": "How to add or update motorcycle specifications.", "url": "https://motoxref.com/pages/contributing.html", "image": ["https://motoxref.com/images/og-default.png"], "dateModified": "2026-11-22", "author": {"@type": "Organization", "name": "MotoX Wiki", "url": "https://motoxref.com"}, "publisher": {"@type": "Organization", "name": "MotoX Wiki", "url": "https://motoxref.com"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://motoxref.com/"}, {"@type": "ListItem", "position": 2, "name": "Reference", "item": "https://motoxref.com/pages.html"}, {"@type": "ListItem", "position": 3, "name": "Contributing to MotoX Wiki", "item": "https://motoxref.com/pages/contributing.html"}]}]</script>
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "Contributing to MotoX Wiki", "description": "How to add or update motorcycle specifications, verify data against a source, run the build and open a pull request.", "url": "https://motoxref.com/pages/contributing.html", "image": ["https://motoxref.com/images/og-default.png"], "dateModified": "2026-11-22", "author": {"@type": "Organization", "name": "MotoX Wiki", "url": "https://motoxref.com"}, "publisher": {"@type": "Organization", "name": "MotoX Wiki", "url": "https://motoxref.com"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://motoxref.com/"}, {"@type": "ListItem", "position": 2, "name": "Reference", "item": "https://motoxref.com/pages.html"}, {"@type": "ListItem", "position": 3, "name": "Contributing to MotoX Wiki", "item": "https://motoxref.com/pages/contributing.html"}]}]</script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3716738858398465"
      crossorigin="anonymous"></script>
 </head>
@@ -42,10 +42,41 @@
     <div class="bike-header">
       <div class="breadcrumb"><a href="../index.html">Home</a> / <a href="../pages.html">Reference</a> / Contributing to MotoX Wiki</div>
       <h1>Contributing to MotoX Wiki</h1>
-      <p class="bike-subtitle">How to add or update motorcycle specifications.</p>
+      <p class="bike-subtitle">How to add or update motorcycle specifications, verify data against a source, run the build and open a pull request.</p>
     </div>
     <article class="page-content article-content">
-      <h2>How to Contribute</h2><p>MotoX Wiki is community-maintained. You can contribute by:</p><ol><li>Forking the repository on GitHub</li><li>Editing <code>data/motorcycles.json</code>, <code>data/pages.json</code>, or <code>data/settings.json</code></li><li>Running <code>npm run build:data</code> to regenerate indexes and detail files</li><li>Committing changes and opening a pull request</li></ol><h2>Data Guidelines</h2><ul><li>Always include a reference (service manual, OEM documentation, manufacturer spec sheet)</li><li>Include year ranges and market/region when specs vary</li><li>Use standard units (Nm for torque, L for volume, hp/kW for power) with conversions in parentheses</li><li>Put general specs in <code>sections.general_specs</code> and service figures in <code>sections.service</code></li><li>Leave a field out rather than filling it with a generic value — an empty field is better than wrong data</li><li>Mark unverified data in the notes field or a custom section</li></ul>
+      <p>MotoX Wiki is community-maintained. The most useful contributions are verified specifications, corrections with a source, and new model entries that follow the existing data model.</p>
+
+<h2>How to contribute</h2>
+<ol>
+<li>Fork the repository on <a href="https://github.com/pusparajm/motox_wiki" rel="noopener">GitHub</a>.</li>
+<li>Edit <code>data/motorcycles.json</code> for model data, <code>data/pages.json</code> for reference pages, or <code>data/settings.json</code> for site settings.</li>
+<li>Run <code>npm run build:data</code> to regenerate indexes, per-model files and the search index.</li>
+<li>Run <code>npm run build:seo</code> and <code>npm run build:manuals</code> if the change affects generated pages.</li>
+<li>Commit the source and generated files, then open a pull request describing the source of the data.</li>
+</ol>
+
+<h2>What makes a good entry</h2>
+<ul>
+<li><strong>A source.</strong> Link or name the service manual, OEM documentation or manufacturer spec sheet. &ldquo;I read it on a forum&rdquo; is not enough for a torque or clearance figure.</li>
+<li><strong>The right model and market.</strong> Include the year range and region when specifications differ between markets or model years.</li>
+<li><strong>Consistent units.</strong> Use Nm for torque, litres for volume, and hp/kW for power, with conversions in parentheses where helpful.</li>
+<li><strong>The right section.</strong> Put general specifications in <code>sections.general_specs</code> and service figures in <code>sections.service</code>.</li>
+<li><strong>Honest gaps.</strong> Leave a field out rather than filling it with a generic value. An empty field is better than wrong data; mark unverified data in the notes field.</li>
+</ul>
+
+<h2>Corrections and safety-critical data</h2>
+<p>If a torque, brake or suspension figure looks wrong, say so with the source you are comparing against. Safety-critical corrections are reviewed first. Do not overwrite a sourced figure with an unsourced one, and do not remove a caveat because a different manual lists a single number.</p>
+
+<h2>Building and checking locally</h2>
+<p>Run <code>python3 -m http.server 8080</code> from the repository root to preview the site. The full pipeline is <code>npm run build</code>; individual steps are <code>build:data</code>, <code>build:css</code>, <code>build:seo</code>, <code>build:manuals</code> and <code>build:web</code>. Generated pages are tracked in the repository, so commit them with the source change rather than leaving the build output behind.</p>
+
+<h2>Related reference</h2>
+<ul>
+<li><a href="../reference/all-models.html">All models A&ndash;Z</a></li>
+<li><a href="../guides/index.html">Specification guides and comparisons</a></li>
+<li><a href="fastener-torque.html">Metric fastener torque guide</a></li>
+</ul>
     </article>
     <p class="data-note">Reference values are general guidance. Confirm torque and service limits against your owner's or workshop manual. Data updated 2026-11-22.</p>
   </main>

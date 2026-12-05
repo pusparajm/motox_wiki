@@ -4,7 +4,7 @@
       "id": "torque-conversion",
       "title": "Torque Unit Conversion",
       "slug": "torque-conversion",
-      "summary": "Quick reference for converting between Nm, kgf·m, ft·lb, and in·lb.",
+      "summary": "Convert motorcycle torque values between Nm, kgf·m, ft·lb and in·lb, with worked examples and rounding guidance.",
       "order": 1,
       "published": true
     },
@@ -12,7 +12,7 @@
       "id": "oil-grades",
       "title": "Motorcycle Oil Grades Explained",
       "slug": "oil-grades",
-      "summary": "Understanding SAE viscosity ratings, JASO MA/MA2, and API classifications.",
+      "summary": "Understand motorcycle oil grades: SAE viscosity, JASO MA/MA2/MB, API ratings, wet-clutch compatibility and how to choose the right oil.",
       "order": 2,
       "published": true
     },
@@ -20,7 +20,7 @@
       "id": "contributing",
       "title": "Contributing to MotoX Wiki",
       "slug": "contributing",
-      "summary": "How to add or update motorcycle specifications.",
+      "summary": "How to add or update motorcycle specifications, verify data against a source, run the build and open a pull request.",
       "order": 4,
       "published": true
     },
@@ -28,7 +28,7 @@
       "id": "fastener-torque",
       "title": "Metric Fastener Torque Guide",
       "slug": "fastener-torque",
-      "summary": "Typical dry torque values for common metric bolts and nuts by property class.",
+      "summary": "Typical dry torque values for metric bolts by property class, plus lubrication, thread and safety notes for motorcycle fasteners.",
       "order": 3,
       "published": true
     }

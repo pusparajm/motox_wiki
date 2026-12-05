@@ -6,7 +6,7 @@ A fast, lightweight motorcycle technical reference — engine and performance sp
 
 ## Coverage
 
-The catalogue currently contains **409 mass-produced motorcycles from 36 manufacturers**, spanning:
+The catalogue currently contains **4,719 mass-produced motorcycles from 94 manufacturers**, spanning:
 
 - Commuters, scooters and mini-bikes
 - Naked bikes, retro roadsters and scramblers
@@ -24,7 +24,7 @@ Manufacturers covered include Aprilia, Ather, Bajaj, Benelli, BMW, BSA, CFMOTO, 
 ## Features
 
 - **Lightweight** — vanilla HTML/CSS/JS with [Pico CSS](https://picocss.com/). No React, Vue, or runtime framework.
-- **Complete catalogue** — browse all 409 models with make, category, text, and sort filters.
+- **Complete catalogue** — browse all 4,719 models with make, category, text, and sort filters.
 - **Smart search** — tokenized multi-word matching, common nicknames and aliases (Fireblade, Busa, Gixxer), typo tolerance, and suggested searches when nothing matches.
 - **Expandable specs** — JSON-driven sections for key-value fields, tables and custom HTML blocks.
 - **Related models** — each detail page links to other variants and models in the same family.
