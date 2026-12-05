@@ -1,0 +1,140 @@
+{
+ "schema_version": "1.0",
+ "input_format": "site_audit",
+ "segment": null,
+ "coverage_note": "基于样本,优先级不可外推到未爬取页面(Ryte/Botify 口径)",
+ "market": "en",
+ "limits": {
+  "title": {
+   "unit": "chars",
+   "min": 20,
+   "max": 60,
+   "ideal_min": null
+  },
+  "description": {
+   "unit": "chars",
+   "min": 77,
+   "max": 155
+  }
+ },
+ "urls_refused": 0,
+ "urls_matched_segment": 5,
+ "urls_total": 5,
+ "fix_now": [
+  {
+   "rule": "title_short",
+   "category": "meta_tags",
+   "severity": "WARN",
+   "hit_urls": 4,
+   "total_urls": 5,
+   "impact": 1.6,
+   "amplifier": null,
+   "conditional": null,
+   "fix_instruction": "title<50 chars:扩到 50-60 chars(保留主关键词,自然语句)(en 市场阈值,本套件口径;Google 对 title/description 无字数要求,按设备宽度截断)",
+   "url_query": [
+    "https://motoxref.com/pages.html",
+    "https://motoxref.com/pages/contributing.html",
+    "https://motoxref.com/pages/fastener-torque.html",
+    "https://motoxref.com/pages/oil-grades.html"
+   ]
+  },
+  {
+   "rule": "desc_short",
+   "category": "meta_tags",
+   "severity": "WARN",
+   "hit_urls": 2,
+   "total_urls": 5,
+   "impact": 0.8,
+   "amplifier": null,
+   "conditional": null,
+   "fix_instruction": "description<77 chars:扩到 77-155 chars(补齐利益点+CTA)(en 市场阈值,本套件口径;Google 对 title/description 无字数要求,按设备宽度截断)",
+   "url_query": [
+    "https://motoxref.com/pages/contributing.html",
+    "https://motoxref.com/pages/oil-grades.html"
+   ]
+  },
+  {
+   "rule": "thin_content",
+   "category": "content",
+   "severity": "WARN",
+   "hit_urls": 1,
+   "total_urls": 5,
+   "impact": 0.4,
+   "amplifier": null,
+   "conditional": {
+    "question": "模板页(联系/法务/登录)词数低是合理的——命中后先分型再修",
+    "needs_human": false
+   },
+   "fix_instruction": "thin content<100 词:增补实质内容(模板页除外)【本套件口径,参照 SEO 工具常见阈值;非 Google 规定】",
+   "url_query": [
+    "https://motoxref.com/"
+   ]
+  }
+ ],
+ "explore": [],
+ "no_hit_rules": [
+  "canonical_invalid",
+  "desc_missing",
+  "fetch_error",
+  "h1_missing",
+  "noindex_intent",
+  "staging_exposed",
+  "title_missing",
+  "url_long"
+ ],
+ "degraded_rules": [
+  {
+   "rule": "depth_deep",
+   "reason": "缺 depth 数据(输入 audit 无该页面级字段),规则未生效"
+  },
+  {
+   "rule": "inlinks_low",
+   "reason": "缺 inlinks 数据(输入 audit 无该页面级字段),规则未生效"
+  },
+  {
+   "rule": "duplicate_body",
+   "reason": "缺 similarity 数据(输入 audit 无该页面级字段),规则未生效"
+  },
+  {
+   "rule": "canonical_mismatch",
+   "reason": "缺 canonical_similarity 数据(输入 audit 无该页面级字段),规则未生效"
+  },
+  {
+   "rule": "canonical_pagerank",
+   "reason": "缺 canonical_other 数据(输入 audit 无该页面级字段),规则未生效"
+  },
+  {
+   "rule": "redirect_canonical_conflict",
+   "reason": "缺 redirect_and_canonical_other 数据(输入 audit 无该页面级字段),规则未生效"
+  },
+  {
+   "rule": "not_indexed_with_traffic",
+   "reason": "缺 not_indexed 数据(输入 audit 无该页面级字段),规则未生效"
+  }
+ ],
+ "degradation_notes": [],
+ "context": {
+  "gsc": false,
+  "pagerank_compare": false,
+  "field_coverage": {
+   "canonical_other": 0,
+   "canonical_pagerank": 0,
+   "canonical_similarity": 0,
+   "canonical_target": 0,
+   "depth": 0,
+   "desc_len": 5,
+   "gsc_clicks": 0,
+   "indexed": 0,
+   "inlinks": 0,
+   "noindex": 5,
+   "not_indexed": 0,
+   "pagerank": 0,
+   "redirect": 0,
+   "redirect_and_canonical_other": 0,
+   "similarity": 0,
+   "title_len": 5,
+   "url_len": 5,
+   "words": 5
+  }
+ }
+}

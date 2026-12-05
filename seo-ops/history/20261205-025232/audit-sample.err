@@ -1,0 +1,633 @@
+
+== https://motoxref.com/ ==
+[WARN] title: 61 chars 超上限 60()
+[WARN] description: 159 chars 超上限 155
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[WARN] content: 词数 91 <200(soft-thin)
+[INFO] headings: H2 仅 1 个(<2)——AI 分块依赖标题层级(H1==1 且 H2>=2)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 7.1% <10%(阈值自定,官方未公开)
+meta: {"title": "Motorcycle Specifications Database — 4719 Models | MotoX Wiki", "title_len": "61 chars/60", "desc_len": "159 chars/155", "words": 91, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 70/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✓, bluf:✓]
+
+== https://motoxref.com/motorcycle.html ==
+[WARN] h1: 无 H1
+[WARN] og: og:image 缺失
+[INFO] og: og:url 与 canonical 不一致: og:url=https://motoxref.com/motorcycle.html / canonical=https://motoxref.com/(Ahrefs Open Graph URL not matching canonical)
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[WARN] content: 词数 9 <200(soft-thin)
+[WARN] schema: 无 JSON-LD
+[INFO] rendering: 无 noscript 回退(或去标签文本≤20 字)——无 JS 客户端拿到空页
+[INFO] rendering: 服务端内容弱:纯文本 82 字(需>500)
+[INFO] headings: H2 仅 0 个(<2)——AI 分块依赖标题层级(H1==1 且 H2>=2)
+[INFO] bluf: BLUF 密度不足,答案前置可提升 AI 引用
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 7.9% <10%(阈值自定,官方未公开)
+meta: {"title": "Motorcycle Specifications — MotoX Wiki", "title_len": "38 chars/60", "desc_len": "93 chars/155", "words": 9, "h1": 0, "jsonld": 0, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 70/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✓, bluf:✗]
+
+== https://motoxref.com/pages.html ==
+[WARN] description: 175 chars 超上限 155
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[WARN] schema: 无 JSON-LD
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Motorcycle Reference — MotoX Wiki", "title_len": "33 chars/60", "desc_len": "175 chars/155", "words": 282, "h1": 1, "jsonld": 0, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/search.html ==
+[WARN] title: 19 chars <20
+[WARN] description: 62 chars 低于下限 77(本套件口径)
+[WARN] canonical: 缺失
+[CRITICAL] robots: noindex
+[WARN] og: og:title 缺失
+[WARN] og: og:description 缺失
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter:card 缺失(X 卡片;X 会回落用 og:*,Ahrefs X (Twitter) card missing)
+[WARN] content: 词数 12 <200(soft-thin)
+[WARN] schema: 无 JSON-LD
+[INFO] rendering: 无 noscript 回退(或去标签文本≤20 字)——无 JS 客户端拿到空页
+[INFO] rendering: 服务端内容弱:纯文本 91 字(需>500)
+[INFO] headings: H2 仅 0 个(<2)——AI 分块依赖标题层级(H1==1 且 H2>=2)
+[INFO] bluf: BLUF 密度不足,答案前置可提升 AI 引用
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Search — MotoX Wiki", "title_len": "19 chars/60", "desc_len": "62 chars/155", "words": 12, "h1": 1, "jsonld": 0, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✗]
+
+== https://motoxref.com/guides/ ==
+[WARN] headings: 跳级 h2→h4
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Motorcycle Specs Guides, Charts & Comparisons | MotoX Wiki", "title_len": "58 chars/60", "desc_len": "127 chars/155", "words": 2359, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/motorcycle/adly-100-cat-2001-2008-global.html ==
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "ADLY 100 Cat (2001–2008) Brake Pads & Fitment | MotoX Wiki", "title_len": "58 chars/60", "desc_len": "137 chars/155", "words": 220, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/motorcycle/benelli-trk-502-2017-present-global.html ==
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Benelli TRK 502 (2017–Present) Specs & Torque | MotoX Wiki", "title_len": "58 chars/60", "desc_len": "114 chars/155", "words": 1015, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/motorcycle/bmw-r-1150-r-rockster-2003-2005-global.html ==
+[WARN] title: 67 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "BMW R 1150 R Rockster (2003–2005) Brake Pads & Fitment | MotoX Wiki", "title_len": "67 chars/60", "desc_len": "100 chars/155", "words": 249, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/motorcycle/cpi-200-x-large-2002-2003-global.html ==
+[WARN] title: 61 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "CPI 200 X-Large (2002–2003) Brake Pads & Fitment | MotoX Wiki", "title_len": "61 chars/60", "desc_len": "140 chars/155", "words": 228, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/motorcycle/ducati-600-ss-supersport-1995-2000-global.html ==
+[WARN] title: 70 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Ducati 600 SS Supersport (1995–2000) Brake Pads & Fitment | MotoX Wiki", "title_len": "70 chars/60", "desc_len": "107 chars/155", "words": 235, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/motorcycle/fantic-xef-450-rally-2022-2023-global.html ==
+[WARN] title: 69 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Fantic XEF 450 Rally (2022–Present) Brake Pads & Fitment | MotoX Wiki", "title_len": "69 chars/60", "desc_len": "141 chars/155", "words": 456, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/motorcycle/harley-davidson-flstc-1584-heritage-softail-classic-2007-2011-global.html ==
+[WARN] title: 97 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Harley-Davidson FLSTC 1584 Heritage Softail Classic (2007–2011) Brake Pads & Fitment | MotoX Wiki", "title_len": "97 chars/60", "desc_len": "128 chars/155", "words": 281, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/motorcycle/honda-atc-90-k1-k2-k3-1973-1978-global.html ==
+[WARN] title: 69 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Honda ATC 90 K1, K2, K3 (1973–1978) Brake Pads & Fitment | MotoX Wiki", "title_len": "69 chars/60", "desc_len": "146 chars/155", "words": 242, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/motorcycle/honda-crf-230-m-2009-2012-global.html ==
+[WARN] title: 61 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Honda CRF 230 M (2009–2012) Brake Pads & Fitment | MotoX Wiki", "title_len": "61 chars/60", "desc_len": "137 chars/155", "words": 315, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/motorcycle/honda-vf-750-f-1983-1984-global.html ==
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Honda VF 750 F (1983–1984) Brake Pads & Fitment | MotoX Wiki", "title_len": "60 chars/60", "desc_len": "150 chars/155", "words": 261, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/motorcycle/husqvarna-svartpilen-801-2024-present-global.html ==
+[WARN] title: 81 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Husqvarna Svartpilen 801 (2024–Present) Oil Capacity, Specs & Torque | MotoX Wiki", "title_len": "81 chars/60", "desc_len": "120 chars/155", "words": 853, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/motorcycle/italjet-500-dragster-2023-2023-global.html ==
+[WARN] title: 61 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Italjet 500 Dragster (2023) Brake Pads & Fitment | MotoX Wiki", "title_len": "61 chars/60", "desc_len": "133 chars/155", "words": 501, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/motorcycle/kawasaki-ninja-1100sx-2025-present-global.html ==
+[WARN] title: 78 chars 超上限 60()
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Kawasaki Ninja 1100SX (2025–Present) Oil Capacity, Specs & Torque | MotoX Wiki", "title_len": "78 chars/60", "desc_len": "117 chars/155", "words": 926, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/motorcycle/ktm-350-country-cross-1985-1985-global.html ==
+[WARN] title: 62 chars 超上限 60()
+[WARN] description: 156 chars 超上限 155
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "KTM 350 Country Cross (1985) Brake Pads & Fitment | MotoX Wiki", "title_len": "62 chars/60", "desc_len": "156 chars/155", "words": 230, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/motorcycle/ktm-xcf-w-500-2012-2017-global.html ==
+[WARN] description: 156 chars 超上限 155
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "KTM XCF-W 500 (2012–2017) Brake Pads & Fitment | MotoX Wiki", "title_len": "59 chars/60", "desc_len": "156 chars/155", "words": 240, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/motorcycle/moto-guzzi-1400-california-touring-se-2016-2017-global.html ==
+[WARN] title: 83 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Moto Guzzi 1400 California Touring SE (2016–2017) Brake Pads & Fitment | MotoX Wiki", "title_len": "83 chars/60", "desc_len": "118 chars/155", "words": 262, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/motorcycle/mz-660-muz-skorpion-replica-1997-1999-global.html ==
+[WARN] title: 75 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Mz 660 (MUZ) Skorpion Replica (1997–1999) Brake Pads & Fitment | MotoX Wiki", "title_len": "75 chars/60", "desc_len": "107 chars/155", "words": 247, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/motorcycle/suzuki-dr-200-se-1996-2013-global.html ==
+[WARN] title: 62 chars 超上限 60()
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Suzuki DR 200 SE (1996–2013) Brake Pads & Fitment | MotoX Wiki", "title_len": "62 chars/60", "desc_len": "112 chars/155", "words": 271, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/motorcycle/suzuki-sp-125-1982-1988-global.html ==
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Suzuki SP 125 (1982–1988) Brake Pads & Fitment | MotoX Wiki", "title_len": "59 chars/60", "desc_len": "107 chars/155", "words": 260, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/motorcycle/tgb-125-x-motion-2008-2012-global.html ==
+[WARN] title: 62 chars 超上限 60()
+[WARN] description: 157 chars 超上限 155
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "TGB 125 X-Motion (2008–2012) Brake Pads & Fitment | MotoX Wiki", "title_len": "62 chars/60", "desc_len": "157 chars/155", "words": 239, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/motorcycle/triumph-scrambler-1200-xe-2019-present-global.html ==
+[WARN] title: 82 chars 超上限 60()
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Triumph Scrambler 1200 XE (2019–Present) Oil Capacity, Specs & Torque | MotoX Wiki", "title_len": "82 chars/60", "desc_len": "121 chars/155", "words": 1039, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/motorcycle/yamaha-fz-750-genesis-1986-1992-global.html ==
+[WARN] title: 67 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Yamaha FZ 750 Genesis (1986–1992) Brake Pads & Fitment | MotoX Wiki", "title_len": "67 chars/60", "desc_len": "125 chars/155", "words": 285, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/motorcycle/yamaha-xs-400-sg-sh-sf-1980-1981-global.html ==
+[WARN] title: 70 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Yamaha XS 400 SG, SH, SF (1980–1981) Brake Pads & Fitment | MotoX Wiki", "title_len": "70 chars/60", "desc_len": "112 chars/155", "words": 279, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/motorcycle/zontes-703f-2024-present-global.html ==
+[WARN] title: 68 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Zontes 703F (2024–Present) Oil Capacity, Specs & Torque | MotoX Wiki", "title_len": "68 chars/60", "desc_len": "115 chars/155", "words": 961, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/guides/600cc-sportbikes.html ==
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 7.6% <10%(阈值自定,官方未公开)
+meta: {"title": "600cc Sportbikes Compared — Specs & Comparison | MotoX Wiki", "title_len": "59 chars/60", "desc_len": "120 chars/155", "words": 908, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 70/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✓, bluf:✓]
+
+== https://motoxref.com/guides/best-beginner-motorcycles.html ==
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] headings: H2 仅 1 个(<2)——AI 分块依赖标题层级(H1==1 且 H2>=2)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 0.9% <10%(阈值自定,官方未公开)
+meta: {"title": "Best Beginner Motorcycles | MotoX Wiki", "title_len": "38 chars/60", "desc_len": "124 chars/155", "words": 1958, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 70/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✓, bluf:✓]
+
+== https://motoxref.com/guides/bmw-r-1250-gs-vs-ktm-1290-super-adventure-s.html ==
+[WARN] title: 77 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "BMW R 1250 GS vs KTM 1290 Super Adventure S — Specs & Comparison | MotoX Wiki", "title_len": "77 chars/60", "desc_len": "149 chars/155", "words": 821, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/guides/hero-xtreme-250r-2025-present-india-service-data.html ==
+[WARN] title: 85 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Hero Xtreme 250R Service Data — Oil Capacity, Torque Specs & Maintenance | MotoX Wiki", "title_len": "85 chars/60", "desc_len": "125 chars/155", "words": 601, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/guides/honda-cb650r-vs-yamaha-mt-07.html ==
+[WARN] title: 62 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Honda CB650R vs Yamaha MT-07 — Specs & Comparison | MotoX Wiki", "title_len": "62 chars/60", "desc_len": "128 chars/155", "words": 735, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/guides/kawasaki-kx450-vs-ktm-450-sx-f.html ==
+[WARN] title: 64 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Kawasaki KX450 vs KTM 450 SX-F — Specs & Comparison | MotoX Wiki", "title_len": "64 chars/60", "desc_len": "127 chars/155", "words": 671, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/guides/ktm-390-duke-vs-yamaha-mt-03.html ==
+[WARN] title: 62 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "KTM 390 Duke vs Yamaha MT-03 — Specs & Comparison | MotoX Wiki", "title_len": "62 chars/60", "desc_len": "130 chars/155", "words": 720, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/guides/parts-fitment-codes.html ==
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 0.2% <10%(阈值自定,官方未公开)
+meta: {"title": "Motorcycle Parts & Fitment Codes | MotoX Wiki", "title_len": "45 chars/60", "desc_len": "120 chars/155", "words": 13367, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 70/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✓, bluf:✓]
+
+== https://motoxref.com/guides/suzuki-gsx-8s-2023-present-service-data.html ==
+[WARN] title: 82 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Suzuki GSX-8S Service Data — Oil Capacity, Torque Specs & Maintenance | MotoX Wiki", "title_len": "82 chars/60", "desc_len": "122 chars/155", "words": 588, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/guides/under-500cc-tourers.html ==
+[WARN] title: 74 chars 超上限 60()
+[WARN] description: 170 chars 超上限 155
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 7.7% <10%(阈值自定,官方未公开)
+meta: {"title": "Under 500cc Touring Motorcycles Compared — Specs & Comparison | MotoX Wiki", "title_len": "74 chars/60", "desc_len": "170 chars/155", "words": 999, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 70/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✓, bluf:✓]
+
+== https://motoxref.com/guides/yamaha-yz450f-vs-ktm-450-sx-f.html ==
+[WARN] title: 63 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Yamaha YZ450F vs KTM 450 SX-F — Specs & Comparison | MotoX Wiki", "title_len": "63 chars/60", "desc_len": "134 chars/155", "words": 684, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/manuals/ ==
+[WARN] description: 58 chars 低于下限 77(本套件口径)
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] headings: H2 仅 0 个(<2)——AI 分块依赖标题层级(H1==1 且 H2>=2)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 0.6% <10%(阈值自定,官方未公开)
+meta: {"title": "Service Manuals | MotoX Wiki", "title_len": "28 chars/60", "desc_len": "58 chars/155", "words": 3674, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 70/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✓, bluf:✓]
+
+== https://motoxref.com/manuals/yamaha-wr-125-1991-2002-6fe7eb08-service/index.html ==
+[WARN] h1: 10 个 H1
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] links: 118 链接 >100(工具约定,非 Google 要求)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 5.2% <10%(阈值自定,官方未公开)
+[WARN] content: 词数 57246 >15000 内容过长(AI 上下文过载,阈值自定[推断])
+meta: {"title": "Yamaha WR125-SERVICE-MANUAL | MotoX Wiki", "title_len": "40 chars/60", "desc_len": "117 chars/155", "words": 57246, "h1": 10, "jsonld": 1, "links": 118, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 55/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✗, bluf:✓]
+
+== https://motoxref.com/manuals/bmw-k1100rt-r1100rs-r850-1100gs-r850-1100r-596ebae8-service/index.html ==
+[WARN] h1: 198 个 H1
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] links: 318 链接 >100(工具约定,非 Google 要求)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 7.9% <10%(阈值自定,官方未公开)
+[WARN] content: 词数 43394 >15000 内容过长(AI 上下文过载,阈值自定[推断])
+meta: {"title": "BMW_R1100RT RS GS R Repair_Manual_2000 | MotoX Wiki", "title_len": "51 chars/60", "desc_len": "101 chars/155", "words": 43394, "h1": 198, "jsonld": 1, "links": 318, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 55/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✗, bluf:✓]
+
+== https://motoxref.com/manuals/barossa-sanyang-nca250-engine-b44b4b35-service/index.html ==
+[WARN] title: 61 chars 超上限 60()
+[WARN] h1: 12 个 H1
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] links: 171 链接 >100(工具约定,非 Google 要求)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Barossa SANYANG NCA250. - WORKSHOP MANUAL ENGINE | MotoX Wiki", "title_len": "61 chars/60", "desc_len": "107 chars/155", "words": 9854, "h1": 12, "jsonld": 1, "links": 171, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/manuals/harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service/index.html ==
+[WARN] title: 71 chars 超上限 60()
+[WARN] h1: 10 个 H1
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[WARN] size: HTML 2.0MB >2MB(Googlebot 只抓前 2MB;Ahrefs Oversized HTML / HTML file size too large)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 9.4% <10%(阈值自定,官方未公开)
+[WARN] content: 词数 240285 >15000 内容过长(AI 上下文过载,阈值自定[推断])
+meta: {"title": "Harley Davidson 1999-2005 Harley Dyna Models Repair Manual | MotoX Wiki", "title_len": "71 chars/60", "desc_len": "149 chars/155", "words": 240285, "h1": 10, "jsonld": 1, "links": 67, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 55/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✗, bluf:✓]
+
+== https://motoxref.com/manuals/harley-davidson-harley-davidson-softail-2007-9205681e-service/index.html ==
+[WARN] h1: 13 个 H1
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] links: 657 链接 >100(工具约定,非 Google 要求)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 7.7% <10%(阈值自定,官方未公开)
+[WARN] content: 词数 165343 >15000 内容过长(AI 上下文过载,阈值自定[推断])
+meta: {"title": "Harley Davidson Softail Service Manual 2007 | MotoX Wiki", "title_len": "56 chars/60", "desc_len": "108 chars/155", "words": 165343, "h1": 13, "jsonld": 1, "links": 657, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 55/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✗, bluf:✓]
+
+== https://motoxref.com/manuals/honda-reparaturhandbuch-honda-xl250s-78-81-xl250r-82-83-14d97cbc-service/index.html ==
+[WARN] title: 70 chars 超上限 60()
+[WARN] h1: 5 个 H1
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[WARN] lang: html lang='und' 无效: 语言码 'und' 非 ISO 639-1 双字母 (eng/jp 之类非法)(Ahrefs HTML lang attribute invalid)
+[INFO] links: 138 链接 >100(工具约定,非 Google 要求)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 8.1% <10%(阈值自定,官方未公开)
+[WARN] content: 词数 45663 >15000 内容过长(AI 上下文过载,阈值自定[推断])
+meta: {"title": "Honda - Reparaturhandbuch Honda XL250S 78-81 XL250R 82-83 | MotoX Wiki", "title_len": "70 chars/60", "desc_len": "139 chars/155", "words": 45663, "h1": 5, "jsonld": 1, "links": 138, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 55/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✗, bluf:✓]
+
+== https://motoxref.com/manuals/malaguti-f-12-79f5bc8f-service/index.html ==
+[WARN] description: 67 chars 低于下限 77(本套件口径)
+[WARN] h1: 2 个 H1
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[WARN] lang: html lang='mul' 无效: 语言码 'mul' 非 ISO 639-1 双字母 (eng/jp 之类非法)(Ahrefs HTML lang attribute invalid)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 1.8% <10%(阈值自定,官方未公开)
+[WARN] content: 词数 146932 >15000 内容过长(AI 上下文过载,阈值自定[推断])
+meta: {"title": "Malaguti_F12_Service_Manual | MotoX Wiki", "title_len": "40 chars/60", "desc_len": "67 chars/155", "words": 146932, "h1": 2, "jsonld": 1, "links": 4, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 55/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✗, bluf:✓]
+
+== https://motoxref.com/manuals/piaggio-gts250-a476b596-service/index.html ==
+[WARN] description: 71 chars 低于下限 77(本套件口径)
+[WARN] h1: 10 个 H1
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] links: 520 链接 >100(工具约定,非 Google 要求)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[WARN] content: 词数 42749 >15000 内容过长(AI 上下文过载,阈值自定[推断])
+meta: {"title": "Vespa - gts250_workshop_manual | MotoX Wiki", "title_len": "43 chars/60", "desc_len": "71 chars/155", "words": 42749, "h1": 10, "jsonld": 1, "links": 520, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 70/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✗, bluf:✓]
+
+== https://motoxref.com/manuals/triumph-rocket-iii-2bd7c5a6-service/index.html ==
+[WARN] description: 74 chars 低于下限 77(本套件口径)
+[WARN] h1: 2 个 H1
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] links: 267 链接 >100(工具约定,非 Google 要求)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 6.3% <10%(阈值自定,官方未公开)
+[WARN] content: 词数 85140 >15000 内容过长(AI 上下文过载,阈值自定[推断])
+meta: {"title": "Triumph-rocket-service-manual | MotoX Wiki", "title_len": "42 chars/60", "desc_len": "74 chars/155", "words": 85140, "h1": 2, "jsonld": 1, "links": 267, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 55/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✗, bluf:✓]
+
+== https://motoxref.com/manuals/yamaha-xjr1300-l-99-cc26e5d1-service/index.html ==
+[WARN] h1: 12 个 H1
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] links: 242 链接 >100(工具约定,非 Google 要求)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 9.3% <10%(阈值自定,官方未公开)
+[WARN] content: 词数 50211 >15000 内容过长(AI 上下文过载,阈值自定[推断])
+meta: {"title": "Yamaha_XJR1300(L)_'99_Service_Manual | MotoX Wiki", "title_len": "49 chars/60", "desc_len": "84 chars/155", "words": 50211, "h1": 12, "jsonld": 1, "links": 242, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 55/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✗, bluf:✓]
+
+== https://motoxref.com/manuals/yamaha-2001-yz250-n-lc-3677059e-service/index.html ==
+[WARN] description: 65 chars 低于下限 77(本套件口径)
+[WARN] h1: 30 个 H1
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)
+[WARN] lang: html lang='mul' 无效: 语言码 'mul' 非 ISO 639-1 双字母 (eng/jp 之类非法)(Ahrefs HTML lang attribute invalid)
+[INFO] links: 274 链接 >100(工具约定,非 Google 要求)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 4.2% <10%(阈值自定,官方未公开)
+[WARN] content: 词数 172536 >15000 内容过长(AI 上下文过载,阈值自定[推断])
+meta: {"title": "Yamaha 2001 YZ250(N)LC | MotoX Wiki", "title_len": "35 chars/60", "desc_len": "65 chars/155", "words": 172536, "h1": 30, "jsonld": 1, "links": 274, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 55/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✗, bluf:✓]
+
+== https://motoxref.com/reference/all-models.html ==
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 1.0% <10%(阈值自定,官方未公开)
+[WARN] content: 词数 28593 >15000 内容过长(AI 上下文过载,阈值自定[推断])
+meta: {"title": "All Motorcycle Models A–Z | MotoX Wiki", "title_len": "38 chars/60", "desc_len": "115 chars/155", "words": 28593, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 55/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✗, bluf:✓]
+
+== https://motoxref.com/reference/brand-bimota.html ==
+[WARN] title: 68 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 1.5% <10%(阈值自定,官方未公开)
+meta: {"title": "Bimota Motorcycles — Specs, Oil Capacity & Service Data | MotoX Wiki", "title_len": "68 chars/60", "desc_len": "101 chars/155", "words": 614, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 70/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✓, bluf:✓]
+
+== https://motoxref.com/reference/brand-cpi.html ==
+[WARN] title: 65 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 2.8% <10%(阈值自定,官方未公开)
+meta: {"title": "CPI Motorcycles — Specs, Oil Capacity & Service Data | MotoX Wiki", "title_len": "65 chars/60", "desc_len": "98 chars/155", "words": 346, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 70/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✓, bluf:✓]
+
+== https://motoxref.com/reference/brand-harley-davidson.html ==
+[WARN] title: 77 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 0.3% <10%(阈值自定,官方未公开)
+meta: {"title": "Harley-Davidson Motorcycles — Specs, Oil Capacity & Service Data | MotoX Wiki", "title_len": "77 chars/60", "desc_len": "110 chars/155", "words": 4662, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 70/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✓, bluf:✓]
+
+== https://motoxref.com/reference/brand-jotagas.html ==
+[WARN] title: 69 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[WARN] content: 词数 171 <200(soft-thin)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 7.2% <10%(阈值自定,官方未公开)
+meta: {"title": "Jotagas Motorcycles — Specs, Oil Capacity & Service Data | MotoX Wiki", "title_len": "69 chars/60", "desc_len": "102 chars/155", "words": 171, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 70/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✓, bluf:✓]
+
+== https://motoxref.com/reference/brand-mondial.html ==
+[WARN] title: 69 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[WARN] content: 词数 166 <200(soft-thin)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 7.2% <10%(阈值自定,官方未公开)
+meta: {"title": "Mondial Motorcycles — Specs, Oil Capacity & Service Data | MotoX Wiki", "title_len": "69 chars/60", "desc_len": "102 chars/155", "words": 166, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 70/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✓, bluf:✓]
+
+== https://motoxref.com/reference/brand-ossa.html ==
+[WARN] title: 66 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[WARN] content: 词数 191 <200(soft-thin)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 6.1% <10%(阈值自定,官方未公开)
+meta: {"title": "Ossa Motorcycles — Specs, Oil Capacity & Service Data | MotoX Wiki", "title_len": "66 chars/60", "desc_len": "99 chars/155", "words": 191, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 70/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✓, bluf:✓]
+
+== https://motoxref.com/reference/brand-suzuki.html ==
+[WARN] title: 68 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 0.3% <10%(阈值自定,官方未公开)
+meta: {"title": "Suzuki Motorcycles — Specs, Oil Capacity & Service Data | MotoX Wiki", "title_len": "68 chars/60", "desc_len": "101 chars/155", "words": 3850, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 70/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✓, bluf:✓]
+
+== https://motoxref.com/reference/brand-vertigo.html ==
+[WARN] title: 69 chars 超上限 60()
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[WARN] content: 词数 166 <200(soft-thin)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 7.9% <10%(阈值自定,官方未公开)
+meta: {"title": "Vertigo Motorcycles — Specs, Oil Capacity & Service Data | MotoX Wiki", "title_len": "69 chars/60", "desc_len": "102 chars/155", "words": 166, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 70/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✓, bluf:✓]
+
+== https://motoxref.com/reference/tyre-size-finder.html ==
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[INFO] headings: H2 仅 0 个(<2)——AI 分块依赖标题层级(H1==1 且 H2>=2)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 0.1% <10%(阈值自定,官方未公开)
+meta: {"title": "Motorcycle Tyre Size Finder | MotoX Wiki", "title_len": "40 chars/60", "desc_len": "104 chars/155", "words": 9599, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 70/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✓, bluf:✓]
+
+== https://motoxref.com/pages/contributing.html ==
+[WARN] description: 47 chars 低于下限 77(本套件口径)
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[WARN] content: 词数 187 <200(soft-thin)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Contributing to MotoX Wiki | MotoX Wiki", "title_len": "39 chars/60", "desc_len": "47 chars/155", "words": 187, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/pages/oil-grades.html ==
+[WARN] description: 74 chars 低于下限 77(本套件口径)
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[WARN] content: 词数 170 <200(soft-thin)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+meta: {"title": "Motorcycle Oil Grades Explained | MotoX Wiki", "title_len": "44 chars/60", "desc_len": "74 chars/155", "words": 170, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 85/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✓, content_length:✓, bluf:✓]
+
+== https://motoxref.com/pages/torque-conversion.html ==
+[WARN] description: 67 chars 低于下限 77(本套件口径)
+[WARN] og: og:image 缺失
+[INFO] twitter: twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)
+[WARN] content: 词数 132 <200(soft-thin)
+[INFO] headings: H2 仅 1 个(<2)——AI 分块依赖标题层级(H1==1 且 H2>=2)
+[INFO] llms.txt: /llms.txt 不可达(HTTP 404)
+[INFO] semantic-html: 语义 HTML 比值 8.3% <10%(阈值自定,官方未公开)
+meta: {"title": "Torque Unit Conversion | MotoX Wiki", "title_len": "35 chars/60", "desc_len": "67 chars/155", "words": 132, "h1": 1, "jsonld": 1, "links": 0, "serp_title_check": {"checked": false, "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"}}
+ai_search_health: 70/100 [bots:✓, llms_txt:✗, freshness:✓, semantic_html:✗, content_length:✓, bluf:✓]
+
+## findings 汇总(受影响面;分母=本次已审计 65 页,拒审已剔除,非全站)
+| 规则 | 级别 | 受影响面 |
+| --- | --- | --- |
+| robots-noindex | CRITICAL | 1/65 页(1.5%) |
+| og-image-missing | WARN | 61/65 页(93.8%) |
+| title-too-long | WARN | 39/65 页(60%) |
+| content-too-long | WARN | 11/65 页(16.9%) |
+| h1-multiple | WARN | 11/65 页(16.9%) |
+| content-thin | WARN | 10/65 页(15.4%) |
+| description-too-short | WARN | 9/65 页(13.8%) |
+| description-too-long | WARN | 6/65 页(9.2%) |
+| lang-invalid | WARN | 3/65 页(4.6%) |
+| schema-jsonld-missing | WARN | 3/65 页(4.6%) |
+| canonical-missing | WARN | 1/65 页(1.5%) |
+| h1-missing | WARN | 1/65 页(1.5%) |
+| headings-skip-level | WARN | 1/65 页(1.5%) |
+| og-description-missing | WARN | 1/65 页(1.5%) |
+| og-title-missing | WARN | 1/65 页(1.5%) |
+| size-html-too-large | WARN | 1/65 页(1.5%) |
+| title-too-short | WARN | 1/65 页(1.5%) |
+| llms-txt-unreachable | INFO | 65/65 页(100%) |
+| twitter-card-incomplete | INFO | 64/65 页(98.5%) |
+| semantic-html-low | INFO | 27/65 页(41.5%) |
+| links-too-many | INFO | 9/65 页(13.8%) |
+| headings-h2-few | INFO | 7/65 页(10.8%) |
+| bluf-low | INFO | 2/65 页(3.1%) |
+| rendering-no-noscript | INFO | 2/65 页(3.1%) |
+| rendering-weak-server-content | INFO | 2/65 页(3.1%) |
+| og-url-canonical-mismatch | INFO | 1/65 页(1.5%) |
+| twitter-card-missing | INFO | 1/65 页(1.5%) |
+[跳过] title-serp-mismatch: 未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查

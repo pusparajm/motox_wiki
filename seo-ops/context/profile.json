@@ -1,0 +1,477 @@
+{
+ "schema": 1,
+ "version": 19,
+ "created": "2026-12-04T21:17:50Z",
+ "updated": "2026-12-04T21:31:56Z",
+ "site": "https://motoxref.com",
+ "repo": "..",
+ "market": null,
+ "rings": {
+  "1": {
+   "status": "confirmed",
+   "answers": {
+    "profile_ok": "yes — all correct",
+    "main_line": "Model specifications",
+    "conversion": "Brand exposure / organic traffic",
+    "customers": "DIY motorcycle owners & enthusiasts"
+   },
+   "quotes": [
+    {
+     "at": "2026-12-04T21:20:04Z",
+     "text": "Model specifications first; Brand exposure / organic traffic; DIY owners & enthusiasts"
+    }
+   ],
+   "asked_at": "2026-12-04T21:17:50Z",
+   "confirmed_at": "2026-12-04T21:20:04Z"
+  },
+  "2": {
+   "status": "confirmed",
+   "answers": {
+    "jargon": "specs, horsepower, torque specs, oil capacity, seat height, A2 bikes, fork seal size, parts fitment",
+    "pre_purchase_questions": "What are the specs of X? X vs Y — which is better? How much oil / what torque / which parts fit?",
+    "seasonality": "No"
+   },
+   "quotes": [
+    {
+     "at": "2026-12-04T21:21:14Z",
+     "text": "That matches — use those terms; That matches; No"
+    }
+   ],
+   "asked_at": "2026-12-04T21:20:08Z",
+   "confirmed_at": "2026-12-04T21:21:14Z"
+  },
+  "3": {
+   "status": "confirmed",
+   "answers": {
+    "real_competitors": "All the spec databases listed",
+    "ignore": "Manufacturers, media, retailers, forums, Scribd/YouTube",
+    "compliance": "No"
+   },
+   "quotes": [
+    {
+     "at": "2026-12-04T21:22:26Z",
+     "text": "All the spec databases listed; Ignore manufacturers/media/retailers; No"
+    }
+   ],
+   "asked_at": "2026-12-04T21:21:14Z",
+   "confirmed_at": "2026-12-04T21:22:26Z"
+  },
+  "4": {
+   "status": "confirmed",
+   "answers": {
+    "capacity": "Medium: 4+ posts, 5-10 dev hrs/week",
+    "history": "(已答,存在 context/private/)",
+    "access": "All access + tracking",
+    "team_budget": "(用户不知道)"
+   },
+   "quotes": [
+    {
+     "at": "2026-12-04T21:29:33Z",
+     "text": "(含敏感内容,原话存 context/private/,sha 5a21b6fae748)"
+    }
+   ],
+   "asked_at": "2026-12-04T21:22:26Z",
+   "confirmed_at": "2026-12-04T21:29:33Z"
+  },
+  "5": {
+   "status": "confirmed",
+   "answers": {
+    "market_first": "English only",
+    "deny_topics": "None",
+    "formats": "Articles / spec pages; Comparison pages; Tools / calculators; Programmatic pages; Video"
+   },
+   "quotes": [
+    {
+     "at": "2026-12-04T21:30:47Z",
+     "text": "English only; None; Articles / spec pages, Comparison pages, Tools / calculators, Programmatic pages, Video"
+    }
+   ],
+   "asked_at": "2026-12-04T21:29:33Z",
+   "confirmed_at": "2026-12-04T21:30:47Z"
+  },
+  "6": {
+   "status": "confirmed",
+   "answers": {
+    "approve_plan": "Yes — approve",
+    "deadline": "No",
+    "kpi_target": "(用户不知道)"
+   },
+   "quotes": [
+    {
+     "at": "2026-12-04T21:31:56Z",
+     "text": "Yes — approve; No; Not sure yet"
+    }
+   ],
+   "asked_at": "2026-12-04T21:30:47Z",
+   "confirmed_at": "2026-12-04T21:31:56Z"
+  }
+ },
+ "facts": [
+  {
+   "key": "product.name",
+   "value": "MotoX Wiki",
+   "source": "https://motoxref.com/",
+   "kind": "fact",
+   "status": "confirmed",
+   "ring": 1,
+   "at": "2026-12-04T21:17:50Z",
+   "confirmed_at": "2026-12-04T21:20:04Z"
+  },
+  {
+   "key": "product.one_liner",
+   "value": "Motorcycle specifications database: 4719 models from 94 manufacturers. Compare power, torque, weight, seat height, oil capacity, torque specs and service data.",
+   "source": "https://motoxref.com/",
+   "kind": "fact",
+   "status": "confirmed",
+   "ring": 1,
+   "at": "2026-12-04T21:17:50Z",
+   "confirmed_at": "2026-12-04T21:20:04Z"
+  },
+  {
+   "key": "product.lines",
+   "value": [
+    "Service Manuals"
+   ],
+   "source": "https://motoxref.com/sitemap.xml",
+   "kind": "inferred",
+   "status": "confirmed",
+   "ring": 1,
+   "at": "2026-12-04T21:17:50Z",
+   "note": "按 sitemap 里有子页的一级目录猜的(名字取栏目页的大标题,读不到就用目录名)",
+   "confirmed_at": "2026-12-04T21:20:04Z"
+  },
+  {
+   "key": "market.languages",
+   "value": [
+    "en"
+   ],
+   "source": "https://motoxref.com/",
+   "kind": "fact",
+   "status": "confirmed",
+   "ring": 5,
+   "at": "2026-12-04T21:17:50Z",
+   "confirmed_at": "2026-12-04T21:30:47Z"
+  },
+  {
+   "key": "site.page_types",
+   "value": [
+    "other:4577",
+    "docs:157",
+    "compare:37"
+   ],
+   "source": "https://motoxref.com/sitemap.xml",
+   "kind": "inferred",
+   "status": "confirmed",
+   "ring": 4,
+   "at": "2026-12-04T21:17:50Z",
+   "confirmed_at": "2026-12-04T21:29:33Z"
+  },
+  {
+   "key": "site.url_count",
+   "value": "4771",
+   "source": "https://motoxref.com/sitemap.xml",
+   "kind": "inferred",
+   "status": "confirmed",
+   "ring": 4,
+   "at": "2026-12-04T21:17:50Z",
+   "confirmed_at": "2026-12-04T21:29:33Z"
+  },
+  {
+   "key": "measurement.analytics",
+   "value": [
+    "gtag",
+    "googletagmanager"
+   ],
+   "source": "index.html",
+   "kind": "fact",
+   "status": "confirmed",
+   "ring": 4,
+   "at": "2026-12-04T21:17:50Z",
+   "confirmed_at": "2026-12-04T21:29:33Z"
+  },
+  {
+   "key": "measurement.analytics",
+   "value": [
+    "gtag",
+    "googletagmanager"
+   ],
+   "source": "https://motoxref.com/",
+   "kind": "fact",
+   "status": "confirmed",
+   "ring": 4,
+   "at": "2026-12-04T21:17:50Z",
+   "confirmed_at": "2026-12-04T21:29:33Z"
+  },
+  {
+   "key": "pricing.model",
+   "value": "Advertising (Google AdSense)",
+   "source": "index.html",
+   "kind": "inferred",
+   "status": "confirmed",
+   "ring": 1,
+   "at": "2026-12-04T21:18:37Z",
+   "by": "agent",
+   "confirmed_at": "2026-12-04T21:20:04Z"
+  },
+  {
+   "key": "conversion.primary",
+   "kind": "fact",
+   "ring": 1,
+   "value": "Brand exposure / organic traffic",
+   "status": "confirmed",
+   "quote": "Model specifications first; Brand exposure / organic traffic; DIY owners & enthusiasts",
+   "at": "2026-12-04T21:20:04Z",
+   "source": "用户回答(第 1 环 conversion)"
+  },
+  {
+   "key": "customers",
+   "kind": "fact",
+   "ring": 1,
+   "value": [
+    "DIY motorcycle owners & enthusiasts"
+   ],
+   "status": "confirmed",
+   "quote": "Model specifications first; Brand exposure / organic traffic; DIY owners & enthusiasts",
+   "at": "2026-12-04T21:20:04Z",
+   "source": "用户回答(第 1 环 customers)"
+  },
+  {
+   "key": "audience.intent_types",
+   "value": "research (model specs, horsepower, torque, weight, seat height, oil capacity); compare (model vs model, A2/beginner lists); tool/data (oil capacity chart, torque specs chart, fork seal size, spark plug cross-reference); troubleshoot (oil quantity, fork oil, torque values, valve clearance); fitment (brake pad codes, chain size, battery)",
+   "source": "inferred from site page types (4317 model pages, 88 guides, 259 manuals) + customer profile",
+   "kind": "inferred",
+   "status": "confirmed",
+   "ring": 2,
+   "at": "2026-12-04T21:20:32Z",
+   "by": "agent",
+   "confirmed_at": "2026-12-04T21:21:14Z"
+  },
+  {
+   "key": "competitors.business",
+   "value": "Bikez (bikez.com); MotorcycleDB (motorcycledb.com); MotoDB (motodb.org); MotoBike.info; Motorcycle-Specs.net; MotorcycleSpecifications.com; motorcyclespecs.co.za; autoevolution.com/moto; moto-data.net; moto-wiki.com; MotoSpecVault; MotoLibrary; MotoSpecsLab; Torquepedia; MotoSpecArchive; MotorbikeCatalog",
+   "source": "web search on core spec queries, 2026-12-05",
+   "kind": "inferred",
+   "status": "confirmed",
+   "ring": 3,
+   "at": "2026-12-04T21:21:51Z",
+   "by": "agent",
+   "confirmed_at": "2026-12-04T21:22:26Z"
+  },
+  {
+   "key": "competitors.serp",
+   "value": "Manufacturer sites (honda.co.uk, hondanews.com, royalenfield.com); motorcycle.com; rideapart.com; webbikeworld.com; motorcyclespecs.co.za; motorcycledb.com; motospecvault.com; motolibrary.com; motospecslab.com; torquepedia.com; moto-data.net; moto-wiki.com; autoevolution.com; Wikipedia; Scribd; Webike; autocarindia.com; auto.hindustantimes.com",
+   "source": "web search on core spec queries, 2026-12-05",
+   "kind": "inferred",
+   "status": "confirmed",
+   "ring": 3,
+   "at": "2026-12-04T21:21:51Z",
+   "by": "agent",
+   "confirmed_at": "2026-12-04T21:22:26Z"
+  },
+  {
+   "key": "answer.team_budget",
+   "kind": "fact",
+   "ring": 4,
+   "value": null,
+   "status": "unknown",
+   "quote": "Medium: 4+ posts, 5-10 dev hrs/week; No — clean history; Not sure yet; All access + tracking",
+   "at": "2026-12-04T21:29:33Z",
+   "source": "用户不知道",
+   "id": "team_budget"
+  },
+  {
+   "key": "topics.clusters",
+   "value": "1) Model specs (money pages): [model] specs, horsepower, torque, weight, seat height — 4,317 pages; 2) Comparisons: [A] vs [B], best [category], A2/beginner — 88 guides; 3) Service data: oil capacity, torque specs, fork seal size, spark plug, valve clearance — 259 manuals; 4) Reference/units: torque conversion, fastener torque, oil grades — 101 pages; 5) Brand/category hubs: Honda/Yamaha/KTM, adventure/sport/cruiser/electric. Gaps vs Bikez/MotorcycleDB: model-year variants, more vs pages, calculators, llms.txt, OG images.",
+   "source": "site sitemaps + SERP competitor scan, 2026-12-05",
+   "kind": "inferred",
+   "status": "confirmed",
+   "ring": 5,
+   "at": "2026-12-04T21:29:55Z",
+   "by": "agent",
+   "confirmed_at": "2026-12-04T21:30:47Z"
+  },
+  {
+   "key": "answer.kpi_target",
+   "kind": "fact",
+   "ring": 6,
+   "value": null,
+   "status": "unknown",
+   "quote": "Yes — approve; No; Not sure yet",
+   "at": "2026-12-04T21:31:56Z",
+   "source": "用户不知道",
+   "id": "kpi_target"
+  }
+ ],
+ "stage": {
+  "value": 3,
+  "rule_value": 3,
+  "confidence": "guess",
+  "confirmed": true,
+  "id": 3
+ },
+ "events": [],
+ "metrics": {},
+ "deny": [],
+ "existing_context": [],
+ "changelog": [
+  {
+   "version": 1,
+   "at": "2026-12-04T21:17:50Z",
+   "change": "开局:从 product_scan 起草 9 条事实(全部未确认)"
+  },
+  {
+   "version": 2,
+   "at": "2026-12-04T21:17:50Z",
+   "change": "阶段初判:增长期(guess)"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-04T21:17:50Z",
+   "change": "第 1 环发给用户"
+  },
+  {
+   "version": 4,
+   "at": "2026-12-04T21:18:37Z",
+   "change": "agent 记:pricing.model(第 1 环,未确认)"
+  },
+  {
+   "version": 5,
+   "at": "2026-12-04T21:20:04Z",
+   "change": "第 1 环记答案 4 条,确认"
+  },
+  {
+   "version": 6,
+   "at": "2026-12-04T21:20:08Z",
+   "change": "第 2 环发给用户"
+  },
+  {
+   "version": 7,
+   "at": "2026-12-04T21:20:32Z",
+   "change": "agent 记:audience.intent_types(第 2 环,未确认)"
+  },
+  {
+   "version": 8,
+   "at": "2026-12-04T21:21:14Z",
+   "change": "第 2 环记答案 3 条,确认"
+  },
+  {
+   "version": 9,
+   "at": "2026-12-04T21:21:14Z",
+   "change": "第 3 环发给用户"
+  },
+  {
+   "version": 10,
+   "at": "2026-12-04T21:21:51Z",
+   "change": "agent 记:competitors.business(第 3 环,未确认)"
+  },
+  {
+   "version": 11,
+   "at": "2026-12-04T21:21:51Z",
+   "change": "agent 记:competitors.serp(第 3 环,未确认)"
+  },
+  {
+   "version": 12,
+   "at": "2026-12-04T21:22:26Z",
+   "change": "第 3 环记答案 3 条,确认"
+  },
+  {
+   "version": 13,
+   "at": "2026-12-04T21:22:26Z",
+   "change": "第 4 环发给用户"
+  },
+  {
+   "version": 14,
+   "at": "2026-12-04T21:29:33Z",
+   "change": "第 4 环记答案 4 条,确认"
+  },
+  {
+   "version": 15,
+   "at": "2026-12-04T21:29:33Z",
+   "change": "第 5 环发给用户"
+  },
+  {
+   "version": 16,
+   "at": "2026-12-04T21:29:55Z",
+   "change": "agent 记:topics.clusters(第 5 环,未确认)"
+  },
+  {
+   "version": 17,
+   "at": "2026-12-04T21:30:47Z",
+   "change": "第 5 环记答案 3 条,确认"
+  },
+  {
+   "version": 18,
+   "at": "2026-12-04T21:30:47Z",
+   "change": "第 6 环发给用户"
+  },
+  {
+   "version": 19,
+   "at": "2026-12-04T21:31:56Z",
+   "change": "第 6 环记答案 3 条,确认"
+  }
+ ],
+ "_schema": {
+  "product.name": [
+   "facts",
+   {
+    "key": "product.name"
+   }
+  ],
+  "product.one_liner": [
+   "facts",
+   {
+    "key": "product.one_liner"
+   }
+  ],
+  "product.lines": [
+   "facts",
+   {
+    "key": "product.lines"
+   }
+  ],
+  "pricing.model": [
+   "facts",
+   {
+    "key": "pricing.model"
+   }
+  ],
+  "conversion.primary": [
+   "facts",
+   {
+    "key": "conversion.primary"
+   }
+  ],
+  "customers": [
+   "facts",
+   {
+    "key": "customers"
+   }
+  ],
+  "market.languages": [
+   "facts",
+   {
+    "key": "market.languages"
+   }
+  ],
+  "stage": "stage.id"
+ },
+ "current_ring": null,
+ "_integrity": {
+  "by": "seo-suite",
+  "sha256": "27856d79dd950df8ebd476993aa412205e1b399466f59ee539367d6deed0367b",
+  "rings": {
+   "1": "7b3c51ce9a1184aa3cb24d8b042f41e1e249e448d9bd4b9a1074d38893f986c0",
+   "2": "df94e66d4446518646a9d7519d11f207e7beebf3cb1967eea15b5c90eb4b7035",
+   "3": "379c1c2bb5224a8edd34820d47b45f8bcacf2e248262fea9c4a95f19b10fed8c",
+   "4": "40c0c3c7da5e2b27599b2688de36ec55d028864c983bf888d8f1bc26d716e33d",
+   "5": "135fb86591cc150d81eba60dc01c2003d8e2b792fa0b0daf0e196a1d69ec7a6b",
+   "6": "db6b04950595998a19778da8d51c2d9abf34a0296f36a01bba49ec5fcf8060e2"
+  }
+ },
+ "audit": {
+  "ran": true,
+  "triage": "history/20261205-025232",
+  "baseline": null,
+  "at": "2026-12-04T21:29:33Z"
+ }
+}

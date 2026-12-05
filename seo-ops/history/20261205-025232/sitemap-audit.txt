@@ -1,0 +1,26 @@
+==============================================================
+sitemap_audit | 入口: https://motoxref.com/sitemap.xml
+sitemap 类型: sitemapindex | 累计抓取 811696 字节 | loc 总数: 4771 (去重后)
+
+---- lastmod 三判定 ----
+Coverage     : 1.000  (有 lastmod 条目占比, 期望 1.0)
+Freshness    : 最新 lastmod 2026-12-04T00:00:00 距今 0 天 (<=30 天, OK)
+Truthfulness : 最大单日簇 2026-11-22 占 94.6% (未触发伪造特征)
+
+[范围] 逐条检查 150/4771 个 loc(按位置均匀抽样,含首尾;--check-limit 150);实际抓到 150 个,robots 屏蔽 0 个(参数重复与 lastmod 统计按全部 4771 个)
+
+---- 六坏桶 ----
+
+[桶1 非 200 / 抓取失败] 命中 0
+
+[桶2 3xx 重定向] 命中 0
+
+[桶3 noindex 页] 命中 0
+
+[桶4 canonical 指向他址] 命中 0
+
+[桶5 robots.txt 屏蔽 (Googlebot)] 命中 0
+
+[桶6 参数重复 URL (同 path 不同 query)] 命中 0
+
+==== 结论: 坏桶命中 0 条, must-include 缺失 0 个 => PASS ====

@@ -1,0 +1,141 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-04T21:31:56Z",
+ "stage": {
+  "stage": 3,
+  "name": "增长期",
+  "base_stage": 3,
+  "base_name": "增长期",
+  "confidence": "confirmed",
+  "why": [
+   "没有 GSC 数据,按 URL 数 4771,站龄未知猜;请用户确认"
+  ],
+  "candidates": [
+   {
+    "id": 2,
+    "name": "刚上线"
+   },
+   {
+    "id": 3,
+    "name": "增长期"
+   },
+   {
+    "id": 4,
+    "name": "成熟期"
+   }
+  ],
+  "missing": [
+   "metrics.gsc_impressions_28d",
+   "metrics.gsc_clicks_28d",
+   "metrics.gsc_clicks_prev_28d"
+  ],
+  "conflicts": []
+ },
+ "maturity": {
+  "technical": {
+   "name": "技术",
+   "level": 3,
+   "status": "partial",
+   "missing": [
+    "metrics.cwv_pass"
+   ],
+   "next": "主分到 80、Core Web Vitals 达标",
+   "cmd": "field_data.py",
+   "basis": [
+    "L1:signals.site_live=True",
+    "L2:signals.robots_block_all=False,signals.homepage_noindex=False,signals.url_count=4771",
+    "L3:health.critical=0"
+   ]
+  },
+  "content": {
+   "name": "内容",
+   "level": 2,
+   "status": "ok",
+   "missing": [],
+   "next": "建内容生产线:按主题簇写 10 篇以上",
+   "cmd": "content_score.py",
+   "basis": [
+    "L1:signals.url_count=4771",
+    "L2:page_types.core=157"
+   ]
+  },
+  "authority": {
+   "name": "外链与品牌",
+   "level": 1,
+   "status": "ok",
+   "missing": [],
+   "next": "Organization 结构化数据加 sameAs(各平台主页)",
+   "cmd": "schema_lint.py",
+   "basis": [
+    "L1:signals.brand_name=MotoX Wiki"
+   ]
+  },
+  "geo": {
+   "name": "AI 可见度",
+   "level": 1,
+   "status": "ok",
+   "missing": [],
+   "next": "发 llms.txt",
+   "cmd": "llmstxt.py",
+   "basis": [
+    "L1:signals.robots_block_all=False"
+   ]
+  },
+  "measurement": {
+   "name": "团队与测量",
+   "level": 2,
+   "status": "partial",
+   "missing": [
+    "metrics.gsc_connected"
+   ],
+   "next": "接 GSC,写清转化算什么",
+   "cmd": "gsc_api.py",
+   "basis": [
+    "L1:profile.ring1_confirmed=True",
+    "L2:signals.analytics=['gtag', 'googletagmanager']"
+   ]
+  }
+ },
+ "weakest": "authority",
+ "next": {
+  "dim": "authority",
+  "level_to": 2,
+  "action": "Organization 结构化数据加 sameAs(各平台主页)",
+  "cmd": "schema_lint.py"
+ },
+ "stage_focus": [
+  "关键词版图扩张和主题簇",
+  "内容生产线和 brief",
+  "对比 / 替代页",
+  "程序化页面(带质量闸门)",
+  "内链、外链与合作",
+  "AI 引用监控",
+  "转化归因",
+  "每周运营单"
+ ],
+ "unknown_dims": [],
+ "evidence_keys": [
+  "health.critical",
+  "health.score",
+  "ops.weekly_runs",
+  "page_types.core",
+  "page_types.editorial",
+  "page_types.intent",
+  "profile.conversion_defined",
+  "profile.kpi_defined",
+  "profile.ring1_confirmed",
+  "signals.analytics",
+  "signals.brand_name",
+  "signals.has_jsonld",
+  "signals.has_llms_txt",
+  "signals.homepage_noindex",
+  "signals.hreflang_locales",
+  "signals.jsonld_types",
+  "signals.repo_public_routes",
+  "signals.robots_block_all",
+  "signals.same_as",
+  "signals.same_as_count",
+  "signals.site_live",
+  "signals.url_count"
+ ]
+}

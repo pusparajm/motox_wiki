@@ -1,0 +1,298 @@
+{
+ "schema_version": "1.0",
+ "main_score": 98.5,
+ "band": "Excellent",
+ "composite_score": 99.0,
+ "warn_score": 1.5,
+ "info_score": 0.0,
+ "category_scores": {
+  "availability": {
+   "score": 100.0,
+   "reason": null,
+   "weight": 3.0
+  },
+  "indexability": {
+   "score": 99.9,
+   "reason": null,
+   "weight": 10.0
+  },
+  "uniqueness": {
+   "score": 100.0,
+   "reason": null,
+   "weight": 1.0
+  },
+  "discoverability": {
+   "score": 99.7,
+   "reason": null,
+   "weight": 2.75
+  },
+  "rankability": {
+   "score": 97.2,
+   "reason": null,
+   "weight": 9.25
+  },
+  "experience": {
+   "score": 100.0,
+   "reason": null,
+   "weight": 1.0
+  }
+ },
+ "impacts": [
+  {
+   "rule": "og",
+   "category": "rankability",
+   "subgroup": "social_tags",
+   "severity": "WARN",
+   "hit_urls": 61,
+   "total_urls": 65,
+   "impact": 3.7538,
+   "action": "立即处理"
+  },
+  {
+   "rule": "title",
+   "category": "rankability",
+   "subgroup": "page_content",
+   "severity": "WARN",
+   "hit_urls": 40,
+   "total_urls": 65,
+   "impact": 2.4615,
+   "action": "立即处理"
+  },
+  {
+   "rule": "content",
+   "category": "rankability",
+   "subgroup": "page_content",
+   "severity": "WARN",
+   "hit_urls": 21,
+   "total_urls": 65,
+   "impact": 1.2923,
+   "action": "立即处理"
+  },
+  {
+   "rule": "llms.txt",
+   "category": "discoverability",
+   "subgroup": "sitemaps",
+   "severity": "INFO",
+   "hit_urls": 65,
+   "total_urls": 65,
+   "impact": 1.0,
+   "action": "立即处理"
+  },
+  {
+   "rule": "twitter",
+   "category": "rankability",
+   "subgroup": "social_tags",
+   "severity": "INFO",
+   "hit_urls": 65,
+   "total_urls": 65,
+   "impact": 1.0,
+   "action": "立即处理"
+  },
+  {
+   "rule": "description",
+   "category": "rankability",
+   "subgroup": "page_content",
+   "severity": "WARN",
+   "hit_urls": 15,
+   "total_urls": 65,
+   "impact": 0.9231,
+   "action": "立即处理"
+  },
+  {
+   "rule": "h1",
+   "category": "rankability",
+   "subgroup": "page_content",
+   "severity": "WARN",
+   "hit_urls": 12,
+   "total_urls": 65,
+   "impact": 0.7385,
+   "action": "立即处理"
+  },
+  {
+   "rule": "headings",
+   "category": "rankability",
+   "subgroup": "page_content",
+   "severity": "WARN",
+   "hit_urls": 8,
+   "total_urls": 65,
+   "impact": 0.4923,
+   "action": "立即处理"
+  },
+  {
+   "rule": "semantic-html",
+   "category": "rankability",
+   "subgroup": "page_content",
+   "severity": "INFO",
+   "hit_urls": 27,
+   "total_urls": 65,
+   "impact": 0.4154,
+   "action": "立即处理"
+  },
+  {
+   "rule": "lang",
+   "category": "discoverability",
+   "subgroup": "internationalization",
+   "severity": "WARN",
+   "hit_urls": 3,
+   "total_urls": 65,
+   "impact": 0.1846,
+   "action": "立即处理"
+  },
+  {
+   "rule": "schema",
+   "category": "rankability",
+   "subgroup": "structured_data",
+   "severity": "WARN",
+   "hit_urls": 3,
+   "total_urls": 65,
+   "impact": 0.1846,
+   "action": "立即处理"
+  },
+  {
+   "rule": "links",
+   "category": "discoverability",
+   "subgroup": "internal_linking",
+   "severity": "INFO",
+   "hit_urls": 9,
+   "total_urls": 65,
+   "impact": 0.1385,
+   "action": "立即处理"
+  },
+  {
+   "rule": "robots",
+   "category": "indexability",
+   "subgroup": "non_indexable",
+   "severity": "CRITICAL",
+   "hit_urls": 1,
+   "total_urls": 65,
+   "impact": 0.1385,
+   "action": "立即处理"
+  },
+  {
+   "rule": "canonical",
+   "category": "indexability",
+   "subgroup": "canonicalization",
+   "severity": "WARN",
+   "hit_urls": 1,
+   "total_urls": 65,
+   "impact": 0.0615,
+   "action": "立即处理"
+  },
+  {
+   "rule": "size",
+   "category": "experience",
+   "subgroup": "page_speed",
+   "severity": "WARN",
+   "hit_urls": 1,
+   "total_urls": 65,
+   "impact": 0.0615,
+   "action": "立即处理"
+  },
+  {
+   "rule": "bluf",
+   "category": "rankability",
+   "subgroup": "page_content",
+   "severity": "INFO",
+   "hit_urls": 2,
+   "total_urls": 65,
+   "impact": 0.0308,
+   "action": "立即处理"
+  },
+  {
+   "rule": "rendering",
+   "category": "rankability",
+   "subgroup": "page_content",
+   "severity": "INFO",
+   "hit_urls": 2,
+   "total_urls": 65,
+   "impact": 0.0308,
+   "action": "立即处理"
+  },
+  {
+   "rule": "a11y",
+   "category": "discoverability",
+   "subgroup": "internationalization",
+   "severity": "WARN",
+   "hit_urls": 0,
+   "total_urls": 65,
+   "impact": 0.0,
+   "action": "opportunity 值得探索"
+  },
+  {
+   "rule": "ai-bots",
+   "category": "indexability",
+   "subgroup": "non_indexable",
+   "severity": "CRITICAL",
+   "hit_urls": 0,
+   "total_urls": 65,
+   "impact": 0.0,
+   "action": "opportunity 值得探索"
+  },
+  {
+   "rule": "duplicate_title",
+   "category": "uniqueness",
+   "subgroup": "duplicate_title",
+   "severity": "WARN",
+   "hit_urls": 0,
+   "total_urls": 65,
+   "impact": 0.0,
+   "action": "opportunity 值得探索"
+  },
+  {
+   "rule": "fetch",
+   "category": "availability",
+   "subgroup": "server_errors",
+   "severity": "CRITICAL",
+   "hit_urls": 0,
+   "total_urls": 65,
+   "impact": 0.0,
+   "action": "opportunity 值得探索"
+  },
+  {
+   "rule": "freshness",
+   "category": "rankability",
+   "subgroup": "page_content",
+   "severity": "INFO",
+   "hit_urls": 0,
+   "total_urls": 65,
+   "impact": 0.0,
+   "action": "opportunity 值得探索"
+  },
+  {
+   "rule": "images",
+   "category": "rankability",
+   "subgroup": "page_content",
+   "severity": "WARN",
+   "hit_urls": 0,
+   "total_urls": 65,
+   "impact": 0.0,
+   "action": "opportunity 值得探索"
+  },
+  {
+   "rule": "sitemap",
+   "category": "discoverability",
+   "subgroup": "sitemaps",
+   "severity": "INFO",
+   "hit_urls": 0,
+   "total_urls": 65,
+   "impact": 0.0,
+   "action": "opportunity 值得探索"
+  },
+  {
+   "rule": "staging",
+   "category": "indexability",
+   "subgroup": "non_indexable",
+   "severity": "CRITICAL",
+   "hit_urls": 0,
+   "total_urls": 65,
+   "impact": 0.0,
+   "action": "opportunity 值得探索"
+  }
+ ],
+ "ignored": [],
+ "unmapped": [],
+ "coverage_note": "基于样本,分数不可与全站直接比较",
+ "urls_total": 65,
+ "urls_clean": 64,
+ "urls_refused": 0
+}

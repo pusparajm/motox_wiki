@@ -1,0 +1,496 @@
+{
+ "schema_version": 1,
+ "market": "en",
+ "limits": {
+  "title": {
+   "unit": "chars",
+   "min": 20,
+   "max": 60,
+   "ideal_min": null
+  },
+  "description": {
+   "unit": "chars",
+   "min": 77,
+   "max": 155
+  }
+ },
+ "audited": 5,
+ "critical": 0,
+ "results": {
+  "https://motoxref.com/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "61 chars 超上限 60()"
+    },
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "159 chars 超上限 155"
+    },
+    {
+     "severity": "WARN",
+     "area": "og",
+     "message": "og:image 缺失"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "WARN",
+     "area": "content",
+     "message": "词数 91 <200(soft-thin)"
+    },
+    {
+     "severity": "INFO",
+     "area": "headings",
+     "message": "H2 仅 1 个(<2)——AI 分块依赖标题层级(H1==1 且 H2>=2)"
+    },
+    {
+     "severity": "INFO",
+     "area": "llms.txt",
+     "message": "/llms.txt 不可达(HTTP 404)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.1% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Motorcycle Specifications Database — 4719 Models | MotoX Wiki",
+    "title_len": "61 chars/60",
+    "desc_len": "159 chars/155",
+    "words": 91,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 0,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 70,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0714,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": false,
+      "detail": "/llms.txt 缺失/404(notice)"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.1%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 91(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 0.50(pass≥0.5);首块 400 字(>100),直答短语未见,li 0 个(≤3)"
+     }
+    ]
+   }
+  },
+  "https://motoxref.com/pages.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "175 chars 超上限 155"
+    },
+    {
+     "severity": "WARN",
+     "area": "og",
+     "message": "og:image 缺失"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "WARN",
+     "area": "schema",
+     "message": "无 JSON-LD"
+    },
+    {
+     "severity": "INFO",
+     "area": "llms.txt",
+     "message": "/llms.txt 不可达(HTTP 404)"
+    }
+   ],
+   "meta": {
+    "title": "Motorcycle Reference — MotoX Wiki",
+    "title_len": "33 chars/60",
+    "desc_len": "175 chars/155",
+    "words": 282,
+    "h1": 1,
+    "jsonld": 0,
+    "links": 0,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.118,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": false,
+      "detail": "/llms.txt 缺失/404(notice)"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 11.8%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 282(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 0.50(pass≥0.5);首块 400 字(>100),直答短语未见,li 0 个(≤3)"
+     }
+    ]
+   }
+  },
+  "https://motoxref.com/pages/contributing.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "47 chars 低于下限 77(本套件口径)"
+    },
+    {
+     "severity": "WARN",
+     "area": "og",
+     "message": "og:image 缺失"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "WARN",
+     "area": "content",
+     "message": "词数 187 <200(soft-thin)"
+    },
+    {
+     "severity": "INFO",
+     "area": "llms.txt",
+     "message": "/llms.txt 不可达(HTTP 404)"
+    }
+   ],
+   "meta": {
+    "title": "Contributing to MotoX Wiki | MotoX Wiki",
+    "title_len": "39 chars/60",
+    "desc_len": "47 chars/155",
+    "words": 187,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 0,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1379,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": false,
+      "detail": "/llms.txt 缺失/404(notice)"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 13.8%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 187(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 400 字(>100),直答短语未见,li 10 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://motoxref.com/pages/fastener-torque.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "og",
+     "message": "og:image 缺失"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "llms.txt",
+     "message": "/llms.txt 不可达(HTTP 404)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 9.1% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Metric Fastener Torque Guide | MotoX Wiki",
+    "title_len": "41 chars/60",
+    "desc_len": "77 chars/155",
+    "words": 231,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 0,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 70,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0909,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": false,
+      "detail": "/llms.txt 缺失/404(notice)"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 9.1%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 231(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 400 字(>100),直答短语未见,li 4 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://motoxref.com/pages/oil-grades.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "74 chars 低于下限 77(本套件口径)"
+    },
+    {
+     "severity": "WARN",
+     "area": "og",
+     "message": "og:image 缺失"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "WARN",
+     "area": "content",
+     "message": "词数 170 <200(soft-thin)"
+    },
+    {
+     "severity": "INFO",
+     "area": "llms.txt",
+     "message": "/llms.txt 不可达(HTTP 404)"
+    }
+   ],
+   "meta": {
+    "title": "Motorcycle Oil Grades Explained | MotoX Wiki",
+    "title_len": "44 chars/60",
+    "desc_len": "74 chars/155",
+    "words": 170,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 0,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1765,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": false,
+      "detail": "/llms.txt 缺失/404(notice)"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 17.6%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 170(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 0.50(pass≥0.5);首块 400 字(>100),直答短语未见,li 3 个(≤3)"
+     }
+    ]
+   }
+  }
+ }
+}

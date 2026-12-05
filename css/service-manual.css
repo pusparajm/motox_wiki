@@ -311,6 +311,15 @@
   font-size: 1.05rem;
 }
 
+/* Source manual headings are demoted one level (h1→h2, h2→h3) so each page
+   keeps a single H1; keep the original section-title presentation. */
+.service-manual h3.section-title {
+  margin: 1.4rem 0 0.6rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--service-manual-border);
+  font-size: clamp(1.15rem, 2.5vw, 1.4rem);
+}
+
 .service-manual h4,
 .service-manual h5,
 .service-manual h6 {

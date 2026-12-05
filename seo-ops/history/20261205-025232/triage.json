@@ -1,0 +1,142 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-04T21:24:05+00:00",
+ "site": "https://motoxref.com",
+ "market": "en",
+ "run_dir": "/home/sunny/motox/motox_wiki/seo-ops/history/20261205-025232",
+ "steps": [
+  {
+   "name": "crawl",
+   "cmd": [
+    "/usr/bin/python3",
+    "/home/sunny/.config/opencode/skills/seo-suite/scripts/site_crawl.py",
+    "https://motoxref.com",
+    "--max",
+    "50",
+    "--delay",
+    "1.0",
+    "--out",
+    "/home/sunny/motox/motox_wiki/seo-ops/history/20261205-025232/crawl.json",
+    "--urls-out",
+    "/home/sunny/motox/motox_wiki/seo-ops/history/20261205-025232/urls.txt"
+   ],
+   "rc": 0,
+   "ok": true,
+   "skipped": null,
+   "artifact": null,
+   "error": null,
+   "duration_s": 89.8
+  },
+  {
+   "name": "audit",
+   "cmd": [
+    "/usr/bin/python3",
+    "/home/sunny/.config/opencode/skills/seo-suite/scripts/site_audit.py",
+    "https://motoxref.com/",
+    "https://motoxref.com/pages.html",
+    "https://motoxref.com/pages/contributing.html",
+    "https://motoxref.com/pages/fastener-torque.html",
+    "https://motoxref.com/pages/oil-grades.html",
+    "--market",
+    "en",
+    "--json"
+   ],
+   "rc": 0,
+   "ok": true,
+   "skipped": null,
+   "artifact": "/home/sunny/motox/motox_wiki/seo-ops/history/20261205-025232/audit.json",
+   "error": null,
+   "duration_s": 2.39
+  },
+  {
+   "name": "health",
+   "cmd": [
+    "/usr/bin/python3",
+    "/home/sunny/.config/opencode/skills/seo-suite/scripts/health_score.py",
+    "--input",
+    "/home/sunny/motox/motox_wiki/seo-ops/history/20261205-025232/audit.json",
+    "--json"
+   ],
+   "rc": 0,
+   "ok": true,
+   "skipped": null,
+   "artifact": "/home/sunny/motox/motox_wiki/seo-ops/history/20261205-025232/health.json",
+   "error": null,
+   "duration_s": 0.04
+  },
+  {
+   "name": "prioritize",
+   "cmd": [
+    "/usr/bin/python3",
+    "/home/sunny/.config/opencode/skills/seo-suite/scripts/prioritize.py",
+    "--audit",
+    "/home/sunny/motox/motox_wiki/seo-ops/history/20261205-025232/audit.json",
+    "--json"
+   ],
+   "rc": 0,
+   "ok": true,
+   "skipped": null,
+   "artifact": "/home/sunny/motox/motox_wiki/seo-ops/history/20261205-025232/priority.json",
+   "error": null,
+   "duration_s": 0.09
+  },
+  {
+   "name": "envelope",
+   "cmd": [
+    "/usr/bin/python3",
+    "/home/sunny/.config/opencode/skills/seo-suite/scripts/envelope.py",
+    "--audit",
+    "/home/sunny/motox/motox_wiki/seo-ops/history/20261205-025232/audit.json",
+    "--out-dir",
+    "/home/sunny/motox/motox_wiki/seo-ops/history/20261205-025232/envelope",
+    "--health",
+    "/home/sunny/motox/motox_wiki/seo-ops/history/20261205-025232/health.json",
+    "--priority",
+    "/home/sunny/motox/motox_wiki/seo-ops/history/20261205-025232/priority.json"
+   ],
+   "rc": 0,
+   "ok": true,
+   "skipped": null,
+   "artifact": null,
+   "error": null,
+   "duration_s": 0.04
+  }
+ ],
+ "findings": [],
+ "verdict": {
+  "site_type": {
+   "suggested": null,
+   "share": 0.0,
+   "candidates": [],
+   "note": "URL 型谱无命中——请 init --type 自报站型(8 张站型卡见 site-type-playbooks.md)"
+  },
+  "top_actions": [
+   {
+    "rule_id": "og",
+    "title": "og 标签缺失",
+    "severity": "WARN",
+    "affected": 5,
+    "category": "rankability",
+    "reason": "补 og:title/og:description/og:image(image 用绝对 URL)"
+   },
+   {
+    "rule_id": "description",
+    "title": "description 缺失/越限",
+    "severity": "WARN",
+    "affected": 4,
+    "category": "rankability",
+    "reason": "description<77 chars:扩到 77-155 chars(补齐利益点+CTA)(en 市场阈值,本套件口径;Google 对 title/description 无字数要求,按设备宽度截断)"
+   },
+   {
+    "rule_id": "content",
+    "title": "内容词数异常",
+    "severity": "WARN",
+    "affected": 3,
+    "category": "rankability",
+    "reason": "thin content<100 词:增补实质内容(模板页除外)【本套件口径,参照 SEO 工具常见阈值;非 Google 规定】"
+   }
+  ],
+  "basis": "envelope summary",
+  "recheck": "python3 /home/sunny/.config/opencode/skills/seo-suite/scripts/project.py run triage --dir /home/sunny/motox/motox_wiki/seo-ops"
+ }
+}

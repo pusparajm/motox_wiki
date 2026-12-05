@@ -28,6 +28,39 @@ MODELS = os.path.join(ROOT, "motorcycle")
 WIKI_PAGES = os.path.join(ROOT, "pages")
 SITE = "https://motoxref.com"
 LAST_MOD = "2026-11-22"
+SITE_SUFFIX = " | MotoX Wiki"
+TITLE_MAX = 60
+DEFAULT_OG_IMAGE = f"{SITE}/images/og-default.png"
+
+
+def fit_title(page_title, suffix=SITE_SUFFIX, max_len=TITLE_MAX):
+    """Return a title no longer than ``max_len`` characters.
+
+    Trims at a word boundary and drops trailing punctuation so the result
+    still reads naturally when Google truncates the snippet.
+    """
+    text = re.sub(r"\s+", " ", str(page_title or "")).strip()
+    full = f"{text}{suffix}"
+    if len(full) <= max_len:
+        return full
+    budget = max_len - len(suffix)
+    if budget <= 0:
+        return full[:max_len]
+    trimmed = text[:budget].rstrip()
+    if " " in trimmed:
+        trimmed = trimmed[:trimmed.rfind(" ")].rstrip()
+    trimmed = trimmed.rstrip(" ,;:-–—&/")
+    return f"{trimmed}{suffix}" if trimmed else full[:max_len]
+
+
+def fit_title_variants(variants, suffix=SITE_SUFFIX, max_len=TITLE_MAX):
+    """Pick the first title variant that fits, otherwise clamp the shortest."""
+    cleaned = [re.sub(r"\s+", " ", str(value or "")).strip() for value in variants]
+    cleaned = [value for value in cleaned if value]
+    for variant in cleaned:
+        if len(f"{variant}{suffix}") <= max_len:
+            return f"{variant}{suffix}"
+    return fit_title(cleaned[-1] if cleaned else "", suffix, max_len)
 
 
 def read_json(name, default):
@@ -380,12 +413,14 @@ def related_guides(links):
 
 def guide_page(slug, page_title, description, h1, subtitle, content, breadcrumb, extra_json=None, parents=None):
     canonical = f"{SITE}/guides/{slug}.html" if slug != "index" else f"{SITE}/guides/"
+    full_title = fit_title(page_title)
     jsonld = {
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": h1,
         "description": description,
         "url": canonical,
+        "image": [DEFAULT_OG_IMAGE],
         "dateModified": LAST_MOD,
         "author": {"@type": "Organization", "name": "MotoX Wiki", "url": SITE},
         "publisher": {"@type": "Organization", "name": "MotoX Wiki", "url": SITE}
@@ -419,18 +454,20 @@ def guide_page(slug, page_title, description, h1, subtitle, content, breadcrumb,
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>{esc(page_title)} | MotoX Wiki</title>
+  <title>{esc(full_title)}</title>
   <meta name="description" content="{esc(description)}">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="{canonical}">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="MotoX Wiki">
-  <meta property="og:title" content="{esc(page_title)} | MotoX Wiki">
+  <meta property="og:title" content="{esc(full_title)}">
   <meta property="og:description" content="{esc(description)}">
   <meta property="og:url" content="{canonical}">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="{esc(page_title)} | MotoX Wiki">
+  <meta property="og:image" content="{esc(DEFAULT_OG_IMAGE)}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{esc(full_title)}">
   <meta name="twitter:description" content="{esc(description)}">
+  <meta name="twitter:image" content="{esc(DEFAULT_OG_IMAGE)}">
   <meta name="theme-color" content="#c2410c">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/site.min.css?v=12" id="mx-main-css" data-mx-shield-css="../css/main.css?v=39" fetchpriority="high">
@@ -495,6 +532,7 @@ def reference_page(slug, page_title, description, h1, subtitle, content, breadcr
     h1 = override.get("h1") or h1
     subtitle = override.get("subtitle") or subtitle
     breadcrumb = override.get("breadcrumb") or breadcrumb
+    full_title = fit_title(page_title)
     hero_image = str(override.get("heroImage") or "").strip()
     hero_alt = str(override.get("heroAlt") or h1 or "").strip()
     if hero_image.startswith("//"):
@@ -532,8 +570,10 @@ def reference_page(slug, page_title, description, h1, subtitle, content, breadcr
         menu_html = '<nav class="reference-page-menu" aria-label="On this page"><strong>On this page</strong><ul>' + "".join(links) + '</ul></nav>'
     body = str(override.get("body") or "")
     content = f"{menu_html}{quick_html}{override.get('intro') or ''}{body}{content}{override.get('footer') or ''}"
-    og_image_meta = f'\n  <meta property="og:image" content="{esc(hero_url)}">' if hero_url else ""
-    twitter_card = "summary_large_image" if hero_url else "summary"
+    og_image = hero_url or DEFAULT_OG_IMAGE
+    og_image_meta = f'\n  <meta property="og:image" content="{esc(og_image)}">'
+    twitter_card = "summary_large_image"
+    twitter_image_meta = f'\n  <meta name="twitter:image" content="{esc(og_image)}">'
     REFERENCE_PAGE_META[slug] = {
         "slug": slug,
         "title": page_title,
@@ -551,6 +591,7 @@ def reference_page(slug, page_title, description, h1, subtitle, content, breadcr
         "headline": h1,
         "description": description,
         "url": canonical,
+        "image": [og_image],
         "dateModified": LAST_MOD,
         "author": {"@type": "Organization", "name": "MotoX Wiki", "url": SITE},
         "publisher": {"@type": "Organization", "name": "MotoX Wiki", "url": SITE}
@@ -571,18 +612,18 @@ def reference_page(slug, page_title, description, h1, subtitle, content, breadcr
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>{esc(page_title)} | MotoX Wiki</title>
+  <title>{esc(full_title)}</title>
   <meta name="description" content="{esc(description)}">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="{canonical}">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="MotoX Wiki">
-  <meta property="og:title" content="{esc(page_title)} | MotoX Wiki">
+  <meta property="og:title" content="{esc(full_title)}">
   <meta property="og:description" content="{esc(description)}">
   <meta property="og:url" content="{canonical}">{og_image_meta}
   <meta name="twitter:card" content="{twitter_card}">
-  <meta name="twitter:title" content="{esc(page_title)} | MotoX Wiki">
-  <meta name="twitter:description" content="{esc(description)}">
+  <meta name="twitter:title" content="{esc(full_title)}">
+  <meta name="twitter:description" content="{esc(description)}">{twitter_image_meta}
   <meta name="theme-color" content="#c2410c">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/site.min.css?v=12" id="mx-main-css" data-mx-shield-css="../css/main.css?v=39" fetchpriority="high">
@@ -1058,12 +1099,14 @@ def build_wiki_pages(pages) -> list[str]:
         slugs.append(slug)
         canonical = f"{SITE}/pages/{quote(slug)}.html"
         description = summary or f"{title} reference guide on MotoX Wiki."
+        full_title = fit_title(title)
         graph = [{
             "@context": "https://schema.org",
             "@type": "Article",
             "headline": title,
             "description": description,
             "url": canonical,
+            "image": [DEFAULT_OG_IMAGE],
             "dateModified": LAST_MOD,
             "author": {"@type": "Organization", "name": "MotoX Wiki", "url": SITE},
             "publisher": {"@type": "Organization", "name": "MotoX Wiki", "url": SITE},
@@ -1081,18 +1124,20 @@ def build_wiki_pages(pages) -> list[str]:
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>{esc(title)} | MotoX Wiki</title>
+  <title>{esc(full_title)}</title>
   <meta name="description" content="{esc(description)}">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="{canonical}">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="MotoX Wiki">
-  <meta property="og:title" content="{esc(title)} | MotoX Wiki">
+  <meta property="og:title" content="{esc(full_title)}">
   <meta property="og:description" content="{esc(description)}">
   <meta property="og:url" content="{canonical}">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="{esc(title)} | MotoX Wiki">
+  <meta property="og:image" content="{esc(DEFAULT_OG_IMAGE)}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{esc(full_title)}">
   <meta name="twitter:description" content="{esc(description)}">
+  <meta name="twitter:image" content="{esc(DEFAULT_OG_IMAGE)}">
   <meta name="theme-color" content="#c2410c">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/site.min.css?v=12" id="mx-main-css" data-mx-shield-css="../css/main.css?v=39" fetchpriority="high">
@@ -2366,19 +2411,25 @@ def model_page(bike, related, guide_links, brand_href):
     fitment_only = bool(bike.get("fitment_only"))
     model_label = str(bike.get("model") or "").strip()
 
+    year_label = str(bike.get("year") or "").strip()
+    year_suffix = f" ({year_label})" if year_label else ""
+    base_name = name(bike)
+
     if oil_capacity:
-        seo_title = f"{name(bike)} ({bike.get('year', '')}) Oil Capacity, Specs & Torque"
+        title_tails = ["Oil Capacity, Specs & Torque", "Oil Capacity, Specs", "Oil Capacity", "Specs"]
     elif oil_grade:
-        seo_title = f"{name(bike)} ({bike.get('year', '')}) Oil Grade, Specs & Torque"
+        title_tails = ["Oil Grade, Specs & Torque", "Oil Grade, Specs", "Oil Grade", "Specs"]
     elif fitment_only and (front_pads or rear_pads):
-        if model_label:
-            seo_title = f"{name(bike)} ({bike.get('year', '')}) Brake Pads & Fitment"
-        else:
-            seo_title = f"{name(bike)} ({bike.get('year', '')})"
+        title_tails = ["Brake Pads & Fitment", "Brake Pads", "Specs"] if model_label else ["Specs"]
     elif field(bike, "torque"):
-        seo_title = f"{name(bike)} ({bike.get('year', '')}) Specs & Torque"
+        title_tails = ["Specs & Torque", "Torque Specs", "Specs"]
     else:
-        seo_title = f"{name(bike)} ({bike.get('year', '')}) Specs & Service Data"
+        title_tails = ["Specs & Service Data", "Specs"]
+
+    full_title = fit_title_variants(
+        [f"{base_name}{year_suffix} {tail}" for tail in title_tails]
+        + [f"{base_name}{year_suffix}", base_name]
+    )
 
     def short(value):
         return re.sub(r"\([^)]*\)", "", str(value or "").split("@")[0]).strip()
@@ -2465,10 +2516,10 @@ def model_page(bike, related, guide_links, brand_href):
     faq = bike_faq(bike)
     bike_photo = bike_image_html(bike)
     bike_photo_block = f"\n      {bike_photo}" if bike_photo else ""
-    og_image = bike_image_url(bike, "jpg", "1200")
-    og_image_meta = f'\n  <meta property="og:image" content="{esc(og_image)}">' if og_image else ""
-    twitter_card = "summary_large_image" if og_image else "summary"
-    twitter_image_meta = f'\n  <meta name="twitter:image" content="{esc(og_image)}">' if og_image else ""
+    og_image = bike_image_url(bike, "jpg", "1200") or DEFAULT_OG_IMAGE
+    og_image_meta = f'\n  <meta property="og:image" content="{esc(og_image)}">'
+    twitter_card = "summary_large_image"
+    twitter_image_meta = f'\n  <meta name="twitter:image" content="{esc(og_image)}">'
 
     graph = [{
         "@type": "TechArticle",
@@ -2525,16 +2576,18 @@ def model_page(bike, related, guide_links, brand_href):
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>{esc(seo_title)} | MotoX Wiki</title>
+  <title>{esc(full_title)}</title>
   <meta name="description" content="{esc(description)}">
   <meta name="robots" content="{robots}">
   <link rel="canonical" href="{canonical_url}">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="MotoX Wiki">
-  <meta property="og:title" content="{esc(seo_title)} | MotoX Wiki">
+  <meta property="og:title" content="{esc(full_title)}">
   <meta property="og:description" content="{esc(description)}">
   <meta property="og:url" content="{canonical_url}">{og_image_meta}
-  <meta name="twitter:card" content="{twitter_card}">{twitter_image_meta}
+  <meta name="twitter:card" content="{twitter_card}">
+  <meta name="twitter:title" content="{esc(full_title)}">
+  <meta name="twitter:description" content="{esc(description)}">{twitter_image_meta}
   <meta name="theme-color" content="#c2410c">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/site.min.css?v=12" id="mx-main-css" data-mx-shield-css="../css/main.css?v=39" fetchpriority="high">

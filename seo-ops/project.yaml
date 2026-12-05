@@ -1,0 +1,16 @@
+# seo-suite 项目工作区(project.py;受限 YAML 子集:顶层标量 + references 列表)
+site: https://motoxref.com
+market: en
+type: 
+created: 2026-12-04T21:16:59+00:00
+schema_version: 2
+history_dir: history
+# 状态收敛说明(RQ-229):长期运营的状态只放本目录。旧版状态如果还在下列位置,
+# 用 `project.py migrate` 搬进来(先复制核对,旧位置改名保留)。
+references:
+  - .seo-monitor/
+  - panel.json
+  - remediations.json
+  - .trend-state.json
+  - .intel-state.json
+  - seo-fixes/

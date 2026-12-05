@@ -33,7 +33,34 @@ LANGUAGE_TAGS = {
 RELATIONS = {"primary", "shared", "variant"}
 RELATION_RANK = {"primary": 0, "shared": 1, "variant": 2}
 SITE_CSS_VERSION = 13
-SERVICE_MANUAL_CSS_VERSION = 8
+SERVICE_MANUAL_CSS_VERSION = 9
+DEFAULT_OG_IMAGE = "https://motoxref.com/images/og-default.png"
+TITLE_MAX = 60
+
+
+def fit_title(page_title: str, suffix: str = " | MotoX Wiki", max_len: int = TITLE_MAX) -> str:
+    """Return a full title no longer than ``max_len`` characters."""
+    text = re.sub(r"\s+", " ", str(page_title or "")).strip()
+    full = f"{text}{suffix}"
+    if len(full) <= max_len:
+        return full
+    budget = max_len - len(suffix)
+    if budget <= 0:
+        return full[:max_len]
+    trimmed = text[:budget].rstrip()
+    if " " in trimmed:
+        trimmed = trimmed[: trimmed.rfind(" ")].rstrip()
+    trimmed = trimmed.rstrip(" ,;:-–—&/")
+    return f"{trimmed}{suffix}" if trimmed else full[:max_len]
+
+
+def demote_headings(fragment: str) -> str:
+    """Shift h1–h5 down one level so a manual page keeps a single H1."""
+    return re.sub(
+        r"<(/?)h([1-5])(\b[^>]*)>",
+        lambda match: f"<{match.group(1)}h{int(match.group(2)) + 1}{match.group(3)}>",
+        fragment,
+    )
 SITE_CSS_HREF_PATTERN = re.compile(
     r"(?P<prefix>\bhref\s*=\s*(?P<quote>[\"']))"
     r"(?P<url>[^\"'?]*css/site\.min\.css)(?:\?[^\"']*)?(?P=quote)",
@@ -92,7 +119,11 @@ STATIC_TEMPLATE = Template(f"""<!DOCTYPE html>
   <meta property="og:title" content="$title">
   <meta property="og:description" content="$description">
   <meta property="og:url" content="$canonical">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="$og_image">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="$title">
+  <meta name="twitter:description" content="$description">
+  <meta name="twitter:image" content="$og_image">
   <meta name="theme-color" content="#c2410c">
   <link rel="icon" href="$favicon_href" type="image/svg+xml">
   <link rel="stylesheet" href="$site_css_href" id="mx-main-css" data-mx-shield-css="$main_css_href" fetchpriority="high">
@@ -662,7 +693,8 @@ def render_manual_page(
     except OSError as exc:
         raise BuildError(f"Could not read content for {manual.id}: {exc}") from exc
 
-    title = f'{esc(metadata["title"])} | {esc(site_title)}'
+    content = demote_headings(content)
+    title = esc(fit_title(metadata["title"], suffix=f" | {site_title}"))
     main = f"""  <main class="container service-manual-page">
     <div class="service-manual">
       <div class="service-manual-layout">
@@ -698,6 +730,7 @@ def render_manual_page(
         title=title,
         description=esc(description),
         canonical=esc(canonical),
+        og_image=esc(DEFAULT_OG_IMAGE),
         jsonld=json_for_script(manual_jsonld(manual, canonical, base_url)),
         favicon_href="../../favicon.svg",
         site_css_href=f"../../css/site.min.css?v={SITE_CSS_VERSION}",
@@ -757,6 +790,7 @@ def render_manuals_index(
         title=f"Service Manuals | {esc(site_title)}",
         description=esc(description),
         canonical=esc(canonical),
+        og_image=esc(DEFAULT_OG_IMAGE),
         jsonld=json_for_script(jsonld),
         favicon_href="../favicon.svg",
         site_css_href=f"../css/site.min.css?v={SITE_CSS_VERSION}",

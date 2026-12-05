@@ -1,0 +1,637 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-05",
+ "profile_version": 17,
+ "playbooks_sha": "212f827e00b1",
+ "site": "https://motoxref.com",
+ "stage": {
+  "id": 3,
+  "name": "增长期",
+  "confirmed": true,
+  "rule": 3
+ },
+ "maturity": {
+  "technical": {
+   "level": 3,
+   "status": "partial"
+  },
+  "content": {
+   "level": 2,
+   "status": "ok"
+  },
+  "authority": {
+   "level": 1,
+   "status": "ok"
+  },
+  "geo": {
+   "level": 1,
+   "status": "ok"
+  },
+  "measurement": {
+   "level": 2,
+   "status": "partial"
+  }
+ },
+ "weakest": [
+  "authority",
+  "geo"
+ ],
+ "facts": {
+  "product": {
+   "value": "MotoX Wiki",
+   "source": "fact:product.name",
+   "confirmed": true
+  },
+  "main_line": {
+   "value": "Model specifications",
+   "source": "ring1.main_line",
+   "confirmed": true
+  },
+  "lines": {
+   "value": "Service Manuals",
+   "source": "fact:product.lines",
+   "confirmed": true
+  },
+  "customers": {
+   "value": "DIY motorcycle owners & enthusiasts",
+   "source": "ring1.customers",
+   "confirmed": true
+  },
+  "conversion": {
+   "value": "Brand exposure / organic traffic",
+   "source": "ring1.conversion",
+   "confirmed": true
+  },
+  "competitor": {
+   "value": "All the spec databases listed",
+   "source": "ring3.real_competitors",
+   "confirmed": true
+  },
+  "market": {
+   "value": "English only",
+   "source": "ring5.market_first",
+   "confirmed": true
+  },
+  "market_code": {
+   "value": "en",
+   "source": "ring5.market_first",
+   "confirmed": true
+  }
+ },
+ "strategies": [
+  {
+   "theme": "content",
+   "name": "内容版图与生产线",
+   "name_en": "Content map and production line",
+   "plays": [
+    "cluster-expand",
+    "compare-pages",
+    "content-line",
+    "internal-links",
+    "pseo-gated"
+   ]
+  },
+  {
+   "theme": "links",
+   "name": "外链与合作",
+   "name_en": "Links and partnerships",
+   "plays": [
+    "partner-links"
+   ]
+  },
+  {
+   "theme": "measure",
+   "name": "测量与归因",
+   "name_en": "Measurement and attribution",
+   "plays": [
+    "attribution",
+    "weekly-ops"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "id": "cluster-expand",
+   "origin": "builtin",
+   "theme": "content",
+   "title": "按产品线扩关键词版图和主题簇",
+   "title_en": "Expand the keyword map and topic clusters per product line",
+   "do": "从 GSC 拉 Model specifications 有展示没点击、排名 8–20 的词,按意图归成主题簇,每簇定一张支柱页和 3–6 张支撑页",
+   "do_en": "Pull GSC terms for Model specifications with impressions but few clicks at positions 8-20, group by intent into clusters, one pillar plus 3-6 supporting pages each",
+   "page_types": [
+    "支柱页",
+    "支撑页"
+   ],
+   "metric": "Model specifications 的非品牌点击",
+   "measure": "GSC 按页面组过滤,8 周",
+   "weeks": [
+    1,
+    3
+   ],
+   "score": 5.0,
+   "forced": false,
+   "dims": [
+    "content"
+   ],
+   "dim_bonus": 0,
+   "facts_used": [
+    {
+     "slot": "main_line",
+     "value": "Model specifications",
+     "source": "ring1.main_line",
+     "confirmed": true
+    }
+   ],
+   "facts_missing": [],
+   "deny_notes": [],
+   "ref": "references/research/topic-cluster-templates.md",
+   "cmd": "python3 scripts/gsc_mining.py --help",
+   "needs": [],
+   "goal": ""
+  },
+  {
+   "rank": 2,
+   "id": "partner-links",
+   "origin": "builtin",
+   "theme": "links",
+   "title": "外链与合作:谁链了 All the spec databases listed 没链我们",
+   "title_en": "Links and partnerships: who links to All the spec databases listed but not us",
+   "do": "用 link_intel 找链了 All the spec databases listed 却没链 MotoX Wiki 的站和合作页,按 DIY motorcycle owners & enthusiasts 的相关度排,起草外联(用户自己发)",
+   "do_en": "Use link_intel to find sites and partner pages linking to All the spec databases listed but not MotoX Wiki, rank by relevance to DIY motorcycle owners & enthusiasts, draft outreach (the user sends)",
+   "page_types": [
+    "站外:合作页、资源页"
+   ],
+   "metric": "引用域数量",
+   "measure": "backlink_import.py 月度对比",
+   "weeks": [
+    3,
+    10
+   ],
+   "score": 5.0,
+   "forced": false,
+   "dims": [
+    "authority"
+   ],
+   "dim_bonus": 2,
+   "facts_used": [
+    {
+     "slot": "competitor",
+     "value": "All the spec databases listed",
+     "source": "ring3.real_competitors",
+     "confirmed": true
+    },
+    {
+     "slot": "product",
+     "value": "MotoX Wiki",
+     "source": "fact:product.name",
+     "confirmed": true
+    },
+    {
+     "slot": "customers",
+     "value": "DIY motorcycle owners & enthusiasts",
+     "source": "ring1.customers",
+     "confirmed": true
+    }
+   ],
+   "facts_missing": [],
+   "deny_notes": [],
+   "ref": "references/research/link-intelligence.md",
+   "cmd": "python3 scripts/link_intel.py --help",
+   "needs": [],
+   "goal": ""
+  },
+  {
+   "rank": 3,
+   "id": "ai-citation-monitor",
+   "origin": "builtin",
+   "theme": "entity",
+   "title": "AI 引用监控:DIY motorcycle owners & enthusiasts 会问的问题",
+   "title_en": "AI citation monitoring for questions DIY motorcycle owners & enthusiasts ask",
+   "do": "把 DIY motorcycle owners & enthusiasts 买 Model specifications 之前会问 AI 的 10–30 个问题做成引用面板,每周看 MotoX Wiki 和 All the spec databases listed 谁被引用",
+   "do_en": "Turn 10-30 questions DIY motorcycle owners & enthusiasts ask AI before buying Model specifications into a citation panel; weekly, see whether MotoX Wiki or All the spec databases listed is cited",
+   "page_types": [
+    "被引用的页"
+   ],
+   "metric": "引用面板命中率;AI 引荐流量",
+   "measure": "citation_panel.py;ai_referral_log.py",
+   "weeks": [
+    2,
+    3
+   ],
+   "score": 4.0,
+   "forced": false,
+   "dims": [
+    "geo"
+   ],
+   "dim_bonus": 1,
+   "facts_used": [
+    {
+     "slot": "customers",
+     "value": "DIY motorcycle owners & enthusiasts",
+     "source": "ring1.customers",
+     "confirmed": true
+    },
+    {
+     "slot": "main_line",
+     "value": "Model specifications",
+     "source": "ring1.main_line",
+     "confirmed": true
+    },
+    {
+     "slot": "product",
+     "value": "MotoX Wiki",
+     "source": "fact:product.name",
+     "confirmed": true
+    },
+    {
+     "slot": "competitor",
+     "value": "All the spec databases listed",
+     "source": "ring3.real_competitors",
+     "confirmed": true
+    }
+   ],
+   "facts_missing": [],
+   "deny_notes": [],
+   "ref": "references/content/geo-evidence.md",
+   "cmd": "python3 scripts/citation_panel.py --help",
+   "needs": [],
+   "goal": ""
+  },
+  {
+   "rank": 4,
+   "id": "compare-pages",
+   "origin": "builtin",
+   "theme": "content",
+   "title": "对比页和替代页",
+   "title_en": "Comparison and alternative pages",
+   "do": "给 Model specifications 做「MotoX Wiki vs All the spec databases listed」和「All the spec databases listed 替代」页,事实只写能核对的,写清适合 DIY motorcycle owners & enthusiasts 的哪种情况",
+   "do_en": "Build 'MotoX Wiki vs All the spec databases listed' and 'All the spec databases listed alternative' pages for Model specifications; only verifiable facts; say which DIY motorcycle owners & enthusiasts situation each fits",
+   "page_types": [
+    "对比页",
+    "替代页"
+   ],
+   "metric": "对比页的非品牌点击和「Brand exposure / organic traffic」",
+   "measure": "GSC + GA4 按页,8 周",
+   "weeks": [
+    3,
+    6
+   ],
+   "score": 4.0,
+   "forced": false,
+   "dims": [
+    "content"
+   ],
+   "dim_bonus": 0,
+   "facts_used": [
+    {
+     "slot": "main_line",
+     "value": "Model specifications",
+     "source": "ring1.main_line",
+     "confirmed": true
+    },
+    {
+     "slot": "product",
+     "value": "MotoX Wiki",
+     "source": "fact:product.name",
+     "confirmed": true
+    },
+    {
+     "slot": "competitor",
+     "value": "All the spec databases listed",
+     "source": "ring3.real_competitors",
+     "confirmed": true
+    },
+    {
+     "slot": "customers",
+     "value": "DIY motorcycle owners & enthusiasts",
+     "source": "ring1.customers",
+     "confirmed": true
+    },
+    {
+     "slot": "conversion",
+     "value": "Brand exposure / organic traffic",
+     "source": "ring1.conversion",
+     "confirmed": true
+    }
+   ],
+   "facts_missing": [],
+   "deny_notes": [],
+   "ref": "references/research/competitor-page-patterns.md",
+   "cmd": "",
+   "needs": [],
+   "goal": ""
+  },
+  {
+   "rank": 5,
+   "id": "content-line",
+   "origin": "builtin",
+   "theme": "content",
+   "title": "内容生产线:brief → 写 → 评分 → 发",
+   "title_en": "Content line: brief, write, score, publish",
+   "do": "按主题簇排 Model specifications 的内容队列,每篇先出 brief(意图、要回答 DIY motorcycle owners & enthusiasts 的哪些问题、链到哪张产品页),过 content_score 再发",
+   "do_en": "Queue Model specifications content by cluster; each piece starts with a brief (intent, which DIY motorcycle owners & enthusiasts questions it answers, which product page it links to) and passes content_score before publishing",
+   "page_types": [
+    "博客 / 指南"
+   ],
+   "metric": "每月发布篇数;新文 8 周点击",
+   "measure": "content_queue.py;GSC",
+   "weeks": [
+    4,
+    13
+   ],
+   "score": 4.0,
+   "forced": false,
+   "dims": [
+    "content"
+   ],
+   "dim_bonus": 0,
+   "facts_used": [
+    {
+     "slot": "main_line",
+     "value": "Model specifications",
+     "source": "ring1.main_line",
+     "confirmed": true
+    },
+    {
+     "slot": "customers",
+     "value": "DIY motorcycle owners & enthusiasts",
+     "source": "ring1.customers",
+     "confirmed": true
+    }
+   ],
+   "facts_missing": [],
+   "deny_notes": [],
+   "ref": "references/content/content-structure-templates.md",
+   "cmd": "python3 scripts/content_queue.py --help",
+   "needs": [],
+   "goal": ""
+  },
+  {
+   "rank": 6,
+   "id": "attribution",
+   "origin": "builtin",
+   "theme": "measure",
+   "title": "自然流量到「Brand exposure / organic traffic」的归因",
+   "title_en": "Attribute organic traffic to 'Brand exposure / organic traffic'",
+   "do": "把「Brand exposure / organic traffic」按首次落地页和渠道归到页面类,每周运营单按带来转化的页类排优先级",
+   "do_en": "Attribute 'Brand exposure / organic traffic' by first landing page and channel to page classes; weekly ops ranks by the classes that bring conversions",
+   "page_types": [
+    "测量"
+   ],
+   "metric": "每个页面类的自然转化",
+   "measure": "ga4_api.py;ops.py 的 conversions 数据包",
+   "weeks": [
+    1,
+    2
+   ],
+   "score": 3.0,
+   "forced": false,
+   "dims": [
+    "measurement"
+   ],
+   "dim_bonus": 0,
+   "facts_used": [
+    {
+     "slot": "conversion",
+     "value": "Brand exposure / organic traffic",
+     "source": "ring1.conversion",
+     "confirmed": true
+    }
+   ],
+   "facts_missing": [],
+   "deny_notes": [],
+   "ref": "references/technical/ga4-implementation.md",
+   "cmd": "python3 scripts/ga4_api.py --help",
+   "needs": [],
+   "goal": ""
+  },
+  {
+   "rank": 7,
+   "id": "internal-links",
+   "origin": "builtin",
+   "theme": "content",
+   "title": "内链:孤儿页和支柱页",
+   "title_en": "Internal links: orphans and pillars",
+   "do": "跑链接图,把 Model specifications 的孤儿页接进支柱页,把权重高的页链到「Brand exposure / organic traffic」相关的产品页",
+   "do_en": "Run the link graph, connect Model specifications orphans to pillars, link high-weight pages to the product pages that lead to 'Brand exposure / organic traffic'",
+   "page_types": [
+    "支柱页",
+    "孤儿页"
+   ],
+   "metric": "孤儿页数;产品页入链数",
+   "measure": "link_graph.py 两次对比",
+   "weeks": [
+    4,
+    5
+   ],
+   "score": 3.0,
+   "forced": false,
+   "dims": [
+    "technical",
+    "content"
+   ],
+   "dim_bonus": 0,
+   "facts_used": [
+    {
+     "slot": "main_line",
+     "value": "Model specifications",
+     "source": "ring1.main_line",
+     "confirmed": true
+    },
+    {
+     "slot": "conversion",
+     "value": "Brand exposure / organic traffic",
+     "source": "ring1.conversion",
+     "confirmed": true
+    }
+   ],
+   "facts_missing": [],
+   "deny_notes": [],
+   "ref": "references/technical/link-architecture-patterns.md",
+   "cmd": "python3 scripts/link_graph.py --help",
+   "needs": [
+    "site.source"
+   ],
+   "goal": ""
+  },
+  {
+   "rank": 8,
+   "id": "pseo-gated",
+   "origin": "builtin",
+   "theme": "content",
+   "title": "程序化页面试点(过闸门)",
+   "title_en": "Programmatic pages pilot (gated)",
+   "do": "Service Manuals 里有「X 对 Y」「X 用在 Z」这类模式词的,用真实数据做 50–100 页试点,过质量闸门再放量",
+   "do_en": "Where Service Manuals have pattern terms ('X for Y', 'X with Z'), pilot 50-100 pages from real data, scale only after the quality gate passes",
+   "page_types": [
+    "程序化页面"
+   ],
+   "metric": "试点页收录率和点击",
+   "measure": "pseo_batch_gate.py;pseo_cohort.py",
+   "weeks": [
+    5,
+    10
+   ],
+   "score": 3.0,
+   "forced": false,
+   "dims": [
+    "content"
+   ],
+   "dim_bonus": 0,
+   "facts_used": [
+    {
+     "slot": "lines",
+     "value": "Service Manuals",
+     "source": "fact:product.lines",
+     "confirmed": true
+    }
+   ],
+   "facts_missing": [],
+   "deny_notes": [],
+   "ref": "references/technical/programmatic-seo-gates.md",
+   "cmd": "python3 scripts/pseo_batch_gate.py --help",
+   "needs": [],
+   "goal": ""
+  },
+  {
+   "rank": 9,
+   "id": "weekly-ops",
+   "origin": "builtin",
+   "theme": "measure",
+   "title": "开每周运营单",
+   "title_en": "Start the weekly ops sheet",
+   "do": "每周跑一次 MotoX Wiki 的运营单:硬告警、本周路线项、只做这一件;连续 4 期,每期看 Model specifications 的数",
+   "do_en": "Run the weekly ops sheet for MotoX Wiki: hard alerts, this week's roadmap item, the single pick; four weeks in a row, watching Model specifications",
+   "page_types": [
+    "测量"
+   ],
+   "metric": "运营单期数和已读",
+   "measure": "project.py ops weekly",
+   "weeks": [
+    1,
+    13
+   ],
+   "score": 2.0,
+   "forced": false,
+   "dims": [
+    "measurement",
+    "technical"
+   ],
+   "dim_bonus": 0,
+   "facts_used": [
+    {
+     "slot": "product",
+     "value": "MotoX Wiki",
+     "source": "fact:product.name",
+     "confirmed": true
+    },
+    {
+     "slot": "main_line",
+     "value": "Model specifications",
+     "source": "ring1.main_line",
+     "confirmed": true
+    }
+   ],
+   "facts_missing": [],
+   "deny_notes": [],
+   "ref": "references/monitoring/ops-agenda.md",
+   "cmd": "python3 scripts/project.py ops weekly",
+   "needs": [],
+   "goal": ""
+  },
+  {
+   "rank": 10,
+   "id": "multi-market",
+   "origin": "builtin",
+   "theme": "expand",
+   "title": "下一个市场:Model specifications 先做",
+   "title_en": "Next market, starting with Model specifications",
+   "do": "English only 之外有量的市场里,先把 Model specifications 的核心页做本地化(不是机翻),hreflang 成簇再扩",
+   "do_en": "In markets beyond English only that show demand, localize the Model specifications core pages first (not machine translation); expand once hreflang clusters are clean",
+   "page_types": [
+    "多语言核心页"
+   ],
+   "metric": "新市场非品牌点击",
+   "measure": "GSC 按国家;hreflang_cluster.py",
+   "weeks": [
+    6,
+    11
+   ],
+   "score": 2.0,
+   "forced": false,
+   "dims": [
+    "content"
+   ],
+   "dim_bonus": 0,
+   "facts_used": [
+    {
+     "slot": "main_line",
+     "value": "Model specifications",
+     "source": "ring1.main_line",
+     "confirmed": true
+    },
+    {
+     "slot": "market",
+     "value": "English only",
+     "source": "ring5.market_first",
+     "confirmed": true
+    }
+   ],
+   "facts_missing": [],
+   "deny_notes": [],
+   "ref": "references/overview/multilingual-workflow.md",
+   "cmd": "python3 scripts/hreflang_cluster.py --help",
+   "needs": [],
+   "goal": ""
+  }
+ ],
+ "more": [],
+ "backlog": [],
+ "skipped": {
+  "done": [
+   {
+    "id": "tech-fix-critical",
+    "title": "先修 {product} 的体检 CRITICAL",
+    "why": "health.critical=0"
+   }
+  ],
+  "vetoed": [],
+  "denied": [],
+  "not_applicable": []
+ },
+ "deny": [],
+ "user_rules": [],
+ "assumptions": {
+  "unconfirmed_facts": [],
+  "unknown_facts": [
+   "team_budget"
+  ],
+  "skipped_rings": [],
+  "audit_skipped": null,
+  "missing_slots": []
+ },
+ "metrics_by_stage": [
+  [
+   "非品牌点击",
+   "GSC 非品牌点击,按产品线分"
+  ],
+  [
+   "自然转化",
+   "GA4 organic 的转化(开局第 1 环定的那个)"
+  ],
+  [
+   "AI 引用",
+   "AI 引荐流量和引用面板命中率"
+  ]
+ ],
+ "goals": {
+  "text": "Brand exposure / organic traffic",
+  "kinds": [
+   "awareness"
+  ]
+ },
+ "one_market": true,
+ "measured_drop": null,
+ "status": "draft"
+}

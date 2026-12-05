@@ -3,15 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="description" content="Motorcycle reference: brand directory, all 4,719 models, battery codes, brake pad fitment, pad shape cross-reference, tyre sizes, fork seals, torque conversion and oil grades.">
+  <meta name="description" content="Motorcycle reference: brand directory, all 4,719 models, battery codes, brake pad fitment, tyre sizes, fork seals, torque conversion and oil grades.">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://motoxref.com/pages.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MotoX Wiki">
   <meta property="og:title" content="Motorcycle Reference — MotoX Wiki">
-  <meta property="og:description" content="Motorcycle reference: brands, all models, battery codes, brake pad fitment, pad shapes, tyre sizes, fork seals, torque conversion and oil grades.">
+  <meta property="og:description" content="Motorcycle reference: brands, all 4,719 models, battery codes, brake pad fitment, tyre sizes, fork seals, torque conversion and oil grades.">
   <meta property="og:url" content="https://motoxref.com/pages.html">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://motoxref.com/images/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MotoX Wiki — motorcycle specifications and service data">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Motorcycle Reference — MotoX Wiki">
+  <meta name="twitter:description" content="Brand directory, all models, battery codes, brake pad fitment, tyre sizes, fork seals, torque conversion and oil grades.">
+  <meta name="twitter:image" content="https://motoxref.com/images/og-default.png">
   <meta name="theme-color" content="#c2410c">
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
@@ -35,7 +42,36 @@
   <link rel="stylesheet" href="css/site.min.css?v=12" id="mx-main-css" data-mx-shield-css="css/main.css?v=39" fetchpriority="high">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3716738858398465"
      crossorigin="anonymous"></script>
-  <!-- MX-HEAD-START -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "name": "Motorcycle Reference",
+      "description": "Motorcycle reference: brand directory, all 4,719 models, battery codes, brake pad fitment, tyre sizes, fork seals, torque conversion and oil grades.",
+      "url": "https://motoxref.com/pages.html",
+      "isPartOf": {"@type": "WebSite", "name": "MotoX Wiki", "url": "https://motoxref.com/"},
+      "hasPart": [
+        {"@type": "WebPage", "name": "All Motorcycle Models A–Z", "url": "https://motoxref.com/reference/all-models.html"},
+        {"@type": "WebPage", "name": "Motorcycle Brand Directory", "url": "https://motoxref.com/reference/brands.html"},
+        {"@type": "WebPage", "name": "Motorcycle Brake Pad Fitment", "url": "https://motoxref.com/reference/brake-pad-fitment.html"},
+        {"@type": "WebPage", "name": "Motorcycle Tyre Size Finder", "url": "https://motoxref.com/reference/tyre-size-finder.html"},
+        {"@type": "WebPage", "name": "Fork Seal & Rear Shock Finder", "url": "https://motoxref.com/reference/fork-seal-finder.html"},
+        {"@type": "WebPage", "name": "Battery Finder", "url": "https://motoxref.com/reference/battery-finder.html"}
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://motoxref.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Reference", "item": "https://motoxref.com/pages.html"}
+      ]
+    }
+  ]
+}
+  </script>
+<!-- MX-HEAD-START -->
 <meta name="yandex-verification" content="3973b3f49095619f" />
 <meta name="msvalidate.01" content="8FF9AA03DE7ADA878A45E50290B9863D" />
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NJ8DQQHN"></script>
@@ -257,7 +293,7 @@
             <main>
               <div class="${m('bike-header')}">
                 <div class="${m('breadcrumb')}"><a href="index.html">Home</a> / <a href="pages.html">Reference</a> / ${MotoX.shieldEnc(page.title)}</div>
-                <h1>${MotoX.shieldEnc(page.title)}</h1>
+                <h2>${MotoX.shieldEnc(page.title)}</h2>
                 ${page.summary ? `<p class="${m('bike-subtitle')}">${MotoX.shieldEnc(page.summary)}</p>` : ''}
               </div>
               ${adTop ? `<div class="${m('ad-slot')}">${adTop}</div>` : ''}

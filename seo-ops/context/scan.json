@@ -1,0 +1,628 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-04T21:17:50+00:00",
+  "site": "https://motoxref.com/",
+  "repo": "/home/sunny/motox/motox_wiki",
+  "site_scan": {
+    "reachable": true,
+    "homepage": {
+      "url": "https://motoxref.com/",
+      "final_url": "https://motoxref.com/",
+      "status": 200,
+      "title": "Motorcycle Specifications Database — 4719 Models | MotoX Wiki",
+      "description": "Motorcycle specifications database: 4719 models from 94 manufacturers. Compare power, torque, weight, seat height, oil capacity, torque specs and service data.",
+      "h1": [
+        "Motorcycle Specifications Database"
+      ],
+      "h2": [
+        "Motorcycle catalogue"
+      ],
+      "lang": "en",
+      "hreflang_count": 0,
+      "og_site_name": "MotoX Wiki",
+      "jsonld_types": [
+        "WebSite"
+      ],
+      "same_as": [],
+      "prices": [],
+      "ctas": [],
+      "noindex": false,
+      "word_count": 83
+    },
+    "robots": {
+      "status": 200,
+      "disallow_all": false,
+      "sitemaps": [
+        "https://motoxref.com/sitemap.xml"
+      ]
+    },
+    "sitemap": {
+      "url_count": 4771,
+      "sources": [
+        "https://motoxref.com/sitemap.xml",
+        "https://motoxref.com/sitemap-core.xml",
+        "https://motoxref.com/sitemap-models.xml",
+        "https://motoxref.com/sitemap-guides.xml",
+        "https://motoxref.com/sitemap-reference.xml",
+        "https://motoxref.com/sitemap-manuals.xml"
+      ],
+      "truncated": false
+    },
+    "llms": {
+      "llms_txt": false,
+      "llms_full": false,
+      "title": null,
+      "summary": null,
+      "sections": {}
+    },
+    "page_types": {
+      "other": 4577,
+      "docs": 157,
+      "compare": 37
+    },
+    "locales": {},
+    "samples": [
+      {
+        "type": "docs",
+        "url": "https://motoxref.com/guides/",
+        "final_url": "https://motoxref.com/guides/",
+        "status": 200,
+        "title": "Motorcycle Specs Guides, Charts & Comparisons | MotoX Wiki",
+        "description": "Motorcycle oil capacity charts, seat height charts, weight and horsepower lists, A2 and beginner guides, and model comparisons.",
+        "h1": [
+          "Motorcycle Guides, Charts & Comparisons"
+        ],
+        "h2": [
+          "Motorcycle Oil Capacity Chart",
+          "Motorcycle Seat Height Chart",
+          "Motorcycle Weight Chart",
+          "Motorcycle Horsepower Chart",
+          "Motorcycle Torque Specifications",
+          "Motorcycle Parts & Fitment Codes",
+          "Best Beginner Motorcycles",
+          "A2 Motorcycles",
+          "Best 125cc Motorcycles",
+          "Best Scooters",
+          "Best Adventure Motorcycles",
+          "Best Cruiser Motorcycles"
+        ],
+        "lang": "en",
+        "hreflang_count": 0,
+        "og_site_name": "MotoX Wiki",
+        "jsonld_types": [
+          "Article",
+          "BreadcrumbList"
+        ],
+        "same_as": [],
+        "prices": [],
+        "ctas": [],
+        "noindex": false,
+        "word_count": 2351
+      },
+      {
+        "type": "compare",
+        "url": "https://motoxref.com/guides/mt-07-vs-mt-09.html",
+        "final_url": "https://motoxref.com/guides/mt-07-vs-mt-09.html",
+        "status": 200,
+        "title": "MT-07 vs MT-09 — Specs & Comparison | MotoX Wiki",
+        "description": "Yamaha MT-07 vs MT-09: CP2 twin vs CP3 triple, with power, torque, weight and seat height compared.",
+        "h1": [
+          "MT-07 vs MT-09"
+        ],
+        "h2": [
+          "What the numbers say",
+          "Full specifications and service data",
+          "Frequently Asked Questions",
+          "Related guides"
+        ],
+        "lang": "en",
+        "hreflang_count": 0,
+        "og_site_name": "MotoX Wiki",
+        "jsonld_types": [
+          "Article",
+          "BreadcrumbList",
+          "FAQPage"
+        ],
+        "same_as": [],
+        "prices": [],
+        "ctas": [],
+        "noindex": false,
+        "word_count": 673
+      },
+      {
+        "type": "section",
+        "url": "https://motoxref.com/motorcycle/ktm-rc-390.html",
+        "final_url": "https://motoxref.com/motorcycle/ktm-rc-390.html",
+        "status": 200,
+        "title": "KTM RC 390 (2021–2024) Oil Capacity, Specs & Torque | MotoX Wiki",
+        "description": "KTM RC 390 (2021–2024) engine oil capacity: 1.7 L (1.8 US qt). Recommended grade: SAE 10W-50, JASO MA2. Full specs, service data, torque values and dimensions.",
+        "h1": [
+          "KTM RC 390 (2021–2024)"
+        ],
+        "h2": [
+          "Engine oil capacity — 2021–2024",
+          "Specifications",
+          "Frequently Asked Questions",
+          "Related Models",
+          "Related Guides"
+        ],
+        "lang": "en",
+        "hreflang_count": 0,
+        "og_site_name": "MotoX Wiki",
+        "jsonld_types": [
+          "TechArticle",
+          "BreadcrumbList",
+          "FAQPage"
+        ],
+        "same_as": [],
+        "prices": [],
+        "ctas": [],
+        "noindex": false,
+        "word_count": 1111
+      },
+      {
+        "type": "section",
+        "url": "https://motoxref.com/manuals/bmw-r1100s-service-service/index.html",
+        "final_url": "https://motoxref.com/manuals/bmw-r1100s-service-service/index.html",
+        "status": 200,
+        "title": "BMW_R1100S Repair Manual | MotoX Wiki",
+        "description": "BMW_R1100S Repair Manual — BMW R1100S Unknown. years: Unknown",
+        "h1": [
+          "BMW_R1100S Repair Manual",
+          "Front Matter",
+          "Tightening torques",
+          "Table of consumables",
+          "Pre-delivery check",
+          "General view of crated motorcycle",
+          "Checking the crate for damage",
+          "Unpacking the motorcycle",
+          "Installing remaining items on motorcycle",
+          "Inspecting motorcycle for damage",
+          "Checking that delivery is complete",
+          "Filling and charging the battery",
+          "Checking engine oil level when cold, adding oil if",
+          "Checking clutch fluid level",
+          "Checking brake fluid level",
+          "Checking headlight beam angle, adjusting if necess",
+          "Checking tightness of rear wheel studs",
+          "Checking tyre pressures",
+          "Final inspection and function check",
+          "Final cleaning",
+          "Handing over the motorcycle",
+          "Maintenance",
+          "Key to maintenance intervals",
+          "Reading out MoDiTeC fault memory",
+          "Changing engine oil, replacing oil filter element",
+          "Changing oil in gearbox",
+          "Changing oil in rear wheel drive; cleaning inducti",
+          "Replacing fuel filter",
+          "Checking battery fluid level and topping up if nec",
+          "Replacing intake air filter element",
+          "Replacing Poly-V belt",
+          "Checking brake fluid level",
+          "Checking brake pads and discs for wear/replacing",
+          "Changing brake fluid and bleeding brake system",
+          "Checking clutch fluid level",
+          "Changing the clutch fluid",
+          "Checking tightness of rear wheel studs",
+          "Checking rear wheel bearing play by tilting wheel",
+          "Checking swinging arm bearings, adjusting if neces",
+          "Greasing the side stand pivot",
+          "Checking function of side stand switch",
+          "Checking/replacing spark plugs",
+          "Tightening cylinder heads",
+          "Checking/adjusting valve clearances",
+          "Checking throttle cable for ease of movement, abra",
+          "Final inspection with road safety and functional c",
+          "Cutaway drawing of engine Lubricating-oil circuit",
+          "Cooling-oil circuit",
+          "Removing engine",
+          "Disassembling engine",
+          "Assembling engine",
+          "Installing engine",
+          "Removing and installing coil and ignition leads",
+          "Removing and installing alternator",
+          "Disassembling/assembling alternator",
+          "Disassembling/assembling alternator",
+          "(Option 50 A)",
+          "Removing and installing starter motor",
+          "Disassembling/assembling starter motor",
+          "Removing and installing magnetic gate",
+          "Removing and installing air filter housing",
+          "Removing and installing throttle- valve stub pipe",
+          "Removing and installing throttle-valve potentiomet",
+          "Removing and installing Motronic control unit",
+          "Removing and installing fuel tank",
+          "Removing and installing fuel filter, fuel pump and",
+          "Removing and installing fuel distributor and press",
+          "Removing and installing exhaust system",
+          "Removing and installing clutch hydraulic line",
+          "Removing and installing clutch slave cylinder",
+          "Filling/bleeding clutch line",
+          "Removing and installing clutch",
+          "Removing and installing gear-shift lever",
+          "Removing gearbox",
+          "Disassembling gearbox",
+          "Assembling gearbox",
+          "Removing and installing telescopic fork",
+          "Disassembling/assembling telescopic fork",
+          "Measuring telescopic fork",
+          "Removing and installing leading link",
+          "Disassembling/assembling leading link",
+          "Removing and installing front suspension strut",
+          "Removing and installing left handlebar fitting",
+          "Removing and installing right handlebar fitting",
+          "Removing and installing handlebar",
+          "Removing and installing Bowden- cable divider, Bow",
+          "Disassembling Bowden-cable divider",
+          "Removing, disassembling, reassembling and installi",
+          "Removing and installing rear swinging arm",
+          "Removing and installing suspension strut",
+          "Removing and installing front brake caliper",
+          "Disassembling and assembling front brake caliper",
+          "Removing and installing rear brake caliper",
+          "Disassembling and assembling rear brake caliper",
+          "Removing and installing front brake disc",
+          "Removing and installing rear brake disc",
+          "Removing and installing front ABS sensor",
+          "Adjusting front ABS sensor gap",
+          "Removing and installing rear ABS sensor",
+          "Adjusting rear ABS sensor gap",
+          "Removing and installing rear brake master cylinder",
+          "Removing and installing footbrake lever",
+          "Removing and installing ABS unit",
+          "Removing and installing ABS relay and relay socket",
+          "Removing and installing brake line",
+          "Removing and installing front wheel",
+          "Removing and installing rear wheel",
+          "Static balancing of front and rear wheels",
+          "Checking front/rear wheel rim for runout",
+          "Exploded view of fairing sections",
+          "Removing and installing fairing",
+          "Removing and installing rear mudguard",
+          "Removing and installing number-plate carrier",
+          "Removing and installing front mudguard",
+          "Removing and installing fairing bracket",
+          "Removing and installing front frame",
+          "Removing and installing main frame",
+          "Removing and installing frame tail section",
+          "Removing and installing side stand",
+          "Checking running gear",
+          "Removing and installing ignition switch/steering l",
+          "Removing and installing dualseat lock",
+          "Removing and installing lock barrel for fuel tank",
+          "Removing and installing seat",
+          "Relay positions (central electrical equipment box)",
+          "Frame wiring harness",
+          "Removing and installing instrument panel",
+          "Disassembling and assembling instrument panel",
+          "Removing and installing headlight"
+        ],
+        "h2": [
+          "Contents",
+          "BMW AGMotorcycle Division Maintenance schedule R 1100 S",
+          "BMW AGMotorcycle Division Pre-delivery check R 1100 S",
+          "00 Maintenance and general instructions",
+          "Pre-delivery check Contents - Pre-delivery check",
+          "Maintenance",
+          "Contents - Maintenance",
+          "Overview",
+          "13 Fuel preparation and control",
+          "16 Fuel tank and lines",
+          "18 Exhaust system",
+          "21 Clutch"
+        ],
+        "lang": "en",
+        "hreflang_count": 0,
+        "og_site_name": "MotoX Wiki",
+        "jsonld_types": [
+          "TechArticle",
+          "BreadcrumbList"
+        ],
+        "same_as": [],
+        "prices": [
+          "$520010",
+          "$619010",
+          "$619011",
+          "$619012",
+          "$619013",
+          "$619021",
+          "$619022",
+          "$619023"
+        ],
+        "ctas": [],
+        "noindex": false,
+        "word_count": 25643
+      },
+      {
+        "type": "section",
+        "url": "https://motoxref.com/pages/oil-grades.html",
+        "final_url": "https://motoxref.com/pages/oil-grades.html",
+        "status": 200,
+        "title": "Motorcycle Oil Grades Explained | MotoX Wiki",
+        "description": "Understanding SAE viscosity ratings, JASO MA/MA2, and API classifications.",
+        "h1": [
+          "Motorcycle Oil Grades Explained"
+        ],
+        "h2": [
+          "SAE Viscosity",
+          "JASO Certification",
+          "API Rating"
+        ],
+        "lang": "en",
+        "hreflang_count": 0,
+        "og_site_name": "MotoX Wiki",
+        "jsonld_types": [
+          "Article",
+          "BreadcrumbList"
+        ],
+        "same_as": [],
+        "prices": [],
+        "ctas": [],
+        "noindex": false,
+        "word_count": 165
+      },
+      {
+        "type": "section",
+        "url": "https://motoxref.com/pages.html",
+        "final_url": "https://motoxref.com/pages.html",
+        "status": 200,
+        "title": "Motorcycle Reference — MotoX Wiki",
+        "description": "Motorcycle reference: brand directory, all 4,719 models, battery codes, brake pad fitment, pad shape cross-reference, tyre sizes, fork seals, torque conversion and oil grades.",
+        "h1": [
+          "Reference"
+        ],
+        "h2": [
+          "Browse the catalogue",
+          "Motorcycle Brand Directory",
+          "All Motorcycle Models A–Z",
+          "Motorcycle brands",
+          "Parts and data finders",
+          "Motorcycle Brake Pad Fitment Table",
+          "Brake Pad Shape Cross-Reference",
+          "Motorcycle Tyre Size Finder",
+          "Fork Seal & Rear Shock Finder",
+          "Motorcycle Battery Code Finder",
+          "General reference",
+          "Torque Unit Conversion"
+        ],
+        "lang": "en",
+        "hreflang_count": 0,
+        "og_site_name": "MotoX Wiki",
+        "jsonld_types": [],
+        "same_as": [],
+        "prices": [],
+        "ctas": [],
+        "noindex": false,
+        "word_count": 277
+      }
+    ],
+    "first_seen": null,
+    "fetched": [
+      {
+        "url": "https://motoxref.com/",
+        "status": 200
+      },
+      {
+        "url": "https://motoxref.com/robots.txt",
+        "status": 200
+      },
+      {
+        "url": "https://motoxref.com/sitemap.xml",
+        "status": 200
+      },
+      {
+        "url": "https://motoxref.com/sitemap-core.xml",
+        "status": 200
+      },
+      {
+        "url": "https://motoxref.com/sitemap-models.xml",
+        "status": 200
+      },
+      {
+        "url": "https://motoxref.com/sitemap-guides.xml",
+        "status": 200
+      },
+      {
+        "url": "https://motoxref.com/sitemap-reference.xml",
+        "status": 200
+      },
+      {
+        "url": "https://motoxref.com/sitemap-manuals.xml",
+        "status": 200
+      },
+      {
+        "url": "https://motoxref.com/llms.txt",
+        "status": 404
+      },
+      {
+        "url": "https://motoxref.com/llms-full.txt",
+        "status": 404
+      },
+      {
+        "url": "https://motoxref.com/guides/",
+        "status": 200
+      },
+      {
+        "url": "https://motoxref.com/guides/mt-07-vs-mt-09.html",
+        "status": 200
+      },
+      {
+        "url": "https://motoxref.com/motorcycle/ktm-rc-390.html",
+        "status": 200
+      },
+      {
+        "url": "https://motoxref.com/manuals/bmw-r1100s-service-service/index.html",
+        "status": 200
+      },
+      {
+        "url": "https://motoxref.com/pages/oil-grades.html",
+        "status": 200
+      },
+      {
+        "url": "https://motoxref.com/pages.html",
+        "status": 200
+      },
+      {
+        "url": "https://motoxref.com/motorcycle/",
+        "status": 404
+      },
+      {
+        "url": "https://motoxref.com/manuals/",
+        "status": 200
+      },
+      {
+        "url": "https://motoxref.com/pages/",
+        "status": 404
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=motoxref.com&timestamp=19960101",
+        "status": 200
+      }
+    ],
+    "sections": {
+      "guides": 88,
+      "manuals": 259,
+      "motorcycle": 4317,
+      "pages": 4,
+      "reference": 101
+    }
+  },
+  "repo_scan": {
+    "framework": "unknown",
+    "rendering": "unknown",
+    "routes": [],
+    "route_count": 0,
+    "content_files": 0,
+    "locales": [],
+    "seo_files": {
+      "robots": [
+        "robots.txt"
+      ],
+      "sitemap": [
+        "sitemap-core.xml",
+        "sitemap-guides.xml",
+        "sitemap-manuals.xml",
+        "sitemap-models.xml",
+        "sitemap-reference.xml",
+        "sitemap.xml"
+      ],
+      "llms": null
+    },
+    "analytics": [
+      "gtag",
+      "googletagmanager"
+    ],
+    "readme_summary": "A fast, lightweight motorcycle technical reference — engine and performance specifications, dimensions, service data, torque values, oil quantities, fork seal sizes, fastener dimensions, and more. Built for GitHub Pages with zero heavy frameworks.",
+    "package": {
+      "name": "motox-wiki",
+      "description": "MotoX Wiki public site build tools",
+      "homepage": null
+    },
+    "app_root": ".",
+    "analytics_sources": {
+      "gtag": "index.html",
+      "googletagmanager": "index.html"
+    },
+    "readme_title": "MotoX Wiki",
+    "pages": {},
+    "migration_plans": []
+  },
+  "existing_context": [],
+  "errors": [],
+  "facts": [
+    {
+      "key": "product.name",
+      "value": "MotoX Wiki",
+      "source": "https://motoxref.com/",
+      "kind": "fact"
+    },
+    {
+      "key": "product.one_liner",
+      "value": "Motorcycle specifications database: 4719 models from 94 manufacturers. Compare power, torque, weight, seat height, oil capacity, torque specs and service data.",
+      "source": "https://motoxref.com/",
+      "kind": "fact"
+    },
+    {
+      "key": "product.lines",
+      "value": [
+        "Service Manuals"
+      ],
+      "source": "https://motoxref.com/sitemap.xml",
+      "kind": "inferred",
+      "note": "按 sitemap 里有子页的一级目录猜的(名字取栏目页的大标题,读不到就用目录名)"
+    },
+    {
+      "key": "pricing.model",
+      "value": null,
+      "kind": "unknown",
+      "note": "定价页、首页、仓库里都没读到价格或收费方式的原文",
+      "source": "查过:https://motoxref.com/"
+    },
+    {
+      "key": "market.languages",
+      "value": [
+        "en"
+      ],
+      "source": "https://motoxref.com/",
+      "kind": "fact"
+    },
+    {
+      "key": "site.page_types",
+      "value": [
+        "other:4577",
+        "docs:157",
+        "compare:37"
+      ],
+      "source": "https://motoxref.com/sitemap.xml",
+      "kind": "inferred"
+    },
+    {
+      "key": "site.url_count",
+      "value": "4771",
+      "source": "https://motoxref.com/sitemap.xml",
+      "kind": "inferred"
+    },
+    {
+      "key": "measurement.analytics",
+      "value": [
+        "gtag",
+        "googletagmanager"
+      ],
+      "source": "index.html",
+      "kind": "fact"
+    },
+    {
+      "key": "measurement.analytics",
+      "value": [
+        "gtag",
+        "googletagmanager"
+      ],
+      "source": "https://motoxref.com/",
+      "kind": "fact"
+    }
+  ],
+  "signals": {
+    "site_live": true,
+    "homepage_noindex": false,
+    "robots_block_all": false,
+    "url_count": 4771,
+    "first_seen": null,
+    "repo_public_routes": 0,
+    "analytics": [
+      "gtag",
+      "googletagmanager"
+    ],
+    "has_llms_txt": false,
+    "has_jsonld": true,
+    "jsonld_types": [
+      "WebSite",
+      "Article",
+      "BreadcrumbList",
+      "FAQPage",
+      "TechArticle"
+    ],
+    "hreflang_locales": [],
+    "same_as": []
+  }
+}
