@@ -30,6 +30,7 @@ SITE = "https://motoxref.com"
 LAST_MOD = "2026-11-22"
 SITE_SUFFIX = " | MotoX Wiki"
 TITLE_MAX = 60
+DESC_MAX = 155
 DEFAULT_OG_IMAGE = f"{SITE}/images/og-default.png"
 
 
@@ -61,6 +62,28 @@ def fit_title_variants(variants, suffix=SITE_SUFFIX, max_len=TITLE_MAX):
         if len(f"{variant}{suffix}") <= max_len:
             return f"{variant}{suffix}"
     return fit_title(cleaned[-1] if cleaned else "", suffix, max_len)
+
+
+def fit_description(description, max_len=DESC_MAX):
+    """Return a meta description no longer than ``max_len`` characters."""
+    text = re.sub(r"\s+", " ", str(description or "")).strip()
+    if len(text) <= max_len:
+        return text
+    window = text[:max_len]
+    for sep, keep in ((". ", 1), (" · ", 0), ("; ", 0)):
+        idx = window.rfind(sep)
+        if idx >= 90:
+            trimmed = window[: idx + keep].rstrip(" ,;:-–—&/")
+            if trimmed and trimmed[-1] not in ".!?":
+                trimmed += "."
+            return trimmed
+    trimmed = text[:max_len].rstrip()
+    if " " in trimmed:
+        trimmed = trimmed[:trimmed.rfind(" ")].rstrip()
+    trimmed = trimmed.rstrip(" ,;:-–—&/")
+    if trimmed and trimmed[-1] not in ".!?":
+        trimmed = trimmed + "." if len(trimmed) < max_len else trimmed[:-1].rstrip(" ,;:-–—&/") + "…"
+    return trimmed or text[:max_len]
 
 
 def read_json(name, default):
@@ -414,6 +437,7 @@ def related_guides(links):
 def guide_page(slug, page_title, description, h1, subtitle, content, breadcrumb, extra_json=None, parents=None):
     canonical = f"{SITE}/guides/{slug}.html" if slug != "index" else f"{SITE}/guides/"
     full_title = fit_title(page_title)
+    description = fit_description(description)
     jsonld = {
         "@context": "https://schema.org",
         "@type": "Article",
@@ -528,7 +552,7 @@ def reference_group(slug):
 def reference_page(slug, page_title, description, h1, subtitle, content, breadcrumb, extra_json=None):
     override = REFERENCE_OVERRIDES.get(slug) or {}
     page_title = override.get("title") or page_title
-    description = override.get("description") or description
+    description = fit_description(override.get("description") or description)
     h1 = override.get("h1") or h1
     subtitle = override.get("subtitle") or subtitle
     breadcrumb = override.get("breadcrumb") or breadcrumb
@@ -790,7 +814,7 @@ def build_weight_chart(bikes):
     """
     return guide_page(
         "weight-chart", "Motorcycle Weight Chart",
-        f"Kerb weights for {len(rows)} motorcycles sorted from lightest to heaviest.",
+        f"Kerb weights for {len(rows)} motorcycles from lightest to heaviest, with power, seat height and category for each model.",
         "Motorcycle Weight Chart",
         f"{len(rows)} models sorted by kerb weight.",
         content, "Weight Chart"
@@ -1098,7 +1122,7 @@ def build_wiki_pages(pages) -> list[str]:
             continue
         slugs.append(slug)
         canonical = f"{SITE}/pages/{quote(slug)}.html"
-        description = summary or f"{title} reference guide on MotoX Wiki."
+        description = fit_description(summary or f"{title} reference guide on MotoX Wiki.")
         full_title = fit_title(title)
         graph = [{
             "@context": "https://schema.org",
@@ -2489,6 +2513,7 @@ def model_page(bike, related, guide_links, brand_href):
         if len(description) > 160 and description.endswith(tail):
             description = description[:-len(tail)]
             break
+    description = fit_description(description)
     oil_quick = ""
     if oil_capacity:
         year_label = str(bike.get("year") or "").strip()

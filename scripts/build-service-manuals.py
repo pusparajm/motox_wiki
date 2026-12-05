@@ -36,6 +36,7 @@ SITE_CSS_VERSION = 13
 SERVICE_MANUAL_CSS_VERSION = 9
 DEFAULT_OG_IMAGE = "https://motoxref.com/images/og-default.png"
 TITLE_MAX = 60
+DESC_MAX = 155
 
 
 def fit_title(page_title: str, suffix: str = " | MotoX Wiki", max_len: int = TITLE_MAX) -> str:
@@ -52,6 +53,28 @@ def fit_title(page_title: str, suffix: str = " | MotoX Wiki", max_len: int = TIT
         trimmed = trimmed[: trimmed.rfind(" ")].rstrip()
     trimmed = trimmed.rstrip(" ,;:-–—&/")
     return f"{trimmed}{suffix}" if trimmed else full[:max_len]
+
+
+def fit_description(description: str, max_len: int = DESC_MAX) -> str:
+    """Return a meta description no longer than ``max_len`` characters."""
+    text = re.sub(r"\s+", " ", str(description or "")).strip()
+    if len(text) <= max_len:
+        return text
+    window = text[:max_len]
+    for sep, keep in ((". ", 1), (" · ", 0), ("; ", 0)):
+        idx = window.rfind(sep)
+        if idx >= 90:
+            trimmed = window[: idx + keep].rstrip(" ,;:-–—&/")
+            if trimmed and trimmed[-1] not in ".!?":
+                trimmed += "."
+            return trimmed
+    trimmed = text[:max_len].rstrip()
+    if " " in trimmed:
+        trimmed = trimmed[: trimmed.rfind(" ")].rstrip()
+    trimmed = trimmed.rstrip(" ,;:-–—&/")
+    if trimmed and trimmed[-1] not in ".!?":
+        trimmed = trimmed + "." if len(trimmed) < max_len else trimmed[:-1].rstrip(" ,;:-–—&/") + "…"
+    return trimmed or text[:max_len]
 
 
 def demote_headings(fragment: str) -> str:
@@ -684,10 +707,28 @@ def render_manual_page(
 ) -> str:
     metadata = manual.metadata
     canonical = f"{base_url}manuals/{quote(manual.id)}/index.html"
-    description = (
-        f'{metadata["title"]} — {metadata["manufacturer"]} {metadata["model"]} '
-        f'{display_value(metadata["years"])}. {display_value(metadata["coverage"])}'
-    ).strip()
+    stats = metadata.get("stats") or {}
+    year_text = display_value(metadata.get("years") or "").strip()
+    year_phrase = "" if year_text.lower() in {"", "unknown", "-", "—", "–"} else f" ({year_text})"
+    manufacturer = display_value(metadata.get("manufacturer") or "").strip()
+    model = display_value(metadata.get("model") or "").strip()
+    subject = f"{manufacturer} {model}".strip()
+    title_text = str(metadata["title"]).lower()
+    if model and model.lower() in title_text:
+        subject = "" if manufacturer and manufacturer.lower() in title_text else manufacturer
+    detail_bits = []
+    if stats.get("chapters"):
+        detail_bits.append(f'{stats["chapters"]} chapters')
+    if stats.get("pages"):
+        detail_bits.append(f'{stats["pages"]} pages')
+    if stats.get("figures"):
+        detail_bits.append(f'{stats["figures"]} figures')
+    detail = f' {", ".join(detail_bits)} of maintenance, repair and torque data.' if detail_bits else ''
+    title_raw = str(metadata["title"]).strip()
+    lead = title_raw if title_text.endswith(("manual", "manuals")) else f"{title_raw} service manual"
+    description = fit_description(
+        f'{lead} for {subject or "this motorcycle"}{year_phrase}.{detail}'
+    )
     try:
         content = (manual.package / "content.html").read_text(encoding="utf-8")
     except OSError as exc:
