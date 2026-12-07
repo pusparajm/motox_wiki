@@ -28,7 +28,7 @@ LANGUAGE_TAGS = {
     "Spanish": "es", "Dutch": "nl", "Portuguese": "pt", "Japanese": "ja",
     "Chinese": "zh", "Korean": "ko", "Russian": "ru", "Polish": "pl",
     "Czech": "cs", "Swedish": "sv", "Danish": "da", "Norwegian": "no",
-    "Finnish": "fi", "Turkish": "tr", "Multilingual": "en", "Unknown": "en",
+    "Finnish": "fi", "Turkish": "tr", "Multilingual": "mul", "Unknown": "und",
 }
 RELATIONS = {"primary", "shared", "variant"}
 RELATION_RANK = {"primary": 0, "shared": 1, "variant": 2}
