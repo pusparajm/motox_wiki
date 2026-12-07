@@ -28,7 +28,7 @@ LANGUAGE_TAGS = {
     "Spanish": "es", "Dutch": "nl", "Portuguese": "pt", "Japanese": "ja",
     "Chinese": "zh", "Korean": "ko", "Russian": "ru", "Polish": "pl",
     "Czech": "cs", "Swedish": "sv", "Danish": "da", "Norwegian": "no",
-    "Finnish": "fi", "Turkish": "tr", "Multilingual": "mul", "Unknown": "und",
+    "Finnish": "fi", "Turkish": "tr", "Multilingual": "en", "Unknown": "en",
 }
 RELATIONS = {"primary", "shared", "variant"}
 RELATION_RANK = {"primary": 0, "shared": 1, "variant": 2}
@@ -284,7 +284,9 @@ def language_tag(value: str) -> str:
     name = str(value or "").strip()
     if name in LANGUAGE_TAGS:
         return LANGUAGE_TAGS[name]
-    return name if LANGUAGE_PATTERN.fullmatch(name) else "und"
+    # HTML lang expects an ISO 639-1 two-letter code; fall back to the site
+    # language rather than emitting "und"/"mul" or a three-letter code.
+    return name.lower() if re.fullmatch(r"[A-Za-z]{2}", name) else "en"
 
 
 def read_json(path: Path, default: Any = None) -> Any:
@@ -400,23 +402,64 @@ def display_manual_title(metadata: dict[str, Any]) -> str:
     return raw
 
 
-def manual_signature(manual: "Manual") -> str:
-    """Stable key for spotting re-ingested copies of the same source file."""
-    metadata = manual.metadata
-    stats = metadata.get("stats") or {}
-    parts = [
-        str(metadata.get(key) or "").strip().lower()
-        for key in ("manufacturer", "model", "years", "language", "source")
-    ]
-    parts.extend([str(stats.get("pages") or ""), str(stats.get("words") or "")])
-    return "|".join(parts)
+def manual_word_set(manual: "Manual") -> set[str]:
+    """Unique-word fingerprint of a manual's visible text."""
+    try:
+        raw = (manual.package / "content.html").read_text(encoding="utf-8")
+    except OSError:
+        return set()
+    return set(re.findall(r"[a-z0-9]+", re.sub(r"<[^>]+>", " ", raw).lower()))
 
 
 def duplicate_manual_targets(manuals: list["Manual"]) -> dict[str, str]:
-    """Map duplicate manual ids to the canonical manual id for their source."""
+    """Map duplicate manual ids to the canonical manual id for their source.
+
+    Copies are matched by their visible text, not just metadata, because the
+    same PDF has been ingested more than once under different file names.
+    """
+    parent = {manual.id: manual.id for manual in manuals}
+
+    def find(item: str) -> str:
+        while parent[item] != item:
+            parent[item] = parent[parent[item]]
+            item = parent[item]
+        return item
+
+    def union(left: str, right: str) -> None:
+        left_root, right_root = find(left), find(right)
+        if left_root != right_root:
+            parent[right_root] = left_root
+
+    buckets: dict[tuple[Any, ...], list[Manual]] = {}
+    for manual in manuals:
+        stats = manual.metadata.get("stats") or {}
+        if not stats.get("pages"):
+            continue
+        key = (
+            str(manual.metadata.get("manufacturer") or "").strip().lower(),
+            stats.get("pages"), stats.get("chapters"), stats.get("sections"),
+        )
+        buckets.setdefault(key, []).append(manual)
+
+    for items in buckets.values():
+        if len(items) < 2:
+            continue
+        prints = {manual.id: manual_word_set(manual) for manual in items}
+        for index, left in enumerate(items):
+            for right in items[index + 1:]:
+                if find(left.id) == find(right.id):
+                    continue
+                left_print, right_print = prints[left.id], prints[right.id]
+                if not left_print or not right_print:
+                    continue
+                overlap = len(left_print & right_print) / len(left_print | right_print)
+                if overlap >= 0.97:
+                    union(left.id, right.id)
+
     groups: dict[str, list[Manual]] = {}
     for manual in manuals:
-        groups.setdefault(manual_signature(manual), []).append(manual)
+        groups.setdefault(find(manual.id), []).append(manual)
+
     targets: dict[str, str] = {}
     for items in groups.values():
         if len(items) < 2:
@@ -657,8 +700,8 @@ def render_header(site_title: str, prefix: str = "../") -> str:
       <div class="header-row"><a class="brand" href="{prefix}index.html"><span class="brand-icon">⚙</span><span>{esc(site_title)}</span></a></div>
       <nav class="site-nav" aria-label="Main navigation">
         <a href="{prefix}index.html">Home</a>
-        <a href="{prefix}manuals/index.html" class="active">Service manuals</a>
-        <a href="{prefix}guides/index.html">Guides</a>
+        <a href="{prefix}manuals/" class="active">Service manuals</a>
+        <a href="{prefix}guides/">Guides</a>
         <a href="{prefix}pages.html">Reference</a>
       </nav>
     </div>
@@ -738,7 +781,7 @@ def manual_jsonld(manual: Manual, canonical: str, base_url: str) -> dict[str, An
             "description": display_value(metadata["coverage"]),
             "url": canonical,
             "mainEntityOfPage": canonical,
-            "inLanguage": metadata["language"],
+            "inLanguage": language_tag(metadata["language"]),
             "articleSection": [chapter["title"] for chapter in metadata["chapters"]],
             "author": {"@type": "Organization", "name": "MotoX Wiki", "url": base_url},
             "publisher": {"@type": "Organization", "name": "MotoX Wiki", "url": base_url},
@@ -777,8 +820,13 @@ def render_manual_page(
     model = display_value(metadata.get("model") or "").strip()
     subject = f"{manufacturer} {model}".strip()
     title_text = display_title.lower()
-    if model and model.lower() in title_text:
-        subject = "" if manufacturer and manufacturer.lower() in title_text else manufacturer
+    title_tokens = set(re.findall(r"[a-z0-9]+", title_text))
+    subject_tokens = {
+        word for word in re.findall(r"[a-z0-9]+", subject.lower())
+        if word not in MANUAL_STOPWORDS
+    }
+    if subject_tokens and subject_tokens <= title_tokens:
+        subject = ""
     detail_bits = []
     if stats.get("chapters"):
         detail_bits.append(f'{stats["chapters"]} chapters')
@@ -788,10 +836,11 @@ def render_manual_page(
         detail_bits.append(f'{stats["figures"]} figures')
     detail = f' {", ".join(detail_bits)} of maintenance, repair and torque data.' if detail_bits else ''
     title_raw = display_title.strip()
-    lead = title_raw if title_text.endswith(("manual", "manuals")) else f"{title_raw} service manual"
-    description = fit_description(
-        f'{lead} for {subject or "this motorcycle"}{year_phrase}.{detail}'
-    )
+    lead = title_raw if re.search(r"\bmanuals?\b", title_text) else f"{title_raw} service manual"
+    if subject:
+        description = fit_description(f'{lead} for {subject}{year_phrase}.{detail}')
+    else:
+        description = fit_description(f'{lead}{year_phrase}.{detail}')
     try:
         content = (manual.package / "content.html").read_text(encoding="utf-8")
     except OSError as exc:

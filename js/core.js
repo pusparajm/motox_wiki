@@ -39,7 +39,7 @@ const MotoX = (() => {
     navigation: [
       { label: 'Home', href: 'index.html' },
       { label: 'Browse', href: 'index.html#browse' },
-      { label: 'Guides', href: 'guides/index.html' },
+      { label: 'Guides', href: 'guides/' },
       { label: 'Pages', href: 'pages.html' }
     ],
     ads: { enabled: false, slots: [] },
