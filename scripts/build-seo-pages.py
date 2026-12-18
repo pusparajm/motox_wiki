@@ -294,6 +294,15 @@ def model_content_signature(bike) -> str:
     return hashlib.sha1("\n".join(parts).encode("utf-8")).hexdigest()
 
 
+def model_identity_key(bike) -> tuple[str, str]:
+    """Only identical data for the same model group may share a canonical."""
+    make = " ".join(re.sub(r"[^a-z0-9]+", " ", str(bike.get("make") or "").lower()).split())
+    group = str(bike.get("model_group") or "").strip().lower()
+    if not group:
+        group = " ".join(re.sub(r"[^a-z0-9]+", " ", str(bike.get("model") or "").lower()).split())
+    return make, group
+
+
 def build_index_policy(bikes) -> dict[str, str]:
     """Decide how every model page is presented to search engines.
 
@@ -305,9 +314,10 @@ def build_index_policy(bikes) -> dict[str, str]:
     """
     INDEX_STATE.clear()
     CANONICAL_TARGET.clear()
-    groups: dict[str, list[dict]] = {}
+    groups: dict[tuple[str, str, str], list[dict]] = {}
     for bike in bikes:
-        groups.setdefault(model_content_signature(bike), []).append(bike)
+        key = (model_content_signature(bike), *model_identity_key(bike))
+        groups.setdefault(key, []).append(bike)
     for members in groups.values():
         makes = {member.get("make") for member in members}
         shareable = CANONICALISE_DUPLICATES and len(members) > 1 and len(makes) == 1
