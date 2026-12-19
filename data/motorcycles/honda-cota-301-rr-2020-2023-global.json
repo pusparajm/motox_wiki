@@ -33,6 +33,16 @@
             "value": "298 cc"
           },
           {
+            "key": "power",
+            "label": "Max Power",
+            "value": ""
+          },
+          {
+            "key": "torque",
+            "label": "Max Torque",
+            "value": ""
+          },
+          {
             "key": "transmission",
             "label": "Transmission",
             "value": "5-speed, Chain"
@@ -58,6 +68,11 @@
             "value": "Single disc. 2-piston caliper and sintered metal pads"
           },
           {
+            "key": "abs",
+            "label": "ABS",
+            "value": ""
+          },
+          {
             "key": "tyres",
             "label": "Tyres",
             "value": "80/100-21 front, 120/100-R18 rear"
@@ -66,6 +81,11 @@
             "key": "seat_height",
             "label": "Seat Height",
             "value": "678 mm"
+          },
+          {
+            "key": "weight",
+            "label": "Kerb Weight",
+            "value": ""
           },
           {
             "key": "fuel_capacity",
@@ -78,6 +98,16 @@
             "value": "2020–Present"
           },
           {
+            "key": "top_speed",
+            "label": "Top Speed",
+            "value": ""
+          },
+          {
+            "key": "dry_weight",
+            "label": "Dry Weight",
+            "value": ""
+          },
+          {
             "key": "data_status",
             "label": "Data Status",
             "value": "Partial specification — some core specifications still being compiled"
@@ -88,9 +118,19 @@
         "label": "Service Data",
         "fields": [
           {
-            "key": "chain",
-            "label": "Chain / Final Drive",
-            "value": "#520 Chain, 10T/41T"
+            "key": "oil_capacity",
+            "label": "Engine Oil (with filter)",
+            "value": ""
+          },
+          {
+            "key": "oil_grade",
+            "label": "Oil Grade",
+            "value": ""
+          },
+          {
+            "key": "spark_plug",
+            "label": "Spark Plug",
+            "value": ""
           },
           {
             "key": "front_brake_pads",
@@ -103,8 +143,118 @@
             "value": "SBS 803RSI"
           },
           {
-            "key": "note",
-            "label": "Note",
+            "key": "chain",
+            "label": "Chain / Final Drive",
+            "value": "#520 Chain, 10T/41T"
+          },
+          {
+            "key": "parts_note",
+            "label": "Parts & Fitment Note",
+            "value": ""
+          },
+          {
+            "key": "oil_filter",
+            "label": "Oil Filter",
+            "value": ""
+          },
+          {
+            "key": "battery",
+            "label": "Battery",
+            "value": ""
+          },
+          {
+            "key": "battery_rating",
+            "label": "Battery Rating",
+            "value": ""
+          },
+          {
+            "key": "battery_options",
+            "label": "Battery Options",
+            "value": ""
+          },
+          {
+            "key": "transmission_oil",
+            "label": "Transmission Oil",
+            "value": ""
+          },
+          {
+            "key": "primary_oil",
+            "label": "Primary Chain Case Oil",
+            "value": ""
+          },
+          {
+            "key": "fork_oil_grade",
+            "label": "Fork Oil Grade",
+            "value": ""
+          },
+          {
+            "key": "fork_oil_volume",
+            "label": "Fork Oil Quantity",
+            "value": ""
+          },
+          {
+            "key": "fork_air_gap",
+            "label": "Fork Air Gap",
+            "value": ""
+          },
+          {
+            "key": "fork_seal",
+            "label": "Fork Seal Size",
+            "value": ""
+          },
+          {
+            "key": "fork_dust_seal",
+            "label": "Fork Dust Seal Size",
+            "value": ""
+          },
+          {
+            "key": "fork_seal_circlip",
+            "label": "Fork Seal Circlip",
+            "value": ""
+          },
+          {
+            "key": "fork_slide_bushes",
+            "label": "Fork Slide Bushes",
+            "value": ""
+          },
+          {
+            "key": "rear_shock",
+            "label": "Rear Shock Absorber",
+            "value": ""
+          },
+          {
+            "key": "service_interval",
+            "label": "Service Interval",
+            "value": ""
+          },
+          {
+            "key": "brake_fluid",
+            "label": "Brake Fluid",
+            "value": ""
+          },
+          {
+            "key": "coolant",
+            "label": "Coolant",
+            "value": ""
+          },
+          {
+            "key": "front_wheel_bearings",
+            "label": "Front Wheel Bearings",
+            "value": ""
+          },
+          {
+            "key": "rear_wheel_bearings",
+            "label": "Rear Wheel Bearings",
+            "value": ""
+          },
+          {
+            "key": "steering_head_bearings",
+            "label": "Steering Head Bearings",
+            "value": ""
+          },
+          {
+            "key": "service_note",
+            "label": "Service Note",
             "value": "Brake-pad fitment and partial engine/chassis data describe the closest matching model year; remaining specifications are still being compiled."
           }
         ]
@@ -117,7 +267,8 @@
             "label": "Verification note",
             "value": "A verified model-specific torque table is not available for this fitment entry. Use the workshop manual for fastener torque values."
           }
-        ]
+        ],
+        "table": []
       }
     },
     "aliases": []

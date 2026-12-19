@@ -65,7 +65,10 @@ def section_values(moto: dict[str, Any]) -> dict[str, str]:
     for key, source in GENERAL_FIELDS.items():
         if general.get(source):
             values[key] = general[source]
-    values["oil_capacity"] = service.get("oil_capacity") or legacy_oil.get("capacity") or ""
+    oil_capacity = service.get("oil_capacity") or legacy_oil.get("capacity") or ""
+    if str(oil_capacity).strip().lower().startswith(("not applicable", "n/a")):
+        oil_capacity = ""
+    values["oil_capacity"] = oil_capacity
     values["oil_type"] = service.get("oil_grade") or legacy_oil.get("type") or ""
     return values
 

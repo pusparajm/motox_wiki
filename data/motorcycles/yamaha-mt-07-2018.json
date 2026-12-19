@@ -89,6 +89,26 @@
             "key": "fuel_capacity",
             "label": "Fuel Capacity",
             "value": "14 L"
+          },
+          {
+            "key": "model_years",
+            "label": "Model Years",
+            "value": ""
+          },
+          {
+            "key": "top_speed",
+            "label": "Top Speed",
+            "value": ""
+          },
+          {
+            "key": "dry_weight",
+            "label": "Dry Weight",
+            "value": ""
+          },
+          {
+            "key": "data_status",
+            "label": "Data Status",
+            "value": ""
           }
         ]
       },
@@ -106,19 +126,9 @@
             "value": "SAE 10W-40, JASO MA2"
           },
           {
-            "key": "oil_filter",
-            "label": "Oil Filter",
-            "value": "HF204"
-          },
-          {
             "key": "spark_plug",
             "label": "Spark Plug",
             "value": "NGK LMAR8A-9"
-          },
-          {
-            "key": "battery",
-            "label": "Battery",
-            "value": "YTZ10S"
           },
           {
             "key": "front_brake_pads",
@@ -131,29 +141,59 @@
             "value": "EBC FA174 · SBS 657LS · Brembo 07HO36 · Vesrah VD-163"
           },
           {
-            "key": "front_wheel_bearings",
-            "label": "Front Wheel Bearings",
-            "value": "All Balls 25-1659"
-          },
-          {
-            "key": "rear_wheel_bearings",
-            "label": "Rear Wheel Bearings",
-            "value": "All Balls 25-1703"
-          },
-          {
-            "key": "steering_head_bearings",
-            "label": "Steering Head Bearings",
-            "value": "All Balls 22-1004"
-          },
-          {
             "key": "chain",
             "label": "Chain / Final Drive",
             "value": "525 O-ring, 112 links"
           },
           {
-            "key": "fork_oil",
-            "label": "Fork Oil",
-            "value": "Yamaha 10W, 518 ml per leg"
+            "key": "parts_note",
+            "label": "Parts & Fitment Note",
+            "value": ""
+          },
+          {
+            "key": "oil_filter",
+            "label": "Oil Filter",
+            "value": "HF204"
+          },
+          {
+            "key": "battery",
+            "label": "Battery",
+            "value": "YTZ10S"
+          },
+          {
+            "key": "battery_rating",
+            "label": "Battery Rating",
+            "value": ""
+          },
+          {
+            "key": "battery_options",
+            "label": "Battery Options",
+            "value": ""
+          },
+          {
+            "key": "transmission_oil",
+            "label": "Transmission Oil",
+            "value": ""
+          },
+          {
+            "key": "primary_oil",
+            "label": "Primary Chain Case Oil",
+            "value": ""
+          },
+          {
+            "key": "fork_oil_grade",
+            "label": "Fork Oil Grade",
+            "value": "Yamaha 10W"
+          },
+          {
+            "key": "fork_oil_volume",
+            "label": "Fork Oil Quantity",
+            "value": "518 ml per leg"
+          },
+          {
+            "key": "fork_air_gap",
+            "label": "Fork Air Gap",
+            "value": ""
           },
           {
             "key": "fork_seal",
@@ -171,14 +211,61 @@
             "value": "41.00/43.00 mm — 2024"
           },
           {
+            "key": "fork_slide_bushes",
+            "label": "Fork Slide Bushes",
+            "value": ""
+          },
+          {
             "key": "rear_shock",
             "label": "Rear Shock Absorber",
             "value": "KYB (40/14) Mono Tube (Emulsion) — 2024"
+          },
+          {
+            "key": "service_interval",
+            "label": "Service Interval",
+            "value": ""
+          },
+          {
+            "key": "brake_fluid",
+            "label": "Brake Fluid",
+            "value": ""
+          },
+          {
+            "key": "coolant",
+            "label": "Coolant",
+            "value": ""
+          },
+          {
+            "key": "front_wheel_bearings",
+            "label": "Front Wheel Bearings",
+            "value": "All Balls 25-1659"
+          },
+          {
+            "key": "rear_wheel_bearings",
+            "label": "Rear Wheel Bearings",
+            "value": "All Balls 25-1703"
+          },
+          {
+            "key": "steering_head_bearings",
+            "label": "Steering Head Bearings",
+            "value": "All Balls 22-1004"
+          },
+          {
+            "key": "service_note",
+            "label": "Service Note",
+            "value": ""
           }
         ]
       },
       "torque_specs": {
         "label": "Torque Specifications",
+        "fields": [
+          {
+            "key": "note",
+            "label": "Verification note",
+            "value": "Service-manual reference values. Torque figures can vary by model year, market and fastener condition — confirm against the workshop manual."
+          }
+        ],
         "table": [
           {
             "component": "Oil drain plug",
@@ -204,13 +291,6 @@
             "component": "Spark plugs",
             "torque": "13 Nm (10 lb-ft)",
             "notes": "NGK LMAR8A-9"
-          }
-        ],
-        "fields": [
-          {
-            "key": "note",
-            "label": "Verification note",
-            "value": "Service-manual reference values. Torque figures can vary by model year, market and fastener condition — confirm against the workshop manual."
           }
         ]
       }

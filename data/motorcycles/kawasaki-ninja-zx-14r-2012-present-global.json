@@ -89,6 +89,26 @@
             "key": "fuel_capacity",
             "label": "Fuel Capacity",
             "value": "22 L"
+          },
+          {
+            "key": "model_years",
+            "label": "Model Years",
+            "value": ""
+          },
+          {
+            "key": "top_speed",
+            "label": "Top Speed",
+            "value": ""
+          },
+          {
+            "key": "dry_weight",
+            "label": "Dry Weight",
+            "value": ""
+          },
+          {
+            "key": "data_status",
+            "label": "Data Status",
+            "value": ""
           }
         ]
       },
@@ -97,7 +117,7 @@
         "fields": [
           {
             "key": "oil_capacity",
-            "label": "Engine Oil",
+            "label": "Engine Oil (with filter)",
             "value": "3.8 L without filter; 4.2 L with filter; 4.6 L dry"
           },
           {
@@ -111,36 +131,6 @@
             "value": "NGK CR9EIA-9"
           },
           {
-            "key": "battery",
-            "label": "Battery",
-            "value": "YTX14H-BS"
-          },
-          {
-            "key": "battery_options",
-            "label": "Battery Options",
-            "value": "GYZ16H"
-          },
-          {
-            "key": "coolant",
-            "label": "Coolant",
-            "value": "3.2 L"
-          },
-          {
-            "key": "chain",
-            "label": "Chain / Final Drive",
-            "value": "530 pitch, 118 links"
-          },
-          {
-            "key": "brake_fluid",
-            "label": "Brake Fluid",
-            "value": "DOT 4"
-          },
-          {
-            "key": "service_interval",
-            "label": "Service Interval",
-            "value": "12,000 km / 12 months"
-          },
-          {
             "key": "front_brake_pads",
             "label": "Front Brake Pads",
             "value": "SBS 838HS"
@@ -149,6 +139,121 @@
             "key": "rear_brake_pads",
             "label": "Rear Brake Pads",
             "value": "SBS 715LS"
+          },
+          {
+            "key": "chain",
+            "label": "Chain / Final Drive",
+            "value": "530 pitch, 118 links"
+          },
+          {
+            "key": "parts_note",
+            "label": "Parts & Fitment Note",
+            "value": ""
+          },
+          {
+            "key": "oil_filter",
+            "label": "Oil Filter",
+            "value": ""
+          },
+          {
+            "key": "battery",
+            "label": "Battery",
+            "value": "YTX14H-BS"
+          },
+          {
+            "key": "battery_rating",
+            "label": "Battery Rating",
+            "value": ""
+          },
+          {
+            "key": "battery_options",
+            "label": "Battery Options",
+            "value": "GYZ16H"
+          },
+          {
+            "key": "transmission_oil",
+            "label": "Transmission Oil",
+            "value": ""
+          },
+          {
+            "key": "primary_oil",
+            "label": "Primary Chain Case Oil",
+            "value": ""
+          },
+          {
+            "key": "fork_oil_grade",
+            "label": "Fork Oil Grade",
+            "value": ""
+          },
+          {
+            "key": "fork_oil_volume",
+            "label": "Fork Oil Quantity",
+            "value": ""
+          },
+          {
+            "key": "fork_air_gap",
+            "label": "Fork Air Gap",
+            "value": ""
+          },
+          {
+            "key": "fork_seal",
+            "label": "Fork Seal Size",
+            "value": ""
+          },
+          {
+            "key": "fork_dust_seal",
+            "label": "Fork Dust Seal Size",
+            "value": ""
+          },
+          {
+            "key": "fork_seal_circlip",
+            "label": "Fork Seal Circlip",
+            "value": ""
+          },
+          {
+            "key": "fork_slide_bushes",
+            "label": "Fork Slide Bushes",
+            "value": ""
+          },
+          {
+            "key": "rear_shock",
+            "label": "Rear Shock Absorber",
+            "value": ""
+          },
+          {
+            "key": "service_interval",
+            "label": "Service Interval",
+            "value": "12,000 km / 12 months"
+          },
+          {
+            "key": "brake_fluid",
+            "label": "Brake Fluid",
+            "value": "DOT 4"
+          },
+          {
+            "key": "coolant",
+            "label": "Coolant",
+            "value": "3.2 L"
+          },
+          {
+            "key": "front_wheel_bearings",
+            "label": "Front Wheel Bearings",
+            "value": ""
+          },
+          {
+            "key": "rear_wheel_bearings",
+            "label": "Rear Wheel Bearings",
+            "value": ""
+          },
+          {
+            "key": "steering_head_bearings",
+            "label": "Steering Head Bearings",
+            "value": ""
+          },
+          {
+            "key": "service_note",
+            "label": "Service Note",
+            "value": ""
           }
         ]
       },

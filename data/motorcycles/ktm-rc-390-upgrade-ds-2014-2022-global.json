@@ -68,6 +68,11 @@
             "value": "Single disc. ABS. Floating disc. Single-piston caliper."
           },
           {
+            "key": "abs",
+            "label": "ABS",
+            "value": ""
+          },
+          {
             "key": "tyres",
             "label": "Tyres",
             "value": "95/75-R17 front, 115/75-R17 rear"
@@ -76,6 +81,11 @@
             "key": "seat_height",
             "label": "Seat Height",
             "value": "820 mm"
+          },
+          {
+            "key": "weight",
+            "label": "Kerb Weight",
+            "value": "172 kg"
           },
           {
             "key": "fuel_capacity",
@@ -88,9 +98,19 @@
             "value": "2014–2022"
           },
           {
-            "key": "weight",
-            "label": "Kerb Weight",
-            "value": "172 kg"
+            "key": "top_speed",
+            "label": "Top Speed",
+            "value": ""
+          },
+          {
+            "key": "dry_weight",
+            "label": "Dry Weight",
+            "value": ""
+          },
+          {
+            "key": "data_status",
+            "label": "Data Status",
+            "value": ""
           }
         ]
       },
@@ -108,14 +128,34 @@
             "value": "10W-40"
           },
           {
-            "key": "oil_filter",
-            "label": "Oil Filter",
-            "value": "HF155"
-          },
-          {
             "key": "spark_plug",
             "label": "Spark Plug",
             "value": "NGK LKAR8A-9"
+          },
+          {
+            "key": "front_brake_pads",
+            "label": "Front Brake Pads",
+            "value": "SBS 634"
+          },
+          {
+            "key": "rear_brake_pads",
+            "label": "Rear Brake Pads",
+            "value": "SBS 675"
+          },
+          {
+            "key": "chain",
+            "label": "Chain / Final Drive",
+            "value": "520 pitch, 112 links"
+          },
+          {
+            "key": "parts_note",
+            "label": "Parts & Fitment Note",
+            "value": ""
+          },
+          {
+            "key": "oil_filter",
+            "label": "Oil Filter",
+            "value": "HF155"
           },
           {
             "key": "battery",
@@ -128,24 +168,59 @@
             "value": "12V 8Ah"
           },
           {
-            "key": "coolant",
-            "label": "Coolant",
-            "value": "1.1 L"
+            "key": "battery_options",
+            "label": "Battery Options",
+            "value": ""
           },
           {
-            "key": "chain",
-            "label": "Chain / Final Drive",
-            "value": "520 pitch, 112 links"
+            "key": "transmission_oil",
+            "label": "Transmission Oil",
+            "value": ""
           },
           {
-            "key": "fork_oil",
-            "label": "Fork Oil",
-            "value": "SAE 5W, 0.46 litres (0.49 US quarts) per leg"
+            "key": "primary_oil",
+            "label": "Primary Chain Case Oil",
+            "value": ""
           },
           {
-            "key": "brake_fluid",
-            "label": "Brake Fluid",
-            "value": "DOT 4 or DOT 5.1, changed every 24 months"
+            "key": "fork_oil_grade",
+            "label": "Fork Oil Grade",
+            "value": "SAE 5W"
+          },
+          {
+            "key": "fork_oil_volume",
+            "label": "Fork Oil Quantity",
+            "value": "0.46 litres (0.49 US quarts) per leg"
+          },
+          {
+            "key": "fork_air_gap",
+            "label": "Fork Air Gap",
+            "value": ""
+          },
+          {
+            "key": "fork_seal",
+            "label": "Fork Seal Size",
+            "value": ""
+          },
+          {
+            "key": "fork_dust_seal",
+            "label": "Fork Dust Seal Size",
+            "value": ""
+          },
+          {
+            "key": "fork_seal_circlip",
+            "label": "Fork Seal Circlip",
+            "value": ""
+          },
+          {
+            "key": "fork_slide_bushes",
+            "label": "Fork Slide Bushes",
+            "value": ""
+          },
+          {
+            "key": "rear_shock",
+            "label": "Rear Shock Absorber",
+            "value": ""
           },
           {
             "key": "service_interval",
@@ -153,14 +228,34 @@
             "value": "Every 7,500 km (4,700 miles) or 12 months"
           },
           {
-            "key": "front_brake_pads",
-            "label": "Front Brake Pads",
-            "value": "SBS 634"
+            "key": "brake_fluid",
+            "label": "Brake Fluid",
+            "value": "DOT 4 or DOT 5.1, changed every 24 months"
           },
           {
-            "key": "rear_brake_pads",
-            "label": "Rear Brake Pads",
-            "value": "SBS 675"
+            "key": "coolant",
+            "label": "Coolant",
+            "value": "1.1 L"
+          },
+          {
+            "key": "front_wheel_bearings",
+            "label": "Front Wheel Bearings",
+            "value": ""
+          },
+          {
+            "key": "rear_wheel_bearings",
+            "label": "Rear Wheel Bearings",
+            "value": ""
+          },
+          {
+            "key": "steering_head_bearings",
+            "label": "Steering Head Bearings",
+            "value": ""
+          },
+          {
+            "key": "service_note",
+            "label": "Service Note",
+            "value": ""
           }
         ]
       },
@@ -172,7 +267,8 @@
             "label": "Verification note",
             "value": "A verified model-specific torque table is not available for this fitment entry. Use the workshop manual for fastener torque values."
           }
-        ]
+        ],
+        "table": []
       }
     },
     "aliases": []

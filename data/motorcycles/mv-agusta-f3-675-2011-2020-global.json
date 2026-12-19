@@ -68,6 +68,11 @@
             "value": "Single disc. ABS"
           },
           {
+            "key": "abs",
+            "label": "ABS",
+            "value": ""
+          },
+          {
             "key": "tyres",
             "label": "Tyres",
             "value": "120/70-ZR17 front, 180/55-ZR17 rear"
@@ -78,6 +83,11 @@
             "value": "805 mm"
           },
           {
+            "key": "weight",
+            "label": "Kerb Weight",
+            "value": ""
+          },
+          {
             "key": "fuel_capacity",
             "label": "Fuel Capacity",
             "value": "16.5 L"
@@ -86,6 +96,16 @@
             "key": "model_years",
             "label": "Model Years",
             "value": "2011–2020"
+          },
+          {
+            "key": "top_speed",
+            "label": "Top Speed",
+            "value": ""
+          },
+          {
+            "key": "dry_weight",
+            "label": "Dry Weight",
+            "value": ""
           },
           {
             "key": "data_status",
@@ -108,34 +128,9 @@
             "value": "5W-40"
           },
           {
-            "key": "oil_filter",
-            "label": "Oil Filter",
-            "value": "HF569"
-          },
-          {
-            "key": "coolant",
-            "label": "Coolant",
-            "value": "2 L"
-          },
-          {
-            "key": "chain",
-            "label": "Chain / Final Drive",
-            "value": "Chain"
-          },
-          {
-            "key": "fork_oil",
-            "label": "Fork Oil",
-            "value": "SAE 5W, 0.46 litres (0.49 US quarts) per leg"
-          },
-          {
-            "key": "brake_fluid",
-            "label": "Brake Fluid",
-            "value": "DOT 4 or DOT 5.1, changed every 24,000 km (14,900 miles) or 24 months"
-          },
-          {
-            "key": "service_interval",
-            "label": "Service Interval",
-            "value": "Every 6,000 km (3,700 miles) or 12 months"
+            "key": "spark_plug",
+            "label": "Spark Plug",
+            "value": ""
           },
           {
             "key": "front_brake_pads",
@@ -148,9 +143,59 @@
             "value": "SBS 763LS"
           },
           {
-            "key": "note",
-            "label": "Note",
-            "value": "Brake-pad fitment and partial engine/chassis data describe the 2019 model year; remaining specifications are still being compiled."
+            "key": "chain",
+            "label": "Chain / Final Drive",
+            "value": "Chain"
+          },
+          {
+            "key": "parts_note",
+            "label": "Parts & Fitment Note",
+            "value": ""
+          },
+          {
+            "key": "oil_filter",
+            "label": "Oil Filter",
+            "value": "HF569"
+          },
+          {
+            "key": "battery",
+            "label": "Battery",
+            "value": ""
+          },
+          {
+            "key": "battery_rating",
+            "label": "Battery Rating",
+            "value": ""
+          },
+          {
+            "key": "battery_options",
+            "label": "Battery Options",
+            "value": ""
+          },
+          {
+            "key": "transmission_oil",
+            "label": "Transmission Oil",
+            "value": ""
+          },
+          {
+            "key": "primary_oil",
+            "label": "Primary Chain Case Oil",
+            "value": ""
+          },
+          {
+            "key": "fork_oil_grade",
+            "label": "Fork Oil Grade",
+            "value": "SAE 5W"
+          },
+          {
+            "key": "fork_oil_volume",
+            "label": "Fork Oil Quantity",
+            "value": "0.46 litres (0.49 US quarts) per leg"
+          },
+          {
+            "key": "fork_air_gap",
+            "label": "Fork Air Gap",
+            "value": ""
           },
           {
             "key": "fork_seal",
@@ -163,9 +208,54 @@
             "value": "43.00 × 54.20/59.80 × 6.00/11.00 mm (SHOWA, NOK) — 2018"
           },
           {
+            "key": "fork_seal_circlip",
+            "label": "Fork Seal Circlip",
+            "value": ""
+          },
+          {
+            "key": "fork_slide_bushes",
+            "label": "Fork Slide Bushes",
+            "value": ""
+          },
+          {
             "key": "rear_shock",
             "label": "Rear Shock Absorber",
             "value": "Sachs (46/14) Mono Tube Piggyback — 2018"
+          },
+          {
+            "key": "service_interval",
+            "label": "Service Interval",
+            "value": "Every 6,000 km (3,700 miles) or 12 months"
+          },
+          {
+            "key": "brake_fluid",
+            "label": "Brake Fluid",
+            "value": "DOT 4 or DOT 5.1, changed every 24,000 km (14,900 miles) or 24 months"
+          },
+          {
+            "key": "coolant",
+            "label": "Coolant",
+            "value": "2 L"
+          },
+          {
+            "key": "front_wheel_bearings",
+            "label": "Front Wheel Bearings",
+            "value": ""
+          },
+          {
+            "key": "rear_wheel_bearings",
+            "label": "Rear Wheel Bearings",
+            "value": ""
+          },
+          {
+            "key": "steering_head_bearings",
+            "label": "Steering Head Bearings",
+            "value": ""
+          },
+          {
+            "key": "service_note",
+            "label": "Service Note",
+            "value": "Brake-pad fitment and partial engine/chassis data describe the 2019 model year; remaining specifications are still being compiled."
           }
         ]
       },
@@ -177,7 +267,8 @@
             "label": "Verification note",
             "value": "A verified model-specific torque table is not available for this fitment entry. Use the workshop manual for fastener torque values."
           }
-        ]
+        ],
+        "table": []
       }
     },
     "aliases": []

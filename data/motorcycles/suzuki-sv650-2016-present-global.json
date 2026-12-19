@@ -89,6 +89,26 @@
             "key": "fuel_capacity",
             "label": "Fuel Capacity",
             "value": "14.5 L"
+          },
+          {
+            "key": "model_years",
+            "label": "Model Years",
+            "value": ""
+          },
+          {
+            "key": "top_speed",
+            "label": "Top Speed",
+            "value": ""
+          },
+          {
+            "key": "dry_weight",
+            "label": "Dry Weight",
+            "value": ""
+          },
+          {
+            "key": "data_status",
+            "label": "Data Status",
+            "value": ""
           }
         ]
       },
@@ -106,19 +126,14 @@
             "value": "SAE 10W-40, JASO MA2"
           },
           {
-            "key": "oil_filter",
-            "label": "Oil Filter",
-            "value": "HF138"
-          },
-          {
             "key": "spark_plug",
             "label": "Spark Plug",
             "value": "NGK MR8E-9"
           },
           {
-            "key": "battery",
-            "label": "Battery",
-            "value": "YT12A-BS"
+            "key": "front_brake_pads",
+            "label": "Front Brake Pads",
+            "value": "SBS 705HS"
           },
           {
             "key": "rear_brake_pads",
@@ -136,9 +151,109 @@
             "value": "Bearing and fork-seal codes are model/year-specific. Check the fitment guide before ordering."
           },
           {
-            "key": "front_brake_pads",
-            "label": "Front Brake Pads",
-            "value": "SBS 705HS"
+            "key": "oil_filter",
+            "label": "Oil Filter",
+            "value": "HF138"
+          },
+          {
+            "key": "battery",
+            "label": "Battery",
+            "value": "YT12A-BS"
+          },
+          {
+            "key": "battery_rating",
+            "label": "Battery Rating",
+            "value": ""
+          },
+          {
+            "key": "battery_options",
+            "label": "Battery Options",
+            "value": ""
+          },
+          {
+            "key": "transmission_oil",
+            "label": "Transmission Oil",
+            "value": ""
+          },
+          {
+            "key": "primary_oil",
+            "label": "Primary Chain Case Oil",
+            "value": ""
+          },
+          {
+            "key": "fork_oil_grade",
+            "label": "Fork Oil Grade",
+            "value": ""
+          },
+          {
+            "key": "fork_oil_volume",
+            "label": "Fork Oil Quantity",
+            "value": ""
+          },
+          {
+            "key": "fork_air_gap",
+            "label": "Fork Air Gap",
+            "value": ""
+          },
+          {
+            "key": "fork_seal",
+            "label": "Fork Seal Size",
+            "value": ""
+          },
+          {
+            "key": "fork_dust_seal",
+            "label": "Fork Dust Seal Size",
+            "value": ""
+          },
+          {
+            "key": "fork_seal_circlip",
+            "label": "Fork Seal Circlip",
+            "value": ""
+          },
+          {
+            "key": "fork_slide_bushes",
+            "label": "Fork Slide Bushes",
+            "value": ""
+          },
+          {
+            "key": "rear_shock",
+            "label": "Rear Shock Absorber",
+            "value": ""
+          },
+          {
+            "key": "service_interval",
+            "label": "Service Interval",
+            "value": ""
+          },
+          {
+            "key": "brake_fluid",
+            "label": "Brake Fluid",
+            "value": ""
+          },
+          {
+            "key": "coolant",
+            "label": "Coolant",
+            "value": ""
+          },
+          {
+            "key": "front_wheel_bearings",
+            "label": "Front Wheel Bearings",
+            "value": ""
+          },
+          {
+            "key": "rear_wheel_bearings",
+            "label": "Rear Wheel Bearings",
+            "value": ""
+          },
+          {
+            "key": "steering_head_bearings",
+            "label": "Steering Head Bearings",
+            "value": ""
+          },
+          {
+            "key": "service_note",
+            "label": "Service Note",
+            "value": ""
           }
         ]
       },

@@ -238,6 +238,13 @@ def service(bike, key):
     return ""
 
 
+def oil_capacity_value(bike):
+    value = str(service(bike, "oil_capacity") or "").strip()
+    if not value or value.lower().startswith(("not applicable", "n/a")):
+        return ""
+    return value
+
+
 def model_completeness(bike):
     """Return a small, explainable data score used for indexation decisions.
 
@@ -250,7 +257,7 @@ def model_completeness(bike):
     service_fields = (sections.get("service") or {}).get("fields") or []
     torque_rows = (sections.get("torque_specs") or {}).get("table") or []
     ignored_general = {"data_status"}
-    ignored_service = {"note"}
+    ignored_service = {"service_note"}
     score = sum(
         1 for item in general
         if item.get("value") and item.get("key") not in ignored_general
@@ -774,7 +781,7 @@ def build_index(bikes):
 def build_oil_chart(bikes):
     rows = []
     for bike in sorted(bikes, key=name):
-        capacity = service(bike, "oil_capacity")
+        capacity = oil_capacity_value(bike)
         if not capacity:
             continue
         rows.append([bike_link(bike), esc(bike.get("displacement", "")), esc(capacity), esc(service(bike, "oil_grade"))])
@@ -1291,7 +1298,7 @@ def build_brand_pages(bikes):
                 esc(field(bike, "power")),
                 esc(field(bike, "weight")),
                 esc(field(bike, "seat_height")),
-                esc(service(bike, "oil_capacity")),
+                esc(oil_capacity_value(bike)),
             ])
         content = f"""
           <p>Browse every {esc(make)} model in the catalogue. Each row links to the full specification page with engine data, dimensions, service capacities, torque values and FAQs.</p>
@@ -1638,7 +1645,7 @@ def comparison(item, a, b):
         ("Front brake", lambda x: field(x, "front_brake")),
         ("Rear brake", lambda x: field(x, "rear_brake")),
         ("Tyres", lambda x: field(x, "tyres")),
-        ("Oil capacity", lambda x: service(x, "oil_capacity")),
+        ("Oil capacity", lambda x: oil_capacity_value(x)),
         ("Battery", lambda x: battery_value(x)),
     ]
     rows = "".join(
@@ -1890,11 +1897,11 @@ def build_comparisons_hub():
     )
 
 
-def property_table(rows, extras=None):
+def property_table(rows, extras=None, show_empty=False):
     extras = extras or {}
     body = "".join(
         f'<div class="spec-field"><span class="field-label">{esc(label)}</span><span class="field-value">{esc(value)}{extras.get(label, "")}</span></div>'
-        for label, value in rows if value
+        for label, value in rows if value or show_empty
     )
     return f'<div class="spec-fields">{body}</div>'
 
@@ -1917,7 +1924,7 @@ def bike_faq(bike):
     torque = field(bike, "torque")
     seat_height = field(bike, "seat_height")
     kerb = field(bike, "weight")
-    oil = service(bike, "oil_capacity")
+    oil = oil_capacity_value(bike)
     oil_grade = service(bike, "oil_grade")
     battery = service(bike, "battery")
     battery_options = service(bike, "battery_options")
@@ -2263,21 +2270,12 @@ def bike_image_html(bike):
 def static_sections_html(bike):
     parts = []
     for key, section in (bike.get("sections") or {}).items():
-        if bike.get("fitment_only") and key == "torque_specs" and not section.get("table"):
-            continue
         label = section.get("label") or key
         body = ""
-        note = next((f.get("value", "") for f in section.get("fields") or [] if f.get("key") == "note"), "")
-        if note and bike.get("fitment_only") and key == "service":
-            note = ""
-        if note:
-            body += f'<p class="spec-note">{esc(note)}</p>'
         field_rows = []
         shape_extras = {}
         for item in section.get("fields") or []:
             key_name = item.get("key")
-            if key_name in {"note", "data_status"}:
-                continue
             label_text = item.get("label", "")
             value_text = item.get("value", "")
             field_rows.append((label_text, value_text))
@@ -2289,7 +2287,7 @@ def static_sections_html(bike):
                 if shape_ref:
                     shape_extras[label_text] = shape_ref
         if field_rows:
-            body += property_table(field_rows, shape_extras)
+            body += property_table(field_rows, shape_extras, show_empty=True)
         if shape_extras:
             body += '<p class="spec-note pad-shape-note">EBC shape badges show the actual pad diagram, code and published dimensions. Diagrams reproduced with written permission from EBC.</p>'
         if section.get("table"):
@@ -2326,7 +2324,7 @@ def maintenance_page(bike):
     service_fields = [
         (item.get("label", ""), item.get("value", ""))
         for item in ((bike.get("sections") or {}).get("service") or {}).get("fields") or []
-        if item.get("key") != "note" and item.get("value")
+        if item.get("key") not in {"note", "service_note"} and item.get("value")
     ]
     torque_section = (bike.get("sections") or {}).get("torque_specs") or {}
     torque_rows = torque_section.get("table") or []
@@ -2357,7 +2355,7 @@ def maintenance_page(bike):
             if not topic or all(topic not in existing[0].lower() for existing in faq):
                 faq.append((question, answer))
 
-    add_faq(f"What is the engine oil capacity of the {title_text}?", service(bike, "oil_capacity"), "oil capacity")
+    add_faq(f"What is the engine oil capacity of the {title_text}?", oil_capacity_value(bike), "oil capacity")
     add_faq(f"What oil grade does the {title_text} use?", service(bike, "oil_grade"), "oil grade")
     add_faq(f"What chain does the {title_text} use?", service(bike, "chain") or field(bike, "chain"), "chain")
     add_faq(f"What battery does the {title_text} use?", battery_value(bike), "battery")
@@ -2443,7 +2441,7 @@ def model_page(bike, related, guide_links, brand_href):
     state = model_index_state(bike)
     canonical_url = f"{SITE}/motorcycle/{quote(model_canonical_id(bike))}.html"
     robots = "noindex,follow" if state == "noindex" else "index,follow,max-image-preview:large"
-    oil_capacity = service(bike, "oil_capacity")
+    oil_capacity = oil_capacity_value(bike)
     oil_grade = service(bike, "oil_grade")
     front_pads = service(bike, "front_brake_pads")
     rear_pads = service(bike, "rear_brake_pads")

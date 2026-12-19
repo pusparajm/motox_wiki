@@ -33,6 +33,16 @@
             "value": "49 cc"
           },
           {
+            "key": "power",
+            "label": "Max Power",
+            "value": ""
+          },
+          {
+            "key": "torque",
+            "label": "Max Torque",
+            "value": ""
+          },
+          {
             "key": "transmission",
             "label": "Transmission",
             "value": "3-speed, Chain"
@@ -56,6 +66,11 @@
             "key": "rear_brake",
             "label": "Rear Brake",
             "value": "Expanding brake (drum brake)"
+          },
+          {
+            "key": "abs",
+            "label": "ABS",
+            "value": ""
           },
           {
             "key": "tyres",
@@ -83,6 +98,16 @@
             "value": "2006–2022"
           },
           {
+            "key": "top_speed",
+            "label": "Top Speed",
+            "value": ""
+          },
+          {
+            "key": "dry_weight",
+            "label": "Dry Weight",
+            "value": ""
+          },
+          {
             "key": "data_status",
             "label": "Data Status",
             "value": "Partial specification — some core specifications still being compiled"
@@ -108,14 +133,94 @@
             "value": "NGK CR7HSA"
           },
           {
+            "key": "front_brake_pads",
+            "label": "Front Brake Pads",
+            "value": "SBS 2010"
+          },
+          {
+            "key": "rear_brake_pads",
+            "label": "Rear Brake Pads",
+            "value": ""
+          },
+          {
             "key": "chain",
             "label": "Chain / Final Drive",
             "value": "420 pitch, 80 links"
           },
           {
-            "key": "fork_oil",
-            "label": "Fork Oil",
+            "key": "parts_note",
+            "label": "Parts & Fitment Note",
+            "value": ""
+          },
+          {
+            "key": "oil_filter",
+            "label": "Oil Filter",
+            "value": ""
+          },
+          {
+            "key": "battery",
+            "label": "Battery",
+            "value": ""
+          },
+          {
+            "key": "battery_rating",
+            "label": "Battery Rating",
+            "value": ""
+          },
+          {
+            "key": "battery_options",
+            "label": "Battery Options",
+            "value": ""
+          },
+          {
+            "key": "transmission_oil",
+            "label": "Transmission Oil",
+            "value": ""
+          },
+          {
+            "key": "primary_oil",
+            "label": "Primary Chain Case Oil",
+            "value": ""
+          },
+          {
+            "key": "fork_oil_grade",
+            "label": "Fork Oil Grade",
             "value": "SAE 15W"
+          },
+          {
+            "key": "fork_oil_volume",
+            "label": "Fork Oil Quantity",
+            "value": ""
+          },
+          {
+            "key": "fork_air_gap",
+            "label": "Fork Air Gap",
+            "value": ""
+          },
+          {
+            "key": "fork_seal",
+            "label": "Fork Seal Size",
+            "value": ""
+          },
+          {
+            "key": "fork_dust_seal",
+            "label": "Fork Dust Seal Size",
+            "value": ""
+          },
+          {
+            "key": "fork_seal_circlip",
+            "label": "Fork Seal Circlip",
+            "value": ""
+          },
+          {
+            "key": "fork_slide_bushes",
+            "label": "Fork Slide Bushes",
+            "value": ""
+          },
+          {
+            "key": "rear_shock",
+            "label": "Rear Shock Absorber",
+            "value": ""
           },
           {
             "key": "service_interval",
@@ -123,9 +228,34 @@
             "value": "Every 3,000 km (1,900 miles) or 6 months or 90 hours"
           },
           {
-            "key": "front_brake_pads",
-            "label": "Front Brake Pads",
-            "value": "SBS 2010"
+            "key": "brake_fluid",
+            "label": "Brake Fluid",
+            "value": ""
+          },
+          {
+            "key": "coolant",
+            "label": "Coolant",
+            "value": ""
+          },
+          {
+            "key": "front_wheel_bearings",
+            "label": "Front Wheel Bearings",
+            "value": ""
+          },
+          {
+            "key": "rear_wheel_bearings",
+            "label": "Rear Wheel Bearings",
+            "value": ""
+          },
+          {
+            "key": "steering_head_bearings",
+            "label": "Steering Head Bearings",
+            "value": ""
+          },
+          {
+            "key": "service_note",
+            "label": "Service Note",
+            "value": ""
           }
         ]
       },
@@ -137,7 +267,8 @@
             "label": "Verification note",
             "value": "A verified model-specific torque table is not available for this fitment entry. Use the workshop manual for fastener torque values."
           }
-        ]
+        ],
+        "table": []
       }
     },
     "aliases": [

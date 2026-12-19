@@ -89,6 +89,26 @@
             "key": "fuel_capacity",
             "label": "Fuel Capacity",
             "value": "7 L"
+          },
+          {
+            "key": "model_years",
+            "label": "Model Years",
+            "value": ""
+          },
+          {
+            "key": "top_speed",
+            "label": "Top Speed",
+            "value": ""
+          },
+          {
+            "key": "dry_weight",
+            "label": "Dry Weight",
+            "value": ""
+          },
+          {
+            "key": "data_status",
+            "label": "Data Status",
+            "value": ""
           }
         ]
       },
@@ -96,19 +116,19 @@
         "label": "Service Data",
         "fields": [
           {
-            "key": "oil_filter",
-            "label": "Oil Filter",
-            "value": "HF652"
+            "key": "oil_capacity",
+            "label": "Engine Oil (with filter)",
+            "value": ""
+          },
+          {
+            "key": "oil_grade",
+            "label": "Oil Grade",
+            "value": ""
           },
           {
             "key": "spark_plug",
             "label": "Spark Plug",
             "value": "NGK LMAR9AI-8"
-          },
-          {
-            "key": "battery_rating",
-            "label": "Battery Rating",
-            "value": "12V 2Ah lithium-ion"
           },
           {
             "key": "front_brake_pads",
@@ -131,9 +151,44 @@
             "value": "Bearing and fork-seal codes are model/year-specific. Check the fitment guide before ordering."
           },
           {
+            "key": "oil_filter",
+            "label": "Oil Filter",
+            "value": "HF652"
+          },
+          {
+            "key": "battery",
+            "label": "Battery",
+            "value": ""
+          },
+          {
+            "key": "battery_rating",
+            "label": "Battery Rating",
+            "value": "12V 2Ah lithium-ion"
+          },
+          {
+            "key": "battery_options",
+            "label": "Battery Options",
+            "value": ""
+          },
+          {
+            "key": "transmission_oil",
+            "label": "Transmission Oil",
+            "value": ""
+          },
+          {
+            "key": "primary_oil",
+            "label": "Primary Chain Case Oil",
+            "value": ""
+          },
+          {
             "key": "fork_oil_grade",
             "label": "Fork Oil Grade",
             "value": "5W — 2026"
+          },
+          {
+            "key": "fork_oil_volume",
+            "label": "Fork Oil Quantity",
+            "value": ""
           },
           {
             "key": "fork_air_gap",
@@ -151,6 +206,11 @@
             "value": "48.00 × 58.50/62.00 × 6.00/11.50 mm (WP, NOK) — 2026"
           },
           {
+            "key": "fork_seal_circlip",
+            "label": "Fork Seal Circlip",
+            "value": ""
+          },
+          {
             "key": "fork_slide_bushes",
             "label": "Fork Slide Bushes",
             "value": "48.70 × 20.00 × 1.00 mm — 2026"
@@ -159,6 +219,41 @@
             "key": "rear_shock",
             "label": "Rear Shock Absorber",
             "value": "WP (50/18) Mono Tube XACT 5057 23 P/back — 2026"
+          },
+          {
+            "key": "service_interval",
+            "label": "Service Interval",
+            "value": ""
+          },
+          {
+            "key": "brake_fluid",
+            "label": "Brake Fluid",
+            "value": ""
+          },
+          {
+            "key": "coolant",
+            "label": "Coolant",
+            "value": ""
+          },
+          {
+            "key": "front_wheel_bearings",
+            "label": "Front Wheel Bearings",
+            "value": ""
+          },
+          {
+            "key": "rear_wheel_bearings",
+            "label": "Rear Wheel Bearings",
+            "value": ""
+          },
+          {
+            "key": "steering_head_bearings",
+            "label": "Steering Head Bearings",
+            "value": ""
+          },
+          {
+            "key": "service_note",
+            "label": "Service Note",
+            "value": ""
           }
         ]
       },

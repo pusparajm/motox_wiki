@@ -23,6 +23,21 @@
         "label": "General Specifications",
         "fields": [
           {
+            "key": "engine",
+            "label": "Engine",
+            "value": ""
+          },
+          {
+            "key": "displacement",
+            "label": "Displacement",
+            "value": ""
+          },
+          {
+            "key": "power",
+            "label": "Max Power",
+            "value": "22.9 hp @ 7,500 rpm"
+          },
+          {
             "key": "torque",
             "label": "Max Torque",
             "value": "24 Nm @ 6,500 rpm"
@@ -53,6 +68,11 @@
             "value": "ABS"
           },
           {
+            "key": "abs",
+            "label": "ABS",
+            "value": ""
+          },
+          {
             "key": "tyres",
             "label": "Tyres",
             "value": "120/80-14 front, 150/70-13 rear"
@@ -61,6 +81,11 @@
             "key": "seat_height",
             "label": "Seat Height",
             "value": "815 mm"
+          },
+          {
+            "key": "weight",
+            "label": "Kerb Weight",
+            "value": "198 kg"
           },
           {
             "key": "fuel_capacity",
@@ -73,14 +98,19 @@
             "value": "2020"
           },
           {
-            "key": "power",
-            "label": "Max Power",
-            "value": "22.9 hp @ 7,500 rpm"
+            "key": "top_speed",
+            "label": "Top Speed",
+            "value": ""
           },
           {
-            "key": "weight",
-            "label": "Kerb Weight",
-            "value": "198 kg"
+            "key": "dry_weight",
+            "label": "Dry Weight",
+            "value": ""
+          },
+          {
+            "key": "data_status",
+            "label": "Data Status",
+            "value": ""
           }
         ]
       },
@@ -103,21 +133,6 @@
             "value": "DPR6EA"
           },
           {
-            "key": "chain",
-            "label": "Chain / Final Drive",
-            "value": "Belt"
-          },
-          {
-            "key": "brake_fluid",
-            "label": "Brake Fluid",
-            "value": "DOT 4 or DOT 5.1, changed every 24 months"
-          },
-          {
-            "key": "service_interval",
-            "label": "Service Interval",
-            "value": "Every 4,000 km (2,500 miles)"
-          },
-          {
             "key": "front_brake_pads",
             "label": "Front Brake Pads",
             "value": "SBS 159MS"
@@ -126,6 +141,121 @@
             "key": "rear_brake_pads",
             "label": "Rear Brake Pads",
             "value": "SBS 204MS"
+          },
+          {
+            "key": "chain",
+            "label": "Chain / Final Drive",
+            "value": "Belt"
+          },
+          {
+            "key": "parts_note",
+            "label": "Parts & Fitment Note",
+            "value": ""
+          },
+          {
+            "key": "oil_filter",
+            "label": "Oil Filter",
+            "value": ""
+          },
+          {
+            "key": "battery",
+            "label": "Battery",
+            "value": ""
+          },
+          {
+            "key": "battery_rating",
+            "label": "Battery Rating",
+            "value": ""
+          },
+          {
+            "key": "battery_options",
+            "label": "Battery Options",
+            "value": ""
+          },
+          {
+            "key": "transmission_oil",
+            "label": "Transmission Oil",
+            "value": ""
+          },
+          {
+            "key": "primary_oil",
+            "label": "Primary Chain Case Oil",
+            "value": ""
+          },
+          {
+            "key": "fork_oil_grade",
+            "label": "Fork Oil Grade",
+            "value": ""
+          },
+          {
+            "key": "fork_oil_volume",
+            "label": "Fork Oil Quantity",
+            "value": ""
+          },
+          {
+            "key": "fork_air_gap",
+            "label": "Fork Air Gap",
+            "value": ""
+          },
+          {
+            "key": "fork_seal",
+            "label": "Fork Seal Size",
+            "value": ""
+          },
+          {
+            "key": "fork_dust_seal",
+            "label": "Fork Dust Seal Size",
+            "value": ""
+          },
+          {
+            "key": "fork_seal_circlip",
+            "label": "Fork Seal Circlip",
+            "value": ""
+          },
+          {
+            "key": "fork_slide_bushes",
+            "label": "Fork Slide Bushes",
+            "value": ""
+          },
+          {
+            "key": "rear_shock",
+            "label": "Rear Shock Absorber",
+            "value": ""
+          },
+          {
+            "key": "service_interval",
+            "label": "Service Interval",
+            "value": "Every 4,000 km (2,500 miles)"
+          },
+          {
+            "key": "brake_fluid",
+            "label": "Brake Fluid",
+            "value": "DOT 4 or DOT 5.1, changed every 24 months"
+          },
+          {
+            "key": "coolant",
+            "label": "Coolant",
+            "value": ""
+          },
+          {
+            "key": "front_wheel_bearings",
+            "label": "Front Wheel Bearings",
+            "value": ""
+          },
+          {
+            "key": "rear_wheel_bearings",
+            "label": "Rear Wheel Bearings",
+            "value": ""
+          },
+          {
+            "key": "steering_head_bearings",
+            "label": "Steering Head Bearings",
+            "value": ""
+          },
+          {
+            "key": "service_note",
+            "label": "Service Note",
+            "value": ""
           }
         ]
       },
@@ -137,7 +267,8 @@
             "label": "Verification note",
             "value": "A verified model-specific torque table is not available for this fitment entry. Use the workshop manual for fastener torque values."
           }
-        ]
+        ],
+        "table": []
       }
     },
     "aliases": [

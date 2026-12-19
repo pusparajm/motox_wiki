@@ -89,6 +89,26 @@
             "key": "fuel_capacity",
             "label": "Fuel Capacity",
             "value": "19 L"
+          },
+          {
+            "key": "model_years",
+            "label": "Model Years",
+            "value": ""
+          },
+          {
+            "key": "top_speed",
+            "label": "Top Speed",
+            "value": ""
+          },
+          {
+            "key": "dry_weight",
+            "label": "Dry Weight",
+            "value": ""
+          },
+          {
+            "key": "data_status",
+            "label": "Data Status",
+            "value": ""
           }
         ]
       },
@@ -106,24 +126,9 @@
             "value": "SAE 10W-40, JASO MA2"
           },
           {
-            "key": "oil_filter",
-            "label": "Oil Filter",
-            "value": "HF138"
-          },
-          {
             "key": "spark_plug",
             "label": "Spark Plug",
             "value": "NGK CR9EIA-9"
-          },
-          {
-            "key": "battery",
-            "label": "Battery",
-            "value": "YT12A-BS"
-          },
-          {
-            "key": "battery_options",
-            "label": "Battery Options",
-            "value": "YTZ14S"
           },
           {
             "key": "front_brake_pads",
@@ -146,9 +151,44 @@
             "value": "Bearing and fork-seal codes are model/year-specific. Check the fitment guide before ordering."
           },
           {
+            "key": "oil_filter",
+            "label": "Oil Filter",
+            "value": "HF138"
+          },
+          {
+            "key": "battery",
+            "label": "Battery",
+            "value": "YT12A-BS"
+          },
+          {
+            "key": "battery_rating",
+            "label": "Battery Rating",
+            "value": ""
+          },
+          {
+            "key": "battery_options",
+            "label": "Battery Options",
+            "value": "YTZ14S"
+          },
+          {
+            "key": "transmission_oil",
+            "label": "Transmission Oil",
+            "value": ""
+          },
+          {
+            "key": "primary_oil",
+            "label": "Primary Chain Case Oil",
+            "value": ""
+          },
+          {
             "key": "fork_oil_grade",
             "label": "Fork Oil Grade",
             "value": "10W — 2022"
+          },
+          {
+            "key": "fork_oil_volume",
+            "label": "Fork Oil Quantity",
+            "value": ""
           },
           {
             "key": "fork_air_gap",
@@ -166,19 +206,54 @@
             "value": "43.00 × 55.50 × 4.70/14.00 mm (KYB, NOK) — 2022"
           },
           {
-            "key": "fork_slide_bushes",
-            "label": "Fork Slide Bushes",
-            "value": "43.70 × 30.00 × 1.00 mm — 2022"
-          },
-          {
             "key": "fork_seal_circlip",
             "label": "Fork Seal Circlip",
             "value": "41.00/43.00 mm — 2022"
           },
           {
+            "key": "fork_slide_bushes",
+            "label": "Fork Slide Bushes",
+            "value": "43.70 × 30.00 × 1.00 mm — 2022"
+          },
+          {
             "key": "rear_shock",
             "label": "Rear Shock Absorber",
             "value": "KYB (40/14) Mono Tube (Emulsion) — 2022"
+          },
+          {
+            "key": "service_interval",
+            "label": "Service Interval",
+            "value": ""
+          },
+          {
+            "key": "brake_fluid",
+            "label": "Brake Fluid",
+            "value": ""
+          },
+          {
+            "key": "coolant",
+            "label": "Coolant",
+            "value": ""
+          },
+          {
+            "key": "front_wheel_bearings",
+            "label": "Front Wheel Bearings",
+            "value": ""
+          },
+          {
+            "key": "rear_wheel_bearings",
+            "label": "Rear Wheel Bearings",
+            "value": ""
+          },
+          {
+            "key": "steering_head_bearings",
+            "label": "Steering Head Bearings",
+            "value": ""
+          },
+          {
+            "key": "service_note",
+            "label": "Service Note",
+            "value": ""
           }
         ]
       },

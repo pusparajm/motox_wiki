@@ -68,6 +68,11 @@
             "value": "Hydraulic single disc brake"
           },
           {
+            "key": "abs",
+            "label": "ABS",
+            "value": ""
+          },
+          {
             "key": "tyres",
             "label": "Tyres",
             "value": "80/100-21 front, 120/80-18 rear"
@@ -91,6 +96,21 @@
             "key": "model_years",
             "label": "Model Years",
             "value": "2008–2020"
+          },
+          {
+            "key": "top_speed",
+            "label": "Top Speed",
+            "value": ""
+          },
+          {
+            "key": "dry_weight",
+            "label": "Dry Weight",
+            "value": ""
+          },
+          {
+            "key": "data_status",
+            "label": "Data Status",
+            "value": ""
           }
         ]
       },
@@ -108,39 +128,9 @@
             "value": "SAE 10W-40"
           },
           {
-            "key": "oil_filter",
-            "label": "Oil Filter",
-            "value": "10 N·m (7.4 lb·ft)"
-          },
-          {
             "key": "spark_plug",
             "label": "Spark Plug",
             "value": "13 N·m (9.6 lb·ft)"
-          },
-          {
-            "key": "battery",
-            "label": "Battery",
-            "value": "YTZ7S"
-          },
-          {
-            "key": "coolant",
-            "label": "Coolant",
-            "value": "0.65 L"
-          },
-          {
-            "key": "chain",
-            "label": "Chain / Final Drive",
-            "value": "520 pitch, 108 links"
-          },
-          {
-            "key": "brake_fluid",
-            "label": "Brake Fluid",
-            "value": "DOT 4"
-          },
-          {
-            "key": "service_interval",
-            "label": "Service Interval",
-            "value": "Every 5,000 km (3,100 miles)"
           },
           {
             "key": "front_brake_pads",
@@ -153,14 +143,54 @@
             "value": "EBC FA367 · SBS 790LS"
           },
           {
-            "key": "note",
-            "label": "Note",
-            "value": "Specifications describe the closest matching model year. Confirm variant-specific equipment and service limits against the owner's manual."
+            "key": "chain",
+            "label": "Chain / Final Drive",
+            "value": "520 pitch, 108 links"
+          },
+          {
+            "key": "parts_note",
+            "label": "Parts & Fitment Note",
+            "value": ""
+          },
+          {
+            "key": "oil_filter",
+            "label": "Oil Filter",
+            "value": "10 N·m (7.4 lb·ft)"
+          },
+          {
+            "key": "battery",
+            "label": "Battery",
+            "value": "YTZ7S"
+          },
+          {
+            "key": "battery_rating",
+            "label": "Battery Rating",
+            "value": ""
+          },
+          {
+            "key": "battery_options",
+            "label": "Battery Options",
+            "value": ""
+          },
+          {
+            "key": "transmission_oil",
+            "label": "Transmission Oil",
+            "value": ""
+          },
+          {
+            "key": "primary_oil",
+            "label": "Primary Chain Case Oil",
+            "value": ""
           },
           {
             "key": "fork_oil_grade",
             "label": "Fork Oil Grade",
             "value": "5W — 2011, 2020"
+          },
+          {
+            "key": "fork_oil_volume",
+            "label": "Fork Oil Quantity",
+            "value": ""
           },
           {
             "key": "fork_air_gap",
@@ -178,19 +208,54 @@
             "value": "46.00 × 58.50 × 4.70/11.60 mm (KYB, NOK) — 2011, 2020"
           },
           {
-            "key": "fork_slide_bushes",
-            "label": "Fork Slide Bushes",
-            "value": "46.70 × 20.00 × 1.00 mm — 2011, 2020"
-          },
-          {
             "key": "fork_seal_circlip",
             "label": "Fork Seal Circlip",
             "value": "46.00/48.00 mm — 2011, 2020"
           },
           {
+            "key": "fork_slide_bushes",
+            "label": "Fork Slide Bushes",
+            "value": "46.70 × 20.00 × 1.00 mm — 2011, 2020"
+          },
+          {
             "key": "rear_shock",
             "label": "Rear Shock Absorber",
             "value": "KYB (46/14) Mono Tube Piggyback — 2011, 2020"
+          },
+          {
+            "key": "service_interval",
+            "label": "Service Interval",
+            "value": "Every 5,000 km (3,100 miles)"
+          },
+          {
+            "key": "brake_fluid",
+            "label": "Brake Fluid",
+            "value": "DOT 4"
+          },
+          {
+            "key": "coolant",
+            "label": "Coolant",
+            "value": "0.65 L"
+          },
+          {
+            "key": "front_wheel_bearings",
+            "label": "Front Wheel Bearings",
+            "value": ""
+          },
+          {
+            "key": "rear_wheel_bearings",
+            "label": "Rear Wheel Bearings",
+            "value": ""
+          },
+          {
+            "key": "steering_head_bearings",
+            "label": "Steering Head Bearings",
+            "value": ""
+          },
+          {
+            "key": "service_note",
+            "label": "Service Note",
+            "value": "Specifications describe the closest matching model year. Confirm variant-specific equipment and service limits against the owner's manual."
           }
         ]
       },
@@ -202,7 +267,8 @@
             "label": "Verification note",
             "value": "A verified model-specific torque table is not available for this fitment entry. Use the workshop manual for fastener torque values."
           }
-        ]
+        ],
+        "table": []
       }
     },
     "aliases": []

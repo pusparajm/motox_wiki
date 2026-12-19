@@ -89,6 +89,26 @@
             "key": "fuel_capacity",
             "label": "Fuel Capacity",
             "value": "14 L"
+          },
+          {
+            "key": "model_years",
+            "label": "Model Years",
+            "value": ""
+          },
+          {
+            "key": "top_speed",
+            "label": "Top Speed",
+            "value": ""
+          },
+          {
+            "key": "dry_weight",
+            "label": "Dry Weight",
+            "value": ""
+          },
+          {
+            "key": "data_status",
+            "label": "Data Status",
+            "value": ""
           }
         ]
       },
@@ -106,24 +126,19 @@
             "value": "SAE 10W-40, JASO MA2"
           },
           {
-            "key": "oil_filter",
-            "label": "Oil Filter",
-            "value": "HF204"
-          },
-          {
             "key": "spark_plug",
             "label": "Spark Plug",
             "value": "LMAR9A-9"
           },
           {
-            "key": "battery",
-            "label": "Battery",
-            "value": "YTZ10S"
+            "key": "front_brake_pads",
+            "label": "Front Brake Pads",
+            "value": "SBS 634HS"
           },
           {
-            "key": "battery_rating",
-            "label": "Battery Rating",
-            "value": "12V 8.6Ah"
+            "key": "rear_brake_pads",
+            "label": "Rear Brake Pads",
+            "value": "EBC SFA176 · SBS 657LS"
           },
           {
             "key": "chain",
@@ -136,9 +151,44 @@
             "value": "Bearing and fork-seal codes are model/year-specific. Check the fitment guide before ordering."
           },
           {
+            "key": "oil_filter",
+            "label": "Oil Filter",
+            "value": "HF204"
+          },
+          {
+            "key": "battery",
+            "label": "Battery",
+            "value": "YTZ10S"
+          },
+          {
+            "key": "battery_rating",
+            "label": "Battery Rating",
+            "value": "12V 8.6Ah"
+          },
+          {
+            "key": "battery_options",
+            "label": "Battery Options",
+            "value": ""
+          },
+          {
+            "key": "transmission_oil",
+            "label": "Transmission Oil",
+            "value": ""
+          },
+          {
+            "key": "primary_oil",
+            "label": "Primary Chain Case Oil",
+            "value": ""
+          },
+          {
             "key": "fork_oil_grade",
             "label": "Fork Oil Grade",
             "value": "10W — 2025"
+          },
+          {
+            "key": "fork_oil_volume",
+            "label": "Fork Oil Quantity",
+            "value": ""
           },
           {
             "key": "fork_air_gap",
@@ -156,14 +206,14 @@
             "value": "41.00 × 53.50 × 4.80/14.00 mm (KYB, NOK) — 2025"
           },
           {
-            "key": "fork_slide_bushes",
-            "label": "Fork Slide Bushes",
-            "value": "41.70 × 20.00 × 1.00 mm — 2025"
-          },
-          {
             "key": "fork_seal_circlip",
             "label": "Fork Seal Circlip",
             "value": "41.00/43.00 mm — 2025"
+          },
+          {
+            "key": "fork_slide_bushes",
+            "label": "Fork Slide Bushes",
+            "value": "41.70 × 20.00 × 1.00 mm — 2025"
           },
           {
             "key": "rear_shock",
@@ -171,14 +221,39 @@
             "value": "KYB (40/14) Mono Tube (Emulsion) — 2025"
           },
           {
-            "key": "front_brake_pads",
-            "label": "Front Brake Pads",
-            "value": "SBS 634HS"
+            "key": "service_interval",
+            "label": "Service Interval",
+            "value": ""
           },
           {
-            "key": "rear_brake_pads",
-            "label": "Rear Brake Pads",
-            "value": "EBC SFA176 · SBS 657LS"
+            "key": "brake_fluid",
+            "label": "Brake Fluid",
+            "value": ""
+          },
+          {
+            "key": "coolant",
+            "label": "Coolant",
+            "value": ""
+          },
+          {
+            "key": "front_wheel_bearings",
+            "label": "Front Wheel Bearings",
+            "value": ""
+          },
+          {
+            "key": "rear_wheel_bearings",
+            "label": "Rear Wheel Bearings",
+            "value": ""
+          },
+          {
+            "key": "steering_head_bearings",
+            "label": "Steering Head Bearings",
+            "value": ""
+          },
+          {
+            "key": "service_note",
+            "label": "Service Note",
+            "value": ""
           }
         ]
       },

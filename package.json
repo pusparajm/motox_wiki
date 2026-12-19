@@ -3,7 +3,7 @@
   "private": true,
   "description": "MotoX Wiki public site build tools",
   "scripts": {
-    "build:data": "python3 scripts/build-data.py",
+    "build:data": "python3 scripts/normalize-model-fields.py && python3 scripts/build-data.py",
     "build:web": "node scripts/build-web.mjs",
     "build": "npm run build:data && npm run build:css && npm run build:seo && npm run build:manuals && npm run build:web",
     "watch:web": "node scripts/watch-web.mjs",
