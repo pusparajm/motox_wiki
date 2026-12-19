@@ -515109,6 +515109,2543 @@
       "published": true,
       "associationStatus": "pending",
       "url": "manuals/yamaha-tdm900p-2002-66e1e862-service/index.html"
+    },
+    {
+      "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service",
+      "title": "Yamaha_FZ6-SS(SSC)_2004_Service_Manual",
+      "manufacturer": "Yamaha",
+      "model": "FZ6-SS(SSC) 2004",
+      "years": "2004",
+      "language": "English",
+      "edition": "",
+      "source": "yamaha-fz6-ss-ssc-2004-9a0da024-service.pdf",
+      "coverage": {
+        "years": "2004",
+        "motorcycleId": ""
+      },
+      "chapters": [
+        {
+          "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--front-matter",
+          "title": "Front Matter",
+          "sourcePageStart": 4,
+          "sourcePageEnd": 17,
+          "sections": [
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch00-front-matter",
+              "title": "Front Matter",
+              "sourcePages": [
+                4
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch00-how-to-use-this-manual",
+              "title": "How to Use This Manual",
+              "sourcePages": [
+                4
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch00-symbols",
+              "title": "Symbols",
+              "sourcePages": [
+                5
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch00-eas00012table-of-contents",
+              "title": "EAS00012TABLE of Contents",
+              "sourcePages": [
+                6
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch00-chapter-1",
+              "title": "Chapter 1",
+              "sourcePages": [
+                7
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch00-general-information",
+              "title": "General Information",
+              "sourcePages": [
+                7,
+                8
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch00-chapter-4-chassis",
+              "title": "Chapter 4 Chassis",
+              "sourcePages": [
+                9,
+                10
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch00-chapter-5",
+              "title": "Chapter 5",
+              "sourcePages": [
+                11,
+                12
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch00-chapter-6",
+              "title": "Chapter 6",
+              "sourcePages": [
+                13
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch00-cooling-system",
+              "title": "Cooling System",
+              "sourcePages": [
+                13
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch00-chapter-7",
+              "title": "Chapter 7",
+              "sourcePages": [
+                14
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch00-fuel-injection-system",
+              "title": "Fuel Injection System",
+              "sourcePages": [
+                14
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch00-chapter-8",
+              "title": "Chapter 8",
+              "sourcePages": [
+                14
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch00-electrical-system",
+              "title": "Electrical System",
+              "sourcePages": [
+                14
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch00-chapter-9",
+              "title": "Chapter 9",
+              "sourcePages": [
+                15
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch00-troubleshooting",
+              "title": "Troubleshooting",
+              "sourcePages": [
+                15,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch01",
+          "title": "Chapter 1, General Information",
+          "sourcePageStart": 17,
+          "sourcePageEnd": 28,
+          "sections": [
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch01-motorcycle-identification",
+              "title": "Motorcycle Identification",
+              "sourcePages": [
+                17
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch01-general-information",
+              "title": "General Information",
+              "sourcePages": [
+                17
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch01-features",
+              "title": "Features",
+              "sourcePages": [
+                18,
+                19,
+                20,
+                21
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch01-important-information",
+              "title": "Important Information",
+              "sourcePages": [
+                22
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch01-caution",
+              "title": "Caution",
+              "sourcePages": [
+                23
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch01-checking-the-connections",
+              "title": "Checking the Connections",
+              "sourcePages": [
+                24
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch01-special-tools",
+              "title": "Special Tools",
+              "sourcePages": [
+                25,
+                26,
+                27
+              ]
+            }
+          ]
+        },
+        {
+          "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02",
+          "title": "Chapter 2, Specifications",
+          "sourcePageStart": 28,
+          "sourcePageEnd": 78,
+          "sections": [
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-general-specifications",
+              "title": "General Specifications",
+              "sourcePages": [
+                28
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-engine-specifications",
+              "title": "Engine Specifications",
+              "sourcePages": [
+                29,
+                30,
+                31,
+                32,
+                33,
+                34,
+                35,
+                36
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-chassis-specifications",
+              "title": "Chassis Specifications",
+              "sourcePages": [
+                37,
+                38,
+                39,
+                40
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-electrical-specifications",
+              "title": "Electrical Specifications",
+              "sourcePages": [
+                41,
+                42,
+                43
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-conversion-table",
+              "title": "Conversion Table/",
+              "sourcePages": [
+                44
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-general-tightening-torque-specifications",
+              "title": "General Tightening Torque Specifications",
+              "sourcePages": [
+                44
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-conversion-table-2",
+              "title": "Conversion Table",
+              "sourcePages": [
+                44
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-general-tightening-torque-specifications-2",
+              "title": "General Tightening Torque Specifications",
+              "sourcePages": [
+                44
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-tightening-torques",
+              "title": "Tightening Torques",
+              "sourcePages": [
+                45,
+                46
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-tightening-torques-spec-utm",
+              "title": "Tightening Torques |spec| U™",
+              "sourcePages": [
+                47
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-tightening-torques-2",
+              "title": "Tightening Torques",
+              "sourcePages": [
+                48,
+                49
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-lubrication-points-and-lubricant-types",
+              "title": "Lubrication Points and Lubricant Types",
+              "sourcePages": [
+                50,
+                51,
+                52,
+                53
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-ps-5-l",
+              "title": "(PS 5 (l",
+              "sourcePages": [
+                54,
+                55,
+                56
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-lubrication-diagrams",
+              "title": "Lubrication Diagrams",
+              "sourcePages": [
+                57,
+                58,
+                59
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-lubrication-diagrams-spec",
+              "title": "Lubrication Diagrams’ | Spec",
+              "sourcePages": [
+                60,
+                61,
+                62
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-cable-routing",
+              "title": "Cable Routing",
+              "sourcePages": [
+                63,
+                64,
+                65,
+                66,
+                67,
+                68,
+                69,
+                70,
+                71,
+                72,
+                73,
+                74,
+                75,
+                76,
+                77
+              ]
+            }
+          ]
+        },
+        {
+          "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03",
+          "title": "Chapter 3, Periodic Checks and Adjustments",
+          "sourcePageStart": 78,
+          "sourcePageEnd": 147,
+          "sections": [
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-overview",
+              "title": "Overview",
+              "sourcePages": [
+                78
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-periodic-checks-and-adjustments",
+              "title": "Periodic Checks and Adjustments",
+              "sourcePages": [
+                78
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-periodic-maintenance-chart-for-the-emission-cont",
+              "title": "Periodic Maintenance Chart for the Emission Control System",
+              "sourcePages": [
+                78
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-general-maintenance-and-lubrication-chart",
+              "title": "General Maintenance and Lubrication Chart",
+              "sourcePages": [
+                78,
+                79,
+                80
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-fuel-tank",
+              "title": "Fuel Tank",
+              "sourcePages": [
+                81,
+                82
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-caution",
+              "title": "Caution",
+              "sourcePages": [
+                83
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-fuel-tank-2",
+              "title": "Fuel Tank",
+              "sourcePages": [
+                84
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-caution-2",
+              "title": "Caution",
+              "sourcePages": [
+                84
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-cowlings",
+              "title": "Cowlings",
+              "sourcePages": [
+                85
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-air-filter-case",
+              "title": "Air Filter Case",
+              "sourcePages": [
+                86
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-battery-box-and-battery-box-bracket",
+              "title": "Battery Box and Battery Box Bracket",
+              "sourcePages": [
+                87
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-adjusting-the-valve-clearance",
+              "title": "Adjusting the Valve Clearance",
+              "sourcePages": [
+                88,
+                89,
+                90,
+                91,
+                92,
+                93
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-synchronizing-the-throttle-bodies",
+              "title": "Synchronizing the Throttle Bodies",
+              "sourcePages": [
+                94
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-caution-3",
+              "title": "Caution",
+              "sourcePages": [
+                95
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-adjusting-the-engine-idling-speed",
+              "title": "Adjusting the Engine Idling Speed",
+              "sourcePages": [
+                96
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-adjusting-the-throttle-cable-free-play",
+              "title": "Adjusting the Throttle Cable Free Play",
+              "sourcePages": [
+                97,
+                98
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-adjusting-the-exhaust-gas-volume",
+              "title": "Adjusting the Exhaust Gas Volume",
+              "sourcePages": [
+                99
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-checking-the-spark-plugs",
+              "title": "Checking the Spark Plugs",
+              "sourcePages": [
+                100
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-caution-4",
+              "title": "Caution",
+              "sourcePages": [
+                100
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-checking-the-spark-plugs-2",
+              "title": "Checking the Spark Plugs/",
+              "sourcePages": [
+                101
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-measuring-the-compression-pressure",
+              "title": "Measuring the Compression Pressure",
+              "sourcePages": [
+                101
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-caution-5",
+              "title": "Caution",
+              "sourcePages": [
+                102
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-measuring-the-compression-pressure-2",
+              "title": "Measuring the Compression Pressure",
+              "sourcePages": [
+                103
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-checking-the-engine-oil-level",
+              "title": "Checking the Engine Oil Level",
+              "sourcePages": [
+                104
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-changing-the-engine-oil",
+              "title": "Changing the Engine Oil",
+              "sourcePages": [
+                105
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-caution-6",
+              "title": "Caution",
+              "sourcePages": [
+                106
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-changing-the-engine-oil-2",
+              "title": "Changing the Engine Oil/",
+              "sourcePages": [
+                107
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-measuring-the-engine-oil-pressure",
+              "title": "Measuring the Engine Oil Pressure",
+              "sourcePages": [
+                107
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-caution-7",
+              "title": "Caution",
+              "sourcePages": [
+                107
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-measuring-the-engine-oil-pressure-2",
+              "title": "Measuring the Engine Oil Pressure",
+              "sourcePages": [
+                108
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-adjusting-the-clutch-cable-free-play",
+              "title": "Adjusting the Clutch Cable Free Play",
+              "sourcePages": [
+                109
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-cleaning-the-air-filter-element",
+              "title": "Cleaning the Air Filter Element",
+              "sourcePages": [
+                110
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-caution-8",
+              "title": "Caution",
+              "sourcePages": [
+                110
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-cleaning-the-air-filter-element-2",
+              "title": "Cleaning the Air Filter Element/",
+              "sourcePages": [
+                111
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-checking-the-throttle-body-joints",
+              "title": "Checking the Throttle Body Joints",
+              "sourcePages": [
+                111
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-checking-the-fuel-and-breather-hoses",
+              "title": "Checking the Fuel and Breather Hoses/",
+              "sourcePages": [
+                112
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-checking-the-crankcase-breather-hose",
+              "title": "Checking the Crankcase Breather Hose",
+              "sourcePages": [
+                112
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-caution-9",
+              "title": "Caution",
+              "sourcePages": [
+                112
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-checking-the-crankcase-breather-hose-2",
+              "title": "Checking the Crankcase Breather Hose/",
+              "sourcePages": [
+                113
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-checking-the-coolant-level",
+              "title": "Checking the Coolant Level",
+              "sourcePages": [
+                114
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-caution-10",
+              "title": "Caution",
+              "sourcePages": [
+                114
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-checking-the-cooling-system",
+              "title": "Checking the Cooling System/",
+              "sourcePages": [
+                115
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-changing-the-coolant",
+              "title": "Changing the Coolant",
+              "sourcePages": [
+                116
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-caution-11",
+              "title": "Caution",
+              "sourcePages": [
+                116
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-changing-the-coolant-2",
+              "title": "Changing the Coolant",
+              "sourcePages": [
+                117
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-caution-12",
+              "title": "Caution",
+              "sourcePages": [
+                117
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-changing-the-coolant-3",
+              "title": "Changing the Coolant",
+              "sourcePages": [
+                118
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-adjusting-the-front-brake",
+              "title": "Adjusting the Front Brake",
+              "sourcePages": [
+                119
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-chassis",
+              "title": "Chassis",
+              "sourcePages": [
+                119
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-caution-13",
+              "title": "Caution",
+              "sourcePages": [
+                119
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-adjusting-the-rear-brake",
+              "title": "Adjusting the Rear Brake",
+              "sourcePages": [
+                120
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-caution-14",
+              "title": "Caution",
+              "sourcePages": [
+                120
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-adjusting-the-rear-brake-2",
+              "title": "Adjusting the Rear Brake/",
+              "sourcePages": [
+                121
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-checking-the-brake-fluid-level",
+              "title": "Checking the Brake Fluid Level",
+              "sourcePages": [
+                121
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-checking-the-front-and-rear-brake-pads",
+              "title": "Checking the Front and Rear Brake Pads",
+              "sourcePages": [
+                122
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-adjusting-the-rear-brake-light-switch",
+              "title": "Adjusting the Rear Brake Light Switch/",
+              "sourcePages": [
+                123
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-checking-the-front-and-rear-brake-hoses",
+              "title": "Checking the Front and Rear Brake Hoses",
+              "sourcePages": [
+                123,
+                124
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-bleeding-the-hydraulic-brake-system",
+              "title": "Bleeding the Hydraulic Brake System/",
+              "sourcePages": [
+                125
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-adjusting-the-drive-chain-slack",
+              "title": "Adjusting the Drive Chain Slack",
+              "sourcePages": [
+                126
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-caution-15",
+              "title": "Caution",
+              "sourcePages": [
+                126
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-adjusting-the-drive-chain-slack-2",
+              "title": "Adjusting the Drive Chain Slack/",
+              "sourcePages": [
+                127
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-checking-and-adjusting-the-steering-head",
+              "title": "Checking and Adjusting the Steering Head",
+              "sourcePages": [
+                128,
+                129
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-checking-the-front-fork",
+              "title": "Checking the Front Fork",
+              "sourcePages": [
+                130
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-adjusting-the-rear-shock-absorber-assembly",
+              "title": "Adjusting the Rear Shock Absorber Assembly",
+              "sourcePages": [
+                131
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-caution-16",
+              "title": "Caution",
+              "sourcePages": [
+                131
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-checking-the-tires",
+              "title": "Checking the Tires",
+              "sourcePages": [
+                132,
+                133
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-checking-the-tires-checking-the-wheels",
+              "title": "Checking the Tires/Checking the Wheels",
+              "sourcePages": [
+                134,
+                135
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-lubricating-the-rear-suspension",
+              "title": "Lubricating the Rear Suspension",
+              "sourcePages": [
+                136
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-checking-and-charging-the-battery",
+              "title": "Checking and Charging the Battery",
+              "sourcePages": [
+                137
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-electrical-system",
+              "title": "Electrical System",
+              "sourcePages": [
+                137
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-caution-17",
+              "title": "Caution",
+              "sourcePages": [
+                137
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-checking-and-charging-the-battery-2",
+              "title": "Checking and Charging the Battery",
+              "sourcePages": [
+                138
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-caution-18",
+              "title": "Caution",
+              "sourcePages": [
+                138
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-checking-and-charging-the-battery-3",
+              "title": "Checking and Charging the Battery",
+              "sourcePages": [
+                139
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-caution-19",
+              "title": "Caution",
+              "sourcePages": [
+                139
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-checking-and-charging-the-battery-4",
+              "title": "Checking and Charging the Battery",
+              "sourcePages": [
+                140,
+                141
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-caution-20",
+              "title": "Caution",
+              "sourcePages": [
+                142
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-checking-the-fuses",
+              "title": "Checking the Fuses",
+              "sourcePages": [
+                143
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-caution-21",
+              "title": "Caution",
+              "sourcePages": [
+                143
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-checking-the-fuses-2",
+              "title": "Checking the Fuses",
+              "sourcePages": [
+                144
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-replacing-the-headlight-bulbs",
+              "title": "Replacing the Headlight Bulbs",
+              "sourcePages": [
+                145
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-caution-22",
+              "title": "Caution",
+              "sourcePages": [
+                145
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-adjusting-the-headlight-beams",
+              "title": "Adjusting the Headlight Beams",
+              "sourcePages": [
+                146
+              ]
+            }
+          ]
+        },
+        {
+          "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04",
+          "title": "Chapter 4, Chassis",
+          "sourcePageStart": 147,
+          "sourcePageEnd": 221,
+          "sections": [
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-front-wheel-and-brake-discs",
+              "title": "Front Wheel and Brake Discs",
+              "sourcePages": [
+                147
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-chassis",
+              "title": "Chassis",
+              "sourcePages": [
+                147
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-front-wheel-and-brake-discs-2",
+              "title": "Front Wheel and Brake Discs",
+              "sourcePages": [
+                148,
+                149,
+                150
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-caution",
+              "title": "Caution",
+              "sourcePages": [
+                151
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-front-wheel-and-brake-discs-3",
+              "title": "Front Wheel and Brake Discs",
+              "sourcePages": [
+                152
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-caution-2",
+              "title": "Caution",
+              "sourcePages": [
+                153
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-front-wheel-and-brake-discs-4",
+              "title": "Front Wheel and Brake Discs",
+              "sourcePages": [
+                154
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-rear-wheel-and-brake-disc",
+              "title": "Rear Wheel and Brake Disc",
+              "sourcePages": [
+                155,
+                156,
+                157,
+                158,
+                159,
+                160,
+                161
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-front-and-rear-brakes",
+              "title": "Front and Rear Brakes",
+              "sourcePages": [
+                162,
+                163
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-caution-3",
+              "title": "Caution",
+              "sourcePages": [
+                164
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-front-and-rear-brakes-2",
+              "title": "Front and Rear Brakes",
+              "sourcePages": [
+                165,
+                166,
+                167,
+                168,
+                169,
+                170,
+                171,
+                172,
+                173,
+                174,
+                175
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-caution-4",
+              "title": "Caution",
+              "sourcePages": [
+                176
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-front-and-rear-brakes-3",
+              "title": "Front and Rear Brakes",
+              "sourcePages": [
+                177
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-caution-5",
+              "title": "Caution",
+              "sourcePages": [
+                178
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-front-and-rear-brakes-4",
+              "title": "Front and Rear Brakes",
+              "sourcePages": [
+                179,
+                180,
+                181,
+                182,
+                183,
+                184,
+                185,
+                186
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-caution-6",
+              "title": "Caution",
+              "sourcePages": [
+                187
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-front-and-rear-brakes-5",
+              "title": "Front and Rear Brakes",
+              "sourcePages": [
+                188
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-caution-7",
+              "title": "Caution",
+              "sourcePages": [
+                188
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-front-and-rear-brakes-6",
+              "title": "Front and Rear Brakes",
+              "sourcePages": [
+                189
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-caution-8",
+              "title": "Caution",
+              "sourcePages": [
+                189
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-front-and-rear-brakes-7",
+              "title": "Front and Rear Brakes",
+              "sourcePages": [
+                190
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-caution-9",
+              "title": "Caution",
+              "sourcePages": [
+                190
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-front-fork",
+              "title": "Front Fork",
+              "sourcePages": [
+                191,
+                192,
+                193,
+                194
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-caution-10",
+              "title": "Caution",
+              "sourcePages": [
+                195
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-front-fork-2",
+              "title": "Front Fork",
+              "sourcePages": [
+                196
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-caution-11",
+              "title": "Caution",
+              "sourcePages": [
+                196
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-front-fork-3",
+              "title": "Front Fork",
+              "sourcePages": [
+                197
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-caution-12",
+              "title": "Caution",
+              "sourcePages": [
+                197
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-front-fork-4",
+              "title": "Front Fork",
+              "sourcePages": [
+                198
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-caution-13",
+              "title": "Caution",
+              "sourcePages": [
+                198
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-front-fork-5",
+              "title": "Front Fork",
+              "sourcePages": [
+                199
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-caution-14",
+              "title": "Caution",
+              "sourcePages": [
+                199
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-front-fork-6",
+              "title": "Front Fork",
+              "sourcePages": [
+                200
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-handlebar",
+              "title": "Handlebar",
+              "sourcePages": [
+                201,
+                202
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-caution-15",
+              "title": "Caution",
+              "sourcePages": [
+                203
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-handlebar-2",
+              "title": "Handlebar",
+              "sourcePages": [
+                204
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-steering-head",
+              "title": "Steering Head",
+              "sourcePages": [
+                205,
+                206,
+                207,
+                208,
+                209
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-rear-shock-absorber-assembly",
+              "title": "Rear Shock Absorber Assembly",
+              "sourcePages": [
+                210,
+                211,
+                212,
+                213
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch04-swingarm-and-drive-chain",
+              "title": "Swingarm and Drive Chain",
+              "sourcePages": [
+                214,
+                215,
+                216,
+                217,
+                218,
+                219,
+                220
+              ]
+            }
+          ]
+        },
+        {
+          "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05",
+          "title": "Chapter 5, Engine",
+          "sourcePageStart": 221,
+          "sourcePageEnd": 318,
+          "sections": [
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-overview",
+              "title": "Overview",
+              "sourcePages": [
+                221,
+                222,
+                223,
+                224,
+                225,
+                226,
+                227
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-camshafts",
+              "title": "Camshafts",
+              "sourcePages": [
+                228,
+                229,
+                230
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-caution",
+              "title": "Caution",
+              "sourcePages": [
+                231
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-camshafts-2",
+              "title": "Camshafts",
+              "sourcePages": [
+                232,
+                233,
+                234,
+                235
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-caution-2",
+              "title": "Caution",
+              "sourcePages": [
+                236
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-camshafts-3",
+              "title": "Camshafts",
+              "sourcePages": [
+                237
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-caution-3",
+              "title": "Caution",
+              "sourcePages": [
+                237
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-camshafts-4",
+              "title": "Camshafts",
+              "sourcePages": [
+                238
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-cylinder-head",
+              "title": "Cylinder Head",
+              "sourcePages": [
+                239
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-cylinder-head-eng",
+              "title": "Cylinder Head’. | Eng",
+              "sourcePages": [
+                240
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-cylinder-head-2",
+              "title": "Cylinder Head",
+              "sourcePages": [
+                241
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-valves-and-valve-springs",
+              "title": "Valves and Valve Springs",
+              "sourcePages": [
+                242,
+                243,
+                244,
+                245,
+                246,
+                247
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-caution-4",
+              "title": "Caution",
+              "sourcePages": [
+                248
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-valves-and-valve-springs-2",
+              "title": "Valves and Valve Springs",
+              "sourcePages": [
+                249,
+                250
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-caution-5",
+              "title": "Caution",
+              "sourcePages": [
+                251
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-starter-clutch-and-generator",
+              "title": "Starter Clutch and Generator",
+              "sourcePages": [
+                252,
+                253,
+                254
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-caution-6",
+              "title": "Caution",
+              "sourcePages": [
+                255
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-starter-clutch-and-generator-2",
+              "title": "Starter Clutch and Generator",
+              "sourcePages": [
+                256,
+                257,
+                258
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-shift-shaft",
+              "title": "Shift Shaft",
+              "sourcePages": [
+                259,
+                260,
+                261
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-crankshaft-position-sensor-and-pickup-rotor",
+              "title": "Crankshaft Position Sensor and Pickup Rotor",
+              "sourcePages": [
+                262,
+                263,
+                264,
+                265,
+                266,
+                267,
+                268,
+                269,
+                270,
+                271,
+                272,
+                273,
+                274
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-oil-pan-and-oil-pump",
+              "title": "Oil Pan and Oil Pump",
+              "sourcePages": [
+                275,
+                276,
+                277,
+                278,
+                279
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-caution-7",
+              "title": "Caution",
+              "sourcePages": [
+                280
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-oil-pan-and-oil-pump-2",
+              "title": "Oil Pan and Oil Pump",
+              "sourcePages": [
+                281
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-crankcase",
+              "title": "Crankcase",
+              "sourcePages": [
+                282,
+                283
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-caution-8",
+              "title": "Caution",
+              "sourcePages": [
+                284
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-crankcase-2",
+              "title": "Crankcase",
+              "sourcePages": [
+                285
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-caution-9",
+              "title": "Caution",
+              "sourcePages": [
+                286
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-connecting-rods-and-pistons",
+              "title": "Connecting Rods and Pistons",
+              "sourcePages": [
+                287
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-caution-10",
+              "title": "Caution",
+              "sourcePages": [
+                288
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-connecting-rods-and-pistons-2",
+              "title": "Connecting Rods and Pistons",
+              "sourcePages": [
+                289,
+                290,
+                291,
+                292
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-caution-11",
+              "title": "Caution",
+              "sourcePages": [
+                293
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-connecting-rods-and-pistons-3",
+              "title": "Connecting Rods and Pistons",
+              "sourcePages": [
+                294
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-caution-12",
+              "title": "Caution",
+              "sourcePages": [
+                294
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-connecting-rods-and-pistons-4",
+              "title": "Connecting Rods and Pistons",
+              "sourcePages": [
+                295,
+                296
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-caution-13",
+              "title": "Caution",
+              "sourcePages": [
+                297
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-connecting-rods-and-pistons-5",
+              "title": "Connecting Rods and Pistons",
+              "sourcePages": [
+                298
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-caution-14",
+              "title": "Caution",
+              "sourcePages": [
+                298
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-connecting-rods-and-pistons-6",
+              "title": "Connecting Rods and Pistons",
+              "sourcePages": [
+                299,
+                300
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-caution-15",
+              "title": "Caution",
+              "sourcePages": [
+                301
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-connecting-rods-and-pistons-7",
+              "title": "Connecting Rods and Pistons",
+              "sourcePages": [
+                302
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-caution-16",
+              "title": "Caution",
+              "sourcePages": [
+                302
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-crankshaft",
+              "title": "Crankshaft",
+              "sourcePages": [
+                303
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-caution-17",
+              "title": "Caution",
+              "sourcePages": [
+                304
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-crankshaft-2",
+              "title": "Crankshaft",
+              "sourcePages": [
+                305,
+                306,
+                307
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-transmission",
+              "title": "Transmission",
+              "sourcePages": [
+                308,
+                309,
+                310,
+                311,
+                312,
+                313,
+                314,
+                315,
+                316,
+                317
+              ]
+            }
+          ]
+        },
+        {
+          "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch06",
+          "title": "Chapter 6, Cooling System",
+          "sourcePageStart": 318,
+          "sourcePageEnd": 334,
+          "sections": [
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch06-radiator",
+              "title": "Radiator",
+              "sourcePages": [
+                318
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch06-cooling-system",
+              "title": "Cooling System",
+              "sourcePages": [
+                318,
+                319
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch06-radiator-2",
+              "title": "Radiator",
+              "sourcePages": [
+                320,
+                321
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch06-oil-cooler",
+              "title": "Oil Cooler",
+              "sourcePages": [
+                322,
+                323,
+                324
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch06-thermostat",
+              "title": "Thermostat",
+              "sourcePages": [
+                325,
+                326,
+                327
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch06-water-pump",
+              "title": "Water Pump",
+              "sourcePages": [
+                328,
+                329,
+                330
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch06-caution",
+              "title": "Caution",
+              "sourcePages": [
+                331
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch06-water-pump-2",
+              "title": "Water Pump",
+              "sourcePages": [
+                332
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch06-caution-2",
+              "title": "Caution",
+              "sourcePages": [
+                332
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch06-water-pump-3",
+              "title": "Water Pump",
+              "sourcePages": [
+                333
+              ]
+            }
+          ]
+        },
+        {
+          "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch07",
+          "title": "Chapter 7, Fuel Injection System",
+          "sourcePageStart": 334,
+          "sourcePageEnd": 369,
+          "sections": [
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch07-fuel-injection-system",
+              "title": "Fuel Injection System",
+              "sourcePages": [
+                334,
+                335,
+                336,
+                337,
+                338,
+                339,
+                340,
+                341,
+                342,
+                343,
+                344,
+                345,
+                346,
+                347,
+                348,
+                349,
+                350,
+                351,
+                352,
+                353,
+                354,
+                355,
+                356,
+                357
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch07-throttle-bodies",
+              "title": "Throttle Bodies",
+              "sourcePages": [
+                358,
+                359,
+                360
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch07-caution",
+              "title": "Caution",
+              "sourcePages": [
+                361
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch07-throttle-bodies-2",
+              "title": "Throttle Bodies",
+              "sourcePages": [
+                362,
+                363,
+                364
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch07-air-induction-system",
+              "title": "Air Induction System",
+              "sourcePages": [
+                365,
+                366,
+                367,
+                368
+              ]
+            }
+          ]
+        },
+        {
+          "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch08",
+          "title": "Chapter 8, Electrical System",
+          "sourcePageStart": 369,
+          "sourcePageEnd": 423,
+          "sections": [
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch08-electrical-components",
+              "title": "Electrical Components",
+              "sourcePages": [
+                369
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch08-electrical-system",
+              "title": "Electrical System",
+              "sourcePages": [
+                369
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch08-electrical-components-2",
+              "title": "Electrical Components",
+              "sourcePages": [
+                370
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch08-checking-switch-continuity",
+              "title": "Checking Switch Continuity",
+              "sourcePages": [
+                371
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch08-caution",
+              "title": "Caution",
+              "sourcePages": [
+                371
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch08-checking-the-switches",
+              "title": "Checking the Switches",
+              "sourcePages": [
+                372
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch08-checking-the-bulbs-and-bulb-sockets",
+              "title": "Checking the Bulbs and Bulb Sockets",
+              "sourcePages": [
+                373
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch08-caution-2",
+              "title": "Caution",
+              "sourcePages": [
+                374
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch08-checking-the-bulbs-and-bulb-sockets-2",
+              "title": "Checking the Bulbs and Bulb Sockets",
+              "sourcePages": [
+                375
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch08-ignition-system",
+              "title": "Ignition System",
+              "sourcePages": [
+                376,
+                377,
+                378,
+                379,
+                380,
+                381
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch08-electric-starting-system",
+              "title": "Electric Starting System",
+              "sourcePages": [
+                382,
+                383,
+                384,
+                385,
+                386
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch08-starter-motor",
+              "title": "Starter Motor",
+              "sourcePages": [
+                387,
+                388,
+                389,
+                390,
+                391
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch08-charging-system",
+              "title": "Charging System",
+              "sourcePages": [
+                392,
+                393,
+                394,
+                395
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch08-lighting-system",
+              "title": "Lighting System",
+              "sourcePages": [
+                396,
+                397,
+                398,
+                399,
+                400,
+                401,
+                402
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch08-signaling-system",
+              "title": "Signaling System",
+              "sourcePages": [
+                403,
+                404,
+                405,
+                406,
+                407,
+                408,
+                409,
+                410
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch08-cooling-system",
+              "title": "Cooling System",
+              "sourcePages": [
+                411,
+                412,
+                413,
+                414
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch08-fuel-pump-system",
+              "title": "Fuel Pump System",
+              "sourcePages": [
+                415,
+                416,
+                417,
+                418,
+                419
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch08-self-diagnosis",
+              "title": "Self-diagnosis",
+              "sourcePages": [
+                420,
+                421,
+                422
+              ]
+            }
+          ]
+        },
+        {
+          "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09",
+          "title": "Chapter 9, Troubleshooting",
+          "sourcePageStart": 423,
+          "sourcePageEnd": 429,
+          "sections": [
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09-starting-failures",
+              "title": "Starting Failures",
+              "sourcePages": [
+                423
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09-troubleshooting",
+              "title": "Troubleshooting",
+              "sourcePages": [
+                423
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09-starting-failures-2",
+              "title": "Starting Failures",
+              "sourcePages": [
+                423
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09-starting-failure-incorrect-engine-idling-speed",
+              "title": "Starting Failure/Incorrect Engine Idling Speed/",
+              "sourcePages": [
+                424
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09-poor-medium-and-high-speed-performance",
+              "title": "Poor Medium-and-high-speed Performance",
+              "sourcePages": [
+                424
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09-incorrect-engine-idling-speed",
+              "title": "Incorrect Engine Idling Speed",
+              "sourcePages": [
+                424
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09-poor-medium-and-high-speed-performance-2",
+              "title": "Poor Medium-and-high-speed Performance",
+              "sourcePages": [
+                424
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09-faulty-gear-shifting-faulty-clutch",
+              "title": "Faulty Gear Shifting/Faulty Clutch",
+              "sourcePages": [
+                425
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09-faulty-gear-shifting",
+              "title": "Faulty Gear Shifting",
+              "sourcePages": [
+                425
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09-faulty-clutch",
+              "title": "Faulty Clutch",
+              "sourcePages": [
+                425
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09-overheating-overcooling",
+              "title": "Overheating/Overcooling/",
+              "sourcePages": [
+                426
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09-overheating",
+              "title": "Overheating",
+              "sourcePages": [
+                426
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09-overcooling",
+              "title": "Overcooling",
+              "sourcePages": [
+                426
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09-poor-braking-performance",
+              "title": "Poor Braking Performance",
+              "sourcePages": [
+                426
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09-faulty-front-fork-legs-unstable-handling",
+              "title": "Faulty Front Fork Legs/Unstable Handling",
+              "sourcePages": [
+                427
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09-faulty-front-fork-legs",
+              "title": "Faulty Front Fork Legs",
+              "sourcePages": [
+                427
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09-unstable-handling",
+              "title": "Unstable Handling",
+              "sourcePages": [
+                427
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09-faulty-lighting-or-signaling-system",
+              "title": "Faulty Lighting or Signaling System",
+              "sourcePages": [
+                428
+              ]
+            }
+          ]
+        },
+        {
+          "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch10",
+          "title": "Wiring Diagram",
+          "sourcePageStart": 429,
+          "sourcePageEnd": 433,
+          "sections": [
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch10-fz6-ss-fz6-ssc-wiring-diagram",
+              "title": "FZ6-SS/FZ6-SSC Wiring Diagram",
+              "sourcePages": [
+                429,
+                430,
+                431,
+                432
+              ]
+            }
+          ]
+        }
+      ],
+      "quickReference": [
+        {
+          "label": "Specifications",
+          "topics": [
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-general-specifications",
+              "title": "General Specifications",
+              "chapter": "Chapter 2, Specifications",
+              "sourcePages": [
+                28
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-engine-specifications",
+              "title": "Engine Specifications",
+              "chapter": "Chapter 2, Specifications",
+              "sourcePages": [
+                29,
+                30,
+                31,
+                32,
+                33,
+                34,
+                35,
+                36
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-chassis-specifications",
+              "title": "Chassis Specifications",
+              "chapter": "Chapter 2, Specifications",
+              "sourcePages": [
+                37,
+                38,
+                39,
+                40
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-electrical-specifications",
+              "title": "Electrical Specifications",
+              "chapter": "Chapter 2, Specifications",
+              "sourcePages": [
+                41,
+                42,
+                43
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-general-tightening-torque-specifications",
+              "title": "General Tightening Torque Specifications",
+              "chapter": "Chapter 2, Specifications",
+              "sourcePages": [
+                44
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-general-tightening-torque-specifications-2",
+              "title": "General Tightening Torque Specifications",
+              "chapter": "Chapter 2, Specifications",
+              "sourcePages": [
+                44
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Torque & Tightening",
+          "topics": [
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-general-tightening-torque-specifications",
+              "title": "General Tightening Torque Specifications",
+              "chapter": "Chapter 2, Specifications",
+              "sourcePages": [
+                44
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-general-tightening-torque-specifications-2",
+              "title": "General Tightening Torque Specifications",
+              "chapter": "Chapter 2, Specifications",
+              "sourcePages": [
+                44
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-tightening-torques",
+              "title": "Tightening Torques",
+              "chapter": "Chapter 2, Specifications",
+              "sourcePages": [
+                45,
+                46
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-tightening-torques-spec-utm",
+              "title": "Tightening Torques |spec| U™",
+              "chapter": "Chapter 2, Specifications",
+              "sourcePages": [
+                47
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch02-tightening-torques-2",
+              "title": "Tightening Torques",
+              "chapter": "Chapter 2, Specifications",
+              "sourcePages": [
+                48,
+                49
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Fluids & Consumables",
+          "topics": [
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-checking-the-engine-oil-level",
+              "title": "Checking the Engine Oil Level",
+              "chapter": "Chapter 3, Periodic Checks and Adjustments",
+              "sourcePages": [
+                104
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-changing-the-engine-oil",
+              "title": "Changing the Engine Oil",
+              "chapter": "Chapter 3, Periodic Checks and Adjustments",
+              "sourcePages": [
+                105
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-changing-the-engine-oil-2",
+              "title": "Changing the Engine Oil/",
+              "chapter": "Chapter 3, Periodic Checks and Adjustments",
+              "sourcePages": [
+                107
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-measuring-the-engine-oil-pressure",
+              "title": "Measuring the Engine Oil Pressure",
+              "chapter": "Chapter 3, Periodic Checks and Adjustments",
+              "sourcePages": [
+                107
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-measuring-the-engine-oil-pressure-2",
+              "title": "Measuring the Engine Oil Pressure",
+              "chapter": "Chapter 3, Periodic Checks and Adjustments",
+              "sourcePages": [
+                108
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-checking-the-coolant-level",
+              "title": "Checking the Coolant Level",
+              "chapter": "Chapter 3, Periodic Checks and Adjustments",
+              "sourcePages": [
+                114
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-changing-the-coolant",
+              "title": "Changing the Coolant",
+              "chapter": "Chapter 3, Periodic Checks and Adjustments",
+              "sourcePages": [
+                116
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-changing-the-coolant-2",
+              "title": "Changing the Coolant",
+              "chapter": "Chapter 3, Periodic Checks and Adjustments",
+              "sourcePages": [
+                117
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-changing-the-coolant-3",
+              "title": "Changing the Coolant",
+              "chapter": "Chapter 3, Periodic Checks and Adjustments",
+              "sourcePages": [
+                118
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-checking-the-brake-fluid-level",
+              "title": "Checking the Brake Fluid Level",
+              "chapter": "Chapter 3, Periodic Checks and Adjustments",
+              "sourcePages": [
+                121
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-oil-pan-and-oil-pump",
+              "title": "Oil Pan and Oil Pump",
+              "chapter": "Chapter 5, Engine",
+              "sourcePages": [
+                275,
+                276,
+                277,
+                278,
+                279
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-oil-pan-and-oil-pump-2",
+              "title": "Oil Pan and Oil Pump",
+              "chapter": "Chapter 5, Engine",
+              "sourcePages": [
+                281
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Maintenance",
+          "topics": [
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-periodic-checks-and-adjustments",
+              "title": "Periodic Checks and Adjustments",
+              "chapter": "Chapter 3, Periodic Checks and Adjustments",
+              "sourcePages": [
+                78
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-periodic-maintenance-chart-for-the-emission-cont",
+              "title": "Periodic Maintenance Chart for the Emission Control System",
+              "chapter": "Chapter 3, Periodic Checks and Adjustments",
+              "sourcePages": [
+                78
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch03-general-maintenance-and-lubrication-chart",
+              "title": "General Maintenance and Lubrication Chart",
+              "chapter": "Chapter 3, Periodic Checks and Adjustments",
+              "sourcePages": [
+                78,
+                79,
+                80
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Special Tools",
+          "topics": [
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch01-special-tools",
+              "title": "Special Tools",
+              "chapter": "Chapter 1, General Information",
+              "sourcePages": [
+                25,
+                26,
+                27
+              ]
+            }
+          ]
+        },
+        {
+          "label": "DTCs & Diagnostics",
+          "topics": [
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch05-crankshaft-position-sensor-and-pickup-rotor",
+              "title": "Crankshaft Position Sensor and Pickup Rotor",
+              "chapter": "Chapter 5, Engine",
+              "sourcePages": [
+                262,
+                263,
+                264,
+                265,
+                266,
+                267,
+                268,
+                269,
+                270,
+                271,
+                272,
+                273,
+                274
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch08-self-diagnosis",
+              "title": "Self-diagnosis",
+              "chapter": "Chapter 8, Electrical System",
+              "sourcePages": [
+                420,
+                421,
+                422
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Wiring & Connectors",
+          "topics": [
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch10-fz6-ss-fz6-ssc-wiring-diagram",
+              "title": "FZ6-SS/FZ6-SSC Wiring Diagram",
+              "chapter": "Wiring Diagram",
+              "sourcePages": [
+                429,
+                430,
+                431,
+                432
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Troubleshooting",
+          "topics": [
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch00-troubleshooting",
+              "title": "Troubleshooting",
+              "chapter": "Front Matter",
+              "sourcePages": [
+                15,
+                16
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09-troubleshooting",
+              "title": "Troubleshooting",
+              "chapter": "Chapter 9, Troubleshooting",
+              "sourcePages": [
+                423
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09-faulty-gear-shifting-faulty-clutch",
+              "title": "Faulty Gear Shifting/Faulty Clutch",
+              "chapter": "Chapter 9, Troubleshooting",
+              "sourcePages": [
+                425
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09-faulty-gear-shifting",
+              "title": "Faulty Gear Shifting",
+              "chapter": "Chapter 9, Troubleshooting",
+              "sourcePages": [
+                425
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09-faulty-clutch",
+              "title": "Faulty Clutch",
+              "chapter": "Chapter 9, Troubleshooting",
+              "sourcePages": [
+                425
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09-faulty-front-fork-legs-unstable-handling",
+              "title": "Faulty Front Fork Legs/Unstable Handling",
+              "chapter": "Chapter 9, Troubleshooting",
+              "sourcePages": [
+                427
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09-faulty-front-fork-legs",
+              "title": "Faulty Front Fork Legs",
+              "chapter": "Chapter 9, Troubleshooting",
+              "sourcePages": [
+                427
+              ]
+            },
+            {
+              "id": "yamaha-fz6-ss-ssc-2004-9a0da024-service--ch09-faulty-lighting-or-signaling-system",
+              "title": "Faulty Lighting or Signaling System",
+              "chapter": "Chapter 9, Troubleshooting",
+              "sourcePages": [
+                428
+              ]
+            }
+          ]
+        }
+      ],
+      "published": true,
+      "associationStatus": "pending",
+      "url": "manuals/yamaha-fz6-ss-ssc-2004-9a0da024-service/index.html"
     }
   ]
 }
