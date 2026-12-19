@@ -1825,6 +1825,13 @@ html.mx-lock body {
   border-radius: var(--service-manual-radius);
 }
 
+/* Skip layout and paint for chapters and sections outside the viewport. */
+.service-manual .chapter,
+.service-manual .section {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 1200px;
+}
+
 .service-manual-breadcrumb {
   margin-bottom: 0.65rem;
   color: var(--service-manual-muted);
@@ -2335,6 +2342,13 @@ html.mx-lock body {
   font-weight: 400;
 }
 
+.service-manual-progress {
+  margin: 0;
+  color: var(--service-manual-muted, var(--pico-muted-color, #556070));
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
 @media (min-width: 960px) {
   .service-manual-layout {
     grid-template-columns: 17rem minmax(0, 1fr);
@@ -2393,6 +2407,11 @@ html.mx-lock body {
   .service-manual-body {
     padding: 0;
     border: 0;
+  }
+
+  .service-manual .chapter,
+  .service-manual .section {
+    content-visibility: visible;
   }
 
   .service-manual figure,

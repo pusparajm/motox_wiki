@@ -130,7 +130,7 @@ class ServiceManualBuildTests(unittest.TestCase):
         index = (self.root / "manuals" / "index.html").read_text(encoding="utf-8")
         self.assertIn("No service manuals have been published yet.", index)
         self.assertIn("https://example.test/manuals/", index)
-        self.assertIn('href="../css/site.min.css?v=13"', index)
+        self.assertIn(f'href="../css/site.min.css?v={builder.SITE_CSS_VERSION}"', index)
         self.assertIn(
             f'href="../css/service-manual.css?v={builder.SERVICE_MANUAL_CSS_VERSION}"', index
         )
@@ -152,7 +152,7 @@ class ServiceManualBuildTests(unittest.TestCase):
         result = builder.build(self.root)
         self.assertEqual(result, {"manuals": 1, "motorcycles": 1, "searchEntries": 4})
         page = (self.root / "manuals" / "demo-manual" / "index.html").read_text(encoding="utf-8")
-        self.assertIn('href="../../css/site.min.css?v=13"', page)
+        self.assertIn(f'href="../../css/site.min.css?v={builder.SITE_CSS_VERSION}"', page)
         self.assertIn(
             f'href="../../css/service-manual.css?v={builder.SERVICE_MANUAL_CSS_VERSION}"', page
         )
@@ -178,8 +178,9 @@ class ServiceManualBuildTests(unittest.TestCase):
         self.assertEqual(model.count("data-service-manual-links"), 1)
         self.assertIn('href="../manuals/demo-manual/index.html"', model)
         self.assertIn('class="service-manual-links related-section"', model)
-        self.assertIn('href="../css/site.min.css?v=13"', model)
+        self.assertIn(f'href="../css/site.min.css?v={builder.SITE_CSS_VERSION}"', model)
         self.assertNotIn('css/site.min.css?v=12', model)
+        self.assertNotIn("In progress", model)
 
         items = json.loads(search.read_text())["items"]
         manual_items = [item for item in items if item.get("type") == "manual"]
@@ -224,6 +225,26 @@ class ServiceManualBuildTests(unittest.TestCase):
         page = (self.root / "manuals" / "demo-manual" / "index.html").read_text(encoding="utf-8")
         self.assertIn('<html lang="mul"', page)
         self.assertIn("Multilingual", page)
+
+    def test_unassociated_motorcycle_gets_in_progress_section(self) -> None:
+        page = self.root / "motorcycle" / "no-manual.html"
+        page.parent.mkdir(parents=True, exist_ok=True)
+        page.write_text(
+            '<!DOCTYPE html><html><head><link rel="stylesheet" href="../css/site.min.css?v=12"></head>'
+            '<body><main><article><h1>No manual bike</h1></article></main></body></html>\n',
+            encoding="utf-8",
+        )
+        builder.build(self.root)
+        model = page.read_text(encoding="utf-8")
+        self.assertEqual(model.count("data-service-manual-links"), 1)
+        self.assertIn('class="service-manual-links related-section"', model)
+        self.assertIn('<h2 class="related-title">Service manuals</h2>', model)
+        self.assertIn('<p class="service-manual-progress">In progress</p>', model)
+        self.assertNotIn("data-service-manual-id", model)
+        self.assertIn(f'href="../css/site.min.css?v={builder.SITE_CSS_VERSION}"', model)
+        before = page.read_bytes()
+        builder.build(self.root)
+        self.assertEqual(before, page.read_bytes())
 
     def test_missing_manual_package_is_skipped(self) -> None:
         self.add_manual()

@@ -32,7 +32,7 @@ LANGUAGE_TAGS = {
 }
 RELATIONS = {"primary", "shared", "variant"}
 RELATION_RANK = {"primary": 0, "shared": 1, "variant": 2}
-SITE_CSS_VERSION = 13
+SITE_CSS_VERSION = 14
 SERVICE_MANUAL_CSS_VERSION = 11
 DEFAULT_OG_IMAGE = "https://motoxref.com/images/og-default.png"
 TITLE_MAX = 60
@@ -985,10 +985,15 @@ def render_manual_links_section(items: list[tuple[Manual, Association]]) -> str:
             f'data-service-manual-id="{esc(manual.id)}" data-relation="{esc(association.relation)}">'
             f'{esc(display_manual_title(metadata))}<span class="service-manual-link-meta">{esc(display_value(metadata["years"]))}</span></a>'
         )
+    body = (
+        '<p class="home-guide-links service-manual-link-list">' + "".join(links) + "</p>"
+        if links
+        else '<p class="service-manual-progress">In progress</p>'
+    )
     return (
         '      <section class="service-manual-links related-section" data-service-manual-links>\n'
         '        <h2 class="related-title">Service manuals</h2>\n'
-        '        <p class="home-guide-links service-manual-link-list">' + "".join(links) + "</p>\n"
+        f"        {body}\n"
         "      </section>\n"
     )
 
@@ -1004,7 +1009,7 @@ def bust_site_css_cache(text: str) -> str:
 
 
 def inject_manual_links(root: Path, groups: dict[str, list[tuple[Manual, Association]]]) -> int:
-    changed = 0
+    linked_pages = 0
     motorcycle_root = root / "motorcycle"
     for page in sorted(motorcycle_root.glob("*.html")):
         motorcycle_id = page.stem
@@ -1013,24 +1018,27 @@ def inject_manual_links(root: Path, groups: dict[str, list[tuple[Manual, Associa
         except OSError as exc:
             raise BuildError(f"Could not read {page}: {exc}") from exc
         items = groups.get(motorcycle_id, [])
-        if not items and "data-service-manual-links" not in original:
-            continue
-        updated = bust_site_css_cache(MANUAL_SECTION_PATTERN.sub("", original))
         if items:
+            linked_pages += 1
+        updated = bust_site_css_cache(MANUAL_SECTION_PATTERN.sub("", original))
+        insertion = re.search(r"^[ \t]*</article\s*>", updated, re.IGNORECASE | re.MULTILINE)
+        if insertion is None:
+            insertion = re.search(r"^[ \t]*</main\s*>", updated, re.IGNORECASE | re.MULTILINE)
+        if insertion is None:
             insertion = re.search(r"</article\s*>", updated, re.IGNORECASE)
-            if insertion is None:
-                insertion = re.search(r"</main\s*>", updated, re.IGNORECASE)
-            if insertion is None:
-                raise BuildError(f"No article/main insertion point in {page}")
-            prefix = updated[:insertion.start()]
-            separator = "" if not prefix or prefix.endswith(("\n", "\r")) else "\n"
-            updated = (
-                prefix + separator + render_manual_links_section(items) + updated[insertion.start():]
-            )
+        if insertion is None:
+            insertion = re.search(r"</main\s*>", updated, re.IGNORECASE)
+        if insertion is None:
+            raise BuildError(f"No article/main insertion point in {page}")
+        prefix = updated[:insertion.start()]
+        prefix = re.sub(r"\r?\n[ \t]+\r?\n\Z", "\n", prefix)
+        separator = "" if not prefix or prefix.endswith(("\n", "\r")) else "\n"
+        updated = (
+            prefix + separator + render_manual_links_section(items) + updated[insertion.start():]
+        )
         if updated != original:
             write_text_if_changed(page, updated)
-            changed += 1
-    return changed
+    return linked_pages
 
 
 def normalize_search_text(parts: list[Any]) -> str:

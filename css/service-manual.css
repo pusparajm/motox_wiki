@@ -688,6 +688,13 @@
   font-weight: 400;
 }
 
+.service-manual-progress {
+  margin: 0;
+  color: var(--service-manual-muted, var(--pico-muted-color, #556070));
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
 @media (min-width: 960px) {
   .service-manual-layout {
     grid-template-columns: 17rem minmax(0, 1fr);
