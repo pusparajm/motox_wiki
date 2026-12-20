@@ -13,38 +13,14 @@
   },
   "chapters": [
     {
-      "id": "honda-cbf125m9-shop-30fb2da5-service--ch01",
-      "title": "Honda CBF125M9 shop manual",
-      "sourcePageStart": 1,
-      "sourcePageEnd": 405,
+      "id": "honda-cbf125m9-shop-30fb2da5-service--std-general-information",
+      "title": "General Information",
+      "sourcePageStart": 6,
+      "sourcePageEnd": 34,
       "sections": [
         {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-shop-manual",
-          "title": "Shop Manual",
-          "sourcePages": [
-            1
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-cbf125m",
-          "title": "CBF125M",
-          "sourcePages": [
-            1,
-            2,
-            3
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-chassis",
-          "title": "Chassis",
-          "sourcePages": [
-            4,
-            5
-          ]
-        },
-        {
           "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-1-general-information",
-          "title": "1. General Information",
+          "title": "General Information Overview",
           "sourcePages": [
             6,
             7,
@@ -76,10 +52,357 @@
             33,
             34
           ]
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf125m9-shop-30fb2da5-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
+      "sourcePageStart": 388,
+      "sourcePageEnd": 392,
+      "sections": [
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-system-inspection",
+          "title": "System Inspection",
+          "sourcePages": [
+            388,
+            389,
+            390,
+            391,
+            392
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf125m9-shop-30fb2da5-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 168,
+      "sourcePageEnd": 260,
+      "sections": [
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-7-cylinder-head-valves",
+          "title": "Cylinder Head / Valves",
+          "sourcePages": [
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-cam-chain-bolts",
+          "title": "[Cam Chain Bolts",
+          "sourcePages": [
+            175,
+            176,
+            177,
+            178,
+            179
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-cotters-valve-springs",
+          "title": "~ Cotters Valve Springs",
+          "sourcePages": [
+            180,
+            181,
+            182,
+            183,
+            184,
+            185
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-camshaft-holder",
+          "title": "Camshaft Holder",
+          "sourcePages": [
+            189,
+            190,
+            191,
+            192
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-8-cylinder-piston",
+          "title": "Cylinder / Piston",
+          "sourcePages": [
+            193,
+            194,
+            195,
+            196,
+            197
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-tensioner-lifter",
+          "title": "Tensioner Lifter",
+          "sourcePages": [
+            198,
+            199,
+            200,
+            201
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-second-ring-78",
+          "title": "Second Ring 78",
+          "sourcePages": [
+            202,
+            203,
+            204
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-11-crankcase-crankshaft-transmission",
+          "title": "Crankcase / Crankshaft / Transmission",
+          "sourcePages": [
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-attachment-pilot",
+          "title": "Attachment / Pilot",
+          "sourcePages": [
+            253
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-bolts-setting-plates",
+          "title": "Bolts / Setting Plates",
+          "sourcePages": [
+            253
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-t-bearing",
+          "title": "T Bearing",
+          "sourcePages": [
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf125m9-shop-30fb2da5-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
+      "sourcePageStart": 81,
+      "sourcePageEnd": 86,
+      "sections": [
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-4-lubrication-system",
+          "title": "Lubrication System",
+          "sourcePages": [
+            81,
+            82,
+            83,
+            84,
+            85
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-3-outer-rotor",
+          "title": "Outer Rot",
+          "sourcePages": [
+            86
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf125m9-shop-30fb2da5-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
+      "sourcePageStart": 88,
+      "sourcePageEnd": 188,
+      "sections": [
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-5-fuel-system-pgm-fi",
+          "title": "Fuel System (Pgm-FI)",
+          "sourcePages": [
+            88,
+            89,
+            90,
+            91,
+            92
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-4-se-injector",
+          "title": "\\4 SE Inject",
+          "sourcePages": [
+            93,
+            94,
+            95,
+            96
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-araaaa",
+          "title": "Araaaa",
+          "sourcePages": [
+            97
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-sub-fuel-tank-fuel-pump",
+          "title": "Sub Fuel Tank / Fuel Pump",
+          "sourcePages": [
+            138,
+            139,
+            140,
+            141,
+            142
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-exhaust-valve",
+          "title": "Exhaust Valve",
+          "sourcePages": [
+            186,
+            187,
+            188
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf125m9-shop-30fb2da5-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 205,
+      "sourcePageEnd": 372,
+      "sections": [
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-9-clutch-gearshift-linkage",
+          "title": "Clutch / Gearshift Linkage",
+          "sourcePages": [
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-clutch-outer-shallow-sw",
+          "title": "Clutch Outer “Shallow Sw",
+          "sourcePages": [
+            220
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-n-oil-fi-filter-rotor",
+          "title": "N Oil FI Filter Rot",
+          "sourcePages": [
+            221
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-thrust-washer-a",
+          "title": "Thrust Washer a",
+          "sourcePages": [
+            221,
+            222,
+            223,
+            224
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-10-alternator-starter-clutch",
+          "title": "Alternator / Starter Clutch",
+          "sourcePages": [
+            226,
+            227,
+            228
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-17-electric-starter",
+          "title": "Electric Starter",
+          "sourcePages": [
+            357,
+            358,
+            359,
+            360,
+            361,
+            362,
+            363
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-commutator-bar",
+          "title": "Commutator Bar",
+          "sourcePages": [
+            364,
+            365,
+            366,
+            367,
+            368,
+            369,
+            370,
+            371,
+            372
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf125m9-shop-30fb2da5-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 1,
+      "sourcePageEnd": 186,
+      "sections": [
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-cbf125m",
+          "title": "Frame & Bodywork Overview",
+          "sourcePages": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-chassis",
+          "title": "Chassis",
+          "sourcePages": [
+            4,
+            5
+          ]
         },
         {
           "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-2-frame-body-panels-exhaust-system",
-          "title": "2. Frame/Body Panels/Exhaust System",
+          "title": "Frame / Body Panels / Exhaust System",
           "sourcePages": [
             35,
             36,
@@ -112,21 +435,9 @@
             63,
             64,
             65,
-            66
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-rotor-cover",
-          "title": "© Rotor Cover |",
-          "sourcePages": [
+            66,
             67,
-            68
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-slot-axle-nut",
-          "title": "| Slot || Axle Nut",
-          "sourcePages": [
+            68,
             69,
             70,
             71,
@@ -142,66 +453,305 @@
           ]
         },
         {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-4-lubrication-system",
-          "title": "4. Lubrication System",
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-spring-seat",
+          "title": ">. Spring Seat",
           "sourcePages": [
-            81,
-            82,
-            83,
-            84,
-            85
+            186
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf125m9-shop-30fb2da5-service--std-suspension",
+      "title": "Suspension",
+      "sourcePageStart": 282,
+      "sourcePageEnd": 291,
+      "sections": [
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-3-fork-spring",
+          "title": "3 \\ Fork Spring",
+          "sourcePages": [
+            282,
+            283,
+            284,
+            285,
+            286
           ]
         },
         {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-3-outer-rotor",
-          "title": "3 Outer Rotor",
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-race-remover-bottom-ball-race",
+          "title": "Race Remover Bottom Ball Race",
           "sourcePages": [
-            86
+            287,
+            288,
+            289,
+            290,
+            291
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf125m9-shop-30fb2da5-service--std-steering-controls",
+      "title": "Steering & Controls",
+      "sourcePageStart": 270,
+      "sourcePageEnd": 281,
+      "sections": [
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-handlebar-lower-holders",
+          "title": "Handlebar Lower Holders",
+          "sourcePages": [
+            270,
+            271,
+            272,
+            273,
+            274,
+            275
           ]
         },
         {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-inner-rotor",
-          "title": "| Inner Rotor",
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-retainer",
+          "title": "Retainer",
           "sourcePages": [
-            86
+            276,
+            277,
+            278,
+            279,
+            280,
+            281
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf125m9-shop-30fb2da5-service--std-wheels-tyres",
+      "title": "Wheels & Tyres",
+      "sourcePageStart": 261,
+      "sourcePageEnd": 312,
+      "sections": [
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-12-front-wheel-suspension-steering",
+          "title": "Front Wheel / Suspension / Steering",
+          "sourcePages": [
+            261,
+            262,
+            263,
+            264,
+            265,
+            266,
+            267,
+            268,
+            269
           ]
         },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-13-rear-wheel-suspension",
+          "title": "Rear Wheel / Suspension",
+          "sourcePages": [
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf125m9-shop-30fb2da5-service--std-brakes",
+      "title": "Brakes",
+      "sourcePageStart": 86,
+      "sourcePageEnd": 337,
+      "sections": [
         {
           "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-3-rotor-shaft",
-          "title": "3 Rotor Shaft",
+          "title": "Rotor Shaft",
           "sourcePages": [
             86,
             87
           ]
         },
         {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-5-fuel-system-pgm-fi",
-          "title": "5. Fuel System (pgm-fi)",
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-14-brake-system",
+          "title": "Brake System",
           "sourcePages": [
-            88,
-            89,
-            90,
-            91,
-            92
+            313,
+            314,
+            315,
+            316,
+            317,
+            318,
+            319,
+            320,
+            321,
+            322,
+            323,
+            324,
+            325,
+            326,
+            327,
+            328,
+            329,
+            330,
+            331,
+            332,
+            333,
+            334,
+            335,
+            336,
+            337
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf125m9-shop-30fb2da5-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 229,
+      "sourcePageEnd": 387,
+      "sections": [
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-sidestand-switch-a",
+          "title": "Sidestand Switch a",
+          "sourcePages": [
+            229
           ]
         },
         {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-4-se-injector",
-          "title": "\\4 Se Injector",
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-2p-natu-ral-con-nector",
+          "title": "2P Natu Ral) Con Nect",
           "sourcePages": [
-            93,
-            94,
-            95,
-            96
+            230,
+            231,
+            232,
+            233,
+            234,
+            235
           ]
         },
         {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-araaaa",
-          "title": "Araaaa",
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-socket-bolt",
+          "title": "Socket Bolt",
           "sourcePages": [
-            97
+            236,
+            237,
+            238
           ]
         },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-15-battery-charging-system",
+          "title": "Battery / Charging System",
+          "sourcePages": [
+            338
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-battery-rectifier",
+          "title": "+ Battery Rectifier",
+          "sourcePages": [
+            339,
+            340,
+            341,
+            342,
+            343,
+            344,
+            345,
+            346,
+            347
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-16-ignition-system",
+          "title": "Ignition System",
+          "sourcePages": [
+            348
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-clutch-switch-injector-battery",
+          "title": "Clutch Switch \\ Injector Battery",
+          "sourcePages": [
+            349
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-6-ignition",
+          "title": "Ignition",
+          "sourcePages": [
+            349
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-a-spark-plug",
+          "title": "Spark Plug",
+          "sourcePages": [
+            349,
+            350,
+            351,
+            352,
+            353,
+            354,
+            355,
+            356
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-18-lights-meter-switches",
+          "title": "Lights / Meter / Switches",
+          "sourcePages": [
+            373,
+            374,
+            375,
+            376,
+            377,
+            378
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-combination-meter",
+          "title": "Combination Meter",
+          "sourcePages": [
+            379
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-neutral-switch",
+          "title": "Neutral Switch",
+          "sourcePages": [
+            386
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-switch-wire-en",
+          "title": "Switch Wire EN",
+          "sourcePages": [
+            387
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf125m9-shop-30fb2da5-service--std-diagnostics",
+      "title": "Diagnostics & Fault Codes",
+      "sourcePageStart": 97,
+      "sourcePageEnd": 137,
+      "sections": [
         {
           "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-eot-sensor-iat-senso",
           "title": "Eot Sensor Iat Senso =",
@@ -222,13 +772,7 @@
             110,
             111,
             112,
-            113
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-notice",
-          "title": "| Notice |",
-          "sourcePages": [
+            113,
             114,
             115,
             116,
@@ -260,28 +804,18 @@
             136,
             137
           ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-sub-fuel-tank-fuel-pump",
-          "title": "Sub Fuel Tank/Fuel Pump",
-          "sourcePages": [
-            138,
-            139,
-            140,
-            141,
-            142
-          ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf125m9-shop-30fb2da5-service--std-wiring-diagrams",
+      "title": "Wiring Diagrams",
+      "sourcePageStart": 143,
+      "sourcePageEnd": 394,
+      "sections": [
         {
           "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-connector",
-          "title": "Connector",
-          "sourcePages": [
-            143
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-l-notice",
-          "title": "L Notice |",
+          "title": "Connectors",
           "sourcePages": [
             143,
             144,
@@ -290,7 +824,7 @@
         },
         {
           "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-5p-black-connector",
-          "title": "5P (black) Connector",
+          "title": "5P (Black) Connect",
           "sourcePages": [
             146,
             147,
@@ -301,28 +835,9 @@
             152,
             153,
             154,
-            155
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-notice-2",
-          "title": "| Notice |",
-          "sourcePages": [
+            155,
             156,
-            157
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-6-engine-removal-installation",
-          "title": "6. Engine Removal/Installation",
-          "sourcePages": [
-            158
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-component-location-6-2-ecrigine-6-4",
-          "title": "Component Location 6-2 Ecrigine 6-4. |",
-          "sourcePages": [
+            157,
             158,
             159,
             160
@@ -332,13 +847,7 @@
           "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-rocket-g",
           "title": "Rocket? G",
           "sourcePages": [
-            161
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-02-sensor-cap",
-          "title": "02 Sensor Cap |",
-          "sourcePages": [
+            161,
             162
           ]
         },
@@ -351,7 +860,7 @@
         },
         {
           "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-nuts-bolts",
-          "title": "Nuts/Bolts =",
+          "title": "Nuts / Bolts =",
           "sourcePages": [
             163
           ]
@@ -360,13 +869,7 @@
           "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-lsidestand-stay",
           "title": "Lsidestand Stay",
           "sourcePages": [
-            164
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-insulator",
-          "title": "Insulator |",
-          "sourcePages": [
+            164,
             165
           ]
         },
@@ -376,531 +879,6 @@
           "sourcePages": [
             166,
             167
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-7-cylinder-head-valves",
-          "title": "7. Cylinder Head/Valves",
-          "sourcePages": [
-            168,
-            169,
-            170,
-            171,
-            172
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-left-side",
-          "title": "Left Side: |",
-          "sourcePages": [
-            173
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-rubber-s",
-          "title": "| Rubber S",
-          "sourcePages": [
-            173,
-            174
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-cam-chain-bolts",
-          "title": "[cam Chain Bolts",
-          "sourcePages": [
-            175,
-            176
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-rocker-arm-shafts",
-          "title": "Rocker Arm Shafts |",
-          "sourcePages": [
-            177,
-            178,
-            179
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-cotters-valve-springs",
-          "title": "~ Cotters Valve Springs",
-          "sourcePages": [
-            180,
-            181,
-            182,
-            183,
-            184,
-            185
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-spring-seat",
-          "title": ">. Spring Seat",
-          "sourcePages": [
-            186
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-exhaust-valve",
-          "title": "Exhaust Valve",
-          "sourcePages": [
-            186,
-            187,
-            188
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-camshaft-holder",
-          "title": "Camshaft Holder",
-          "sourcePages": [
-            189,
-            190,
-            191,
-            192
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-8-cylinder-piston",
-          "title": "8. Cylinder/Piston",
-          "sourcePages": [
-            193,
-            194,
-            195,
-            196,
-            197
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-tensioner-lifter",
-          "title": "Tensioner Lifter",
-          "sourcePages": [
-            198,
-            199,
-            200,
-            201
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-second-ring-78",
-          "title": "Second Ring 78",
-          "sourcePages": [
-            202,
-            203,
-            204
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-9-clutch-gearshift-linkage",
-          "title": "9. Clutch/Gearshift Linkage",
-          "sourcePages": [
-            205,
-            206,
-            207,
-            208,
-            209
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-lifter-piece-arm",
-          "title": "| Lifter Piece Arm",
-          "sourcePages": [
-            210,
-            211,
-            212,
-            213,
-            214,
-            215,
-            216,
-            217,
-            218,
-            219
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-clutch-outer-shallow-sw",
-          "title": "Clutch Outer “shallow Sw",
-          "sourcePages": [
-            220
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-clutch-center-holder",
-          "title": "| Clutch Center Holder ~~",
-          "sourcePages": [
-            220
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-n-oil-fi-filter-rotor",
-          "title": "N Oil Fi Filter Rotor",
-          "sourcePages": [
-            221
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-thrust-washer-a",
-          "title": "Thrust Washer a",
-          "sourcePages": [
-            221,
-            222
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-washer-bolt",
-          "title": "Washer | Bolt",
-          "sourcePages": [
-            223,
-            224
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-primary-drive-gear",
-          "title": "Primary Drive Gear",
-          "sourcePages": [
-            225
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-10-alternator-starter-clutch",
-          "title": "10. Alternator/Starter Clutch",
-          "sourcePages": [
-            226,
-            227,
-            228
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-sidestand-switch-a",
-          "title": "Sidestand Switch a",
-          "sourcePages": [
-            229
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-2p-natu-ral-con-nector",
-          "title": "2P Natu Ral) Con Nector",
-          "sourcePages": [
-            230,
-            231,
-            232,
-            233,
-            234,
-            235
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-socket-bolt",
-          "title": "Socket Bolt",
-          "sourcePages": [
-            236,
-            237,
-            238
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-11-crankcase-crankshaft-transmission",
-          "title": "11. Crankcase/Crankshaft/Transmission",
-          "sourcePages": [
-            239,
-            240,
-            241,
-            242,
-            243
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-spring",
-          "title": "Spring | | |",
-          "sourcePages": [
-            244
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-collar-washers-bolt",
-          "title": "Collar, Washers |, “bolt",
-          "sourcePages": [
-            245,
-            246,
-            247,
-            248,
-            249,
-            250,
-            251,
-            252
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-attachment-pilot",
-          "title": "Attachment/ Pilot",
-          "sourcePages": [
-            253
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-bolts-setting-plates",
-          "title": "Bolts/Setting Plates",
-          "sourcePages": [
-            253
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-t-bearing",
-          "title": "T Bearing",
-          "sourcePages": [
-            254,
-            255,
-            256,
-            257,
-            258,
-            259,
-            260
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-12-front-wheel-suspension-steering",
-          "title": "12. Front Wheel/Suspension/Steering",
-          "sourcePages": [
-            261,
-            262,
-            263,
-            264,
-            265,
-            266,
-            267,
-            268,
-            269
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-handlebar-lower-holders",
-          "title": "Handlebar Lower Holders",
-          "sourcePages": [
-            270,
-            271,
-            272,
-            273,
-            274,
-            275
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-retainer",
-          "title": "Retainer",
-          "sourcePages": [
-            276,
-            277,
-            278,
-            279,
-            280,
-            281
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-3-fork-spring",
-          "title": "3 \\ Fork Spring",
-          "sourcePages": [
-            282,
-            283,
-            284,
-            285,
-            286
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-race-remover-bottom-ball-race",
-          "title": "Race Remover Bottom Ball Race",
-          "sourcePages": [
-            287,
-            288,
-            289,
-            290,
-            291
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-13-rear-wheel-suspension",
-          "title": "13. Rear Wheel/Suspension",
-          "sourcePages": [
-            292,
-            293,
-            294,
-            295,
-            296,
-            297,
-            298,
-            299,
-            300,
-            301,
-            302,
-            303,
-            304
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-shock-ab",
-          "title": "| Shock Ab",
-          "sourcePages": [
-            305,
-            306,
-            307,
-            308,
-            309,
-            310,
-            311,
-            312
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-14-brake-system",
-          "title": "14. Brake System",
-          "sourcePages": [
-            313,
-            314,
-            315,
-            316,
-            317,
-            318,
-            319,
-            320,
-            321,
-            322,
-            323,
-            324,
-            325,
-            326,
-            327,
-            328,
-            329,
-            330,
-            331,
-            332
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-return-spring",
-          "title": "Return Spring |",
-          "sourcePages": [
-            333,
-            334,
-            335,
-            336,
-            337
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-15-battery-charging-system",
-          "title": "15. Battery/Charging System",
-          "sourcePages": [
-            338
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-battery-rectifier",
-          "title": "+ Battery Rectifier",
-          "sourcePages": [
-            339
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-notice-3",
-          "title": "Notice |",
-          "sourcePages": [
-            340,
-            341,
-            342,
-            343,
-            344,
-            345,
-            346,
-            347
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-16-ignition-system",
-          "title": "16. Ignition System",
-          "sourcePages": [
-            348
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-clutch-switch-injector-battery",
-          "title": "Clutch Switch \\ Injector Battery",
-          "sourcePages": [
-            349
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-6-ignition",
-          "title": "6: Ignition",
-          "sourcePages": [
-            349
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-a-spark-plug",
-          "title": "A Spark Plug",
-          "sourcePages": [
-            349,
-            350,
-            351,
-            352,
-            353,
-            354,
-            355,
-            356
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-17-electric-starter",
-          "title": "17. Electric Starter",
-          "sourcePages": [
-            357,
-            358,
-            359,
-            360,
-            361,
-            362,
-            363
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-commutator-bar",
-          "title": "Commutator Bar /",
-          "sourcePages": [
-            364,
-            365,
-            366
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-rear-cover-insulators",
-          "title": "| Rear Cover = Insulators",
-          "sourcePages": [
-            367,
-            368,
-            369,
-            370,
-            371,
-            372
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-18-lights-meter-switches",
-          "title": "18. Lights/Meter/Switches",
-          "sourcePages": [
-            373,
-            374,
-            375,
-            376,
-            377,
-            378
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-combination-meter",
-          "title": "Combination Meter",
-          "sourcePages": [
-            379
           ]
         },
         {
@@ -917,41 +895,24 @@
           ]
         },
         {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-neutral-switch",
-          "title": "Neutral Switch",
-          "sourcePages": [
-            386
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-switch-wire-en",
-          "title": "Switch Wire En",
-          "sourcePages": [
-            387
-          ]
-        },
-        {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-system-inspection",
-          "title": "System Inspection",
-          "sourcePages": [
-            388,
-            389,
-            390,
-            391,
-            392
-          ]
-        },
-        {
           "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-19-wiring-diagram",
-          "title": "19. Wiring Diagram",
+          "title": "Wiring Diagram",
           "sourcePages": [
             393,
             394
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf125m9-shop-30fb2da5-service--std-troubleshooting",
+      "title": "Troubleshooting",
+      "sourcePageStart": 395,
+      "sourcePageEnd": 401,
+      "sections": [
         {
           "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-20-troubleshooting",
-          "title": "20. Troubleshooting",
+          "title": "Troubleshooting Overview",
           "sourcePages": [
             395,
             396,
@@ -961,10 +922,18 @@
             400,
             401
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf125m9-shop-30fb2da5-service--std-appendix-index",
+      "title": "Appendix & Index",
+      "sourcePageStart": 402,
+      "sourcePageEnd": 404,
+      "sections": [
         {
           "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-21-index",
-          "title": "21. Index",
+          "title": "Index",
           "sourcePages": [
             402,
             403,
@@ -980,8 +949,8 @@
       "topics": [
         {
           "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-n-oil-fi-filter-rotor",
-          "title": "N Oil Fi Filter Rotor",
-          "chapter": "Honda CBF125M9 shop manual",
+          "title": "N Oil FI Filter Rot",
+          "chapter": "Transmission, Clutch & Final Drive",
           "sourcePages": [
             221
           ]
@@ -994,7 +963,7 @@
         {
           "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-system-inspection",
           "title": "System Inspection",
-          "chapter": "Honda CBF125M9 shop manual",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             388,
             389,
@@ -1006,12 +975,12 @@
       ]
     },
     {
-      "label": "DTCs & Diagnostics",
+      "label": "Diagnostics & DTCs",
       "topics": [
         {
           "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-eot-sensor-iat-senso",
           "title": "Eot Sensor Iat Senso =",
-          "chapter": "Honda CBF125M9 shop manual",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             97,
             98,
@@ -1029,15 +998,38 @@
             110,
             111,
             112,
-            113
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133
           ]
         },
         {
-          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-02-sensor-cap",
-          "title": "02 Sensor Cap |",
-          "chapter": "Honda CBF125M9 shop manual",
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-1-quick-connect-fitting",
+          "title": "& 1 Quick Connect Fitting",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
-            162
+            134,
+            135,
+            136,
+            137
           ]
         }
       ]
@@ -1047,16 +1039,18 @@
       "topics": [
         {
           "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-connector",
-          "title": "Connector",
-          "chapter": "Honda CBF125M9 shop manual",
+          "title": "Connectors",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
-            143
+            143,
+            144,
+            145
           ]
         },
         {
           "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-5p-black-connector",
-          "title": "5P (black) Connector",
-          "chapter": "Honda CBF125M9 shop manual",
+          "title": "5P (Black) Connect",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
             146,
             147,
@@ -1067,13 +1061,75 @@
             152,
             153,
             154,
-            155
+            155,
+            156,
+            157,
+            158,
+            159,
+            160
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-rocket-g",
+          "title": "Rocket? G",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            161,
+            162
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-ground-cable-bolt",
+          "title": "Ground Cable Bolt",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            162
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-nuts-bolts",
+          "title": "Nuts / Bolts =",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            163
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-lsidestand-stay",
+          "title": "Lsidestand Stay",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            164,
+            165
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-fring-plate-sala",
+          "title": "Fring Plate Sala",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            166,
+            167
+          ]
+        },
+        {
+          "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-wire-harness",
+          "title": "Wire Harness \\",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            379,
+            380,
+            381,
+            382,
+            383,
+            384,
+            385
           ]
         },
         {
           "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-19-wiring-diagram",
-          "title": "19. Wiring Diagram",
-          "chapter": "Honda CBF125M9 shop manual",
+          "title": "Wiring Diagram",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
             393,
             394
@@ -1086,8 +1142,8 @@
       "topics": [
         {
           "id": "honda-cbf125m9-shop-30fb2da5-service--ch01-20-troubleshooting",
-          "title": "20. Troubleshooting",
-          "chapter": "Honda CBF125M9 shop manual",
+          "title": "Troubleshooting Overview",
+          "chapter": "Troubleshooting",
           "sourcePages": [
             395,
             396,
@@ -1102,13 +1158,14 @@
     }
   ],
   "stats": {
-    "chapters": 1,
-    "sections": 89,
+    "chapters": 16,
+    "sections": 65,
     "pages": 404,
     "figures": 775,
     "tables": 0,
     "words": 60702
   },
   "generatedAt": "2026-12-02T08:23:04",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

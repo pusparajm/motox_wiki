@@ -13,47 +13,11 @@
   },
   "chapters": [
     {
-      "id": "puch-puch-6c279384-service--ch01",
-      "title": "Puch Service Manual",
-      "sourcePageStart": 1,
-      "sourcePageEnd": 133,
+      "id": "puch-puch-6c279384-service--std-specifications",
+      "title": "Specifications & Torque Data",
+      "sourcePageStart": 4,
+      "sourcePageEnd": 130,
       "sections": [
-        {
-          "id": "puch-puch-6c279384-service--ch01-overview",
-          "title": "Overview",
-          "sourcePages": [
-            1
-          ]
-        },
-        {
-          "id": "puch-puch-6c279384-service--ch01-models",
-          "title": "Models",
-          "sourcePages": [
-            1,
-            2
-          ]
-        },
-        {
-          "id": "puch-puch-6c279384-service--ch01-maxi-luxe",
-          "title": "Maxi Luxe",
-          "sourcePages": [
-            3
-          ]
-        },
-        {
-          "id": "puch-puch-6c279384-service--ch01-idler-gear-drive-sprocket",
-          "title": "Idler Gear - Drive Sprocket",
-          "sourcePages": [
-            4
-          ]
-        },
-        {
-          "id": "puch-puch-6c279384-service--ch01-electrical-equipment",
-          "title": "Electrical Equipment",
-          "sourcePages": [
-            4
-          ]
-        },
         {
           "id": "puch-puch-6c279384-service--ch01-spark-plug-conversion-table",
           "title": "Spark Plug Conversion Table",
@@ -71,6 +35,21 @@
             14
           ]
         },
+        {
+          "id": "puch-puch-6c279384-service--ch01-torque-specifications",
+          "title": "Torque Specifications",
+          "sourcePages": [
+            130
+          ]
+        }
+      ]
+    },
+    {
+      "id": "puch-puch-6c279384-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 15,
+      "sourcePageEnd": 117,
+      "sections": [
         {
           "id": "puch-puch-6c279384-service--ch01-exploded-engine-view",
           "title": "Exploded Engine View",
@@ -185,62 +164,57 @@
             116,
             117
           ]
-        },
-        {
-          "id": "puch-puch-6c279384-service--ch01-trouble-shooting",
-          "title": "Trouble Shooting",
-          "sourcePages": [
-            118,
-            119,
-            120,
-            121
-          ]
-        },
-        {
-          "id": "puch-puch-6c279384-service--ch01-motisba",
-          "title": "Motisba",
-          "sourcePages": [
-            122
-          ]
-        },
-        {
-          "id": "puch-puch-6c279384-service--ch01-b1im-ll",
-          "title": "B1IM (ll",
-          "sourcePages": [
-            122,
-            123,
-            124
-          ]
-        },
-        {
-          "id": "puch-puch-6c279384-service--ch01-metric-conversion-table",
-          "title": "Metric Conversion Table",
-          "sourcePages": [
-            125,
-            126,
-            127,
-            128
-          ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "puch-puch-6c279384-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
+      "sourcePageStart": 129,
+      "sourcePageEnd": 129,
+      "sections": [
         {
           "id": "puch-puch-6c279384-service--ch01-oil-line-bleeding",
           "title": "Oil Line Bleeding",
           "sourcePages": [
             129
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "puch-puch-6c279384-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 1,
+      "sourcePageEnd": 132,
+      "sections": [
         {
-          "id": "puch-puch-6c279384-service--ch01-spoke-wrench",
-          "title": "Spoke Wrench",
+          "id": "puch-puch-6c279384-service--ch01-overview",
+          "title": "Transmission, Clutch & Final Drive Overview",
           "sourcePages": [
-            130
+            1
           ]
         },
         {
-          "id": "puch-puch-6c279384-service--ch01-torque-specifications",
-          "title": "Torque Specifications",
+          "id": "puch-puch-6c279384-service--ch01-models",
+          "title": "Models",
           "sourcePages": [
-            130
+            1,
+            2
+          ]
+        },
+        {
+          "id": "puch-puch-6c279384-service--ch01-maxi-luxe",
+          "title": "Maxi Luxe",
+          "sourcePages": [
+            3
+          ]
+        },
+        {
+          "id": "puch-puch-6c279384-service--ch01-idler-gear-drive-sprocket",
+          "title": "Idler Gear - Drive Sprocket",
+          "sourcePages": [
+            4
           ]
         },
         {
@@ -253,6 +227,81 @@
           ]
         }
       ]
+    },
+    {
+      "id": "puch-puch-6c279384-service--std-wheels-tyres",
+      "title": "Wheels & Tyres",
+      "sourcePageStart": 130,
+      "sourcePageEnd": 130,
+      "sections": [
+        {
+          "id": "puch-puch-6c279384-service--ch01-spoke-wrench",
+          "title": "Spoke Wrench",
+          "sourcePages": [
+            130
+          ]
+        }
+      ]
+    },
+    {
+      "id": "puch-puch-6c279384-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 4,
+      "sourcePageEnd": 4,
+      "sections": [
+        {
+          "id": "puch-puch-6c279384-service--ch01-electrical-equipment",
+          "title": "Electrical Equipment",
+          "sourcePages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "puch-puch-6c279384-service--std-troubleshooting",
+      "title": "Troubleshooting",
+      "sourcePageStart": 118,
+      "sourcePageEnd": 124,
+      "sections": [
+        {
+          "id": "puch-puch-6c279384-service--ch01-trouble-shooting",
+          "title": "Troubleshooting Overview",
+          "sourcePages": [
+            118,
+            119,
+            120,
+            121
+          ]
+        },
+        {
+          "id": "puch-puch-6c279384-service--ch01-motisba",
+          "title": "Motisba",
+          "sourcePages": [
+            122,
+            123,
+            124
+          ]
+        }
+      ]
+    },
+    {
+      "id": "puch-puch-6c279384-service--std-appendix-index",
+      "title": "Appendix & Index",
+      "sourcePageStart": 125,
+      "sourcePageEnd": 128,
+      "sections": [
+        {
+          "id": "puch-puch-6c279384-service--ch01-metric-conversion-table",
+          "title": "Metric Conversion Table",
+          "sourcePages": [
+            125,
+            126,
+            127,
+            128
+          ]
+        }
+      ]
     }
   ],
   "quickReference": [
@@ -260,9 +309,27 @@
       "label": "Specifications",
       "topics": [
         {
+          "id": "puch-puch-6c279384-service--ch01-spark-plug-conversion-table",
+          "title": "Spark Plug Conversion Table",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
           "id": "puch-puch-6c279384-service--ch01-torque-specifications",
           "title": "Torque Specifications",
-          "chapter": "Puch Service Manual",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             130
           ]
@@ -275,7 +342,7 @@
         {
           "id": "puch-puch-6c279384-service--ch01-torque-specifications",
           "title": "Torque Specifications",
-          "chapter": "Puch Service Manual",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             130
           ]
@@ -288,22 +355,49 @@
         {
           "id": "puch-puch-6c279384-service--ch01-oil-line-bleeding",
           "title": "Oil Line Bleeding",
-          "chapter": "Puch Service Manual",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             129
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Troubleshooting",
+      "topics": [
+        {
+          "id": "puch-puch-6c279384-service--ch01-trouble-shooting",
+          "title": "Troubleshooting Overview",
+          "chapter": "Troubleshooting",
+          "sourcePages": [
+            118,
+            119,
+            120,
+            121
+          ]
+        },
+        {
+          "id": "puch-puch-6c279384-service--ch01-motisba",
+          "title": "Motisba",
+          "chapter": "Troubleshooting",
+          "sourcePages": [
+            122,
+            123,
+            124
           ]
         }
       ]
     }
   ],
   "stats": {
-    "chapters": 1,
-    "sections": 16,
+    "chapters": 8,
+    "sections": 15,
     "pages": 132,
     "figures": 239,
     "tables": 0,
     "words": 19045
   },
   "generatedAt": "2026-12-03T03:32:32",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--front-matter",
+      "id": "ducati-796-monster-abs-2011-6c990b30-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
-      "sourcePageEnd": 13,
+      "sourcePageEnd": 246,
       "sections": [
         {
           "id": "ducati-796-monster-abs-2011-6c990b30-service--ch00-front-matter",
-          "title": "Front Matter",
+          "title": "Front Matter Overview",
           "sourcePages": [
             4,
             5,
@@ -32,86 +32,111 @@
             11,
             12
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch01",
-      "title": "1 - How to use this manual",
-      "sourcePageStart": 13,
-      "sourcePageEnd": 15,
-      "sections": [
+        },
         {
           "id": "ducati-796-monster-abs-2011-6c990b30-service--ch01-overview",
-          "title": "Overview",
+          "title": "How to Use This Manual",
           "sourcePages": [
             13,
             14
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch02",
-      "title": "2 - Symbols - Abbreviations - References",
-      "sourcePageStart": 15,
-      "sourcePageEnd": 18,
-      "sections": [
+        },
         {
           "id": "ducati-796-monster-abs-2011-6c990b30-service--ch02-overview",
-          "title": "Overview",
+          "title": "Bols - Abbreviations - References",
           "sourcePages": [
             15,
             16,
             17
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch03",
-      "title": "3 - Hazardous Products - Warnings",
-      "sourcePageStart": 18,
-      "sourcePageEnd": 21,
-      "sections": [
+        },
         {
           "id": "ducati-796-monster-abs-2011-6c990b30-service--ch03-overview",
-          "title": "Overview",
+          "title": "Hazardous Products - Warnings",
           "sourcePages": [
             18,
             19,
             20
           ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch10-overview",
+          "title": "Vehicle Pre-Delivery",
+          "sourcePages": [
+            56
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch22-overview",
+          "title": "Protection and Safety Devices",
+          "sourcePages": [
+            243,
+            244,
+            246
+          ]
         }
       ]
     },
     {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch04",
-      "title": "1 - Identification data",
+      "id": "ducati-796-monster-abs-2011-6c990b30-service--std-general-information",
+      "title": "General Information",
       "sourcePageStart": 21,
-      "sourcePageEnd": 25,
+      "sourcePageEnd": 412,
       "sections": [
         {
           "id": "ducati-796-monster-abs-2011-6c990b30-service--ch04-overview",
-          "title": "Overview",
+          "title": "Identification Data",
           "sourcePages": [
             21,
             22,
             23,
             24
           ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch27-overview",
+          "title": "System Components",
+          "sourcePages": [
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            302,
+            303,
+            304,
+            397,
+            398,
+            399,
+            400,
+            401,
+            402,
+            403,
+            405,
+            407,
+            408,
+            411,
+            412
+          ]
         }
       ]
     },
     {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch05",
-      "title": "1.1 - Technical specifications",
+      "id": "ducati-796-monster-abs-2011-6c990b30-service--std-specifications",
+      "title": "Specifications & Torque Data",
       "sourcePageStart": 25,
-      "sourcePageEnd": 32,
+      "sourcePageEnd": 44,
       "sections": [
         {
           "id": "ducati-796-monster-abs-2011-6c990b30-service--ch05-overview",
-          "title": "Overview",
+          "title": "Technical Specifications",
           "sourcePages": [
             25,
             26,
@@ -121,49 +146,18 @@
             30,
             31
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch06",
-      "title": "1.2 - Dimensions",
-      "sourcePageStart": 32,
-      "sourcePageEnd": 34,
-      "sections": [
+        },
         {
           "id": "ducati-796-monster-abs-2011-6c990b30-service--ch06-overview",
-          "title": "Overview",
+          "title": "Dimensions",
           "sourcePages": [
             32,
             33
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch07",
-      "title": "2 - Fuel, lubricants and other fluids",
-      "sourcePageStart": 34,
-      "sourcePageEnd": 35,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch07-overview",
-          "title": "Overview",
-          "sourcePages": [
-            34
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch08",
-      "title": "3 - Torque settings",
-      "sourcePageStart": 35,
-      "sourcePageEnd": 45,
-      "sections": [
+        },
         {
           "id": "ducati-796-monster-abs-2011-6c990b30-service--ch08-overview",
-          "title": "Overview",
+          "title": "Torque Settings",
           "sourcePages": [
             35,
             36,
@@ -180,14 +174,14 @@
       ]
     },
     {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch09",
-      "title": "4 - Service tools",
+      "id": "ducati-796-monster-abs-2011-6c990b30-service--std-special-tools",
+      "title": "Special Tools & Consumables",
       "sourcePageStart": 45,
-      "sourcePageEnd": 56,
+      "sourcePageEnd": 55,
       "sections": [
         {
           "id": "ducati-796-monster-abs-2011-6c990b30-service--ch09-overview",
-          "title": "Overview",
+          "title": "Service Tools",
           "sourcePages": [
             45,
             46,
@@ -205,45 +199,22 @@
       ]
     },
     {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch10",
-      "title": "1 - Vehicle pre-delivery",
-      "sourcePageStart": 56,
-      "sourcePageEnd": 57,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch10-overview",
-          "title": "Overview",
-          "sourcePages": [
-            56
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch11",
-      "title": "2 - Routine maintenance table",
+      "id": "ducati-796-monster-abs-2011-6c990b30-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
       "sourcePageStart": 57,
-      "sourcePageEnd": 59,
+      "sourcePageEnd": 635,
       "sections": [
         {
           "id": "ducati-796-monster-abs-2011-6c990b30-service--ch11-overview",
-          "title": "Overview",
+          "title": "Routine Maintenance Table",
           "sourcePages": [
             57,
             58
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch12",
-      "title": "3 - Maintenance operations",
-      "sourcePageStart": 59,
-      "sourcePageEnd": 127,
-      "sections": [
+        },
         {
           "id": "ducati-796-monster-abs-2011-6c990b30-service--ch12-overview",
-          "title": "Overview",
+          "title": "Maintenance Operations",
           "sourcePages": [
             59,
             60,
@@ -314,38 +285,487 @@
             125,
             126
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch13",
-      "title": "1 - Headlight fairing - rear-view mirrors",
-      "sourcePageStart": 127,
-      "sourcePageEnd": 133,
-      "sections": [
+        },
         {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch13-overview",
-          "title": "Overview",
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch35-overview",
+          "title": "ABS Components Maintenance",
           "sourcePages": [
-            127,
-            128,
-            129,
-            130,
-            131,
-            132
+            413,
+            414,
+            415,
+            507,
+            508
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch46-headlight-gearchange-y-seat",
+          "title": "Headlight Gearchange Y Seat",
+          "sourcePages": [
+            509
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch46-front-y",
+          "title": "Front Y",
+          "sourcePages": [
+            509,
+            510,
+            511,
+            512,
+            513,
+            514,
+            515,
+            516,
+            517
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch55-overview",
+          "title": "Cylinder Head Assemblies: Checks and Adjustments",
+          "sourcePages": [
+            629,
+            630,
+            631,
+            632,
+            633,
+            634,
+            635
           ]
         }
       ]
     },
     {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch14",
-      "title": "2 - Fairings",
+      "id": "ducati-796-monster-abs-2011-6c990b30-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 217,
+      "sourcePageEnd": 826,
+      "sections": [
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch19-fcu-ecu-ecl-engine-23-body-33-bol-pin-pin-pin",
+          "title": "Fcu ECU Ecl Engine 23 Body 33 Bol Pin Pin Pin",
+          "sourcePages": [
+            217
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch52-overview",
+          "title": "Removal-Refitting of the Engine Assembly",
+          "sourcePages": [
+            611,
+            612,
+            613,
+            614
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch56-overview",
+          "title": "Cylinder Head Assemblies: Timing Belt Covers / Timing System",
+          "sourcePages": [
+            636,
+            637,
+            638,
+            639,
+            640,
+            641,
+            642,
+            643,
+            644,
+            645,
+            646,
+            647,
+            648,
+            649,
+            650
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch57-overview",
+          "title": "Cylinder Head Assemblies: Camshafts",
+          "sourcePages": [
+            651,
+            652,
+            653,
+            654,
+            655,
+            656,
+            657,
+            658,
+            659,
+            660,
+            661,
+            662,
+            663,
+            664,
+            665
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch58-overview",
+          "title": "Cylinder Head Assemblies: Valves - Rocker Arms",
+          "sourcePages": [
+            666,
+            667,
+            668,
+            669,
+            670,
+            672,
+            673,
+            674,
+            675,
+            676,
+            677,
+            678,
+            679,
+            680,
+            681,
+            682,
+            683,
+            684,
+            685,
+            686,
+            687,
+            688
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch59-overview",
+          "title": "Cylinder / Piston Assemblies",
+          "sourcePages": [
+            689,
+            690,
+            691,
+            692,
+            693,
+            694,
+            695,
+            696,
+            697,
+            698,
+            699,
+            700,
+            701,
+            702,
+            703,
+            704,
+            705
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch66-overview",
+          "title": "Crankcase Assembly: External Components",
+          "sourcePages": [
+            784,
+            785,
+            786,
+            787,
+            788,
+            789,
+            790,
+            791,
+            792,
+            793,
+            794,
+            795,
+            796,
+            797
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch67-overview",
+          "title": "Crankcase Assembly: Crankcase Halves",
+          "sourcePages": [
+            798,
+            799,
+            800,
+            801,
+            802,
+            803,
+            804,
+            805,
+            806,
+            807,
+            808,
+            809,
+            810,
+            811,
+            812,
+            813,
+            814,
+            815
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch68-overview",
+          "title": "Crankcase Assembly: Crankshaft / Connecting Rods Assembly",
+          "sourcePages": [
+            816,
+            817,
+            818,
+            819,
+            820,
+            821,
+            822,
+            823,
+            824,
+            825,
+            826
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-796-monster-abs-2011-6c990b30-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
+      "sourcePageStart": 615,
+      "sourcePageEnd": 627,
+      "sections": [
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch53-overview",
+          "title": "Lubrication System: Oil Pump",
+          "sourcePages": [
+            615,
+            616,
+            617,
+            618,
+            619,
+            620
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch54-overview",
+          "title": "Lubrication System: Oil Cooler",
+          "sourcePages": [
+            621,
+            622,
+            623,
+            624,
+            625,
+            626,
+            627
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-796-monster-abs-2011-6c990b30-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
+      "sourcePageStart": 34,
+      "sourcePageEnd": 610,
+      "sections": [
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch07-overview",
+          "title": "Fuel, Lubricants and Other Fluids",
+          "sourcePages": [
+            34
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch48-overview",
+          "title": "Fuel Tank",
+          "sourcePages": [
+            534,
+            535,
+            536,
+            537,
+            538,
+            539,
+            540,
+            541,
+            542,
+            543,
+            544,
+            545,
+            550
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch49-overview",
+          "title": "Throttle Body",
+          "sourcePages": [
+            554,
+            555,
+            556,
+            557,
+            558,
+            559,
+            560,
+            561,
+            562,
+            563,
+            564
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch50-overview",
+          "title": "Air Intake",
+          "sourcePages": [
+            568,
+            569,
+            570,
+            571,
+            572,
+            573,
+            574,
+            575,
+            576,
+            577,
+            578,
+            580
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch51-overview",
+          "title": "Exhaust System",
+          "sourcePages": [
+            583,
+            584,
+            585,
+            586,
+            587,
+            588,
+            589,
+            590,
+            591,
+            592,
+            593,
+            594,
+            595,
+            596,
+            597,
+            598,
+            599,
+            600,
+            602,
+            603,
+            604,
+            608,
+            609,
+            610
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-796-monster-abs-2011-6c990b30-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 217,
+      "sourcePageEnd": 760,
+      "sections": [
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch19-neutral-clutch",
+          "title": "Neutral Clutch",
+          "sourcePages": [
+            217
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch43-overview",
+          "title": "Final Drive",
+          "sourcePages": [
+            486,
+            487,
+            488,
+            489,
+            490,
+            491,
+            492,
+            493
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch60-overview",
+          "title": "Clutch Assembly: Aptc Wet Clutch",
+          "sourcePages": [
+            706,
+            707,
+            708,
+            709,
+            710,
+            711,
+            712,
+            713,
+            714,
+            715,
+            716,
+            717
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch61-overview",
+          "title": "Clutch Assembly: Clutch Cover",
+          "sourcePages": [
+            718,
+            719,
+            720,
+            721,
+            722,
+            723
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch62-overview",
+          "title": "Clutch Assembly: Primary Drive Gears",
+          "sourcePages": [
+            724,
+            725,
+            726,
+            727,
+            728,
+            729
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch63-overview",
+          "title": "Gearbox Assembly: Gearchange Mechanism",
+          "sourcePages": [
+            730,
+            731,
+            732,
+            733,
+            734,
+            735,
+            736,
+            737,
+            738
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch64-overview",
+          "title": "Gearbox Assembly: Gearbox Shafts",
+          "sourcePages": [
+            739,
+            740,
+            741,
+            742,
+            743,
+            744,
+            745,
+            746,
+            747,
+            748,
+            749,
+            750,
+            752,
+            753,
+            755,
+            756,
+            757,
+            758,
+            759,
+            760
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-796-monster-abs-2011-6c990b30-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
       "sourcePageStart": 133,
-      "sourcePageEnd": 140,
+      "sourcePageEnd": 533,
       "sections": [
         {
           "id": "ducati-796-monster-abs-2011-6c990b30-service--ch14-overview",
-          "title": "Overview",
+          "title": "Fairing",
           "sourcePages": [
             133,
             134,
@@ -355,18 +775,10 @@
             138,
             139
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch15",
-      "title": "3 - Seat",
-      "sourcePageStart": 140,
-      "sourcePageEnd": 146,
-      "sections": [
+        },
         {
           "id": "ducati-796-monster-abs-2011-6c990b30-service--ch15-overview",
-          "title": "Overview",
+          "title": "Seat",
           "sourcePages": [
             140,
             141,
@@ -375,18 +787,10 @@
             144,
             145
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch16",
-      "title": "4 - Front and rear mudguard",
-      "sourcePageStart": 146,
-      "sourcePageEnd": 156,
-      "sections": [
+        },
         {
           "id": "ducati-796-monster-abs-2011-6c990b30-service--ch16-overview",
-          "title": "Overview",
+          "title": "Front and Rear Mudguard",
           "sourcePages": [
             146,
             147,
@@ -398,61 +802,279 @@
             154,
             155
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch17",
-      "title": "1 - Wiring diagram",
-      "sourcePageStart": 156,
-      "sourcePageEnd": 200,
-      "sections": [
+        },
         {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch17-overview",
-          "title": "Overview",
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch44-overview",
+          "title": "Footrest Brackets",
           "sourcePages": [
-            156,
-            157,
-            158,
-            159,
-            160,
-            161,
-            162,
-            163,
-            164,
-            165,
-            167,
-            168,
-            170,
-            172,
-            176,
-            177,
-            178,
-            179,
-            180,
-            183,
-            185,
-            187,
-            189,
-            193,
-            194,
-            195,
-            196,
-            197,
-            198
+            494,
+            495,
+            496,
+            497,
+            498,
+            499,
+            500,
+            501,
+            502
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch45-overview",
+          "title": "Stands",
+          "sourcePages": [
+            503,
+            504,
+            505,
+            506
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch47-overview",
+          "title": "Tail Light-Number Plate Holder and Locks",
+          "sourcePages": [
+            518,
+            519,
+            520,
+            521,
+            522,
+            523,
+            524,
+            525,
+            526,
+            527,
+            528,
+            529,
+            530,
+            531,
+            532,
+            533
           ]
         }
       ]
     },
     {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch18",
-      "title": "2 - Battery charging system",
-      "sourcePageStart": 200,
-      "sourcePageEnd": 216,
+      "id": "ducati-796-monster-abs-2011-6c990b30-service--std-suspension",
+      "title": "Suspension",
+      "sourcePageStart": 464,
+      "sourcePageEnd": 485,
       "sections": [
         {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch41-overview",
+          "title": "Rear Shock Absorber Assembly",
+          "sourcePages": [
+            464,
+            465,
+            466,
+            467,
+            468
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch42-overview",
+          "title": "Rear Swingarm",
+          "sourcePages": [
+            470,
+            471,
+            472,
+            473,
+            474,
+            475,
+            476,
+            477,
+            478,
+            479,
+            480,
+            481,
+            482,
+            483,
+            484,
+            485
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-796-monster-abs-2011-6c990b30-service--std-steering-controls",
+      "title": "Steering & Controls",
+      "sourcePageStart": 416,
+      "sourcePageEnd": 463,
+      "sections": [
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch36-overview",
+          "title": "Handlebar Unit: Throttle Twistgrip",
+          "sourcePages": [
+            416,
+            417,
+            418,
+            419,
+            420
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch37-overview",
+          "title": "Handlebar Unit: Clutch Lever",
+          "sourcePages": [
+            421,
+            422,
+            423,
+            424,
+            425,
+            426,
+            427
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch38-overview",
+          "title": "Gearchange Mechanism",
+          "sourcePages": [
+            433,
+            434,
+            435
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch39-overview",
+          "title": "Fork - Steering Head: Front Fork",
+          "sourcePages": [
+            436,
+            437,
+            438,
+            439,
+            440,
+            441,
+            442,
+            443,
+            444,
+            445,
+            446,
+            447,
+            448,
+            449,
+            450
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch40-overview",
+          "title": "Fork - Steering Head: Steering",
+          "sourcePages": [
+            451,
+            452,
+            453,
+            454,
+            455,
+            456,
+            457,
+            458,
+            459,
+            460,
+            461,
+            462,
+            463
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-796-monster-abs-2011-6c990b30-service--std-wheels-tyres",
+      "title": "Wheels & Tyres",
+      "sourcePageStart": 362,
+      "sourcePageEnd": 372,
+      "sections": [
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch29-overview",
+          "title": "Front Wheel",
+          "sourcePages": [
+            362,
+            363,
+            364,
+            365,
+            366,
+            367,
+            368
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch30-overview",
+          "title": "Rear Wheel",
+          "sourcePages": [
+            369,
+            370,
+            371,
+            372
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-796-monster-abs-2011-6c990b30-service--std-brakes",
+      "title": "Brakes",
+      "sourcePageStart": 373,
+      "sourcePageEnd": 396,
+      "sections": [
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch31-overview",
+          "title": "Front Brake Control",
+          "sourcePages": [
+            373,
+            374,
+            375,
+            376,
+            377,
+            378,
+            379,
+            380,
+            381,
+            382
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch32-overview",
+          "title": "Rear Brake Control",
+          "sourcePages": [
+            384,
+            385,
+            386,
+            387,
+            388,
+            389,
+            390,
+            391,
+            392,
+            393
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch33-overview",
+          "title": "ABS System Information",
+          "sourcePages": [
+            394,
+            395,
+            396
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-796-monster-abs-2011-6c990b30-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 127,
+      "sourcePageEnd": 779,
+      "sections": [
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch13-overview",
+          "title": "Headlight Fairing - Rear-View Mirrors",
+          "sourcePages": [
+            127,
+            128,
+            129,
+            130,
+            131,
+            132
+          ]
+        },
+        {
           "id": "ducati-796-monster-abs-2011-6c990b30-service--ch18-overview",
-          "title": "Overview",
+          "title": "Battery Charging System",
           "sourcePages": [
             200,
             201,
@@ -469,55 +1091,13 @@
             212,
             213,
             214,
-            215
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch19",
-      "title": "3 - Electric starting system",
-      "sourcePageStart": 216,
-      "sourcePageEnd": 226,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch19-overview",
-          "title": "Overview",
-          "sourcePages": [
+            215,
             216
-          ]
-        },
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch19-ecu-inputs",
-          "title": "ECU Inputs",
-          "sourcePages": [
-            217
-          ]
-        },
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch19-neutral-clutch",
-          "title": "Neutral Clutch",
-          "sourcePages": [
-            217
-          ]
-        },
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch19-fcu-ecu-ecl-engine-23-body-33-bol-pin-pin-pin",
-          "title": "Fcu ECU Ecl Engine 23 Body 33 Bol Pin Pin Pin",
-          "sourcePages": [
-            217
           ]
         },
         {
           "id": "ducati-796-monster-abs-2011-6c990b30-service--ch19-released",
           "title": "Released",
-          "sourcePages": [
-            217
-          ]
-        },
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch19-neutral-pulled",
-          "title": "Neutral | | Pulled",
           "sourcePages": [
             217,
             218,
@@ -529,18 +1109,10 @@
             224,
             225
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch20",
-      "title": "4 - Lights and indicating devices",
-      "sourcePageStart": 226,
-      "sourcePageEnd": 237,
-      "sections": [
+        },
         {
           "id": "ducati-796-monster-abs-2011-6c990b30-service--ch20-overview",
-          "title": "Overview",
+          "title": "Lights and Indicating Devices",
           "sourcePages": [
             226,
             227,
@@ -554,18 +1126,10 @@
             235,
             236
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch21",
-      "title": "5 - Indicating devices",
-      "sourcePageStart": 237,
-      "sourcePageEnd": 243,
-      "sections": [
+        },
         {
           "id": "ducati-796-monster-abs-2011-6c990b30-service--ch21-overview",
-          "title": "Overview",
+          "title": "Indicating Devices",
           "sourcePages": [
             237,
             238,
@@ -573,35 +1137,10 @@
             240,
             241
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch22",
-      "title": "6 - Protection and safety devices",
-      "sourcePageStart": 243,
-      "sourcePageEnd": 247,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch22-overview",
-          "title": "Overview",
-          "sourcePages": [
-            243,
-            244,
-            246
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch23",
-      "title": "7 - Instruments",
-      "sourcePageStart": 247,
-      "sourcePageEnd": 278,
-      "sections": [
+        },
         {
           "id": "ducati-796-monster-abs-2011-6c990b30-service--ch23-overview",
-          "title": "Overview",
+          "title": "Instruments",
           "sourcePages": [
             247,
             248,
@@ -634,35 +1173,19 @@
             276,
             277
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch24",
-      "title": "8 - immobilizer and transponder",
-      "sourcePageStart": 278,
-      "sourcePageEnd": 281,
-      "sections": [
+        },
         {
           "id": "ducati-796-monster-abs-2011-6c990b30-service--ch24-overview",
-          "title": "Overview",
+          "title": "Immobilizer and Transponder",
           "sourcePages": [
             278,
             279,
             280
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch25",
-      "title": "10 - Description of the system",
-      "sourcePageStart": 281,
-      "sourcePageEnd": 288,
-      "sections": [
+        },
         {
           "id": "ducati-796-monster-abs-2011-6c990b30-service--ch25-overview",
-          "title": "Overview",
+          "title": "Description of the System",
           "sourcePages": [
             281,
             282,
@@ -672,62 +1195,17 @@
             286,
             287
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch26",
-      "title": "11 - Fuel injection - ignition system",
-      "sourcePageStart": 288,
-      "sourcePageEnd": 289,
-      "sections": [
+        },
         {
           "id": "ducati-796-monster-abs-2011-6c990b30-service--ch26-overview",
-          "title": "Overview",
+          "title": "Fuel Injection - Ignition System",
           "sourcePages": [
             288
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch27",
-      "title": "12 - System components",
-      "sourcePageStart": 289,
-      "sourcePageEnd": 305,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch27-overview",
-          "title": "Overview",
-          "sourcePages": [
-            289,
-            290,
-            291,
-            292,
-            293,
-            294,
-            295,
-            296,
-            297,
-            298,
-            299,
-            300,
-            302,
-            303,
-            304
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch28",
-      "title": "13 - Diagnostic instruments",
-      "sourcePageStart": 305,
-      "sourcePageEnd": 362,
-      "sections": [
+        },
         {
           "id": "ducati-796-monster-abs-2011-6c990b30-service--ch28-overview",
-          "title": "Overview",
+          "title": "Diagnostic Instruments",
           "sourcePages": [
             305,
             306,
@@ -787,902 +1265,10 @@
             360,
             361
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch29",
-      "title": "1 - Front wheel",
-      "sourcePageStart": 362,
-      "sourcePageEnd": 369,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch29-overview",
-          "title": "Overview",
-          "sourcePages": [
-            362,
-            363,
-            364,
-            365,
-            366,
-            367,
-            368
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch30",
-      "title": "2 - Rear wheel",
-      "sourcePageStart": 369,
-      "sourcePageEnd": 373,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch30-overview",
-          "title": "Overview",
-          "sourcePages": [
-            369,
-            370,
-            371,
-            372
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch31",
-      "title": "3 - Front brake control",
-      "sourcePageStart": 373,
-      "sourcePageEnd": 384,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch31-overview",
-          "title": "Overview",
-          "sourcePages": [
-            373,
-            374,
-            375,
-            376,
-            377,
-            378,
-            379,
-            380,
-            381,
-            382
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch32",
-      "title": "4 - Rear brake control",
-      "sourcePageStart": 384,
-      "sourcePageEnd": 394,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch32-overview",
-          "title": "Overview",
-          "sourcePages": [
-            384,
-            385,
-            386,
-            387,
-            388,
-            389,
-            390,
-            391,
-            392,
-            393
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch33",
-      "title": "5 - ABS system information",
-      "sourcePageStart": 394,
-      "sourcePageEnd": 397,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch33-overview",
-          "title": "Overview",
-          "sourcePages": [
-            394,
-            395,
-            396
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch34",
-      "title": "6 - System components",
-      "sourcePageStart": 397,
-      "sourcePageEnd": 413,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch34-overview",
-          "title": "Overview",
-          "sourcePages": [
-            397,
-            398,
-            399,
-            400,
-            401,
-            402,
-            403,
-            405,
-            407,
-            408,
-            411,
-            412
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch35",
-      "title": "7 - ABS components maintenance",
-      "sourcePageStart": 413,
-      "sourcePageEnd": 416,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch35-overview",
-          "title": "Overview",
-          "sourcePages": [
-            413,
-            414,
-            415
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch36",
-      "title": "8.1 - Handlebar unit: Throttle twistgrip",
-      "sourcePageStart": 416,
-      "sourcePageEnd": 421,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch36-overview",
-          "title": "Overview",
-          "sourcePages": [
-            416,
-            417,
-            418,
-            419,
-            420
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch37",
-      "title": "8.2 - Handlebar unit: clutch lever",
-      "sourcePageStart": 421,
-      "sourcePageEnd": 433,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch37-overview",
-          "title": "Overview",
-          "sourcePages": [
-            421,
-            422,
-            423,
-            424,
-            425,
-            426,
-            427
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch38",
-      "title": "9 - Gearchange mechanism",
-      "sourcePageStart": 433,
-      "sourcePageEnd": 436,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch38-overview",
-          "title": "Overview",
-          "sourcePages": [
-            433,
-            434,
-            435
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch39",
-      "title": "10.1 - Fork - steering head: front fork",
-      "sourcePageStart": 436,
-      "sourcePageEnd": 451,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch39-overview",
-          "title": "Overview",
-          "sourcePages": [
-            436,
-            437,
-            438,
-            439,
-            440,
-            441,
-            442,
-            443,
-            444,
-            445,
-            446,
-            447,
-            448,
-            449,
-            450
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch40",
-      "title": "10.2 - Fork - steering head: Steering",
-      "sourcePageStart": 451,
-      "sourcePageEnd": 464,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch40-overview",
-          "title": "Overview",
-          "sourcePages": [
-            451,
-            452,
-            453,
-            454,
-            455,
-            456,
-            457,
-            458,
-            459,
-            460,
-            461,
-            462,
-            463
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch41",
-      "title": "12 - Rear shock absorber assembly",
-      "sourcePageStart": 464,
-      "sourcePageEnd": 470,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch41-overview",
-          "title": "Overview",
-          "sourcePages": [
-            464,
-            465,
-            466,
-            467,
-            468
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch42",
-      "title": "13 - Rear swingarm",
-      "sourcePageStart": 470,
-      "sourcePageEnd": 486,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch42-overview",
-          "title": "Overview",
-          "sourcePages": [
-            470,
-            471,
-            472,
-            473,
-            474,
-            475,
-            476,
-            477,
-            478,
-            479,
-            480,
-            481,
-            482,
-            483,
-            484,
-            485
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch43",
-      "title": "14 - Final drive",
-      "sourcePageStart": 486,
-      "sourcePageEnd": 494,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch43-overview",
-          "title": "Overview",
-          "sourcePages": [
-            486,
-            487,
-            488,
-            489,
-            490,
-            491,
-            492,
-            493
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch44",
-      "title": "15 - Footrest brackets",
-      "sourcePageStart": 494,
-      "sourcePageEnd": 503,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch44-overview",
-          "title": "Overview",
-          "sourcePages": [
-            494,
-            495,
-            496,
-            497,
-            498,
-            499,
-            500,
-            501,
-            502
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch45",
-      "title": "16 - Stands",
-      "sourcePageStart": 503,
-      "sourcePageEnd": 507,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch45-overview",
-          "title": "Overview",
-          "sourcePages": [
-            503,
-            504,
-            505,
-            506
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch46",
-      "title": "17 - Frame inspection",
-      "sourcePageStart": 507,
-      "sourcePageEnd": 518,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch46-overview",
-          "title": "Overview",
-          "sourcePages": [
-            507,
-            508
-          ]
         },
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch46-headlight-gearchange-y-seat",
-          "title": "Headlight Gearchange Y Seat",
-          "sourcePages": [
-            509
-          ]
-        },
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch46-front-y",
-          "title": "Front Y",
-          "sourcePages": [
-            509,
-            510,
-            511,
-            512,
-            513,
-            514,
-            515,
-            516,
-            517
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch47",
-      "title": "18 - Tail light-number plate holder and locks",
-      "sourcePageStart": 518,
-      "sourcePageEnd": 534,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch47-overview",
-          "title": "Overview",
-          "sourcePages": [
-            518,
-            519,
-            520,
-            521,
-            522,
-            523,
-            524,
-            525,
-            526,
-            527,
-            528,
-            529,
-            530,
-            531,
-            532,
-            533
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch48",
-      "title": "2 - Fuel tank",
-      "sourcePageStart": 534,
-      "sourcePageEnd": 554,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch48-overview",
-          "title": "Overview",
-          "sourcePages": [
-            534,
-            535,
-            536,
-            537,
-            538,
-            539,
-            540,
-            541,
-            542,
-            543,
-            544,
-            545,
-            550
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch49",
-      "title": "6 - Throttle body",
-      "sourcePageStart": 554,
-      "sourcePageEnd": 568,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch49-overview",
-          "title": "Overview",
-          "sourcePages": [
-            554,
-            555,
-            556,
-            557,
-            558,
-            559,
-            560,
-            561,
-            562,
-            563,
-            564
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch50",
-      "title": "7 - Air intake",
-      "sourcePageStart": 568,
-      "sourcePageEnd": 583,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch50-overview",
-          "title": "Overview",
-          "sourcePages": [
-            568,
-            569,
-            570,
-            571,
-            572,
-            573,
-            574,
-            575,
-            576,
-            577,
-            578,
-            580
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch51",
-      "title": "8 - Exhaust system",
-      "sourcePageStart": 583,
-      "sourcePageEnd": 611,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch51-overview",
-          "title": "Overview",
-          "sourcePages": [
-            583,
-            584,
-            585,
-            586,
-            587,
-            588,
-            589,
-            590,
-            591,
-            592,
-            593,
-            594,
-            595,
-            596,
-            597,
-            598,
-            599,
-            600,
-            602,
-            603,
-            604,
-            608,
-            609,
-            610
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch52",
-      "title": "1 - Removal–refitting of the engine assembly",
-      "sourcePageStart": 611,
-      "sourcePageEnd": 615,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch52-overview",
-          "title": "Overview",
-          "sourcePages": [
-            611,
-            612,
-            613,
-            614
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch53",
-      "title": "2.1 - Lubrication system: oil pump",
-      "sourcePageStart": 615,
-      "sourcePageEnd": 621,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch53-overview",
-          "title": "Overview",
-          "sourcePages": [
-            615,
-            616,
-            617,
-            618,
-            619,
-            620
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch54",
-      "title": "2.2 - Lubrication system: oil cooler",
-      "sourcePageStart": 621,
-      "sourcePageEnd": 629,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch54-overview",
-          "title": "Overview",
-          "sourcePages": [
-            621,
-            622,
-            623,
-            624,
-            625,
-            626,
-            627
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch55",
-      "title": "4.1 - Cylinder head assemblies: checks and adjustments",
-      "sourcePageStart": 629,
-      "sourcePageEnd": 636,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch55-overview",
-          "title": "Overview",
-          "sourcePages": [
-            629,
-            630,
-            631,
-            632,
-            633,
-            634,
-            635
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch56",
-      "title": "4.2 - Cylinder head assemblies: timing belt covers/timing system",
-      "sourcePageStart": 636,
-      "sourcePageEnd": 651,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch56-overview",
-          "title": "Overview",
-          "sourcePages": [
-            636,
-            637,
-            638,
-            639,
-            640,
-            641,
-            642,
-            643,
-            644,
-            645,
-            646,
-            647,
-            648,
-            649,
-            650
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch57",
-      "title": "4.3 - Cylinder head assemblies: camshafts",
-      "sourcePageStart": 651,
-      "sourcePageEnd": 666,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch57-overview",
-          "title": "Overview",
-          "sourcePages": [
-            651,
-            652,
-            653,
-            654,
-            655,
-            656,
-            657,
-            658,
-            659,
-            660,
-            661,
-            662,
-            663,
-            664,
-            665
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch58",
-      "title": "4.4 - Cylinder head assemblies: valves - rocker arms",
-      "sourcePageStart": 666,
-      "sourcePageEnd": 689,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch58-overview",
-          "title": "Overview",
-          "sourcePages": [
-            666,
-            667,
-            668,
-            669,
-            670,
-            672,
-            673,
-            674,
-            675,
-            676,
-            677,
-            678,
-            679,
-            680,
-            681,
-            682,
-            683,
-            684,
-            685,
-            686,
-            687,
-            688
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch59",
-      "title": "5 - Cylinder/piston assemblies",
-      "sourcePageStart": 689,
-      "sourcePageEnd": 706,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch59-overview",
-          "title": "Overview",
-          "sourcePages": [
-            689,
-            690,
-            691,
-            692,
-            693,
-            694,
-            695,
-            696,
-            697,
-            698,
-            699,
-            700,
-            701,
-            702,
-            703,
-            704,
-            705
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch60",
-      "title": "6.1 - Clutch assembly: APTC wet clutch",
-      "sourcePageStart": 706,
-      "sourcePageEnd": 718,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch60-overview",
-          "title": "Overview",
-          "sourcePages": [
-            706,
-            707,
-            708,
-            709,
-            710,
-            711,
-            712,
-            713,
-            714,
-            715,
-            716,
-            717
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch61",
-      "title": "6.2 - Clutch assembly: clutch cover",
-      "sourcePageStart": 718,
-      "sourcePageEnd": 724,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch61-overview",
-          "title": "Overview",
-          "sourcePages": [
-            718,
-            719,
-            720,
-            721,
-            722,
-            723
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch62",
-      "title": "6.3 - Clutch assembly: primary drive gears",
-      "sourcePageStart": 724,
-      "sourcePageEnd": 730,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch62-overview",
-          "title": "Overview",
-          "sourcePages": [
-            724,
-            725,
-            726,
-            727,
-            728,
-            729
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch63",
-      "title": "7.1 - Gearbox assembly: gearchange mechanism",
-      "sourcePageStart": 730,
-      "sourcePageEnd": 739,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch63-overview",
-          "title": "Overview",
-          "sourcePages": [
-            730,
-            731,
-            732,
-            733,
-            734,
-            735,
-            736,
-            737,
-            738
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch64",
-      "title": "7.2 - Gearbox assembly: gearbox shafts",
-      "sourcePageStart": 739,
-      "sourcePageEnd": 761,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch64-overview",
-          "title": "Overview",
-          "sourcePages": [
-            739,
-            740,
-            741,
-            742,
-            743,
-            744,
-            745,
-            746,
-            747,
-            748,
-            749,
-            750,
-            752,
-            753,
-            755,
-            756,
-            757,
-            758,
-            759,
-            760
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch65",
-      "title": "8 - Flywheel - alternator",
-      "sourcePageStart": 761,
-      "sourcePageEnd": 784,
-      "sections": [
         {
           "id": "ducati-796-monster-abs-2011-6c990b30-service--ch65-overview",
-          "title": "Overview",
+          "title": "Flywheel - Alternat",
           "sourcePages": [
             761,
             762,
@@ -1708,100 +1294,462 @@
       ]
     },
     {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch66",
-      "title": "9.1 - Crankcase assembly: external components",
-      "sourcePageStart": 784,
-      "sourcePageEnd": 798,
+      "id": "ducati-796-monster-abs-2011-6c990b30-service--std-diagnostics",
+      "title": "Diagnostics & Fault Codes",
+      "sourcePageStart": 217,
+      "sourcePageEnd": 217,
       "sections": [
         {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch66-overview",
-          "title": "Overview",
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch19-ecu-inputs",
+          "title": "ECU Inputs",
           "sourcePages": [
-            784,
-            785,
-            786,
-            787,
-            788,
-            789,
-            790,
-            791,
-            792,
-            793,
-            794,
-            795,
-            796,
-            797
+            217
           ]
         }
       ]
     },
     {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch67",
-      "title": "9.2 - Crankcase assembly: crankcase halves",
-      "sourcePageStart": 798,
-      "sourcePageEnd": 816,
+      "id": "ducati-796-monster-abs-2011-6c990b30-service--std-wiring-diagrams",
+      "title": "Wiring Diagrams",
+      "sourcePageStart": 156,
+      "sourcePageEnd": 198,
       "sections": [
         {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch67-overview",
-          "title": "Overview",
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch17-overview",
+          "title": "Wiring Diagram",
           "sourcePages": [
-            798,
-            799,
-            800,
-            801,
-            802,
-            803,
-            804,
-            805,
-            806,
-            807,
-            808,
-            809,
-            810,
-            811,
-            812,
-            813,
-            814,
-            815
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-796-monster-abs-2011-6c990b30-service--ch68",
-      "title": "9.3 - Crankcase assembly: crankshaft/connecting rods assembly",
-      "sourcePageStart": 816,
-      "sourcePageEnd": 827,
-      "sections": [
-        {
-          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch68-overview",
-          "title": "Overview",
-          "sourcePages": [
-            816,
-            817,
-            818,
-            819,
-            820,
-            821,
-            822,
-            823,
-            824,
-            825,
-            826
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            167,
+            168,
+            170,
+            172,
+            176,
+            177,
+            178,
+            179,
+            180,
+            183,
+            185,
+            187,
+            189,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198
           ]
         }
       ]
     }
   ],
-  "quickReference": [],
+  "quickReference": [
+    {
+      "label": "Specifications",
+      "topics": [
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch05-overview",
+          "title": "Technical Specifications",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch06-overview",
+          "title": "Dimensions",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            32,
+            33
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch08-overview",
+          "title": "Torque Settings",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Torque & Tightening",
+      "topics": [
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch08-overview",
+          "title": "Torque Settings",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Fluids & Consumables",
+      "topics": [
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch53-overview",
+          "title": "Lubrication System: Oil Pump",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            615,
+            616,
+            617,
+            618,
+            619,
+            620
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch54-overview",
+          "title": "Lubrication System: Oil Cooler",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            621,
+            622,
+            623,
+            624,
+            625,
+            626,
+            627
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch07-overview",
+          "title": "Fuel, Lubricants and Other Fluids",
+          "chapter": "Fuel, Air & Exhaust",
+          "sourcePages": [
+            34
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Maintenance",
+      "topics": [
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch11-overview",
+          "title": "Routine Maintenance Table",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            57,
+            58
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch12-overview",
+          "title": "Maintenance Operations",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch35-overview",
+          "title": "ABS Components Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            413,
+            414,
+            415,
+            507,
+            508
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch46-headlight-gearchange-y-seat",
+          "title": "Headlight Gearchange Y Seat",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            509
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch46-front-y",
+          "title": "Front Y",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            509,
+            510,
+            511,
+            512,
+            513,
+            514,
+            515,
+            516,
+            517
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch55-overview",
+          "title": "Cylinder Head Assemblies: Checks and Adjustments",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            629,
+            630,
+            631,
+            632,
+            633,
+            634,
+            635
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Special Tools",
+      "topics": [
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch09-overview",
+          "title": "Service Tools",
+          "chapter": "Special Tools & Consumables",
+          "sourcePages": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Diagnostics & DTCs",
+      "topics": [
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch28-overview",
+          "title": "Diagnostic Instruments",
+          "chapter": "Electrical System",
+          "sourcePages": [
+            305,
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312,
+            313,
+            314,
+            315,
+            316,
+            317,
+            318,
+            319,
+            320,
+            321,
+            322,
+            323,
+            324,
+            325,
+            326,
+            327,
+            328,
+            329,
+            330,
+            331,
+            332,
+            333,
+            334,
+            335,
+            336,
+            337,
+            338,
+            339,
+            340,
+            341,
+            342,
+            343,
+            344,
+            345,
+            346,
+            347,
+            348,
+            349,
+            350,
+            351,
+            352,
+            353,
+            354,
+            355,
+            356,
+            357,
+            358,
+            359,
+            360,
+            361
+          ]
+        },
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch19-ecu-inputs",
+          "title": "ECU Inputs",
+          "chapter": "Diagnostics & Fault Codes",
+          "sourcePages": [
+            217
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Wiring & Connectors",
+      "topics": [
+        {
+          "id": "ducati-796-monster-abs-2011-6c990b30-service--ch17-overview",
+          "title": "Wiring Diagram",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            167,
+            168,
+            170,
+            172,
+            176,
+            177,
+            178,
+            179,
+            180,
+            183,
+            185,
+            187,
+            189,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198
+          ]
+        }
+      ]
+    }
+  ],
   "stats": {
-    "chapters": 69,
-    "sections": 76,
+    "chapters": 17,
+    "sections": 72,
     "pages": 826,
     "figures": 1454,
     "tables": 164,
     "words": 76623
   },
   "generatedAt": "2026-12-19T23:45:05",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

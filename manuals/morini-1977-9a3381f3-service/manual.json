@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "morini-1977-9a3381f3-service--ch01",
-      "title": "Morini manual 1977",
+      "id": "morini-1977-9a3381f3-service--std-general-information",
+      "title": "General Information",
       "sourcePageStart": 1,
-      "sourcePageEnd": 57,
+      "sourcePageEnd": 56,
       "sections": [
         {
           "id": "morini-1977-9a3381f3-service--ch01-overview",
-          "title": "Overview",
+          "title": "General Information Overview",
           "sourcePages": [
             1
           ]
@@ -34,23 +34,11 @@
             3,
             4,
             5,
-            6
-          ]
-        },
-        {
-          "id": "morini-1977-9a3381f3-service--ch01-mr",
-          "title": "Mr",
-          "sourcePages": [
+            6,
             9,
             10,
             11,
-            12
-          ]
-        },
-        {
-          "id": "morini-1977-9a3381f3-service--ch01-i-f",
-          "title": "I f",
-          "sourcePages": [
+            12,
             13,
             14,
             15,
@@ -103,12 +91,13 @@
   "quickReference": [],
   "stats": {
     "chapters": 1,
-    "sections": 4,
+    "sections": 2,
     "pages": 56,
     "figures": 51,
     "tables": 0,
     "words": 6559
   },
   "generatedAt": "2026-12-03T01:54:55",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

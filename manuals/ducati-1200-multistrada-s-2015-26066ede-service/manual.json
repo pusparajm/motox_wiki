@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "ducati-1200-multistrada-s-2015-26066ede-service--ch01",
-      "title": "2015 ducati multistrada 1200S abs",
+      "id": "ducati-1200-multistrada-s-2015-26066ede-service--std-brakes",
+      "title": "Brakes",
       "sourcePageStart": 1,
-      "sourcePageEnd": 1253,
+      "sourcePageEnd": 1252,
       "sections": [
         {
           "id": "ducati-1200-multistrada-s-2015-26066ede-service--ch01-2015-ducati-multistrada-1200s-abs-workshop-manua",
-          "title": "2015 DUCATI MULTISTRADA 1200S ABS Workshop Manual",
+          "title": "2015 Ducati Multistrada 1200S ABS Workshop Manual",
           "sourcePages": [
             1,
             2,
@@ -336,13 +336,7 @@
             347,
             348,
             349,
-            350
-          ]
-        },
-        {
-          "id": "ducati-1200-multistrada-s-2015-26066ede-service--ch01-1237-4-ld-6",
-          "title": "| 1237 4 Ld 6",
-          "sourcePages": [
+            350,
             351,
             352,
             353,
@@ -1157,12 +1151,13 @@
   "quickReference": [],
   "stats": {
     "chapters": 1,
-    "sections": 2,
+    "sections": 1,
     "pages": 1252,
     "figures": 1351,
     "tables": 106,
     "words": 78270
   },
   "generatedAt": "2026-12-19T07:45:13",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

@@ -13,14 +13,539 @@
   },
   "chapters": [
     {
-      "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01",
-      "title": "Honda magna_vf750c 1994-2003",
+      "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--std-front-matter",
+      "title": "Front Matter",
+      "sourcePageStart": 282,
+      "sourcePageEnd": 303,
+      "sections": [
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-side-cover",
+          "title": "Side Cover",
+          "sourcePages": [
+            282
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-shift-cover-gasket",
+          "title": "Shift Cover Gasket",
+          "sourcePages": [
+            303
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--std-special-tools",
+      "title": "Special Tools & Consumables",
+      "sourcePageStart": 291,
+      "sourcePageEnd": 291,
+      "sections": [
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-tools",
+          "title": "Tools",
+          "sourcePages": [
+            291
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 236,
+      "sourcePageEnd": 302,
+      "sections": [
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-air-suction-valve",
+          "title": "Air Suction Valve",
+          "sourcePages": [
+            236
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-alternator",
+          "title": "Alternat",
+          "sourcePages": [
+            237
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-cam-chain",
+          "title": "Cam Chain",
+          "sourcePages": [
+            240
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-camshaft",
+          "title": "Camshaft",
+          "sourcePages": [
+            241,
+            242
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-crankcase",
+          "title": "Crankcase",
+          "sourcePages": [
+            249
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-crankshaft",
+          "title": "Crankshaft",
+          "sourcePages": [
+            250
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-cylinder-head-cover",
+          "title": "Cylinder Head Cover",
+          "sourcePages": [
+            251
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-evaporation-canister",
+          "title": "Evaporation Canister",
+          "sourcePages": [
+            252
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-front-cylinder-head",
+          "title": "Front Cylinder Head",
+          "sourcePages": [
+            256
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-rear-cylinder-head",
+          "title": "Rear Cylinder Head",
+          "sourcePages": [
+            276
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-right-crankcase-cover",
+          "title": "Right Crankcase Cover",
+          "sourcePages": [
+            280
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-cam-chain-tensioner-gaskets",
+          "title": "Cam Chain Tensioner Gaskets",
+          "sourcePages": [
+            300,
+            301,
+            302
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
+      "sourcePageStart": 271,
+      "sourcePageEnd": 273,
+      "sections": [
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-oil-pump",
+          "title": "Oil Pump",
+          "sourcePages": [
+            271
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-pedal",
+          "title": "Pedal",
+          "sourcePages": [
+            272
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-pulse-generator",
+          "title": "Pulse Generat",
+          "sourcePages": [
+            273
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--std-cooling-system",
+      "title": "Cooling System",
+      "sourcePageStart": 274,
+      "sourcePageEnd": 295,
+      "sections": [
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-radiator",
+          "title": "Radiator",
+          "sourcePages": [
+            274
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-water-pump",
+          "title": "Water Pump",
+          "sourcePages": [
+            295
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
+      "sourcePageStart": 235,
+      "sourcePageEnd": 261,
+      "sections": [
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-air-cleaner",
+          "title": "Air Cleaner",
+          "sourcePages": [
+            235
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-carburetor-assembly",
+          "title": "Carburettor Assembly",
+          "sourcePages": [
+            243,
+            244
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-carburetor-components",
+          "title": "Carburettor Components",
+          "sourcePages": [
+            245
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-carburetor-side-cover",
+          "title": "Carburettor Side Cover",
+          "sourcePages": [
+            246
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-caution-label",
+          "title": "Caution Label",
+          "sourcePages": [
+            247
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-fuel-tank",
+          "title": "Fuel Tank",
+          "sourcePages": [
+            260
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-gasket-kit-a",
+          "title": "Gasket Kit a",
+          "sourcePages": [
+            261
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 248,
+      "sourcePageEnd": 306,
+      "sections": [
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-clutch",
+          "title": "Clutch",
+          "sourcePages": [
+            248
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-gearshift-drum",
+          "title": "Gearshift Drum",
+          "sourcePages": [
+            262
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-swingarm-drive-chain",
+          "title": "Swingarm @ Drive Chain",
+          "sourcePages": [
+            289
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-transmission",
+          "title": "Transmission",
+          "sourcePages": [
+            292
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-sprocket-cover-gasket",
+          "title": "Sprocket Cover Gasket",
+          "sourcePages": [
+            304,
+            305,
+            306
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 239,
+      "sourcePageEnd": 281,
+      "sections": [
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-bikini-cowl",
+          "title": "Bikini Cowl",
+          "sourcePages": [
+            239
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-frame",
+          "title": "Frame",
+          "sourcePages": [
+            253
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-front-fender",
+          "title": "Front Fender",
+          "sourcePages": [
+            257
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-rear-fender",
+          "title": "Rear Fender",
+          "sourcePages": [
+            277
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-seat",
+          "title": "Seat",
+          "sourcePages": [
+            281
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--std-suspension",
+      "title": "Suspension",
+      "sourcePageStart": 258,
+      "sourcePageEnd": 278,
+      "sections": [
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-front-fork",
+          "title": "Front Fork",
+          "sourcePages": [
+            258
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-rear-shock-absorber",
+          "title": "Rear Shock Absorber",
+          "sourcePages": [
+            278
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--std-steering-controls",
+      "title": "Steering & Controls",
+      "sourcePageStart": 263,
+      "sourcePageEnd": 288,
+      "sections": [
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-handle-switch-cables",
+          "title": "Handle Switch Cables",
+          "sourcePages": [
+            263
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-handlebar",
+          "title": "Handlebar",
+          "sourcePages": [
+            264
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-steering-stem",
+          "title": "Steering Stem",
+          "sourcePages": [
+            287
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-step",
+          "title": "Step",
+          "sourcePages": [
+            288
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--std-wheels-tyres",
+      "title": "Wheels & Tyres",
+      "sourcePageStart": 259,
+      "sourcePageEnd": 279,
+      "sections": [
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-front-wheel",
+          "title": "Front Wheel",
+          "sourcePages": [
+            259
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-rear-wheel",
+          "title": "Rear Wheel",
+          "sourcePages": [
+            279
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--std-brakes",
+      "title": "Brakes",
+      "sourcePageStart": 254,
+      "sourcePageEnd": 275,
+      "sections": [
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-front-brake-caliper",
+          "title": "Front Brake Caliper",
+          "sourcePages": [
+            254
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-front-brake-master-cylinder",
+          "title": "Front Brake Master Cylinder",
+          "sourcePages": [
+            255
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-rear-brake-panel",
+          "title": "Rear Brake Panel",
+          "sourcePages": [
+            275
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 238,
+      "sourcePageEnd": 299,
+      "sections": [
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-battery",
+          "title": "Battery",
+          "sourcePages": [
+            238
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-headlight",
+          "title": "Headlight",
+          "sourcePages": [
+            265,
+            266,
+            267,
+            268,
+            269,
+            270
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-speedometer-tachometer",
+          "title": "Speedometer Tachometer",
+          "sourcePages": [
+            283,
+            284,
+            285
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-starting-motor",
+          "title": "Starting Mot",
+          "sourcePages": [
+            286
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-taillight",
+          "title": "Taillight",
+          "sourcePages": [
+            290
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-turn-signal",
+          "title": "Turn Signal",
+          "sourcePages": [
+            293
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-water-pipe",
+          "title": "Water Pipe",
+          "sourcePages": [
+            294
+          ]
+        },
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-alternator-cover-gasket",
+          "title": "Alternator Cover Gasket",
+          "sourcePages": [
+            299
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--std-wiring-diagrams",
+      "title": "Wiring Diagrams",
+      "sourcePageStart": 296,
+      "sourcePageEnd": 297,
+      "sections": [
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-wire-harness",
+          "title": "Wire Harness",
+          "sourcePages": [
+            296,
+            297
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--std-appendix-index",
+      "title": "Appendix & Index",
       "sourcePageStart": 1,
-      "sourcePageEnd": 307,
+      "sourcePageEnd": 298,
       "sections": [
         {
           "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-overview",
-          "title": "Overview",
+          "title": "Appendix & Index Overview",
           "sourcePages": [
             1,
             2,
@@ -259,459 +784,16 @@
         },
         {
           "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-23-appendix-part-numbers",
-          "title": "23. Appendix: Part Numbers",
+          "title": "Appendix: Part Numbers",
           "sourcePages": [
             234
           ]
         },
         {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-air-cleaner",
-          "title": "Air Cleaner",
-          "sourcePages": [
-            235
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-air-suction-valve",
-          "title": "Air Suction Valve",
-          "sourcePages": [
-            236
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-alternator",
-          "title": "Alternator",
-          "sourcePages": [
-            237
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-battery",
-          "title": "Battery",
-          "sourcePages": [
-            238
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-bikini-cowl",
-          "title": "Bikini Cowl",
-          "sourcePages": [
-            239
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-cam-chain",
-          "title": "Cam Chain",
-          "sourcePages": [
-            240
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-camshaft",
-          "title": "Camshaft",
-          "sourcePages": [
-            241,
-            242
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-carburetor-assembly",
-          "title": "Carburetor Assembly",
-          "sourcePages": [
-            243,
-            244
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-carburetor-components",
-          "title": "Carburetor Components",
-          "sourcePages": [
-            245
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-carburetor-side-cover",
-          "title": "Carburetor Side Cover",
-          "sourcePages": [
-            246
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-caution-label",
-          "title": "Caution Label",
-          "sourcePages": [
-            247
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-clutch",
-          "title": "Clutch",
-          "sourcePages": [
-            248
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-crankcase",
-          "title": "Crankcase",
-          "sourcePages": [
-            249
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-crankshaft",
-          "title": "Crankshaft",
-          "sourcePages": [
-            250
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-cylinder-head-cover",
-          "title": "Cylinder Head Cover",
-          "sourcePages": [
-            251
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-evaporation-canister",
-          "title": "Evaporation Canister",
-          "sourcePages": [
-            252
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-frame",
-          "title": "Frame",
-          "sourcePages": [
-            253
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-front-brake-caliper",
-          "title": "Front Brake Caliper",
-          "sourcePages": [
-            254
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-front-brake-master-cylinder",
-          "title": "Front Brake Master Cylinder",
-          "sourcePages": [
-            255
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-front-cylinder-head",
-          "title": "Front Cylinder Head",
-          "sourcePages": [
-            256
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-front-fender",
-          "title": "Front Fender",
-          "sourcePages": [
-            257
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-front-fork",
-          "title": "Front Fork",
-          "sourcePages": [
-            258
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-front-wheel",
-          "title": "Front Wheel",
-          "sourcePages": [
-            259
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-fuel-tank",
-          "title": "Fuel Tank",
-          "sourcePages": [
-            260
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-gasket-kit-a",
-          "title": "Gasket Kit A",
-          "sourcePages": [
-            261
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-gearshift-drum",
-          "title": "Gearshift Drum",
-          "sourcePages": [
-            262
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-handle-switch-cables",
-          "title": "Handle Switch Cables",
-          "sourcePages": [
-            263
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-handlebar",
-          "title": "Handlebar",
-          "sourcePages": [
-            264
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-headlight",
-          "title": "Headlight",
-          "sourcePages": [
-            265
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-mark-vf750c-1994-1997",
-          "title": "Mark VF750C (1994-1997)",
-          "sourcePages": [
-            266
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-mark-vf750c-1998-2003",
-          "title": "Mark VF750C (1998-2003)",
-          "sourcePages": [
-            267
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-mark-vf750cd-1996-1997",
-          "title": "Mark VF750CD (1996-1997)",
-          "sourcePages": [
-            268
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-mark-vf750c2-1998-2000",
-          "title": "Mark VF750C2 (1998-2000)",
-          "sourcePages": [
-            269,
-            270
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-oil-pump",
-          "title": "Oil Pump",
-          "sourcePages": [
-            271
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-pedal",
-          "title": "Pedal",
-          "sourcePages": [
-            272
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-pulse-generator",
-          "title": "Pulse Generator",
-          "sourcePages": [
-            273
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-radiator",
-          "title": "Radiator",
-          "sourcePages": [
-            274
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-rear-brake-panel",
-          "title": "Rear Brake Panel",
-          "sourcePages": [
-            275
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-rear-cylinder-head",
-          "title": "Rear Cylinder Head",
-          "sourcePages": [
-            276
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-rear-fender",
-          "title": "Rear Fender",
-          "sourcePages": [
-            277
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-rear-shock-absorber",
-          "title": "Rear Shock Absorber",
-          "sourcePages": [
-            278
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-rear-wheel",
-          "title": "Rear Wheel",
-          "sourcePages": [
-            279
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-right-crankcase-cover",
-          "title": "Right Crankcase Cover",
-          "sourcePages": [
-            280
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-seat",
-          "title": "Seat",
-          "sourcePages": [
-            281
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-side-cover",
-          "title": "Side Cover",
-          "sourcePages": [
-            282
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-speedometer-tachometer",
-          "title": "Speedometer Tachometer",
-          "sourcePages": [
-            283,
-            284
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-stand",
-          "title": "Stand",
-          "sourcePages": [
-            285
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-starting-motor",
-          "title": "Starting Motor",
-          "sourcePages": [
-            286
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-steering-stem",
-          "title": "Steering Stem",
-          "sourcePages": [
-            287
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-step",
-          "title": "Step",
-          "sourcePages": [
-            288
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-swingarm-drive-chain",
-          "title": "Swingarm @ Drive Chain",
-          "sourcePages": [
-            289
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-taillight",
-          "title": "Taillight",
-          "sourcePages": [
-            290
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-tools",
-          "title": "Tools",
-          "sourcePages": [
-            291
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-transmission",
-          "title": "Transmission",
-          "sourcePages": [
-            292
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-turn-signal",
-          "title": "Turn Signal",
-          "sourcePages": [
-            293
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-water-pipe",
-          "title": "Water Pipe",
-          "sourcePages": [
-            294
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-water-pump",
-          "title": "Water Pump",
-          "sourcePages": [
-            295
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-wire-harness",
-          "title": "Wire Harness",
-          "sourcePages": [
-            296,
-            297
-          ]
-        },
-        {
           "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-24-appendix-gasket-diagrams",
-          "title": "24. Appendix: Gasket Diagrams",
+          "title": "Appendix: Gasket Diagrams",
           "sourcePages": [
             298
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-alternator-cover-gasket",
-          "title": "Alternator Cover Gasket",
-          "sourcePages": [
-            299
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-cam-chain-tensioner-gaskets",
-          "title": "Cam Chain Tensioner Gaskets",
-          "sourcePages": [
-            300,
-            301,
-            302
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-shift-cover-gasket",
-          "title": "Shift Cover Gasket",
-          "sourcePages": [
-            303
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-sprocket-cover-gasket",
-          "title": "Sprocket Cover Gasket",
-          "sourcePages": [
-            304,
-            305,
-            306
           ]
         }
       ]
@@ -724,7 +806,7 @@
         {
           "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-oil-pump",
           "title": "Oil Pump",
-          "chapter": "Honda magna_vf750c 1994-2003",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             271
           ]
@@ -737,22 +819,37 @@
         {
           "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-tools",
           "title": "Tools",
-          "chapter": "Honda magna_vf750c 1994-2003",
+          "chapter": "Special Tools & Consumables",
           "sourcePages": [
             291
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Wiring & Connectors",
+      "topics": [
+        {
+          "id": "honda-magna-vf750c-1994-2003-9eaeeed2-service--ch01-wire-harness",
+          "title": "Wire Harness",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            296,
+            297
           ]
         }
       ]
     }
   ],
   "stats": {
-    "chapters": 1,
-    "sections": 65,
+    "chapters": 15,
+    "sections": 60,
     "pages": 306,
     "figures": 303,
     "tables": 162,
     "words": 25931
   },
   "generatedAt": "2026-12-02T06:36:06",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

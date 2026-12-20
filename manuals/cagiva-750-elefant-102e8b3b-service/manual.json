@@ -13,21 +13,14 @@
   },
   "chapters": [
     {
-      "id": "cagiva-750-elefant-102e8b3b-service--ch01",
-      "title": "Cagiva 750 Elefant Workshop Service Repair Manual",
+      "id": "cagiva-750-elefant-102e8b3b-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
       "sourcePageStart": 1,
-      "sourcePageEnd": 211,
+      "sourcePageEnd": 160,
       "sections": [
         {
           "id": "cagiva-750-elefant-102e8b3b-service--ch01-manuale-d-officina-workshop-manual",
           "title": "Manuale D'officina Workshop Manual",
-          "sourcePages": [
-            1
-          ]
-        },
-        {
-          "id": "cagiva-750-elefant-102e8b3b-service--ch01-werkstatthandbuch-manual-de-oficina",
-          "title": "Werkstatthandbuch Manual De Oficina",
           "sourcePages": [
             1
           ]
@@ -114,7 +107,7 @@
         },
         {
           "id": "cagiva-750-elefant-102e8b3b-service--ch01-4-revision-motor",
-          "title": "> 4 Revision Motor",
+          "title": "> 4 Revision Mot",
           "sourcePages": [
             69
           ]
@@ -136,65 +129,10 @@
           "title": "Motoruberholung",
           "sourcePages": [
             76,
-            77
-          ]
-        },
-        {
-          "id": "cagiva-750-elefant-102e8b3b-service--ch01-revision-moteur",
-          "title": "Revision Moteur @",
-          "sourcePages": [
-            78
-          ]
-        },
-        {
-          "id": "cagiva-750-elefant-102e8b3b-service--ch01-motoruberholung-2",
-          "title": "Motoruberholung",
-          "sourcePages": [
-            79
-          ]
-        },
-        {
-          "id": "cagiva-750-elefant-102e8b3b-service--ch01-revision-moteur-2",
-          "title": "Revision Moteur @",
-          "sourcePages": [
-            80
-          ]
-        },
-        {
-          "id": "cagiva-750-elefant-102e8b3b-service--ch01-motoruberholung-3",
-          "title": "Motoruberholung",
-          "sourcePages": [
-            81
-          ]
-        },
-        {
-          "id": "cagiva-750-elefant-102e8b3b-service--ch01-revision-moteur-3",
-          "title": "(revision Moteur @)",
-          "sourcePages": [
-            82
-          ]
-        },
-        {
-          "id": "cagiva-750-elefant-102e8b3b-service--ch01-revision-motor-4",
-          "title": "Revision Motor > 4",
-          "sourcePages": [
+            77,
+            79,
+            81,
             82,
-            83,
-            84,
-            85
-          ]
-        },
-        {
-          "id": "cagiva-750-elefant-102e8b3b-service--ch01-revision-moteur-4",
-          "title": "Revision Moteur",
-          "sourcePages": [
-            86
-          ]
-        },
-        {
-          "id": "cagiva-750-elefant-102e8b3b-service--ch01-motoruberholung-4",
-          "title": "« Motoruberholung",
-          "sourcePages": [
             87,
             88,
             89,
@@ -205,9 +143,22 @@
           ]
         },
         {
-          "id": "cagiva-750-elefant-102e8b3b-service--ch01-revision-motor-4-2",
+          "id": "cagiva-750-elefant-102e8b3b-service--ch01-revision-moteur",
+          "title": "Revision Moteur @",
+          "sourcePages": [
+            78,
+            80,
+            86
+          ]
+        },
+        {
+          "id": "cagiva-750-elefant-102e8b3b-service--ch01-revision-motor-4",
           "title": "Revision Motor > 4",
           "sourcePages": [
+            82,
+            83,
+            84,
+            85,
             94,
             95,
             96,
@@ -218,30 +169,12 @@
             101,
             102,
             103,
-            104
-          ]
-        },
-        {
-          "id": "cagiva-750-elefant-102e8b3b-service--ch01-0-012-xa",
-          "title": "(0.012) Xa",
-          "sourcePages": [
+            104,
             105,
-            106
-          ]
-        },
-        {
-          "id": "cagiva-750-elefant-102e8b3b-service--ch01-1-030-n",
-          "title": "1.030 N",
-          "sourcePages": [
+            106,
             107,
             108,
-            109
-          ]
-        },
-        {
-          "id": "cagiva-750-elefant-102e8b3b-service--ch01-revision-motor-4-3",
-          "title": "Revision Motor » 4",
-          "sourcePages": [
+            109,
             110
           ]
         },
@@ -300,7 +233,15 @@
             159,
             160
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "cagiva-750-elefant-102e8b3b-service--std-suspension",
+      "title": "Suspension",
+      "sourcePageStart": 161,
+      "sourcePageEnd": 210,
+      "sections": [
         {
           "id": "cagiva-750-elefant-102e8b3b-service--ch01-sospensioni-e-ruote",
           "title": "% Sospensioni E Ruote",
@@ -362,13 +303,14 @@
   ],
   "quickReference": [],
   "stats": {
-    "chapters": 1,
-    "sections": 21,
+    "chapters": 2,
+    "sections": 10,
     "pages": 210,
     "figures": 203,
     "tables": 0,
     "words": 90545
   },
   "generatedAt": "2026-12-01T09:25:06",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

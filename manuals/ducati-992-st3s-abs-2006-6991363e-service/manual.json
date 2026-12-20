@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--front-matter",
+      "id": "ducati-992-st3s-abs-2006-6991363e-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
-      "sourcePageEnd": 15,
+      "sourcePageEnd": 28,
       "sections": [
         {
           "id": "ducati-992-st3s-abs-2006-6991363e-service--ch00-front-matter",
-          "title": "Front Matter",
+          "title": "Front Matter Overview",
           "sourcePages": [
             4,
             5,
@@ -32,34 +32,18 @@
             11,
             14
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch01",
-      "title": "1 - How to use this manual",
-      "sourcePageStart": 15,
-      "sourcePageEnd": 17,
-      "sections": [
+        },
         {
           "id": "ducati-992-st3s-abs-2006-6991363e-service--ch01-overview",
-          "title": "Overview",
+          "title": "How to Use This Manual",
           "sourcePages": [
             15,
             16
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch02",
-      "title": "2 - Symbols - Abbreviations - References",
-      "sourcePageStart": 17,
-      "sourcePageEnd": 22,
-      "sections": [
+        },
         {
           "id": "ducati-992-st3s-abs-2006-6991363e-service--ch02-overview",
-          "title": "Overview",
+          "title": "Bols - Abbreviations - References",
           "sourcePages": [
             17,
             18,
@@ -67,18 +51,10 @@
             20,
             21
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch03",
-      "title": "3 - Dangerous products - Warnings",
-      "sourcePageStart": 22,
-      "sourcePageEnd": 29,
-      "sections": [
+        },
         {
           "id": "ducati-992-st3s-abs-2006-6991363e-service--ch03-overview",
-          "title": "Overview",
+          "title": "Dangerous Products - Warnings",
           "sourcePages": [
             22,
             23,
@@ -91,14 +67,14 @@
       ]
     },
     {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch04",
-      "title": "1 - Identification data",
+      "id": "ducati-992-st3s-abs-2006-6991363e-service--std-general-information",
+      "title": "General Information",
       "sourcePageStart": 29,
-      "sourcePageEnd": 40,
+      "sourcePageEnd": 382,
       "sections": [
         {
           "id": "ducati-992-st3s-abs-2006-6991363e-service--ch04-overview",
-          "title": "Overview",
+          "title": "Identification Data",
           "sourcePages": [
             29,
             30,
@@ -112,18 +88,58 @@
             38,
             39
           ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch34-overview",
+          "title": "System Components",
+          "sourcePages": [
+            264,
+            265,
+            266,
+            267,
+            268,
+            269,
+            270,
+            271,
+            272,
+            273,
+            274,
+            370,
+            371,
+            372,
+            373,
+            374,
+            375,
+            376,
+            377,
+            378,
+            379,
+            380,
+            381,
+            382
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch35-overview",
+          "title": "Maintenance of ABS System Components",
+          "sourcePages": [
+            275,
+            276,
+            277,
+            278
+          ]
         }
       ]
     },
     {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch05",
-      "title": "1.1 - Technical data",
+      "id": "ducati-992-st3s-abs-2006-6991363e-service--std-specifications",
+      "title": "Specifications & Torque Data",
       "sourcePageStart": 40,
-      "sourcePageEnd": 47,
+      "sourcePageEnd": 64,
       "sections": [
         {
           "id": "ducati-992-st3s-abs-2006-6991363e-service--ch05-overview",
-          "title": "Overview",
+          "title": "Technical Data",
           "sourcePages": [
             40,
             41,
@@ -133,56 +149,17 @@
             45,
             46
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch06",
-      "title": "1.2 - Overall dimensions (mm)",
-      "sourcePageStart": 47,
-      "sourcePageEnd": 48,
-      "sections": [
+        },
         {
           "id": "ducati-992-st3s-abs-2006-6991363e-service--ch06-overview",
-          "title": "Overview",
+          "title": "Overall Dimensions (MM)",
           "sourcePages": [
             47
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch07",
-      "title": "2 - Fuel, lubricants and other fluids",
-      "sourcePageStart": 48,
-      "sourcePageEnd": 57,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch07-overview",
-          "title": "Overview",
-          "sourcePages": [
-            48,
-            49,
-            50,
-            51,
-            52,
-            53,
-            54,
-            55,
-            56
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch08",
-      "title": "3 - Torque settings",
-      "sourcePageStart": 57,
-      "sourcePageEnd": 65,
-      "sections": [
+        },
         {
           "id": "ducati-992-st3s-abs-2006-6991363e-service--ch08-overview",
-          "title": "Overview",
+          "title": "Torque Settings",
           "sourcePages": [
             57,
             58,
@@ -197,14 +174,14 @@
       ]
     },
     {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch09",
-      "title": "4 - Service tools",
+      "id": "ducati-992-st3s-abs-2006-6991363e-service--std-special-tools",
+      "title": "Special Tools & Consumables",
       "sourcePageStart": 65,
-      "sourcePageEnd": 75,
+      "sourcePageEnd": 74,
       "sections": [
         {
           "id": "ducati-992-st3s-abs-2006-6991363e-service--ch09-overview",
-          "title": "Overview",
+          "title": "Service Tools",
           "sourcePages": [
             65,
             66,
@@ -220,62 +197,38 @@
       ]
     },
     {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch10",
-      "title": "1 - Preliminary checks",
+      "id": "ducati-992-st3s-abs-2006-6991363e-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
       "sourcePageStart": 75,
-      "sourcePageEnd": 78,
+      "sourcePageEnd": 480,
       "sections": [
         {
           "id": "ducati-992-st3s-abs-2006-6991363e-service--ch10-overview",
-          "title": "Overview",
+          "title": "Preliminary Checks",
           "sourcePages": [
             75,
             76,
             77
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch11",
-      "title": "2 - Starting - Engine warmup",
-      "sourcePageStart": 78,
-      "sourcePageEnd": 80,
-      "sections": [
+        },
         {
           "id": "ducati-992-st3s-abs-2006-6991363e-service--ch11-overview",
-          "title": "Overview",
+          "title": "Starting - Engine Warmup",
           "sourcePages": [
             78,
             79
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch12",
-      "title": "3 - Routine maintenance table",
-      "sourcePageStart": 80,
-      "sourcePageEnd": 81,
-      "sections": [
+        },
         {
           "id": "ducati-992-st3s-abs-2006-6991363e-service--ch12-overview",
-          "title": "Overview",
+          "title": "Routine Maintenance Table",
           "sourcePages": [
             80
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch13",
-      "title": "4 - Maintenance operations",
-      "sourcePageStart": 81,
-      "sourcePageEnd": 114,
-      "sections": [
+        },
         {
           "id": "ducati-992-st3s-abs-2006-6991363e-service--ch13-overview",
-          "title": "Overview",
+          "title": "Maintenance Operations",
           "sourcePages": [
             81,
             82,
@@ -311,18 +264,791 @@
             112,
             113
           ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch40-overview",
+          "title": "Checking the Frame",
+          "sourcePages": [
+            301,
+            302,
+            303,
+            304,
+            305,
+            306
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch62-overview",
+          "title": "Head Assembly: Checks and Adjustments",
+          "sourcePages": [
+            452,
+            453,
+            454,
+            455,
+            456,
+            457,
+            458
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch63-overview",
+          "title": "Head Assembly: Side Covers / Timing System",
+          "sourcePages": [
+            459,
+            460,
+            461,
+            462,
+            463,
+            464,
+            465,
+            466,
+            467,
+            468,
+            469,
+            470
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch64-overview",
+          "title": "Head Assembly: Camshafts",
+          "sourcePages": [
+            471,
+            472,
+            473,
+            474,
+            475,
+            476,
+            477,
+            478,
+            479,
+            480
+          ]
         }
       ]
     },
     {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch14",
-      "title": "5 - Diagnostic instruments",
+      "id": "ducati-992-st3s-abs-2006-6991363e-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 405,
+      "sourcePageEnd": 596,
+      "sections": [
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch55-overview",
+          "title": "Removing - Reassembling the Complete Engine",
+          "sourcePages": [
+            405,
+            406,
+            407,
+            408,
+            409
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch65-overview",
+          "title": "Head Assembly: Valves - Rocker Arms",
+          "sourcePages": [
+            481,
+            482,
+            483,
+            484,
+            485,
+            486,
+            487,
+            488,
+            489,
+            490,
+            491,
+            492,
+            493,
+            494,
+            495,
+            496,
+            497,
+            498,
+            499,
+            500,
+            501
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch66-overview",
+          "title": "Cylinders / Pistons Assy",
+          "sourcePages": [
+            502,
+            503,
+            504,
+            505,
+            506,
+            507,
+            508,
+            509,
+            510,
+            511,
+            512
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch73-overview",
+          "title": "Crankcase Unit: External Components",
+          "sourcePages": [
+            561,
+            562,
+            563,
+            564,
+            565,
+            566
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch74-overview",
+          "title": "Crankcase Assembly: Crankcase Halves",
+          "sourcePages": [
+            567,
+            568,
+            569,
+            570,
+            571,
+            572,
+            573,
+            574,
+            575,
+            576,
+            577,
+            578,
+            579,
+            580,
+            581,
+            582,
+            583,
+            584
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch75-overview",
+          "title": "Crankcase Assembly: Connecting Rods",
+          "sourcePages": [
+            585,
+            586,
+            587,
+            588,
+            589,
+            590,
+            591,
+            592,
+            593,
+            595,
+            596
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-992-st3s-abs-2006-6991363e-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
+      "sourcePageStart": 410,
+      "sourcePageEnd": 429,
+      "sections": [
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch56-overview",
+          "title": "Lubrication System: Oil Pump",
+          "sourcePages": [
+            410,
+            411,
+            412,
+            413,
+            414,
+            415,
+            416
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch57-overview",
+          "title": "Lubrication System: Oil Cooler",
+          "sourcePages": [
+            417,
+            418,
+            419,
+            420,
+            421,
+            422,
+            423,
+            424,
+            425
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch58-overview",
+          "title": "Lubrication System: Oil Breather Tank",
+          "sourcePages": [
+            426,
+            427,
+            428,
+            429
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-992-st3s-abs-2006-6991363e-service--std-cooling-system",
+      "title": "Cooling System",
+      "sourcePageStart": 430,
+      "sourcePageEnd": 451,
+      "sections": [
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch59-overview",
+          "title": "Cooling System: Tank",
+          "sourcePages": [
+            430,
+            431,
+            432,
+            433
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch60-overview",
+          "title": "Cooling System: Radiat",
+          "sourcePages": [
+            434,
+            435,
+            436,
+            437,
+            438,
+            439,
+            440,
+            441,
+            442,
+            443,
+            444
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch61-overview",
+          "title": "Cooling System: Coolant Pump",
+          "sourcePages": [
+            445,
+            446,
+            447,
+            448,
+            449,
+            450,
+            451
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-992-st3s-abs-2006-6991363e-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
+      "sourcePageStart": 48,
+      "sourcePageEnd": 360,
+      "sections": [
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch07-overview",
+          "title": "Fuel, Lubricants and Other Fluids",
+          "sourcePages": [
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch42-overview",
+          "title": "Description of Fuel System",
+          "sourcePages": [
+            313,
+            314
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch43-overview",
+          "title": "Fuel Tank",
+          "sourcePages": [
+            315,
+            316,
+            317,
+            318,
+            319,
+            320,
+            321,
+            322,
+            323
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch44-overview",
+          "title": "Fuel Pump",
+          "sourcePages": [
+            324,
+            325,
+            326
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch45-overview",
+          "title": "Fuel Filter",
+          "sourcePages": [
+            327,
+            328
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch47-overview",
+          "title": "Throttle Body",
+          "sourcePages": [
+            331,
+            332,
+            333,
+            334,
+            335,
+            336,
+            337,
+            338
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch48-overview",
+          "title": "Air Filter",
+          "sourcePages": [
+            339,
+            340,
+            341,
+            342,
+            343,
+            344,
+            345
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch49-overview",
+          "title": "Exhaust System",
+          "sourcePages": [
+            346,
+            347,
+            348,
+            349,
+            350,
+            351
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch50-overview",
+          "title": "Active Carbon Evaporative Emissions Canister (for US Versions Only)",
+          "sourcePages": [
+            352,
+            353,
+            354,
+            355,
+            356,
+            357,
+            358,
+            359,
+            360
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-992-st3s-abs-2006-6991363e-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 180,
+      "sourcePageEnd": 549,
+      "sections": [
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch20-overview",
+          "title": "Clutch Hydraulic Control",
+          "sourcePages": [
+            180,
+            181,
+            182,
+            183,
+            184
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch32-overview",
+          "title": "Final Drive",
+          "sourcePages": [
+            250,
+            251,
+            252,
+            253,
+            254
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch67-overview",
+          "title": "Clutch Assembly: Clutch",
+          "sourcePages": [
+            513,
+            514,
+            515,
+            516,
+            517,
+            518,
+            519,
+            520,
+            521
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch68-overview",
+          "title": "Clutch Assembly: Clutch Cover",
+          "sourcePages": [
+            522,
+            523,
+            524,
+            525,
+            526
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch69-overview",
+          "title": "Clutch Assembly: Primary Drive Gears",
+          "sourcePages": [
+            527,
+            528,
+            529,
+            530,
+            531,
+            532
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch70-overview",
+          "title": "Gearbox: Levers",
+          "sourcePages": [
+            533,
+            534,
+            535,
+            536
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch71-overview",
+          "title": "Gearbox: Gearbox Shafts",
+          "sourcePages": [
+            537,
+            538,
+            539,
+            540,
+            541,
+            542,
+            543,
+            544,
+            545,
+            546,
+            547,
+            548,
+            549
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-992-st3s-abs-2006-6991363e-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 157,
+      "sourcePageEnd": 312,
+      "sections": [
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch16-overview",
+          "title": "Fairing",
+          "sourcePages": [
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch17-overview",
+          "title": "Seat Cowling",
+          "sourcePages": [
+            165,
+            166,
+            167,
+            168,
+            169,
+            170
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch18-overview",
+          "title": "Front Mudguard",
+          "sourcePages": [
+            171,
+            173,
+            174
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch24-overview",
+          "title": "Seat Lock",
+          "sourcePages": [
+            197,
+            198,
+            199,
+            200,
+            201
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch38-overview",
+          "title": "Footrest Brackets",
+          "sourcePages": [
+            292,
+            293,
+            294,
+            295,
+            296
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch39-overview",
+          "title": "Stands",
+          "sourcePages": [
+            297,
+            298,
+            299,
+            300
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch41-overview",
+          "title": "Tail Light and Number Plate Holder",
+          "sourcePages": [
+            307,
+            308,
+            309,
+            310,
+            311,
+            312
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-992-st3s-abs-2006-6991363e-service--std-suspension",
+      "title": "Suspension",
+      "sourcePageStart": 207,
+      "sourcePageEnd": 249,
+      "sections": [
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch26-overview",
+          "title": "Front Forks",
+          "sourcePages": [
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch29-overview",
+          "title": "Swingarm",
+          "sourcePages": [
+            231,
+            232,
+            233,
+            234,
+            235,
+            236
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch31-overview",
+          "title": "Rear Suspension",
+          "sourcePages": [
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-992-st3s-abs-2006-6991363e-service--std-steering-controls",
+      "title": "Steering & Controls",
+      "sourcePageStart": 175,
+      "sourcePageEnd": 291,
+      "sections": [
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch19-overview",
+          "title": "Throttle Twistgrip",
+          "sourcePages": [
+            175,
+            176,
+            177,
+            178,
+            179
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch36-overview",
+          "title": "Handlebar",
+          "sourcePages": [
+            279,
+            280,
+            281,
+            282,
+            283,
+            284
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch37-overview",
+          "title": "Steering",
+          "sourcePages": [
+            285,
+            286,
+            287,
+            288,
+            289,
+            290,
+            291
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-992-st3s-abs-2006-6991363e-service--std-wheels-tyres",
+      "title": "Wheels & Tyres",
+      "sourcePageStart": 202,
+      "sourcePageEnd": 230,
+      "sections": [
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch25-overview",
+          "title": "Front Wheel",
+          "sourcePages": [
+            202,
+            203,
+            204,
+            205,
+            206
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch28-overview",
+          "title": "Rear Wheel",
+          "sourcePages": [
+            225,
+            226,
+            227,
+            228,
+            229,
+            230
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-992-st3s-abs-2006-6991363e-service--std-brakes",
+      "title": "Brakes",
+      "sourcePageStart": 185,
+      "sourcePageEnd": 263,
+      "sections": [
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch21-overview",
+          "title": "Front Brake Control",
+          "sourcePages": [
+            185,
+            186,
+            187,
+            188,
+            189
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch22-overview",
+          "title": "Rear Brake Control",
+          "sourcePages": [
+            190,
+            191,
+            192,
+            193,
+            194
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch23-overview",
+          "title": "Gearchange Mechanism",
+          "sourcePages": [
+            195,
+            196
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch27-overview",
+          "title": "Hydraulic Front Brake",
+          "sourcePages": [
+            218,
+            219,
+            220,
+            221,
+            222,
+            223,
+            224
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch30-overview",
+          "title": "Rear Hydraulic Brake",
+          "sourcePages": [
+            237,
+            238,
+            239,
+            240
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch33-overview",
+          "title": "ABS System",
+          "sourcePages": [
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-992-st3s-abs-2006-6991363e-service--std-electrical-system",
+      "title": "Electrical System",
       "sourcePageStart": 114,
-      "sourcePageEnd": 147,
+      "sourcePageEnd": 683,
       "sections": [
         {
           "id": "ducati-992-st3s-abs-2006-6991363e-service--ch14-overview",
-          "title": "Overview",
+          "title": "Diagnostic Instruments",
           "sourcePages": [
             114,
             115,
@@ -355,20 +1081,15 @@
             142,
             143,
             145,
-            146
+            146,
+            668,
+            669,
+            670
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch15",
-      "title": "1 - Headlight shell - Rear-view mirrors",
-      "sourcePageStart": 147,
-      "sourcePageEnd": 157,
-      "sections": [
+        },
         {
           "id": "ducati-992-st3s-abs-2006-6991363e-service--ch15-overview",
-          "title": "Overview",
+          "title": "Headlight Shell - Rear-View Mirrors",
           "sourcePages": [
             147,
             148,
@@ -381,711 +1102,18 @@
             155,
             156
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch16",
-      "title": "2 - Fairings",
-      "sourcePageStart": 157,
-      "sourcePageEnd": 165,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch16-overview",
-          "title": "Overview",
-          "sourcePages": [
-            157,
-            158,
-            159,
-            160,
-            161,
-            162,
-            163,
-            164
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch17",
-      "title": "3 - Seat cowling",
-      "sourcePageStart": 165,
-      "sourcePageEnd": 171,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch17-overview",
-          "title": "Overview",
-          "sourcePages": [
-            165,
-            166,
-            167,
-            168,
-            169,
-            170
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch18",
-      "title": "4 - Front mudguard",
-      "sourcePageStart": 171,
-      "sourcePageEnd": 175,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch18-overview",
-          "title": "Overview",
-          "sourcePages": [
-            171,
-            173,
-            174
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch19",
-      "title": "1 - Throttle twistgrip",
-      "sourcePageStart": 175,
-      "sourcePageEnd": 180,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch19-overview",
-          "title": "Overview",
-          "sourcePages": [
-            175,
-            176,
-            177,
-            178,
-            179
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch20",
-      "title": "2 - Clutch hydraulic control",
-      "sourcePageStart": 180,
-      "sourcePageEnd": 185,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch20-overview",
-          "title": "Overview",
-          "sourcePages": [
-            180,
-            181,
-            182,
-            183,
-            184
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch21",
-      "title": "3 - Front brake control",
-      "sourcePageStart": 185,
-      "sourcePageEnd": 190,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch21-overview",
-          "title": "Overview",
-          "sourcePages": [
-            185,
-            186,
-            187,
-            188,
-            189
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch22",
-      "title": "4 - Rear brake control",
-      "sourcePageStart": 190,
-      "sourcePageEnd": 195,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch22-overview",
-          "title": "Overview",
-          "sourcePages": [
-            190,
-            191,
-            192,
-            193,
-            194
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch23",
-      "title": "5 - Gearchange mechanism",
-      "sourcePageStart": 195,
-      "sourcePageEnd": 197,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch23-overview",
-          "title": "Overview",
-          "sourcePages": [
-            195,
-            196
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch24",
-      "title": "6 - Seat lock",
-      "sourcePageStart": 197,
-      "sourcePageEnd": 202,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch24-overview",
-          "title": "Overview",
-          "sourcePages": [
-            197,
-            198,
-            199,
-            200,
-            201
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch25",
-      "title": "1 - Front wheel",
-      "sourcePageStart": 202,
-      "sourcePageEnd": 207,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch25-overview",
-          "title": "Overview",
-          "sourcePages": [
-            202,
-            203,
-            204,
-            205,
-            206
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch26",
-      "title": "2 - Front forks",
-      "sourcePageStart": 207,
-      "sourcePageEnd": 218,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch26-overview",
-          "title": "Overview",
-          "sourcePages": [
-            207,
-            208,
-            209,
-            210,
-            211,
-            212,
-            213,
-            214,
-            215,
-            216,
-            217
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch27",
-      "title": "3 - Hydraulic front brake",
-      "sourcePageStart": 218,
-      "sourcePageEnd": 225,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch27-overview",
-          "title": "Overview",
-          "sourcePages": [
-            218,
-            219,
-            220,
-            221,
-            222,
-            223,
-            224
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch28",
-      "title": "4 - Rear wheel",
-      "sourcePageStart": 225,
-      "sourcePageEnd": 231,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch28-overview",
-          "title": "Overview",
-          "sourcePages": [
-            225,
-            226,
-            227,
-            228,
-            229,
-            230
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch29",
-      "title": "5 - Swingarm",
-      "sourcePageStart": 231,
-      "sourcePageEnd": 237,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch29-overview",
-          "title": "Overview",
-          "sourcePages": [
-            231,
-            232,
-            233,
-            234,
-            235,
-            236
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch30",
-      "title": "6 - Rear hydraulic brake",
-      "sourcePageStart": 237,
-      "sourcePageEnd": 241,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch30-overview",
-          "title": "Overview",
-          "sourcePages": [
-            237,
-            238,
-            239,
-            240
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch31",
-      "title": "7 - Rear suspension",
-      "sourcePageStart": 241,
-      "sourcePageEnd": 250,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch31-overview",
-          "title": "Overview",
-          "sourcePages": [
-            241,
-            242,
-            243,
-            244,
-            245,
-            246,
-            247,
-            248,
-            249
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch32",
-      "title": "8 - Final drive",
-      "sourcePageStart": 250,
-      "sourcePageEnd": 255,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch32-overview",
-          "title": "Overview",
-          "sourcePages": [
-            250,
-            251,
-            252,
-            253,
-            254
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch33",
-      "title": "9.1 - ABS system",
-      "sourcePageStart": 255,
-      "sourcePageEnd": 264,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch33-overview",
-          "title": "Overview",
-          "sourcePages": [
-            255,
-            256,
-            257,
-            258,
-            259,
-            260,
-            261,
-            262,
-            263
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch34",
-      "title": "9.2 - System components",
-      "sourcePageStart": 264,
-      "sourcePageEnd": 275,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch34-overview",
-          "title": "Overview",
-          "sourcePages": [
-            264,
-            265,
-            266,
-            267,
-            268,
-            269,
-            270,
-            271,
-            272,
-            273,
-            274
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch35",
-      "title": "9.3 - Maintenance of abs system components",
-      "sourcePageStart": 275,
-      "sourcePageEnd": 279,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch35-overview",
-          "title": "Overview",
-          "sourcePages": [
-            275,
-            276,
-            277,
-            278
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch36",
-      "title": "1 - Handlebars",
-      "sourcePageStart": 279,
-      "sourcePageEnd": 285,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch36-overview",
-          "title": "Overview",
-          "sourcePages": [
-            279,
-            280,
-            281,
-            282,
-            283,
-            284
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch37",
-      "title": "2 - Steering",
-      "sourcePageStart": 285,
-      "sourcePageEnd": 292,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch37-overview",
-          "title": "Overview",
-          "sourcePages": [
-            285,
-            286,
-            287,
-            288,
-            289,
-            290,
-            291
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch38",
-      "title": "4 - Footrest brackets",
-      "sourcePageStart": 292,
-      "sourcePageEnd": 297,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch38-overview",
-          "title": "Overview",
-          "sourcePages": [
-            292,
-            293,
-            294,
-            295,
-            296
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch39",
-      "title": "5 - Stands",
-      "sourcePageStart": 297,
-      "sourcePageEnd": 301,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch39-overview",
-          "title": "Overview",
-          "sourcePages": [
-            297,
-            298,
-            299,
-            300
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch40",
-      "title": "6 - Checking the frame",
-      "sourcePageStart": 301,
-      "sourcePageEnd": 307,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch40-overview",
-          "title": "Overview",
-          "sourcePages": [
-            301,
-            302,
-            303,
-            304,
-            305,
-            306
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch41",
-      "title": "7 - Tail light and number plate holder",
-      "sourcePageStart": 307,
-      "sourcePageEnd": 313,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch41-overview",
-          "title": "Overview",
-          "sourcePages": [
-            307,
-            308,
-            309,
-            310,
-            311,
-            312
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch42",
-      "title": "1 - Description of fuel system",
-      "sourcePageStart": 313,
-      "sourcePageEnd": 315,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch42-overview",
-          "title": "Overview",
-          "sourcePages": [
-            313,
-            314
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch43",
-      "title": "2 - Fuel tank",
-      "sourcePageStart": 315,
-      "sourcePageEnd": 324,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch43-overview",
-          "title": "Overview",
-          "sourcePages": [
-            315,
-            316,
-            317,
-            318,
-            319,
-            320,
-            321,
-            322,
-            323
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch44",
-      "title": "3 - Fuel pump",
-      "sourcePageStart": 324,
-      "sourcePageEnd": 327,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch44-overview",
-          "title": "Overview",
-          "sourcePages": [
-            324,
-            325,
-            326
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch45",
-      "title": "4 - Fuel filter",
-      "sourcePageStart": 327,
-      "sourcePageEnd": 329,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch45-overview",
-          "title": "Overview",
-          "sourcePages": [
-            327,
-            328
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch46",
-      "title": "5 - Pressure regulator",
-      "sourcePageStart": 329,
-      "sourcePageEnd": 331,
-      "sections": [
+        },
         {
           "id": "ducati-992-st3s-abs-2006-6991363e-service--ch46-overview",
-          "title": "Overview",
+          "title": "Pressure Regulat",
           "sourcePages": [
             329,
             330
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch47",
-      "title": "6 - Throttle body",
-      "sourcePageStart": 331,
-      "sourcePageEnd": 339,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch47-overview",
-          "title": "Overview",
-          "sourcePages": [
-            331,
-            332,
-            333,
-            334,
-            335,
-            336,
-            337,
-            338
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch48",
-      "title": "7 - Air filter",
-      "sourcePageStart": 339,
-      "sourcePageEnd": 346,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch48-overview",
-          "title": "Overview",
-          "sourcePages": [
-            339,
-            340,
-            341,
-            342,
-            343,
-            344,
-            345
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch49",
-      "title": "8 - Exhaust system",
-      "sourcePageStart": 346,
-      "sourcePageEnd": 352,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch49-overview",
-          "title": "Overview",
-          "sourcePages": [
-            346,
-            347,
-            348,
-            349,
-            350,
-            351
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch50",
-      "title": "10 - Active carbon evaporative emissions canister (for us versions only)",
-      "sourcePageStart": 352,
-      "sourcePageEnd": 361,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch50-overview",
-          "title": "Overview",
-          "sourcePages": [
-            352,
-            353,
-            354,
-            355,
-            356,
-            357,
-            358,
-            359,
-            360
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch51",
-      "title": "1 - Description of the fuel injection- ignition system",
-      "sourcePageStart": 361,
-      "sourcePageEnd": 368,
-      "sections": [
+        },
         {
           "id": "ducati-992-st3s-abs-2006-6991363e-service--ch51-overview",
-          "title": "Overview",
+          "title": "Description of the Fuel Injection- Ignition System",
           "sourcePages": [
             361,
             362,
@@ -1095,61 +1123,10 @@
             366,
             367
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch52",
-      "title": "2 - System diagram",
-      "sourcePageStart": 368,
-      "sourcePageEnd": 370,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch52-overview",
-          "title": "Overview",
-          "sourcePages": [
-            368,
-            369
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch53",
-      "title": "3 - System components",
-      "sourcePageStart": 370,
-      "sourcePageEnd": 383,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch53-overview",
-          "title": "Overview",
-          "sourcePages": [
-            370,
-            371,
-            372,
-            373,
-            374,
-            375,
-            376,
-            377,
-            378,
-            379,
-            380,
-            381,
-            382
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch54",
-      "title": "4 - Instrumentation",
-      "sourcePageStart": 383,
-      "sourcePageEnd": 405,
-      "sections": [
+        },
         {
           "id": "ducati-992-st3s-abs-2006-6991363e-service--ch54-overview",
-          "title": "Overview",
+          "title": "Instrumentation",
           "sourcePages": [
             383,
             384,
@@ -1174,401 +1151,10 @@
             403,
             404
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch55",
-      "title": "1 - Removing - Reassembling the complete engine",
-      "sourcePageStart": 405,
-      "sourcePageEnd": 410,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch55-overview",
-          "title": "Overview",
-          "sourcePages": [
-            405,
-            406,
-            407,
-            408,
-            409
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch56",
-      "title": "2.1 - Lubrication system: Oil pump",
-      "sourcePageStart": 410,
-      "sourcePageEnd": 417,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch56-overview",
-          "title": "Overview",
-          "sourcePages": [
-            410,
-            411,
-            412,
-            413,
-            414,
-            415,
-            416
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch57",
-      "title": "2.2 - Lubrication system: Oil cooler",
-      "sourcePageStart": 417,
-      "sourcePageEnd": 426,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch57-overview",
-          "title": "Overview",
-          "sourcePages": [
-            417,
-            418,
-            419,
-            420,
-            421,
-            422,
-            423,
-            424,
-            425
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch58",
-      "title": "2.3 - Lubrication system: Oil breather tank",
-      "sourcePageStart": 426,
-      "sourcePageEnd": 430,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch58-overview",
-          "title": "Overview",
-          "sourcePages": [
-            426,
-            427,
-            428,
-            429
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch59",
-      "title": "3.1 - Cooling system: Tank",
-      "sourcePageStart": 430,
-      "sourcePageEnd": 434,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch59-overview",
-          "title": "Overview",
-          "sourcePages": [
-            430,
-            431,
-            432,
-            433
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch60",
-      "title": "3.2 - Cooling system: Radiator",
-      "sourcePageStart": 434,
-      "sourcePageEnd": 445,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch60-overview",
-          "title": "Overview",
-          "sourcePages": [
-            434,
-            435,
-            436,
-            437,
-            438,
-            439,
-            440,
-            441,
-            442,
-            443,
-            444
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch61",
-      "title": "3.3 - Cooling system: Coolant pump",
-      "sourcePageStart": 445,
-      "sourcePageEnd": 452,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch61-overview",
-          "title": "Overview",
-          "sourcePages": [
-            445,
-            446,
-            447,
-            448,
-            449,
-            450,
-            451
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch62",
-      "title": "4.1 - Head assembly: Checks and adjustments",
-      "sourcePageStart": 452,
-      "sourcePageEnd": 459,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch62-overview",
-          "title": "Overview",
-          "sourcePages": [
-            452,
-            453,
-            454,
-            455,
-            456,
-            457,
-            458
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch63",
-      "title": "4.2 - Head assembly: Side covers/ timing system",
-      "sourcePageStart": 459,
-      "sourcePageEnd": 471,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch63-overview",
-          "title": "Overview",
-          "sourcePages": [
-            459,
-            460,
-            461,
-            462,
-            463,
-            464,
-            465,
-            466,
-            467,
-            468,
-            469,
-            470
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch64",
-      "title": "4.3 - Head assembly: Camshafts",
-      "sourcePageStart": 471,
-      "sourcePageEnd": 481,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch64-overview",
-          "title": "Overview",
-          "sourcePages": [
-            471,
-            472,
-            473,
-            474,
-            475,
-            476,
-            477,
-            478,
-            479,
-            480
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch65",
-      "title": "4.4 - Head assembly: Valves - rocker arms",
-      "sourcePageStart": 481,
-      "sourcePageEnd": 502,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch65-overview",
-          "title": "Overview",
-          "sourcePages": [
-            481,
-            482,
-            483,
-            484,
-            485,
-            486,
-            487,
-            488,
-            489,
-            490,
-            491,
-            492,
-            493,
-            494,
-            495,
-            496,
-            497,
-            498,
-            499,
-            500,
-            501
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch66",
-      "title": "5 - Cylinders/pistons assy",
-      "sourcePageStart": 502,
-      "sourcePageEnd": 513,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch66-overview",
-          "title": "Overview",
-          "sourcePages": [
-            502,
-            503,
-            504,
-            505,
-            506,
-            507,
-            508,
-            509,
-            510,
-            511,
-            512
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch67",
-      "title": "6.1 - Clutch assembly: Clutch",
-      "sourcePageStart": 513,
-      "sourcePageEnd": 522,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch67-overview",
-          "title": "Overview",
-          "sourcePages": [
-            513,
-            514,
-            515,
-            516,
-            517,
-            518,
-            519,
-            520,
-            521
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch68",
-      "title": "6.2 - Clutch assembly: Clutch cover",
-      "sourcePageStart": 522,
-      "sourcePageEnd": 527,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch68-overview",
-          "title": "Overview",
-          "sourcePages": [
-            522,
-            523,
-            524,
-            525,
-            526
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch69",
-      "title": "6.3 - Clutch assembly: Primary drive gears",
-      "sourcePageStart": 527,
-      "sourcePageEnd": 533,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch69-overview",
-          "title": "Overview",
-          "sourcePages": [
-            527,
-            528,
-            529,
-            530,
-            531,
-            532
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch70",
-      "title": "7.1 - Gearbox: Levers",
-      "sourcePageStart": 533,
-      "sourcePageEnd": 537,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch70-overview",
-          "title": "Overview",
-          "sourcePages": [
-            533,
-            534,
-            535,
-            536
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch71",
-      "title": "7.2 - Gearbox: Gearbox shafts",
-      "sourcePageStart": 537,
-      "sourcePageEnd": 550,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch71-overview",
-          "title": "Overview",
-          "sourcePages": [
-            537,
-            538,
-            539,
-            540,
-            541,
-            542,
-            543,
-            544,
-            545,
-            546,
-            547,
-            548,
-            549
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch72",
-      "title": "8 - Flywheel - generator",
-      "sourcePageStart": 550,
-      "sourcePageEnd": 561,
-      "sections": [
+        },
         {
           "id": "ducati-992-st3s-abs-2006-6991363e-service--ch72-overview",
-          "title": "Overview",
+          "title": "Flywheel - Generat",
           "sourcePages": [
             550,
             551,
@@ -1582,95 +1168,119 @@
             559,
             560
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch73",
-      "title": "9.1 - Crankcase unit: External components",
-      "sourcePageStart": 561,
-      "sourcePageEnd": 567,
-      "sections": [
+        },
         {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch73-overview",
-          "title": "Overview",
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch77-overview",
+          "title": "Charging System - Battery",
           "sourcePages": [
-            561,
-            562,
-            563,
-            564,
-            565,
-            566
+            629,
+            630,
+            631,
+            632,
+            633,
+            634,
+            635,
+            636,
+            637,
+            638
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch78-overview",
+          "title": "Electric Starting System",
+          "sourcePages": [
+            639,
+            640,
+            641,
+            642,
+            643
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch79-overview",
+          "title": "Lights",
+          "sourcePages": [
+            644,
+            645,
+            646,
+            647,
+            648
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch80-overview",
+          "title": "Indicators",
+          "sourcePages": [
+            649,
+            650,
+            651,
+            652,
+            653,
+            654,
+            655,
+            656
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch81-overview",
+          "title": "Safety and Protection Devices",
+          "sourcePages": [
+            657,
+            658
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch82-overview",
+          "title": "Immobilizer and Transponder",
+          "sourcePages": [
+            659,
+            660,
+            661,
+            662,
+            663,
+            664,
+            665,
+            666,
+            667
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch84-overview",
+          "title": "Power Socket",
+          "sourcePages": [
+            671,
+            673,
+            674,
+            675,
+            676,
+            677,
+            678,
+            679,
+            680,
+            681,
+            682,
+            683
           ]
         }
       ]
     },
     {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch74",
-      "title": "9.2 - Crankcase assembly: Crankcase halves",
-      "sourcePageStart": 567,
-      "sourcePageEnd": 585,
+      "id": "ducati-992-st3s-abs-2006-6991363e-service--std-wiring-diagrams",
+      "title": "Wiring Diagrams",
+      "sourcePageStart": 368,
+      "sourcePageEnd": 628,
       "sections": [
         {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch74-overview",
-          "title": "Overview",
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch52-overview",
+          "title": "System Diagram",
           "sourcePages": [
-            567,
-            568,
-            569,
-            570,
-            571,
-            572,
-            573,
-            574,
-            575,
-            576,
-            577,
-            578,
-            579,
-            580,
-            581,
-            582,
-            583,
-            584
+            368,
+            369
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch75",
-      "title": "9.3 - Crankcase assembly: Connecting rods",
-      "sourcePageStart": 585,
-      "sourcePageEnd": 597,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch75-overview",
-          "title": "Overview",
-          "sourcePages": [
-            585,
-            586,
-            587,
-            588,
-            589,
-            590,
-            591,
-            592,
-            593,
-            595,
-            596
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch76",
-      "title": "1 - Wiring diagram",
-      "sourcePageStart": 597,
-      "sourcePageEnd": 629,
-      "sections": [
+        },
         {
           "id": "ducati-992-st3s-abs-2006-6991363e-service--ch76-overview",
-          "title": "Overview",
+          "title": "Wiring Diagram",
           "sourcePages": [
             597,
             598,
@@ -1707,140 +1317,354 @@
           ]
         }
       ]
-    },
+    }
+  ],
+  "quickReference": [
     {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch77",
-      "title": "2 - Charging system - battery",
-      "sourcePageStart": 629,
-      "sourcePageEnd": 639,
-      "sections": [
+      "label": "Specifications",
+      "topics": [
         {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch77-overview",
-          "title": "Overview",
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch05-overview",
+          "title": "Technical Data",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
-            629,
-            630,
-            631,
-            632,
-            633,
-            634,
-            635,
-            636,
-            637,
-            638
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch06-overview",
+          "title": "Overall Dimensions (MM)",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            47
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch08-overview",
+          "title": "Torque Settings",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64
           ]
         }
       ]
     },
     {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch78",
-      "title": "3 - Electric starting system",
-      "sourcePageStart": 639,
-      "sourcePageEnd": 644,
-      "sections": [
+      "label": "Torque & Tightening",
+      "topics": [
         {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch78-overview",
-          "title": "Overview",
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch08-overview",
+          "title": "Torque Settings",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
-            639,
-            640,
-            641,
-            642,
-            643
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64
           ]
         }
       ]
     },
     {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch79",
-      "title": "4 - Lights",
-      "sourcePageStart": 644,
-      "sourcePageEnd": 649,
-      "sections": [
+      "label": "Fluids & Consumables",
+      "topics": [
         {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch79-overview",
-          "title": "Overview",
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch56-overview",
+          "title": "Lubrication System: Oil Pump",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
-            644,
-            645,
-            646,
-            647,
-            648
+            410,
+            411,
+            412,
+            413,
+            414,
+            415,
+            416
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch57-overview",
+          "title": "Lubrication System: Oil Cooler",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            417,
+            418,
+            419,
+            420,
+            421,
+            422,
+            423,
+            424,
+            425
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch58-overview",
+          "title": "Lubrication System: Oil Breather Tank",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            426,
+            427,
+            428,
+            429
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch61-overview",
+          "title": "Cooling System: Coolant Pump",
+          "chapter": "Cooling System",
+          "sourcePages": [
+            445,
+            446,
+            447,
+            448,
+            449,
+            450,
+            451
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch07-overview",
+          "title": "Fuel, Lubricants and Other Fluids",
+          "chapter": "Fuel, Air & Exhaust",
+          "sourcePages": [
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
           ]
         }
       ]
     },
     {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch80",
-      "title": "5 - Indicators",
-      "sourcePageStart": 649,
-      "sourcePageEnd": 657,
-      "sections": [
+      "label": "Maintenance",
+      "topics": [
         {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch80-overview",
-          "title": "Overview",
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch35-overview",
+          "title": "Maintenance of ABS System Components",
+          "chapter": "General Information",
           "sourcePages": [
-            649,
-            650,
-            651,
-            652,
-            653,
-            654,
-            655,
-            656
+            275,
+            276,
+            277,
+            278
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch10-overview",
+          "title": "Preliminary Checks",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            75,
+            76,
+            77
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch11-overview",
+          "title": "Starting - Engine Warmup",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            78,
+            79
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch12-overview",
+          "title": "Routine Maintenance Table",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            80
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch13-overview",
+          "title": "Maintenance Operations",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch40-overview",
+          "title": "Checking the Frame",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            301,
+            302,
+            303,
+            304,
+            305,
+            306
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch62-overview",
+          "title": "Head Assembly: Checks and Adjustments",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            452,
+            453,
+            454,
+            455,
+            456,
+            457,
+            458
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch63-overview",
+          "title": "Head Assembly: Side Covers / Timing System",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            459,
+            460,
+            461,
+            462,
+            463,
+            464,
+            465,
+            466,
+            467,
+            468,
+            469,
+            470
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch64-overview",
+          "title": "Head Assembly: Camshafts",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            471,
+            472,
+            473,
+            474,
+            475,
+            476,
+            477,
+            478,
+            479,
+            480
           ]
         }
       ]
     },
     {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch81",
-      "title": "6 - Safety and protection devices",
-      "sourcePageStart": 657,
-      "sourcePageEnd": 659,
-      "sections": [
+      "label": "Special Tools",
+      "topics": [
         {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch81-overview",
-          "title": "Overview",
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch09-overview",
+          "title": "Service Tools",
+          "chapter": "Special Tools & Consumables",
           "sourcePages": [
-            657,
-            658
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            73,
+            74
           ]
         }
       ]
     },
     {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch82",
-      "title": "8 - Immobilizer and transponder",
-      "sourcePageStart": 659,
-      "sourcePageEnd": 668,
-      "sections": [
+      "label": "Diagnostics & DTCs",
+      "topics": [
         {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch82-overview",
-          "title": "Overview",
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch14-overview",
+          "title": "Diagnostic Instruments",
+          "chapter": "Electrical System",
           "sourcePages": [
-            659,
-            660,
-            661,
-            662,
-            663,
-            664,
-            665,
-            666,
-            667
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch83",
-      "title": "9 - Diagnostic instruments",
-      "sourcePageStart": 668,
-      "sourcePageEnd": 671,
-      "sections": [
-        {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch83-overview",
-          "title": "Overview",
-          "sourcePages": [
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            145,
+            146,
             668,
             669,
             670
@@ -1849,41 +1673,68 @@
       ]
     },
     {
-      "id": "ducati-992-st3s-abs-2006-6991363e-service--ch84",
-      "title": "10 - Power socket",
-      "sourcePageStart": 671,
-      "sourcePageEnd": 685,
-      "sections": [
+      "label": "Wiring & Connectors",
+      "topics": [
         {
-          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch84-overview",
-          "title": "Overview",
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch52-overview",
+          "title": "System Diagram",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
-            671,
-            673,
-            674,
-            675,
-            676,
-            677,
-            678,
-            679,
-            680,
-            681,
-            682,
-            683
+            368,
+            369
+          ]
+        },
+        {
+          "id": "ducati-992-st3s-abs-2006-6991363e-service--ch76-overview",
+          "title": "Wiring Diagram",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            597,
+            598,
+            599,
+            600,
+            601,
+            602,
+            603,
+            604,
+            605,
+            606,
+            607,
+            608,
+            609,
+            610,
+            611,
+            612,
+            613,
+            614,
+            615,
+            616,
+            617,
+            618,
+            619,
+            620,
+            621,
+            622,
+            623,
+            624,
+            625,
+            626,
+            627,
+            628
           ]
         }
       ]
     }
   ],
-  "quickReference": [],
   "stats": {
-    "chapters": 85,
-    "sections": 85,
+    "chapters": 17,
+    "sections": 83,
     "pages": 684,
     "figures": 424,
     "tables": 268,
     "words": 125392
   },
   "generatedAt": "2026-12-19T08:12:12",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

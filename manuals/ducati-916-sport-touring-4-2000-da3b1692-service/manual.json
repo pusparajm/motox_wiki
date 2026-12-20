@@ -13,22 +13,16 @@
   },
   "chapters": [
     {
-      "id": "ducati-916-sport-touring-4-2000-da3b1692-service--ch01",
-      "title": "Ducati ST4 - 2000 Service Manual",
+      "id": "ducati-916-sport-touring-4-2000-da3b1692-service--std-general-information",
+      "title": "General Information",
       "sourcePageStart": 1,
-      "sourcePageEnd": 258,
+      "sourcePageEnd": 257,
       "sections": [
         {
           "id": "ducati-916-sport-touring-4-2000-da3b1692-service--ch01-overview",
-          "title": "Overview",
+          "title": "General Information Overview",
           "sourcePages": [
-            1
-          ]
-        },
-        {
-          "id": "ducati-916-sport-touring-4-2000-da3b1692-service--ch01-ducatisport-touring",
-          "title": "Ducatisport Touring ®",
-          "sourcePages": [
+            1,
             2,
             3,
             4,
@@ -292,12 +286,13 @@
   "quickReference": [],
   "stats": {
     "chapters": 1,
-    "sections": 2,
+    "sections": 1,
     "pages": 257,
     "figures": 582,
     "tables": 42,
     "words": 70687
   },
   "generatedAt": "2026-12-19T05:40:44",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

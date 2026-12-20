@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "malaguti-f-15-deedc27f-service--ch01",
-      "title": "Malaguti F15",
-      "sourcePageStart": 1,
-      "sourcePageEnd": 277,
+      "id": "malaguti-f-15-deedc27f-service--std-general-information",
+      "title": "General Information",
+      "sourcePageStart": 2,
+      "sourcePageEnd": 276,
       "sections": [
         {
           "id": "malaguti-f-15-deedc27f-service--ch01-overview",
-          "title": "Overview",
+          "title": "General Information Overview",
           "sourcePages": [
             2,
             3,
@@ -317,5 +317,6 @@
     "words": 134889
   },
   "generatedAt": "2026-12-03T01:03:15",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

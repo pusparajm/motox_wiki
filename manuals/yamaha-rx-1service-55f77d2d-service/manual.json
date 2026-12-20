@@ -13,77 +13,14 @@
   },
   "chapters": [
     {
-      "id": "yamaha-rx-1service-55f77d2d-service--front-matter",
+      "id": "yamaha-rx-1service-55f77d2d-service--std-front-matter",
       "title": "Front Matter",
-      "sourcePageStart": 4,
-      "sourcePageEnd": 10,
+      "sourcePageStart": 5,
+      "sourcePageEnd": 11,
       "sections": [
         {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch00-general-information-periodic-inspections-and-adj",
-          "title": "General Information Periodic Inspections and Adjustments",
-          "sourcePages": [
-            4
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch00-gen-info",
-          "title": "Gen Info",
-          "sourcePages": [
-            4
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch00-insp-adj",
-          "title": "Insp Adj",
-          "sourcePages": [
-            4
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch00-chassis",
-          "title": "Chassis",
-          "sourcePages": [
-            4
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch00-power-train",
-          "title": "Power Train",
-          "sourcePages": [
-            4
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch00-cooling-system",
-          "title": "Cooling System",
-          "sourcePages": [
-            4
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch00-carburetion",
-          "title": "Carburetion",
-          "sourcePages": [
-            4
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch00-electrical",
-          "title": "Electrical",
-          "sourcePages": [
-            4
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch00-specifications",
-          "title": "Specifications",
-          "sourcePages": [
-            4
-          ]
-        },
-        {
           "id": "yamaha-rx-1service-55f77d2d-service--ch00-chapter-1",
-          "title": "Chapter 1",
+          "title": "Front Matter Overview",
           "sourcePages": [
             5
           ]
@@ -92,71 +29,30 @@
           "id": "yamaha-rx-1service-55f77d2d-service--ch00-general-information",
           "title": "General Information",
           "sourcePages": [
-            5
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch00-chapter-2",
-          "title": "Chapter 2",
-          "sourcePages": [
-            5
+            5,
+            9
           ]
         },
         {
           "id": "yamaha-rx-1service-55f77d2d-service--ch00-periodic-inspection-and",
-          "title": "Periodic Inspection and",
-          "sourcePages": [
-            5
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch00-adjustment",
-          "title": "Adjustment",
+          "title": "Periodic Inspection",
           "sourcePages": [
             5
           ]
         },
         {
           "id": "yamaha-rx-1service-55f77d2d-service--ch00-chapter-3-chassis",
-          "title": "Chapter 3. Chassis",
-          "sourcePages": [
-            6
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch00-chapter-4-power-train",
-          "title": "Chapter 4. Power Train",
-          "sourcePages": [
-            6
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch00-chapter-5",
-          "title": "Chapter 5",
+          "title": "Chassis",
           "sourcePages": [
             6
           ]
         },
         {
           "id": "yamaha-rx-1service-55f77d2d-service--ch00-chapter-8-electrical",
-          "title": "Chapter 8. Electrical",
+          "title": "Electrical",
           "sourcePages": [
             7,
             8
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch00-machine-identification",
-          "title": "Machine Identification",
-          "sourcePages": [
-            9
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch00-general-information-2",
-          "title": "General Information",
-          "sourcePages": [
-            9
           ]
         },
         {
@@ -165,36 +61,89 @@
           "sourcePages": [
             9
           ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch01",
-      "title": "Important Information",
-      "sourcePageStart": 10,
-      "sourcePageEnd": 12,
-      "sections": [
+        },
         {
           "id": "yamaha-rx-1service-55f77d2d-service--ch01-important-information",
           "title": "Important Information",
           "sourcePages": [
-            10
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch01-caution",
-          "title": "Caution",
-          "sourcePages": [
+            10,
             11
           ]
         }
       ]
     },
     {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch02",
-      "title": "Special Tools",
+      "id": "yamaha-rx-1service-55f77d2d-service--std-specifications",
+      "title": "Specifications & Torque Data",
+      "sourcePageStart": 291,
+      "sourcePageEnd": 312,
+      "sections": [
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch42-general-specifications",
+          "title": "General Specifications",
+          "sourcePages": [
+            291,
+            292,
+            293
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch43-maintenance-specifications",
+          "title": "Maintenance Specifications",
+          "sourcePages": [
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303,
+            304,
+            305
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch43-high-altitude-settings",
+          "title": "High Altitude Settings",
+          "sourcePages": [
+            306
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch44-tightening-torque",
+          "title": "Tightening Torque",
+          "sourcePages": [
+            307,
+            308,
+            309,
+            310,
+            311
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch46-general-torque-specifications",
+          "title": "General Torque Specifications",
+          "sourcePages": [
+            312
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch46-definition-of-units",
+          "title": "Definition of Units",
+          "sourcePages": [
+            312
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-rx-1service-55f77d2d-service--std-special-tools",
+      "title": "Special Tools & Consumables",
       "sourcePageStart": 12,
-      "sourcePageEnd": 17,
+      "sourcePageEnd": 16,
       "sections": [
         {
           "id": "yamaha-rx-1service-55f77d2d-service--ch02-special-tools",
@@ -210,25 +159,11 @@
       ]
     },
     {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch03",
-      "title": "Introduction",
+      "id": "yamaha-rx-1service-55f77d2d-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
       "sourcePageStart": 17,
-      "sourcePageEnd": 17,
-      "sections": []
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch04",
-      "title": "Periodic Maintenance Table",
-      "sourcePageStart": 17,
-      "sourcePageEnd": 19,
+      "sourcePageEnd": 243,
       "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch04-introduction-periodic-maintenance-table",
-          "title": "Introduction/Periodic Maintenance Table",
-          "sourcePages": [
-            17
-          ]
-        },
         {
           "id": "yamaha-rx-1service-55f77d2d-service--ch04-periodic-inspection-and-adjustment",
           "title": "Periodic Inspection and Adjustment",
@@ -243,299 +178,10 @@
             17,
             18
           ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch05",
-      "title": "Engine",
-      "sourcePageStart": 19,
-      "sourcePageEnd": 42,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-spark-plugs",
-          "title": "Spark Plugs",
-          "sourcePages": [
-            19
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-fuel-line-inspection-cooling-system",
-          "title": "Fuel Line Inspection/Cooling System",
-          "sourcePages": [
-            20
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-cooling-system",
-          "title": "Cooling System",
-          "sourcePages": [
-            21
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-caution",
-          "title": "Caution",
-          "sourcePages": [
-            22
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-cooling-system-2",
-          "title": "Cooling System",
-          "sourcePages": [
-            23,
-            24
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-valve-clearance-adjustment",
-          "title": "Valve Clearance Adjustment",
-          "sourcePages": [
-            25,
-            26,
-            27,
-            28,
-            29
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-carburetor-synchronization",
-          "title": "Carburetor Synchronization",
-          "sourcePages": [
-            30,
-            31
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-engine-idle-speed-adjustment",
-          "title": "Engine Idle Speed Adjustment",
-          "sourcePages": [
-            32
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-throttle-cable-free-play-adjustment",
-          "title": "Throttle Cable Free Play Adjustment",
-          "sourcePages": [
-            33
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-throttle-override-system-t-o-r-s-check",
-          "title": "Throttle Override System (t.o.r.s.) Check/",
-          "sourcePages": [
-            34
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-compression-pressure-measurement",
-          "title": "Compression Pressure Measurement",
-          "sourcePages": [
-            34
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-caution-2",
-          "title": "Caution",
-          "sourcePages": [
-            35
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-compression-pressure-measurement-2",
-          "title": "Compression Pressure Measurement/",
-          "sourcePages": [
-            36
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-caution-3",
-          "title": "Caution",
-          "sourcePages": [
-            36
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-engine-oil-level-inspection",
-          "title": "Engine Oil Level Inspection",
-          "sourcePages": [
-            37
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-caution-4",
-          "title": "Caution",
-          "sourcePages": [
-            37
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-engine-oil-replacement",
-          "title": "Engine Oil Replacement",
-          "sourcePages": [
-            38
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-caution-5",
-          "title": "Caution",
-          "sourcePages": [
-            39
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-engine-oil-replacement-crankcase-breather",
-          "title": "Engine Oil Replacement/Crankcase Breather",
-          "sourcePages": [
-            40
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-hose-inspection-carburetor-joints-inspection",
-          "title": "Hose Inspection/Carburetor Joints Inspection",
-          "sourcePages": [
-            40
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-caution-6",
-          "title": "Caution",
-          "sourcePages": [
-            40
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-insp-adj",
-          "title": "Insp Adj",
-          "sourcePages": [
-            41
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch06",
-      "title": "Power Train",
-      "sourcePageStart": 42,
-      "sourcePageEnd": 55,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch06-sheave-offset-adjustment",
-          "title": "Sheave Offset Adjustment",
-          "sourcePages": [
-            42
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch06-sheave-offset-adjustment-drive-v-belt",
-          "title": "Sheave Offset Adjustment/Drive V-belt",
-          "sourcePages": [
-            43
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch06-caution",
-          "title": "Caution",
-          "sourcePages": [
-            43
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch06-drive-v-belt",
-          "title": "Drive V-belt",
-          "sourcePages": [
-            44
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch06-drive-v-belt-engagement-speed-check",
-          "title": "Drive V-belt/Engagement Speed Check",
-          "sourcePages": [
-            45
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch06-parking-brake-adjustment",
-          "title": "Parking Brake Adjustment/",
-          "sourcePages": [
-            46
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch06-brake-lever-adjustment",
-          "title": "Brake Lever Adjustment/",
-          "sourcePages": [
-            47
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch06-caution-2",
-          "title": "Caution",
-          "sourcePages": [
-            47
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch06-brake-pad-inspection-brake-hose-inspection",
-          "title": "Brake Pad Inspection/Brake Hose Inspection/",
-          "sourcePages": [
-            48
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch06-air-bleeding-hydraulic-brake-system",
-          "title": "Air Bleeding (hydraulic Brake System)",
-          "sourcePages": [
-            48,
-            49
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch06-drive-chain",
-          "title": "Drive Chain",
-          "sourcePages": [
-            50
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch06-caution-3",
-          "title": "Caution",
-          "sourcePages": [
-            50
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch06-drive-chain-2",
-          "title": "Drive Chain",
-          "sourcePages": [
-            51
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch06-caution-4",
-          "title": "Caution",
-          "sourcePages": [
-            51
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch06-track-tension-adjustment",
-          "title": "Track Tension Adjustment",
-          "sourcePages": [
-            52
-          ]
         },
         {
           "id": "yamaha-rx-1service-55f77d2d-service--ch06-slide-runner-inspection",
           "title": "Slide Runner Inspection",
-          "sourcePages": [
-            53
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch06-caution-5",
-          "title": "Caution",
           "sourcePages": [
             53
           ]
@@ -546,218 +192,16 @@
           "sourcePages": [
             54
           ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch07",
-      "title": "Chassis",
-      "sourcePageStart": 55,
-      "sourcePageEnd": 59,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch07-ski-ski-runner",
-          "title": "Ski/Ski Runner",
-          "sourcePages": [
-            55
-          ]
         },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch07-caution",
-          "title": "Caution",
-          "sourcePages": [
-            55
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch07-steering-system",
-          "title": "Steering System",
-          "sourcePages": [
-            56
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch07-steering-system-lubrication",
-          "title": "Steering System/Lubrication",
-          "sourcePages": [
-            57
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch07-caution-2",
-          "title": "Caution",
-          "sourcePages": [
-            57
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch07-lubrication",
-          "title": "Lubrication",
-          "sourcePages": [
-            58
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch08",
-      "title": "Electrical",
-      "sourcePageStart": 59,
-      "sourcePageEnd": 68,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch08-headlight-beam-adjustment",
-          "title": "Headlight Beam Adjustment",
-          "sourcePages": [
-            59
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch08-battery-inspection",
-          "title": "Battery Inspection",
-          "sourcePages": [
-            60
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch08-caution",
-          "title": "Caution",
-          "sourcePages": [
-            60
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch08-battery-inspection-2",
-          "title": "Battery Inspection",
-          "sourcePages": [
-            61
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch08-caution-2",
-          "title": "Caution",
-          "sourcePages": [
-            61
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch08-battery-inspection-3",
-          "title": "Battery Inspection",
-          "sourcePages": [
-            62
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch08-caution-3",
-          "title": "Caution",
-          "sourcePages": [
-            62
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch08-battery-inspection-4",
-          "title": "Battery Inspection",
-          "sourcePages": [
-            63,
-            64
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch08-caution-4",
-          "title": "Caution",
-          "sourcePages": [
-            65
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch08-fuse-inspection",
-          "title": "Fuse Inspection",
-          "sourcePages": [
-            66
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch08-caution-5",
-          "title": "Caution",
-          "sourcePages": [
-            66
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch08-fuse-inspection-speedometer-unit-inspection",
-          "title": "Fuse Inspection/Speedometer Unit Inspection",
-          "sourcePages": [
-            67
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch09",
-      "title": "Tuning",
-      "sourcePageStart": 68,
-      "sourcePageEnd": 90,
-      "sections": [
         {
           "id": "yamaha-rx-1service-55f77d2d-service--ch09-carburetor-tuning",
-          "title": "Carburetor Tuning",
+          "title": "Carburettor Tuning",
           "sourcePages": [
-            68
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch09-caution",
-          "title": "Caution",
-          "sourcePages": [
-            68
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch09-carburetor-tuning-2",
-          "title": "Carburetor Tuning",
-          "sourcePages": [
-            69
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch09-caution-2",
-          "title": "Caution",
-          "sourcePages": [
-            69
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch09-carburetor-tuning-3",
-          "title": "Carburetor Tuning",
-          "sourcePages": [
-            70
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch09-caution-3",
-          "title": "Caution",
-          "sourcePages": [
-            71
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch09-carburetor-tuning-4",
-          "title": "Carburetor Tuning",
-          "sourcePages": [
-            72
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch09-caution-4",
-          "title": "Caution",
-          "sourcePages": [
-            72
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch09-carburetor-tuning-5",
-          "title": "Carburetor Tuning",
-          "sourcePages": [
+            68,
+            69,
+            70,
+            71,
+            72,
             73,
             74,
             75,
@@ -766,7 +210,7 @@
         },
         {
           "id": "yamaha-rx-1service-55f77d2d-service--ch09-clutch-gear-selection",
-          "title": "Clutch/Gear Selection",
+          "title": "Clutch / Gear Selection",
           "sourcePages": [
             77,
             78
@@ -797,134 +241,453 @@
           ]
         },
         {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch09-caution-5",
-          "title": "Caution",
-          "sourcePages": [
-            84
-          ]
-        },
-        {
           "id": "yamaha-rx-1service-55f77d2d-service--ch09-rear-suspension",
           "title": "Rear Suspension",
           "sourcePages": [
-            85
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch09-caution-6",
-          "title": "Caution",
-          "sourcePages": [
-            85
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch09-rear-suspension-2",
-          "title": "Rear Suspension",
-          "sourcePages": [
-            86
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch09-caution-7",
-          "title": "Caution",
-          "sourcePages": [
-            87
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch09-rear-suspension-3",
-          "title": "Rear Suspension",
-          "sourcePages": [
-            88
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch09-caution-8",
-          "title": "Caution",
-          "sourcePages": [
-            88
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch09-rear-suspension-4",
-          "title": "Rear Suspension",
-          "sourcePages": [
+            85,
+            86,
+            87,
+            88,
             89
           ]
         },
         {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch09-caution-9",
-          "title": "Caution",
+          "id": "yamaha-rx-1service-55f77d2d-service--ch33-switch-inspection",
+          "title": "Switch Inspection",
           "sourcePages": [
-            89
+            243
           ]
         }
       ]
     },
     {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch10",
-      "title": "Steering",
-      "sourcePageStart": 90,
-      "sourcePageEnd": 100,
+      "id": "yamaha-rx-1service-55f77d2d-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 19,
+      "sourcePageEnd": 223,
       "sections": [
         {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch10-steering",
-          "title": "Steering",
+          "id": "yamaha-rx-1service-55f77d2d-service--ch05-spark-plugs",
+          "title": "Spark Plugs",
           "sourcePages": [
-            90,
-            91,
-            92,
-            93,
-            94,
-            95,
-            96,
-            97
+            19
           ]
         },
         {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch10-caution",
-          "title": "Caution",
+          "id": "yamaha-rx-1service-55f77d2d-service--ch05-fuel-line-inspection-cooling-system",
+          "title": "Fuel Line Inspection / Cooling System",
           "sourcePages": [
-            98
+            20
           ]
         },
         {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch10-steering-2",
-          "title": "Steering",
+          "id": "yamaha-rx-1service-55f77d2d-service--ch05-cooling-system",
+          "title": "Cooling System",
           "sourcePages": [
-            99
+            21,
+            22,
+            23,
+            24
           ]
         },
         {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch10-caution-2",
-          "title": "Caution",
+          "id": "yamaha-rx-1service-55f77d2d-service--ch05-valve-clearance-adjustment",
+          "title": "Valve Clearance Adjustment",
           "sourcePages": [
-            99
+            25,
+            26,
+            27,
+            28,
+            29
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch05-carburetor-synchronization",
+          "title": "Carburettor Synchronization",
+          "sourcePages": [
+            30,
+            31
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch05-engine-idle-speed-adjustment",
+          "title": "Engine Idle Speed Adjustment",
+          "sourcePages": [
+            32
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch05-throttle-cable-free-play-adjustment",
+          "title": "Throttle Cable Free Play Adjustment",
+          "sourcePages": [
+            33
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch05-compression-pressure-measurement",
+          "title": "Compression Pressure Measurement",
+          "sourcePages": [
+            34,
+            35,
+            36
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch05-engine-oil-level-inspection",
+          "title": "Engine Oil Level Inspection",
+          "sourcePages": [
+            37
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch05-engine-oil-replacement",
+          "title": "Engine Oil Replacement",
+          "sourcePages": [
+            38,
+            39
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch05-hose-inspection-carburetor-joints-inspection",
+          "title": "Hose Inspection / Carburettor Joints Inspection",
+          "sourcePages": [
+            40
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch05-insp-adj",
+          "title": "Insp Adj",
+          "sourcePages": [
+            41
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch22-engine-assembly",
+          "title": "Engine Assembly",
+          "sourcePages": [
+            161,
+            162
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch23-camshafts",
+          "title": "Camshaft",
+          "sourcePages": [
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch24-cylinder-head",
+          "title": "Cylinder Head",
+          "sourcePages": [
+            174,
+            175,
+            176,
+            177
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch25-valves-and-valve-springs",
+          "title": "Valves and Valve Springs",
+          "sourcePages": [
+            178,
+            179,
+            180,
+            181,
+            182,
+            183,
+            184
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch25-valve-and-valve-springs",
+          "title": "Valve and Valve Springs",
+          "sourcePages": [
+            185,
+            186,
+            187
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch28-crankcase",
+          "title": "Crankcase",
+          "sourcePages": [
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch29-heat-exchanger",
+          "title": "Heat Exchanger",
+          "sourcePages": [
+            220,
+            221,
+            222,
+            223
           ]
         }
       ]
     },
     {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch11",
-      "title": "Ski",
-      "sourcePageStart": 100,
-      "sourcePageEnd": 102,
+      "id": "yamaha-rx-1service-55f77d2d-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
+      "sourcePageStart": 194,
+      "sourcePageEnd": 198,
       "sections": [
         {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch11-overview",
-          "title": "Overview",
+          "id": "yamaha-rx-1service-55f77d2d-service--ch27-oil-pan-and-oil-pump",
+          "title": "Oil Pan and Oil Pump",
           "sourcePages": [
-            100,
-            101
+            194,
+            195,
+            196,
+            197,
+            198
           ]
         }
       ]
     },
     {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch12",
-      "title": "Front Suspension",
+      "id": "yamaha-rx-1service-55f77d2d-service--std-cooling-system",
+      "title": "Cooling System",
+      "sourcePageStart": 224,
+      "sourcePageEnd": 230,
+      "sections": [
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch30-thermostat",
+          "title": "Thermostat",
+          "sourcePages": [
+            224,
+            225,
+            226
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch31-water-pump",
+          "title": "Water Pump",
+          "sourcePages": [
+            227,
+            228,
+            229,
+            230
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-rx-1service-55f77d2d-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
+      "sourcePageStart": 158,
+      "sourcePageEnd": 287,
+      "sections": [
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch20-seat-and-fuel-tank",
+          "title": "Seat and Fuel Tank",
+          "sourcePages": [
+            158
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch21-overview",
+          "title": "Exhaust Pipe and Muffler",
+          "sourcePages": [
+            159,
+            160
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch32-carburetors",
+          "title": "Carburett",
+          "sourcePages": [
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch32-fuel-pump",
+          "title": "Fuel Pump",
+          "sourcePages": [
+            242,
+            284
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch40-carburetor-heater-system",
+          "title": "Carburettor Heater System",
+          "sourcePages": [
+            285,
+            286,
+            287
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-rx-1service-55f77d2d-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 42,
+      "sourcePageEnd": 193,
+      "sections": [
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch06-sheave-offset-adjustment",
+          "title": "Sheave Offset Adjustment",
+          "sourcePages": [
+            42
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch06-sheave-offset-adjustment-drive-v-belt",
+          "title": "Sheave Offset Adjustment / Drive V-Belt",
+          "sourcePages": [
+            43
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch06-drive-v-belt",
+          "title": "Drive Belt",
+          "sourcePages": [
+            44
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch06-drive-v-belt-engagement-speed-check",
+          "title": "Drive V-Belt / Engagement Speed Check",
+          "sourcePages": [
+            45
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch06-drive-chain",
+          "title": "Drive Chain",
+          "sourcePages": [
+            50,
+            51
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch06-track-tension-adjustment",
+          "title": "Track Tension Adjustment",
+          "sourcePages": [
+            52
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch15-drive-chain-housing",
+          "title": "Drive Chain Housing",
+          "sourcePages": [
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch16-secondaryshaft",
+          "title": "Secondaryshaft",
+          "sourcePages": [
+            131,
+            132,
+            133
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch26-a-c-magneto-and-starter-clutch",
+          "title": "A.C. Magneto and Starter Clutch",
+          "sourcePages": [
+            188,
+            189,
+            190,
+            191,
+            192,
+            193
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-rx-1service-55f77d2d-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 55,
+      "sourcePageEnd": 58,
+      "sections": [
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch07-ski-ski-runner",
+          "title": "Ski / Ski Runner",
+          "sourcePages": [
+            55
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch07-steering-system",
+          "title": "Steering Stem",
+          "sourcePages": [
+            56
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch07-steering-system-lubrication",
+          "title": "Steering System / Lubrication",
+          "sourcePages": [
+            57
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch07-lubrication",
+          "title": "Lubrication",
+          "sourcePages": [
+            58
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-rx-1service-55f77d2d-service--std-suspension",
+      "title": "Suspension",
       "sourcePageStart": 102,
-      "sourcePageEnd": 107,
+      "sourcePageEnd": 154,
       "sections": [
         {
           "id": "yamaha-rx-1service-55f77d2d-service--ch12-front-suspension",
@@ -936,82 +699,22 @@
             105,
             106
           ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch13",
-      "title": "Primary Sheave and Drive V-Belt",
-      "sourcePageStart": 107,
-      "sourcePageEnd": 116,
-      "sections": [
+        },
         {
           "id": "yamaha-rx-1service-55f77d2d-service--ch13-primary-sheave-and-drive-v-belt",
-          "title": "Primary Sheave and Drive V-belt",
+          "title": "Primary Sheave and Drive V-Belt",
           "sourcePages": [
             107,
             108,
-            109
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch13-caution",
-          "title": "Caution",
-          "sourcePages": [
-            110
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch13-primary-sheave-and-drive-v-belt-2",
-          "title": "Primary Sheave and Drive V-belt",
-          "sourcePages": [
+            109,
+            110,
             111,
-            112
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch13-caution-2",
-          "title": "Caution",
-          "sourcePages": [
-            113
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch13-primary-sheave-and-drive-v-belt-3",
-          "title": "Primary Sheave and Drive V-belt",
-          "sourcePages": [
-            114
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch13-caution-3",
-          "title": "Caution",
-          "sourcePages": [
-            114
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch13-primary-sheave-and-drive-v-belt-4",
-          "title": "Primary Sheave and Drive V-belt",
-          "sourcePages": [
+            112,
+            113,
+            114,
             115
           ]
         },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch13-caution-4",
-          "title": "Caution",
-          "sourcePages": [
-            115
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch14",
-      "title": "Secondary Sheave",
-      "sourcePageStart": 116,
-      "sourcePageEnd": 122,
-      "sections": [
         {
           "id": "yamaha-rx-1service-55f77d2d-service--ch14-secondary-sheave",
           "title": "Secondary Sheave",
@@ -1023,95 +726,7 @@
             120,
             121
           ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch15",
-      "title": "Drive Chain Housing",
-      "sourcePageStart": 122,
-      "sourcePageEnd": 131,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch15-drive-chain-housing",
-          "title": "Drive Chain Housing",
-          "sourcePages": [
-            122
-          ]
         },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch15-caution",
-          "title": "Caution",
-          "sourcePages": [
-            123
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch15-drive-chain-housing-2",
-          "title": "Drive Chain Housing",
-          "sourcePages": [
-            124,
-            125,
-            126,
-            127,
-            128,
-            129,
-            130
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch16",
-      "title": "Secondary Shaft",
-      "sourcePageStart": 131,
-      "sourcePageEnd": 134,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch16-secondaryshaft",
-          "title": "Secondaryshaft",
-          "sourcePages": [
-            131,
-            132,
-            133
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch17",
-      "title": "Brake",
-      "sourcePageStart": 134,
-      "sourcePageEnd": 142,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch17-overview",
-          "title": "Overview",
-          "sourcePages": [
-            134
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch17-caution",
-          "title": "Caution",
-          "sourcePages": [
-            135,
-            136,
-            137,
-            138,
-            139,
-            140,
-            141
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch18",
-      "title": "Slide Rail Suspension",
-      "sourcePageStart": 142,
-      "sourcePageEnd": 155,
-      "sections": [
         {
           "id": "yamaha-rx-1service-55f77d2d-service--ch18-slide-rail-suspension",
           "title": "Slide Rail Suspension",
@@ -1134,653 +749,27 @@
       ]
     },
     {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch19",
-      "title": "Front Axle and Track",
-      "sourcePageStart": 155,
-      "sourcePageEnd": 158,
+      "id": "yamaha-rx-1service-55f77d2d-service--std-steering-controls",
+      "title": "Steering & Controls",
+      "sourcePageStart": 90,
+      "sourcePageEnd": 330,
       "sections": [
         {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch19-front-axle-and-track",
-          "title": "Front Axle and Track",
+          "id": "yamaha-rx-1service-55f77d2d-service--ch10-steering",
+          "title": "Steering",
           "sourcePages": [
-            155,
-            156,
-            157
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch20",
-      "title": "Seat and Fuel Tank",
-      "sourcePageStart": 158,
-      "sourcePageEnd": 159,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch20-seat-and-fuel-tank",
-          "title": "Seat and Fuel Tank",
-          "sourcePages": [
-            158
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch21",
-      "title": "Exhaust Pipe and Muffler",
-      "sourcePageStart": 159,
-      "sourcePageEnd": 161,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch21-overview",
-          "title": "Overview",
-          "sourcePages": [
-            159,
-            160
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch22",
-      "title": "Engine Assembly",
-      "sourcePageStart": 161,
-      "sourcePageEnd": 163,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch22-engine-assembly",
-          "title": "Engine Assembly",
-          "sourcePages": [
-            161,
-            162
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch23",
-      "title": "Camshafts",
-      "sourcePageStart": 163,
-      "sourcePageEnd": 174,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch23-camshafts",
-          "title": "Camshafts",
-          "sourcePages": [
-            163,
-            164,
-            165,
-            166
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch23-caution",
-          "title": "Caution",
-          "sourcePages": [
-            167
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch23-camshafts-2",
-          "title": "Camshafts",
-          "sourcePages": [
-            168,
-            169,
-            170
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch23-caution-2",
-          "title": "Caution",
-          "sourcePages": [
-            171
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch23-camshafts-3",
-          "title": "Camshafts",
-          "sourcePages": [
-            172,
-            173
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch24",
-      "title": "Cylinder Head",
-      "sourcePageStart": 174,
-      "sourcePageEnd": 178,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch24-cylinder-head",
-          "title": "Cylinder Head",
-          "sourcePages": [
-            174,
-            175,
-            176,
-            177
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch25",
-      "title": "Valves and Valve Springs",
-      "sourcePageStart": 178,
-      "sourcePageEnd": 188,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch25-valves-and-valve-springs",
-          "title": "Valves and Valve Springs",
-          "sourcePages": [
-            178,
-            179,
-            180,
-            181,
-            182,
-            183
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch25-caution",
-          "title": "Caution",
-          "sourcePages": [
-            184
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch25-valve-and-valve-springs",
-          "title": "Valve and Valve Springs",
-          "sourcePages": [
-            185,
-            186
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch25-caution-2",
-          "title": "Caution",
-          "sourcePages": [
-            187
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch26",
-      "title": "AC Magnetp and Starter Clutch",
-      "sourcePageStart": 188,
-      "sourcePageEnd": 194,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch26-a-c-magneto-and-starter-clutch",
-          "title": "A.C. Magneto and Starter Clutch",
-          "sourcePages": [
-            188,
-            189
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch26-caution",
-          "title": "Caution",
-          "sourcePages": [
-            190
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch26-a-c-magneto-and-starter-clutch-2",
-          "title": "A.C. Magneto and Starter Clutch",
-          "sourcePages": [
-            191,
-            192,
-            193
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch27",
-      "title": "Oil Pan and Oil Pump",
-      "sourcePageStart": 194,
-      "sourcePageEnd": 199,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch27-oil-pan-and-oil-pump",
-          "title": "Oil Pan and Oil Pump",
-          "sourcePages": [
-            194,
-            195,
-            196,
-            197,
-            198
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch28",
-      "title": "Crankcase",
-      "sourcePageStart": 199,
-      "sourcePageEnd": 220,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch28-crankcase",
-          "title": "Crankcase",
-          "sourcePages": [
-            199,
-            200,
-            201
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch28-caution",
-          "title": "Caution",
-          "sourcePages": [
-            202
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch28-crankcase-2",
-          "title": "Crankcase",
-          "sourcePages": [
-            203
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch28-caution-2",
-          "title": "Caution",
-          "sourcePages": [
-            203
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch28-crankcase-3",
-          "title": "Crankcase",
-          "sourcePages": [
-            204,
-            205,
-            206,
-            207
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch28-caution-3",
-          "title": "Caution",
-          "sourcePages": [
-            208
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch28-crankcase-4",
-          "title": "Crankcase",
-          "sourcePages": [
-            209,
-            210
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch28-caution-4",
-          "title": "Caution",
-          "sourcePages": [
-            211
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch28-crankcase-5",
-          "title": "Crankcase",
-          "sourcePages": [
-            212
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch28-caution-5",
-          "title": "Caution",
-          "sourcePages": [
-            212
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch28-crankcase-6",
-          "title": "Crankcase",
-          "sourcePages": [
-            213,
-            214,
-            215,
-            216
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch28-caution-6",
-          "title": "Caution",
-          "sourcePages": [
-            217
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch28-crankcase-7",
-          "title": "Crankcase",
-          "sourcePages": [
-            218,
-            219
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch29",
-      "title": "Heat Exchanger",
-      "sourcePageStart": 220,
-      "sourcePageEnd": 224,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch29-heat-exchanger",
-          "title": "Heat Exchanger",
-          "sourcePages": [
-            220,
-            221,
-            222,
-            223
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch30",
-      "title": "Thermostat",
-      "sourcePageStart": 224,
-      "sourcePageEnd": 227,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch30-thermostat",
-          "title": "Thermostat",
-          "sourcePages": [
-            224,
-            225
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch30-caution",
-          "title": "Caution",
-          "sourcePages": [
-            226
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch31",
-      "title": "Water Pump",
-      "sourcePageStart": 227,
-      "sourcePageEnd": 231,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch31-water-pump",
-          "title": "Water Pump",
-          "sourcePages": [
-            227,
-            228
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch31-caution",
-          "title": "Caution",
-          "sourcePages": [
-            229
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch31-water-pump-2",
-          "title": "Water Pump",
-          "sourcePages": [
-            230
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch31-caution-2",
-          "title": "Caution",
-          "sourcePages": [
-            230
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch32",
-      "title": "Carburetors",
-      "sourcePageStart": 231,
-      "sourcePageEnd": 243,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch32-carburetors",
-          "title": "Carburetors",
-          "sourcePages": [
-            231,
-            232,
-            233,
-            234,
-            235,
-            236,
-            237,
-            238,
-            239,
-            240,
-            241
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch32-fuel-pump",
-          "title": "Fuel Pump",
-          "sourcePages": [
-            242
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch33",
-      "title": "Switch Inspection",
-      "sourcePageStart": 243,
-      "sourcePageEnd": 244,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch33-switch-inspection",
-          "title": "Switch Inspection",
-          "sourcePages": [
-            243
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch34",
-      "title": "Ignition System",
-      "sourcePageStart": 244,
-      "sourcePageEnd": 252,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch34-overview",
-          "title": "Overview",
-          "sourcePages": [
-            244
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch34-ignition-system",
-          "title": "Ignition System",
-          "sourcePages": [
-            245,
-            246,
-            247,
-            248,
-            249,
-            250,
-            251
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch35",
-      "title": "Electrical Starter System",
-      "sourcePageStart": 252,
-      "sourcePageEnd": 258,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch35-electrical-starting-system",
-          "title": "Electrical Starting System",
-          "sourcePages": [
-            252,
-            253,
-            254,
-            255
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch35-caution",
-          "title": "Caution",
-          "sourcePages": [
-            256
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch35-electrical-starting-system-2",
-          "title": "Electrical Starting System",
-          "sourcePages": [
-            257
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch36",
-      "title": "Charging System",
-      "sourcePageStart": 258,
-      "sourcePageEnd": 261,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch36-charging-system",
-          "title": "Charging System",
-          "sourcePages": [
-            258
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch36-caution",
-          "title": "Caution",
-          "sourcePages": [
-            259
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch36-charging-system-2",
-          "title": "Charging System",
-          "sourcePages": [
-            260
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch37",
-      "title": "Lighting System",
-      "sourcePageStart": 261,
-      "sourcePageEnd": 267,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch37-overview",
-          "title": "Overview",
-          "sourcePages": [
-            261
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch37-lindhid",
-          "title": "Lindhid",
-          "sourcePages": [
-            261
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch37-lighting-system",
-          "title": "Lighting System",
-          "sourcePages": [
-            262,
-            263,
-            264,
-            265,
-            266
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch38",
-      "title": "Signal System",
-      "sourcePageStart": 267,
-      "sourcePageEnd": 279,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch38-overview",
-          "title": "Overview",
-          "sourcePages": [
-            267
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch38-lindhid",
-          "title": "Lindhid",
-          "sourcePages": [
-            267
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch38-signal-system",
-          "title": "Signal System",
-          "sourcePages": [
-            268,
-            269,
-            270,
-            271,
-            272,
-            273,
-            274,
-            275
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch38-caution",
-          "title": "Caution",
-          "sourcePages": [
-            276
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch38-signal-system-2",
-          "title": "Signal System",
-          "sourcePages": [
-            277,
-            278
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch39",
-      "title": "Grip Warmer System",
-      "sourcePageStart": 279,
-      "sourcePageEnd": 284,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch39-overview",
-          "title": "Overview",
-          "sourcePages": [
-            279
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch39-lindyid",
-          "title": "Lindyid",
-          "sourcePages": [
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
             279
           ]
         },
@@ -1791,166 +780,7 @@
             280,
             281,
             282,
-            283
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch40",
-      "title": "Carburetor Heater System",
-      "sourcePageStart": 284,
-      "sourcePageEnd": 288,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch40-overview",
-          "title": "Overview",
-          "sourcePages": [
-            284
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch40-carburetor-heater-system",
-          "title": "Carburetor Heater System",
-          "sourcePages": [
-            285,
-            286,
-            287
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch41",
-      "title": "Self-Diagnosis",
-      "sourcePageStart": 288,
-      "sourcePageEnd": 291,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch41-self-diagnosis",
-          "title": "Self-diagnosis",
-          "sourcePages": [
-            288,
-            289
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch41-elec-elec",
-          "title": "Elec Elec",
-          "sourcePages": [
-            290
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch42",
-      "title": "General Specifications",
-      "sourcePageStart": 291,
-      "sourcePageEnd": 294,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch42-general-specifications",
-          "title": "General Specifications",
-          "sourcePages": [
-            291,
-            292,
-            293
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch43",
-      "title": "Maintenance Specifications",
-      "sourcePageStart": 294,
-      "sourcePageEnd": 307,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch43-maintenance-specifications",
-          "title": "Maintenance Specifications",
-          "sourcePages": [
-            294,
-            295,
-            296,
-            297,
-            298,
-            299,
-            300,
-            301,
-            302,
-            303,
-            304,
-            305
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch43-high-altitude-settings",
-          "title": "High Altitude Settings",
-          "sourcePages": [
-            306
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch44",
-      "title": "Tightening Torque",
-      "sourcePageStart": 307,
-      "sourcePageEnd": 312,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch44-tightening-torque",
-          "title": "Tightening Torque",
-          "sourcePages": [
-            307,
-            308,
-            309,
-            310,
-            311
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch45",
-      "title": "General Torque Specifications",
-      "sourcePageStart": 312,
-      "sourcePageEnd": 312,
-      "sections": []
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch46",
-      "title": "Definition of Units",
-      "sourcePageStart": 312,
-      "sourcePageEnd": 313,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch46-general-torque-specifications",
-          "title": "General Torque Specifications/",
-          "sourcePages": [
-            312
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch46-definition-of-units",
-          "title": "Definition of Units",
-          "sourcePages": [
-            312
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-rx-1service-55f77d2d-service--ch47",
-      "title": "Cable Routing",
-      "sourcePageStart": 313,
-      "sourcePageEnd": 331,
-      "sections": [
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch47-overview",
-          "title": "Overview",
-          "sourcePages": [
+            283,
             313
           ]
         },
@@ -1970,29 +800,195 @@
             323,
             324,
             325,
-            326
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch47-cable-routing-spec-utm",
-          "title": "Cable Routing |spec| U™®",
-          "sourcePages": [
-            327
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch47-cable-routing-2",
-          "title": "Cable Routing",
-          "sourcePages": [
+            326,
+            327,
             328,
-            329
+            329,
+            330
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-rx-1service-55f77d2d-service--std-wheels-tyres",
+      "title": "Wheels & Tyres",
+      "sourcePageStart": 155,
+      "sourcePageEnd": 157,
+      "sections": [
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch19-front-axle-and-track",
+          "title": "Front Axle and Track",
+          "sourcePages": [
+            155,
+            156,
+            157
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-rx-1service-55f77d2d-service--std-brakes",
+      "title": "Brakes",
+      "sourcePageStart": 46,
+      "sourcePageEnd": 141,
+      "sections": [
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch06-parking-brake-adjustment",
+          "title": "Parking Brake Adjustment",
+          "sourcePages": [
+            46
           ]
         },
         {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch47-yamaha",
-          "title": "@yamaha",
+          "id": "yamaha-rx-1service-55f77d2d-service--ch06-brake-lever-adjustment",
+          "title": "Brake Lever Adjustment",
           "sourcePages": [
-            330
+            47
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch06-air-bleeding-hydraulic-brake-system",
+          "title": "Air Bleeding (Hydraulic Brake System)",
+          "sourcePages": [
+            48,
+            49,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-rx-1service-55f77d2d-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 59,
+      "sourcePageEnd": 278,
+      "sections": [
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch08-headlight-beam-adjustment",
+          "title": "Headlight Beam Adjustment",
+          "sourcePages": [
+            59
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch08-battery-inspection",
+          "title": "Battery Inspection",
+          "sourcePages": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch08-fuse-inspection",
+          "title": "Fuse Inspection",
+          "sourcePages": [
+            66
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch08-fuse-inspection-speedometer-unit-inspection",
+          "title": "Fuse Inspection / Speedometer Unit Inspection",
+          "sourcePages": [
+            67,
+            244
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch34-ignition-system",
+          "title": "Ignition System",
+          "sourcePages": [
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch35-electrical-starting-system",
+          "title": "Electrical Starting System",
+          "sourcePages": [
+            252,
+            253,
+            254,
+            255,
+            256,
+            257
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch36-charging-system",
+          "title": "Charging System",
+          "sourcePages": [
+            258,
+            259,
+            260,
+            261
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch37-lighting-system",
+          "title": "Lighting System",
+          "sourcePages": [
+            262,
+            263,
+            264,
+            265,
+            266,
+            267
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch38-signal-system",
+          "title": "Signal System",
+          "sourcePages": [
+            268,
+            269,
+            270,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-rx-1service-55f77d2d-service--std-diagnostics",
+      "title": "Diagnostics & Fault Codes",
+      "sourcePageStart": 288,
+      "sourcePageEnd": 290,
+      "sections": [
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch41-self-diagnosis",
+          "title": "Self-Diagnosis",
+          "sourcePages": [
+            288,
+            289
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch41-elec-elec",
+          "title": "Elec Elec",
+          "sourcePages": [
+            290
           ]
         }
       ]
@@ -2003,17 +999,9 @@
       "label": "Specifications",
       "topics": [
         {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch00-specifications",
-          "title": "Specifications",
-          "chapter": "Front Matter",
-          "sourcePages": [
-            4
-          ]
-        },
-        {
           "id": "yamaha-rx-1service-55f77d2d-service--ch42-general-specifications",
           "title": "General Specifications",
-          "chapter": "General Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             291,
             292,
@@ -2023,7 +1011,7 @@
         {
           "id": "yamaha-rx-1service-55f77d2d-service--ch43-maintenance-specifications",
           "title": "Maintenance Specifications",
-          "chapter": "Maintenance Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             294,
             295,
@@ -2040,9 +1028,37 @@
           ]
         },
         {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch43-high-altitude-settings",
+          "title": "High Altitude Settings",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            306
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch44-tightening-torque",
+          "title": "Tightening Torque",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            307,
+            308,
+            309,
+            310,
+            311
+          ]
+        },
+        {
           "id": "yamaha-rx-1service-55f77d2d-service--ch46-general-torque-specifications",
-          "title": "General Torque Specifications/",
-          "chapter": "Definition of Units",
+          "title": "General Torque Specifications",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            312
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch46-definition-of-units",
+          "title": "Definition of Units",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             312
           ]
@@ -2055,7 +1071,7 @@
         {
           "id": "yamaha-rx-1service-55f77d2d-service--ch44-tightening-torque",
           "title": "Tightening Torque",
-          "chapter": "Tightening Torque",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             307,
             308,
@@ -2066,8 +1082,8 @@
         },
         {
           "id": "yamaha-rx-1service-55f77d2d-service--ch46-general-torque-specifications",
-          "title": "General Torque Specifications/",
-          "chapter": "Definition of Units",
+          "title": "General Torque Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             312
           ]
@@ -2080,7 +1096,7 @@
         {
           "id": "yamaha-rx-1service-55f77d2d-service--ch05-engine-oil-level-inspection",
           "title": "Engine Oil Level Inspection",
-          "chapter": "Engine",
+          "chapter": "Engine Mechanical",
           "sourcePages": [
             37
           ]
@@ -2088,23 +1104,16 @@
         {
           "id": "yamaha-rx-1service-55f77d2d-service--ch05-engine-oil-replacement",
           "title": "Engine Oil Replacement",
-          "chapter": "Engine",
+          "chapter": "Engine Mechanical",
           "sourcePages": [
-            38
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-engine-oil-replacement-crankcase-breather",
-          "title": "Engine Oil Replacement/Crankcase Breather",
-          "chapter": "Engine",
-          "sourcePages": [
-            40
+            38,
+            39
           ]
         },
         {
           "id": "yamaha-rx-1service-55f77d2d-service--ch27-oil-pan-and-oil-pump",
           "title": "Oil Pan and Oil Pump",
-          "chapter": "Oil Pan and Oil Pump",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             194,
             195,
@@ -2119,33 +1128,36 @@
       "label": "Maintenance",
       "topics": [
         {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch00-general-information-periodic-inspections-and-adj",
-          "title": "General Information Periodic Inspections and Adjustments",
-          "chapter": "Front Matter",
-          "sourcePages": [
-            4
-          ]
-        },
-        {
           "id": "yamaha-rx-1service-55f77d2d-service--ch00-periodic-inspection-and",
-          "title": "Periodic Inspection and",
+          "title": "Periodic Inspection",
           "chapter": "Front Matter",
           "sourcePages": [
             5
           ]
         },
         {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch04-introduction-periodic-maintenance-table",
-          "title": "Introduction/Periodic Maintenance Table",
-          "chapter": "Periodic Maintenance Table",
+          "id": "yamaha-rx-1service-55f77d2d-service--ch43-maintenance-specifications",
+          "title": "Maintenance Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
-            17
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303,
+            304,
+            305
           ]
         },
         {
           "id": "yamaha-rx-1service-55f77d2d-service--ch04-periodic-inspection-and-adjustment",
           "title": "Periodic Inspection and Adjustment",
-          "chapter": "Periodic Maintenance Table",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             17
           ]
@@ -2153,66 +1165,90 @@
         {
           "id": "yamaha-rx-1service-55f77d2d-service--ch04-periodic-maintenance-table",
           "title": "Periodic Maintenance Table",
-          "chapter": "Periodic Maintenance Table",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             17,
             18
           ]
         },
         {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-fuel-line-inspection-cooling-system",
-          "title": "Fuel Line Inspection/Cooling System",
-          "chapter": "Engine",
-          "sourcePages": [
-            20
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-engine-oil-level-inspection",
-          "title": "Engine Oil Level Inspection",
-          "chapter": "Engine",
-          "sourcePages": [
-            37
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch05-hose-inspection-carburetor-joints-inspection",
-          "title": "Hose Inspection/Carburetor Joints Inspection",
-          "chapter": "Engine",
-          "sourcePages": [
-            40
-          ]
-        },
-        {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch06-brake-pad-inspection-brake-hose-inspection",
-          "title": "Brake Pad Inspection/Brake Hose Inspection/",
-          "chapter": "Power Train",
-          "sourcePages": [
-            48
-          ]
-        },
-        {
           "id": "yamaha-rx-1service-55f77d2d-service--ch06-slide-runner-inspection",
           "title": "Slide Runner Inspection",
-          "chapter": "Power Train",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             53
           ]
         },
         {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch08-battery-inspection",
-          "title": "Battery Inspection",
-          "chapter": "Electrical",
+          "id": "yamaha-rx-1service-55f77d2d-service--ch06-maximizing-drive-track-life",
+          "title": "Maximizing Drive Track Life",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            60
+            54
           ]
         },
         {
-          "id": "yamaha-rx-1service-55f77d2d-service--ch08-battery-inspection-2",
-          "title": "Battery Inspection",
-          "chapter": "Electrical",
+          "id": "yamaha-rx-1service-55f77d2d-service--ch09-carburetor-tuning",
+          "title": "Carburettor Tuning",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            61
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch09-clutch-gear-selection",
+          "title": "Clutch / Gear Selection",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            77,
+            78
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch09-gear-selection",
+          "title": "Gear Selection",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            79,
+            80,
+            81,
+            82
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch09-high-altitude-tuning",
+          "title": "High Altitude Tuning",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            83
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch09-front-suspension",
+          "title": "Front Suspension",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            84
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch09-rear-suspension",
+          "title": "Rear Suspension",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            85,
+            86,
+            87,
+            88,
+            89
           ]
         }
       ]
@@ -2223,7 +1259,7 @@
         {
           "id": "yamaha-rx-1service-55f77d2d-service--ch02-special-tools",
           "title": "Special Tools",
-          "chapter": "Special Tools",
+          "chapter": "Special Tools & Consumables",
           "sourcePages": [
             12,
             13,
@@ -2235,28 +1271,37 @@
       ]
     },
     {
-      "label": "DTCs & Diagnostics",
+      "label": "Diagnostics & DTCs",
       "topics": [
         {
           "id": "yamaha-rx-1service-55f77d2d-service--ch41-self-diagnosis",
-          "title": "Self-diagnosis",
-          "chapter": "Self-Diagnosis",
+          "title": "Self-Diagnosis",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             288,
             289
+          ]
+        },
+        {
+          "id": "yamaha-rx-1service-55f77d2d-service--ch41-elec-elec",
+          "title": "Elec Elec",
+          "chapter": "Diagnostics & Fault Codes",
+          "sourcePages": [
+            290
           ]
         }
       ]
     }
   ],
   "stats": {
-    "chapters": 48,
-    "sections": 204,
+    "chapters": 16,
+    "sections": 87,
     "pages": 330,
     "figures": 597,
     "tables": 141,
     "words": 29732
   },
   "generatedAt": "2026-12-03T09:21:01",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

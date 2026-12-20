@@ -13,21 +13,14 @@
   },
   "chapters": [
     {
-      "id": "honda-honda-ct70-shop-1-1dc6d557-service--ch01",
-      "title": "Classic-honda_ct70_shop_manual_1",
+      "id": "honda-honda-ct70-shop-1-1dc6d557-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
       "sourcePageStart": 1,
-      "sourcePageEnd": 31,
+      "sourcePageEnd": 6,
       "sections": [
         {
           "id": "honda-honda-ct70-shop-1-1dc6d557-service--ch01-overview",
-          "title": "Overview",
-          "sourcePages": [
-            1
-          ]
-        },
-        {
-          "id": "honda-honda-ct70-shop-1-1dc6d557-service--ch01-honda-motor-co-ltd",
-          "title": "© Honda Motor Co., Ltd",
+          "title": "Engine Mechanical Overview",
           "sourcePages": [
             1
           ]
@@ -43,7 +36,7 @@
         },
         {
           "id": "honda-honda-ct70-shop-1-1dc6d557-service--ch01-honda-motor-co-lto",
-          "title": "© Honda Motor Co., Lto",
+          "title": "© Honda Motor CO., L",
           "sourcePages": [
             4
           ]
@@ -55,7 +48,15 @@
             5,
             6
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "honda-honda-ct70-shop-1-1dc6d557-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 7,
+      "sourcePageEnd": 8,
+      "sections": [
         {
           "id": "honda-honda-ct70-shop-1-1dc6d557-service--ch01-drive-train",
           "title": "Drive Train",
@@ -70,24 +71,18 @@
             7,
             8
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "honda-honda-ct70-shop-1-1dc6d557-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 9,
+      "sourcePageEnd": 30,
+      "sections": [
         {
           "id": "honda-honda-ct70-shop-1-1dc6d557-service--ch01-electrical",
           "title": "Electrical",
-          "sourcePages": [
-            9
-          ]
-        },
-        {
-          "id": "honda-honda-ct70-shop-1-1dc6d557-service--ch01-6-v-1s-w-15-w-6-v-5-3-w-17-w-6-v-3-w-32w-6-v-5-3",
-          "title": "6 V-1S W/15 W 6 V-5.3 W/17 W 6 V-3 W/32W 6 V-5.3 W/25 W",
-          "sourcePages": [
-            9
-          ]
-        },
-        {
-          "id": "honda-honda-ct70-shop-1-1dc6d557-service--ch01-6v-1-5-w-6-v-1-5-w-6-v-1-5-w",
-          "title": "6V-1.5 W 6 V-1.5 W 6 V-1.5 W",
           "sourcePages": [
             9,
             10,
@@ -97,31 +92,18 @@
         },
         {
           "id": "honda-honda-ct70-shop-1-1dc6d557-service--ch01-ct70-k1-k2-k3-ct70-h-hki",
-          "title": "(CT70, K1, K2, K3/CT70 H, Hki)",
+          "title": "(CT70, K1, K2, K3 / CT70 H, Hki)",
           "sourcePages": [
             13,
             14,
             15,
-            16
-          ]
-        },
-        {
-          "id": "honda-honda-ct70-shop-1-1dc6d557-service--ch01-st-50-0-889-22-5-0-767-19-5",
-          "title": "St 50 0. 889 (22. 5) 0, 767 (19,5)",
-          "sourcePages": [
-            17
-          ]
-        },
-        {
-          "id": "honda-honda-ct70-shop-1-1dc6d557-service--ch01-ct-70-k1-k2-k3-0-964-24-5-o-846-21-5",
-          "title": "Ct 70, K1, K2, K3 0.964 (24.5) O. 846 (21.5)",
-          "sourcePages": [
+            16,
             17
           ]
         },
         {
           "id": "honda-honda-ct70-shop-1-1dc6d557-service--ch01-1-pink",
-          "title": "(1) Pink",
+          "title": "Pink",
           "sourcePages": [
             17,
             18,
@@ -129,13 +111,7 @@
             20,
             21,
             22,
-            23
-          ]
-        },
-        {
-          "id": "honda-honda-ct70-shop-1-1dc6d557-service--ch01-07923-040000-vc",
-          "title": "07923-040000 “vc",
-          "sourcePages": [
+            23,
             24,
             25,
             26,
@@ -150,13 +126,14 @@
   ],
   "quickReference": [],
   "stats": {
-    "chapters": 1,
-    "sections": 15,
+    "chapters": 3,
+    "sections": 9,
     "pages": 30,
     "figures": 121,
     "tables": 0,
     "words": 10087
   },
   "generatedAt": "2026-12-02T22:44:48",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

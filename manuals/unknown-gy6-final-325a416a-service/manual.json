@@ -13,18 +13,11 @@
   },
   "chapters": [
     {
-      "id": "unknown-gy6-final-325a416a-service--ch01",
-      "title": "Tank gy6-service-manual-final",
+      "id": "unknown-gy6-final-325a416a-service--std-front-matter",
+      "title": "Front Matter",
       "sourcePageStart": 1,
-      "sourcePageEnd": 183,
+      "sourcePageEnd": 182,
       "sections": [
-        {
-          "id": "unknown-gy6-final-325a416a-service--ch01-50cc-150cc",
-          "title": "50CC - 150CC",
-          "sourcePages": [
-            1
-          ]
-        },
         {
           "id": "unknown-gy6-final-325a416a-service--ch01-engine-service-manual",
           "title": "Engine Service Manual",
@@ -219,12 +212,13 @@
   "quickReference": [],
   "stats": {
     "chapters": 1,
-    "sections": 2,
+    "sections": 1,
     "pages": 182,
     "figures": 367,
     "tables": 0,
     "words": 5511
   },
   "generatedAt": "2026-12-03T07:43:55",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

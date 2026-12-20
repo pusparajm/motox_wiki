@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "unknown-jawa-555-d0f2298f-service--ch01",
-      "title": "Classic-Jawa-555_Workshop_Manual",
+      "id": "unknown-jawa-555-d0f2298f-service--std-special-tools",
+      "title": "Special Tools & Consumables",
       "sourcePageStart": 1,
-      "sourcePageEnd": 35,
+      "sourcePageEnd": 34,
       "sections": [
         {
           "id": "unknown-jawa-555-d0f2298f-service--ch01-overview",
-          "title": "Overview",
+          "title": "Special Tools & Consumables Overview",
           "sourcePages": [
             1,
             2,
@@ -39,13 +39,7 @@
             17,
             18,
             22,
-            23
-          ]
-        },
-        {
-          "id": "unknown-jawa-555-d0f2298f-service--ch01-bv-15-15-w",
-          "title": "Bv = 15/15 W",
-          "sourcePages": [
+            23,
             24,
             25,
             26,
@@ -72,9 +66,42 @@
       "label": "Special Tools",
       "topics": [
         {
+          "id": "unknown-jawa-555-d0f2298f-service--ch01-overview",
+          "title": "Special Tools & Consumables Overview",
+          "chapter": "Special Tools & Consumables",
+          "sourcePages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            32
+          ]
+        },
+        {
           "id": "unknown-jawa-555-d0f2298f-service--ch01-service-tools",
           "title": "Service Tools",
-          "chapter": "Classic-Jawa-555_Workshop_Manual",
+          "chapter": "Special Tools & Consumables",
           "sourcePages": [
             33,
             34
@@ -85,12 +112,13 @@
   ],
   "stats": {
     "chapters": 1,
-    "sections": 3,
+    "sections": 2,
     "pages": 34,
     "figures": 37,
     "tables": 0,
     "words": 12837
   },
   "generatedAt": "2026-12-03T07:55:48",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

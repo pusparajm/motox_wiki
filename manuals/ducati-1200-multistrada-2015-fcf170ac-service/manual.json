@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "ducati-1200-multistrada-2015-fcf170ac-service--ch01",
-      "title": "2015 ducati multistrada 1200 abs",
+      "id": "ducati-1200-multistrada-2015-fcf170ac-service--std-brakes",
+      "title": "Brakes",
       "sourcePageStart": 1,
-      "sourcePageEnd": 1230,
+      "sourcePageEnd": 1229,
       "sections": [
         {
           "id": "ducati-1200-multistrada-2015-fcf170ac-service--ch01-2015-ducati-multistrada-1200-abs-workshop-manual",
-          "title": "2015 DUCATI MULTISTRADA 1200 ABS Workshop Manual",
+          "title": "2015 Ducati Multistrada 1200 ABS Workshop Manual",
           "sourcePages": [
             1,
             2,
@@ -344,13 +344,7 @@
             349,
             350,
             351,
-            352
-          ]
-        },
-        {
-          "id": "ducati-1200-multistrada-2015-fcf170ac-service--ch01-1237-4-ld-6",
-          "title": "| 1237 4 Ld 6",
-          "sourcePages": [
+            352,
             353,
             354,
             355,
@@ -1142,12 +1136,13 @@
   "quickReference": [],
   "stats": {
     "chapters": 1,
-    "sections": 3,
+    "sections": 2,
     "pages": 1229,
     "figures": 1333,
     "tables": 102,
     "words": 74805
   },
   "generatedAt": "2026-12-19T07:07:23",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

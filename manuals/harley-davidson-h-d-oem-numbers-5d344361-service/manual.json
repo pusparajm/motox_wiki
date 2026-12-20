@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "harley-davidson-h-d-oem-numbers-5d344361-service--ch01",
-      "title": "Harley-Davidson-Manuals OEM Numbers",
-      "sourcePageStart": 1,
+      "id": "harley-davidson-h-d-oem-numbers-5d344361-service--std-general-information",
+      "title": "General Information",
+      "sourcePageStart": 2,
       "sourcePageEnd": 31,
       "sections": [
         {
           "id": "harley-davidson-h-d-oem-numbers-5d344361-service--ch01-pages-1-12",
-          "title": "Pages 1-12",
+          "title": "General Information Overview",
           "sourcePages": [
             2,
             3,
@@ -33,13 +33,7 @@
             10,
             11,
             12,
-            13
-          ]
-        },
-        {
-          "id": "harley-davidson-h-d-oem-numbers-5d344361-service--ch01-pages-13-24",
-          "title": "Pages 13-24",
-          "sourcePages": [
+            13,
             14,
             15,
             16,
@@ -51,13 +45,7 @@
             22,
             23,
             24,
-            25
-          ]
-        },
-        {
-          "id": "harley-davidson-h-d-oem-numbers-5d344361-service--ch01-pages-25-30",
-          "title": "Pages 25-30",
-          "sourcePages": [
+            25,
             26,
             27,
             28,
@@ -72,12 +60,13 @@
   "quickReference": [],
   "stats": {
     "chapters": 1,
-    "sections": 3,
+    "sections": 1,
     "pages": 30,
     "figures": 0,
     "tables": 0,
     "words": 7077
   },
   "generatedAt": "2026-12-01T20:29:15",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

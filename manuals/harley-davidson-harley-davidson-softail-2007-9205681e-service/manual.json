@@ -13,10 +13,10 @@
   },
   "chapters": [
     {
-      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--front-matter",
+      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
-      "sourcePageEnd": 16,
+      "sourcePageEnd": 15,
       "sections": [
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch00-tableofcontents",
@@ -33,7 +33,7 @@
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch00-section5-electricstarter",
-          "title": "SECTION5-ELECTRICSTARTER",
+          "title": "Electricstarter",
           "sourcePages": [
             11,
             12,
@@ -42,14 +42,14 @@
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch00-appendixa-tools",
-          "title": "Appendixa-tools",
+          "title": "Appendixa-Tools",
           "sourcePages": [
             14
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch00-appendixb-wiring",
-          "title": "Appendixb-wiring",
+          "title": "Appendixb-Wiring",
           "sourcePages": [
             14,
             15
@@ -58,14 +58,142 @@
       ]
     },
     {
-      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01",
-      "title": "Chapter 1 Maintenenace",
+      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--std-general-information",
+      "title": "General Information",
+      "sourcePageStart": 31,
+      "sourcePageEnd": 70,
+      "sections": [
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-storage",
+          "title": "Storage",
+          "sourcePages": [
+            31
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-fluidinspection",
+          "title": "Fluidinspection",
+          "sourcePages": [
+            32
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-rearbrakepedal",
+          "title": "Rearbrakepedal",
+          "sourcePages": [
+            33
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-bleedingbrakes-general",
+          "title": "Bleedingbrakes General",
+          "sourcePages": [
+            34
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-storage-general",
+          "title": "Storage General",
+          "sourcePages": [
+            69
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-removalfromstorage",
+          "title": "Removalfromstorage",
+          "sourcePages": [
+            70
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--std-specifications",
+      "title": "Specifications & Torque Data",
+      "sourcePageStart": 402,
+      "sourcePageEnd": 415,
+      "sections": [
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-i-drive",
+          "title": "I Drive",
+          "sourcePages": [
+            402
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-specifications",
+          "title": "Specifications",
+          "sourcePages": [
+            403
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-torque-values",
+          "title": "Torque Values",
+          "sourcePages": [
+            403
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-primarychaincase-general",
+          "title": "Primarychaincase General",
+          "sourcePages": [
+            404
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-primarychaincasecover",
+          "title": "Primarychaincasecover",
+          "sourcePages": [
+            404,
+            405
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-primarychaincasehousing",
+          "title": "Primarychaincasehousing",
+          "sourcePages": [
+            406,
+            407
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-mainshaftbearingandlip-seal",
+          "title": "Mainshaftbearingandlip Seal",
+          "sourcePages": [
+            408
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-shiftershaftbushing",
+          "title": "Shiftershaftbushing",
+          "sourcePages": [
+            409
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-drivecomponents-primarychainand-compensatingspro",
+          "title": "Drivecomponents Primarychainand Compensatingsprocket",
+          "sourcePages": [
+            410,
+            411,
+            412,
+            413,
+            414,
+            415
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
       "sourcePageStart": 16,
-      "sourcePageEnd": 75,
+      "sourcePageEnd": 68,
       "sections": [
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-i-maintenance",
-          "title": "I Maintenance",
+          "title": "Maintenance",
           "sourcePages": [
             16
           ]
@@ -88,13 +216,7 @@
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-repairandreplacement-procedures",
           "title": "Repairandreplacement Procedures",
           "sourcePages": [
-            18
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-cleaning",
-          "title": "Cleaning",
-          "sourcePages": [
+            18,
             19
           ]
         },
@@ -122,7 +244,7 @@
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-maintenanceschedule",
-          "title": "Maintenanceschedule",
+          "title": "Maintenance Schedule",
           "sourcePages": [
             22,
             23,
@@ -157,49 +279,8 @@
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-installationandconnection",
           "title": "Installationandconnection",
           "sourcePages": [
-            30
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-inspection",
-          "title": "Inspection",
-          "sourcePages": [
+            30,
             31
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-storage",
-          "title": "Storage",
-          "sourcePages": [
-            31
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-fluidinspection",
-          "title": "Fluidinspection",
-          "sourcePages": [
-            32
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-rearbrakepedal",
-          "title": "Rearbrakepedal",
-          "sourcePages": [
-            33
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-bleedingbrakes-general",
-          "title": "Bleedingbrakes General",
-          "sourcePages": [
-            34
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-procedure",
-          "title": "Procedure",
-          "sourcePages": [
-            34
           ]
         },
         {
@@ -219,94 +300,16 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-tiresandwheels-tires",
-          "title": "Tiresandwheels Tires",
-          "sourcePages": [
-            39
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-tirereplacement",
-          "title": "Tirereplacement",
-          "sourcePages": [
-            40
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-wheelbearings",
-          "title": "Wheelbearings",
-          "sourcePages": [
-            40
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-wheelspokes",
-          "title": "Wheelspokes",
-          "sourcePages": [
-            40
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-primarychain-general",
-          "title": "Primarychain General",
-          "sourcePages": [
-            41
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-primarychaincaselubricant-changinglubricant",
-          "title": "Primarychaincaselubricant Changinglubricant",
-          "sourcePages": [
-            42,
-            43
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-adjustment",
-          "title": "Adjustment",
-          "sourcePages": [
-            44,
-            45
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-transmissionlubricant",
-          "title": "Transmissionlubricant",
-          "sourcePages": [
-            46
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-rearbeltdeflection-inspection",
           "title": "Rearbeltdeflection Inspection",
           "sourcePages": [
-            47
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-adjustment-2",
-          "title": "Adjustment",
-          "sourcePages": [
+            47,
             48
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-rearbeltandsprockets-general",
           "title": "Rearbeltandsprockets General",
-          "sourcePages": [
-            49
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-cleaning-2",
-          "title": "Cleaning",
-          "sourcePages": [
-            49
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-inspection-2",
-          "title": "Inspection",
           "sourcePages": [
             49,
             50
@@ -321,35 +324,14 @@
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-steeringheadbearings-allbutflstsc-adjustment",
-          "title": "Steeringheadbearings:allbutflstsc Adjustment",
+          "title": "Steeringheadbearings:Allbutflstsc Adjustment",
           "sourcePages": [
             52
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-lubrication",
-          "title": "Lubrication",
-          "sourcePages": [
-            52
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-steeringheadbearings-flstsc-general",
-          "title": "Steeringheadbearings:flstsc General",
-          "sourcePages": [
-            53
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-adjustment-3",
-          "title": "Adjustment",
-          "sourcePages": [
-            54
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-rockerbearings-flstsc-inspection",
-          "title": "Rockerbearings:flstsc Inspection",
+          "title": "Rockerbearings:Flstsc Inspection",
           "sourcePages": [
             55,
             56
@@ -374,13 +356,7 @@
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-aircleanerfilter-removal",
           "title": "Aircleanerfilter Removal",
           "sourcePages": [
-            60
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-installation",
-          "title": "Installation",
-          "sourcePages": [
+            60,
             61
           ]
         },
@@ -417,13 +393,7 @@
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-headlampalignment",
           "title": "Headlampalignment",
           "sourcePages": [
-            66
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-adjustment-4",
-          "title": "Adjustment",
-          "sourcePages": [
+            66,
             67
           ]
         },
@@ -433,1067 +403,18 @@
           "sourcePages": [
             68
           ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-storage-general",
-          "title": "Storage General",
-          "sourcePages": [
-            69
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-removalfromstorage",
-          "title": "Removalfromstorage",
-          "sourcePages": [
-            70
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-troubleshooting-general",
-          "title": "Troubleshooting General",
-          "sourcePages": [
-            71
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-lubricationsystem",
-          "title": "Lubricationsystem",
-          "sourcePages": [
-            72
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-transmission",
-          "title": "Transmission",
-          "sourcePages": [
-            73
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-electricalsystem",
-          "title": "Electricalsystem",
-          "sourcePages": [
-            73
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-handling",
-          "title": "Handling",
-          "sourcePages": [
-            74
-          ]
         }
       ]
     },
     {
-      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02",
-      "title": "Chapter 2 Chassis",
-      "sourcePageStart": 75,
-      "sourcePageEnd": 210,
-      "sections": [
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-i-chassis",
-          "title": "I Chassis",
-          "sourcePages": [
-            75
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-specifications",
-          "title": "Specifications",
-          "sourcePages": [
-            76,
-            77,
-            78
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-torquevalues",
-          "title": "Torquevalues",
-          "sourcePages": [
-            79,
-            80,
-            81
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-vehicleidentificationnumber-v-i-n-general",
-          "title": "Vehicleidentificationnumber(v.i.n.) General",
-          "sourcePages": [
-            82,
-            83
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-frontwheel-allbutflstsc-fxstd-removal",
-          "title": "Frontwheel:allbutflstsc/Fxstd Removal",
-          "sourcePages": [
-            84
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-disassembly",
-          "title": "Disassembly",
-          "sourcePages": [
-            84,
-            85
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-cleaningandinspection",
-          "title": "Cleaningandinspection",
-          "sourcePages": [
-            86
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-installation",
-          "title": "Installation",
-          "sourcePages": [
-            86
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-front-wheel-fxstd-removal",
-          "title": "Front Wheel:fxstd Removal",
-          "sourcePages": [
-            87
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-disassembly-2",
-          "title": "Disassembly",
-          "sourcePages": [
-            87
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-cleaningandinspection-2",
-          "title": "Cleaningandinspection",
-          "sourcePages": [
-            87
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-assembly",
-          "title": "Assembly",
-          "sourcePages": [
-            88
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-installation-2",
-          "title": "Installation",
-          "sourcePages": [
-            88
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-front-wheel-flstsc-removal",
-          "title": "Front Wheel:flstsc Removal",
-          "sourcePages": [
-            89
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-assembly-2",
-          "title": "Assembly",
-          "sourcePages": [
-            89
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-disassembly-3",
-          "title": "Disassembly",
-          "sourcePages": [
-            89,
-            90
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-installation-3",
-          "title": "Installation",
-          "sourcePages": [
-            91
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-removal",
-          "title": "Removal",
-          "sourcePages": [
-            92
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-disassembly-4",
-          "title": "Disassembly",
-          "sourcePages": [
-            92,
-            93
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-cleaningandinspection-3",
-          "title": "Cleaningandinspection",
-          "sourcePages": [
-            94
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-assembly-3",
-          "title": "Assembly",
-          "sourcePages": [
-            94
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-installation-4",
-          "title": "Installation",
-          "sourcePages": [
-            94
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-sealed-wheelbearings-inspection",
-          "title": "Sealed Wheelbearings Inspection",
-          "sourcePages": [
-            95
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-removal-2",
-          "title": "Removal",
-          "sourcePages": [
-            95
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-installation-5",
-          "title": "Installation",
-          "sourcePages": [
-            96
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-wheellacing-16in-rim-general",
-          "title": "WHEELLACING:16IN.RIM General",
-          "sourcePages": [
-            97
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-procedure",
-          "title": "Procedure",
-          "sourcePages": [
-            98,
-            99
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-wheellacing-21in-rim-procedure",
-          "title": "WHEELLACING:21IN.RIM Procedure",
-          "sourcePages": [
-            100,
-            101,
-            102
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-truinglacedwheel-general",
-          "title": "Truinglacedwheel General",
-          "sourcePages": [
-            103
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-lateraltruing",
-          "title": "Lateraltruing",
-          "sourcePages": [
-            103,
-            104,
-            105
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-radialtruing",
-          "title": "Radialtruing",
-          "sourcePages": [
-            106
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-discrimrunout-general",
-          "title": "Discrimrunout General",
-          "sourcePages": [
-            107
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-lateralrunout",
-          "title": "Lateralrunout",
-          "sourcePages": [
-            107
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-tires-general",
-          "title": "Tires General",
-          "sourcePages": [
-            108
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-removal-3",
-          "title": "Removal",
-          "sourcePages": [
-            109
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-cleaning-inspectionand-repair",
-          "title": "Cleaning,inspectionand Repair",
-          "sourcePages": [
-            109
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-installation-6",
-          "title": "Installation",
-          "sourcePages": [
-            110
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-vehiclealignment-inspection",
-          "title": "Vehiclealignment Inspection",
-          "sourcePages": [
-            111
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-frontbrakemastercylinder-general",
-          "title": "Frontbrakemastercylinder General",
-          "sourcePages": [
-            112
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-removaudisassembly",
-          "title": "Removaudisassembly",
-          "sourcePages": [
-            112
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-cleaningandinspection-4",
-          "title": "Cleaningandinspection",
-          "sourcePages": [
-            113,
-            114
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-assembly-installation",
-          "title": "Assembly/Installation",
-          "sourcePages": [
-            115,
-            116
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rearbrakemastercylinder-reservoir",
-          "title": "Rearbrakemastercylinder/Reservoir",
-          "sourcePages": [
-            117
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-installation-7",
-          "title": "Installation",
-          "sourcePages": [
-            117,
-            118,
-            119
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-disassembly-5",
-          "title": "Disassembly",
-          "sourcePages": [
-            120
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-cleaningandinspection-5",
-          "title": "Cleaningandinspection",
-          "sourcePages": [
-            121
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-assembly-4",
-          "title": "Assembly",
-          "sourcePages": [
-            121,
-            122
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-frontbrakecaliper-allbutflstsc-removal",
-          "title": "Frontbrakecaliper:allbutflstsc Removal",
-          "sourcePages": [
-            123
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-disassembly-6",
-          "title": "Disassembly",
-          "sourcePages": [
-            123,
-            124,
-            125
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-cleaning-inspectionand-repair-2",
-          "title": "Cleaning,inspectionand Repair",
-          "sourcePages": [
-            126
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-assembly-5",
-          "title": "Assembly",
-          "sourcePages": [
-            127
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-installation-8",
-          "title": "Installation",
-          "sourcePages": [
-            128
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-frontbrakecaliper-flstsc",
-          "title": "Frontbrakecaliper:flstsc",
-          "sourcePages": [
-            129
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-cleaningandinspection-6",
-          "title": "Cleaningandinspection",
-          "sourcePages": [
-            130
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-assembly-6",
-          "title": "Assembly",
-          "sourcePages": [
-            131,
-            132
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-brakereactionlink",
-          "title": "Brakereactionlink",
-          "sourcePages": [
-            133,
-            134
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rearbrakecaliper-allbut",
-          "title": "Rearbrakecaliper:allbut",
-          "sourcePages": [
-            135
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-disassembly-7",
-          "title": "Disassembly",
-          "sourcePages": [
-            135,
-            136,
-            137
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-cleaning-inspectionand-repair-3",
-          "title": "Cleaning,inspectionand Repair",
-          "sourcePages": [
-            138
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-assembly-7",
-          "title": "Assembly",
-          "sourcePages": [
-            138
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-installation-9",
-          "title": "Installation",
-          "sourcePages": [
-            139
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rearbrakecaliper-fxstifxstbifxstc-flstf-removal",
-          "title": "Rearbrakecaliper:fxstifxstbifxstc/Flstf Removal",
-          "sourcePages": [
-            140
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-disassembly-8",
-          "title": "Disassembly",
-          "sourcePages": [
-            140,
-            141,
-            142
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-cleaning-inspectionand-repair-4",
-          "title": "Cleaning,inspectionand Repair",
-          "sourcePages": [
-            143
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-assembly-8",
-          "title": "Assembly",
-          "sourcePages": [
-            144
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-installation-10",
-          "title": "Installation",
-          "sourcePages": [
-            145
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-frontforks-allbutflstsc-general",
-          "title": "Frontforks:allbutflstsc General",
-          "sourcePages": [
-            146
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-removal-4",
-          "title": "Removal",
-          "sourcePages": [
-            146
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-cleaningandinspection-7",
-          "title": "Cleaningandinspection",
-          "sourcePages": [
-            146
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-disassembly-9",
-          "title": "Disassembly",
-          "sourcePages": [
-            146,
-            147,
-            148,
-            149
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-assembly-9",
-          "title": "Assembly",
-          "sourcePages": [
-            150
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-springerfork-flstsc-general",
-          "title": "Springerfork:flstsc General",
-          "sourcePages": [
-            151
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-handlebarandrisers",
-          "title": "Handlebarandrisers",
-          "sourcePages": [
-            151,
-            152
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-frontshockabsorber",
-          "title": "Frontshockabsorber",
-          "sourcePages": [
-            153
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rigidfork",
-          "title": "Rigidfork",
-          "sourcePages": [
-            154
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-springfork",
-          "title": "Springfork",
-          "sourcePages": [
-            155,
-            156,
-            157,
-            158
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-forkrockers",
-          "title": "Forkrockers",
-          "sourcePages": [
-            159
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-forkstembearings",
-          "title": "Forkstembearings",
-          "sourcePages": [
-            160
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-steeringhead",
-          "title": "Steeringhead",
-          "sourcePages": [
-            161
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-cleaningandinspection-8",
-          "title": "Cleaningandinspection",
-          "sourcePages": [
-            162
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-disassembly-10",
-          "title": "Disassembly",
-          "sourcePages": [
-            162
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-assembly-10",
-          "title": "Assembly",
-          "sourcePages": [
-            163
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-installation-11",
-          "title": "Installation",
-          "sourcePages": [
-            164
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rearfork-removal",
-          "title": "Rearfork Removal",
-          "sourcePages": [
-            165
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-cleaningandinspection-9",
-          "title": "Cleaningandinspection",
-          "sourcePages": [
-            165
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-installation-12",
-          "title": "Installation",
-          "sourcePages": [
-            166
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rearshockabsorbers-general",
-          "title": "Rearshockabsorbers General",
-          "sourcePages": [
-            167
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-removal-5",
-          "title": "Removal",
-          "sourcePages": [
-            167
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-throttlecontrol-removaudisassembly",
-          "title": "Throttlecontrol Removaudisassembly",
-          "sourcePages": [
-            168
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-cleaningandinspection-10",
-          "title": "Cleaningandinspection",
-          "sourcePages": [
-            168
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-assembly-installation-2",
-          "title": "Assembly/Installation",
-          "sourcePages": [
-            168
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-cablerouting",
-          "title": "Cablerouting",
-          "sourcePages": [
-            169
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-handlebars-allbutflstf-flstsc-removal",
-          "title": "Handlebars:allbutflstf/Flstsc Removal",
-          "sourcePages": [
-            170,
-            171
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-installation-13",
-          "title": "Installation",
-          "sourcePages": [
-            172,
-            173
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-handlebarsflstf-removal",
-          "title": "Handlebarsflstf Removal",
-          "sourcePages": [
-            174
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-installation-14",
-          "title": "Installation",
-          "sourcePages": [
-            175,
-            176
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-clutchhandcontrol-removal",
-          "title": "Clutchhandcontrol Removal",
-          "sourcePages": [
-            177
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-installation-15",
-          "title": "Installation",
-          "sourcePages": [
-            177
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-frontfender-allbutflstsc-fxst-fxstb-fxstcmodels",
-          "title": "Frontfender:allbutflstsc Fxst,fxstb,fxstcmodels",
-          "sourcePages": [
-            178
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-flstc-flstn-models",
-          "title": "Flstc,flstn,models",
-          "sourcePages": [
-            178
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-flstfmodels",
-          "title": "Flstfmodels",
-          "sourcePages": [
-            179
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-fxstdmodels",
-          "title": "Fxstdmodels",
-          "sourcePages": [
-            179
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-frontfender-flstsc-removal",
-          "title": "Frontfender:flstsc Removal",
-          "sourcePages": [
-            180
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-installation-16",
-          "title": "Installation",
-          "sourcePages": [
-            181
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rearfender-flstc-removal",
-          "title": "Rearfender:flstc Removal",
-          "sourcePages": [
-            182
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-installation-17",
-          "title": "Installation",
-          "sourcePages": [
-            183
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rearfender-flstf-removal",
-          "title": "Rearfender:flstf Removal",
-          "sourcePages": [
-            184
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-installation-18",
-          "title": "Installation",
-          "sourcePages": [
-            185
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rearfender-fxstifxstb-fxstc-removal",
-          "title": "Rearfender:fxstifxstb/Fxstc Removal",
-          "sourcePages": [
-            186
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-installation-19",
-          "title": "Installation",
-          "sourcePages": [
-            187
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rearfender-fxstd-removal",
-          "title": "Rearfender:fxstd Removal",
-          "sourcePages": [
-            188
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-disassembly-11",
-          "title": "Disassembly",
-          "sourcePages": [
-            188
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-assembly-11",
-          "title": "Assembly",
-          "sourcePages": [
-            189
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-installation-20",
-          "title": "Installation",
-          "sourcePages": [
-            189
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rearfender-flstsc-removal",
-          "title": "Rearfender:flstsc Removal",
-          "sourcePages": [
-            190
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-disassembly-12",
-          "title": "Disassembly",
-          "sourcePages": [
-            190
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-assembly-12",
-          "title": "Assembly",
-          "sourcePages": [
-            191
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-installation-21",
-          "title": "Installation",
-          "sourcePages": [
-            191
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rearfender-flstn-removal",
-          "title": "Rearfender:flstn Removal",
-          "sourcePages": [
-            192
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-disassembly-13",
-          "title": "Disassembly",
-          "sourcePages": [
-            192,
-            193
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-assembly-13",
-          "title": "Assembly",
-          "sourcePages": [
-            194
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-installation-22",
-          "title": "Installation",
-          "sourcePages": [
-            194
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rearfender-wireconduit-allbutfxstd-installation",
-          "title": "Rearfender Wireconduit:allbutfxstd Installation",
-          "sourcePages": [
-            195,
-            196
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-beltguardidebrisdeflector-removal",
-          "title": "Beltguardidebrisdeflector Removal",
-          "sourcePages": [
-            197
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-installation-23",
-          "title": "Installation",
-          "sourcePages": [
-            197
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-jiffystand-cleaning",
-          "title": "Jiffystand Cleaning",
-          "sourcePages": [
-            198
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-removal-6",
-          "title": "Removal",
-          "sourcePages": [
-            199
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-forklock-removal",
-          "title": "Forklock Removal",
-          "sourcePages": [
-            200
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-installation-24",
-          "title": "Installation",
-          "sourcePages": [
-            200
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-seat-strapretentionnut-replacement",
-          "title": "Seat/Strapretentionnut Replacement",
-          "sourcePages": [
-            201
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-seat-fxstifxstb-removauinstallation",
-          "title": "Seat:fxstifxstb Removauinstallation",
-          "sourcePages": [
-            202,
-            203
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-removauinstallation",
-          "title": "Removauinstallation",
-          "sourcePages": [
-            204
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-seat-flstsc-flstnlflstf-flstc-removauinstallatio",
-          "title": "SEAT: FLSTSC/FLSTNlFLSTF/FLSTC REMOVAUINSTALLATION",
-          "sourcePages": [
-            205
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-luggagerack-flstn-removauinstallation",
-          "title": "Luggagerack:flstn Removauinstallation",
-          "sourcePages": [
-            206
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-saddlebags-flstc-removal",
-          "title": "Saddlebags:flstc Removal",
-          "sourcePages": [
-            207
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-windshield-flstc-removal",
-          "title": "Windshield:flstc Removal",
-          "sourcePages": [
-            208,
-            209
-          ]
-        }
-      ]
-    },
-    {
-      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03",
-      "title": "Chapter 3 Engine",
+      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
       "sourcePageStart": 210,
-      "sourcePageEnd": 334,
+      "sourcePageEnd": 333,
       "sections": [
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-iengine",
-          "title": "Iengine",
+          "title": "Engine",
           "sourcePages": [
             210
           ]
@@ -1610,14 +531,14 @@
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-bottomendservice-engineinchassis-camcompartments",
-          "title": "Bottomendservice Engineinchassis:camcompartmentservice",
+          "title": "Bottomendservice Engineinchassis:Camcompartmentservice",
           "sourcePages": [
             228
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-engineremoved-flywheelcompartmentserviceor-compl",
-          "title": "Engineremoved:flywheelcompartmentserviceor Completeengineoverhaul",
+          "title": "Engineremoved:Flywheelcompartmentserviceor Completeengineoverhaul",
           "sourcePages": [
             229
           ]
@@ -1667,7 +588,7 @@
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-topendoverhaul-disassembly-general",
-          "title": "Topendoverhaul:disassembly General",
+          "title": "Topendoverhaul:Disassembly General",
           "sourcePages": [
             236
           ]
@@ -1676,28 +597,35 @@
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-breatherassembly",
           "title": "Breatherassembly",
           "sourcePages": [
-            236
+            236,
+            252,
+            253
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-rockerarmsupportplate",
           "title": "Rockerarmsupportplate",
           "sourcePages": [
-            237
+            237,
+            251
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-pushrods-lifters",
-          "title": "Pushrods,lifters",
+          "title": "Pushrods,Lifters",
           "sourcePages": [
-            238
+            238,
+            250
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-cylinderhead",
-          "title": "Cylinderhead",
+          "title": "Cylinder Head",
           "sourcePages": [
-            239
+            239,
+            247,
+            248,
+            249
           ]
         },
         {
@@ -1706,59 +634,22 @@
           "sourcePages": [
             240,
             241,
-            242
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-topendoverhaul-assembly-general",
-          "title": "Topendoverhaul:assembly General",
-          "sourcePages": [
-            243
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-cylinder-2",
-          "title": "Cylinder",
-          "sourcePages": [
+            242,
             244,
             245,
             246
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-cylinderhead-2",
-          "title": "Cylinderhead",
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-topendoverhaul-assembly-general",
+          "title": "Topendoverhaul:Assembly General",
           "sourcePages": [
-            247,
-            248,
-            249
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-pushrods-lifters-2",
-          "title": "Pushrods,lifters",
-          "sourcePages": [
-            250
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-rockerarmsupportplate-2",
-          "title": "Rockerarmsupportplate",
-          "sourcePages": [
-            251
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-breatherassembly-2",
-          "title": "Breatherassembly",
-          "sourcePages": [
-            252,
-            253
+            243
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-bottomendoverhaul-disassembly-general",
-          "title": "Bottomendoverhaul:disassembly General",
+          "title": "Bottomendoverhaul:Disassembly General",
           "sourcePages": [
             254
           ]
@@ -1770,14 +661,27 @@
             254,
             255,
             256,
-            257
+            257,
+            269,
+            270,
+            271,
+            272,
+            273
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-crankcase",
           "title": "Crankcase",
           "sourcePages": [
-            258
+            258,
+            265,
+            266,
+            267,
+            268,
+            318,
+            319,
+            320,
+            321
           ]
         },
         {
@@ -1791,32 +695,11 @@
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-bottomendoverhaul-assembly-general",
-          "title": "Bottomendoverhaul:assembly General",
+          "title": "Bottomendoverhaul:Assembly General",
           "sourcePages": [
             262,
             263,
             264
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-crankcase-2",
-          "title": "Crankcase",
-          "sourcePages": [
-            265,
-            266,
-            267,
-            268
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-coverandcamsupportplate-2",
-          "title": "Coverandcamsupportplate",
-          "sourcePages": [
-            269,
-            270,
-            271,
-            272,
-            273
           ]
         },
         {
@@ -1827,24 +710,35 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-disassembly",
-          "title": "Disassembly ·",
-          "sourcePages": [
-            274
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-cleaningandinspection",
           "title": "Cleaningandinspection",
           "sourcePages": [
-            274
+            274,
+            275,
+            276,
+            277,
+            278,
+            279,
+            315,
+            316,
+            323
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-installationoverview",
           "title": "Installationoverview",
           "sourcePages": [
-            274
+            274,
+            278,
+            296,
+            301,
+            306,
+            307,
+            315,
+            317,
+            323,
+            327,
+            328
           ]
         },
         {
@@ -1855,52 +749,8 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-disassembly-2",
-          "title": "Disassembly",
-          "sourcePages": [
-            275
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-cleaningandinspection-2",
-          "title": "Cleaningandinspection",
-          "sourcePages": [
-            275,
-            276,
-            277
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-assembly",
-          "title": "Assembly",
-          "sourcePages": [
-            278
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-installationoverview-2",
-          "title": "Installationoverview",
-          "sourcePages": [
-            278
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-pushrods-liftersandcovers-removaloverview",
-          "title": "Pushrods,liftersandcovers Removaloverview",
-          "sourcePages": [
-            279
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-disassembly-3",
-          "title": "Disassembly",
-          "sourcePages": [
-            279
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-cleaningandinspection-3",
-          "title": "Cleaningandinspection",
+          "title": "Pushrods,Liftersandcovers Removaloverview",
           "sourcePages": [
             279
           ]
@@ -1909,13 +759,7 @@
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-lifterinspection",
           "title": "Lifterinspection",
           "sourcePages": [
-            280
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-assembly-2",
-          "title": "Assembly",
-          "sourcePages": [
+            280,
             281
           ]
         },
@@ -1923,21 +767,8 @@
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-cylinderhead-removaloverview",
           "title": "Cylinderhead Removaloverview",
           "sourcePages": [
-            282
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-disassembly-4",
-          "title": "Disassembly",
-          "sourcePages": [
             282,
-            283
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-cleaning",
-          "title": "Cleaning",
-          "sourcePages": [
+            283,
             284,
             285
           ]
@@ -1959,42 +790,16 @@
           "sourcePages": [
             291,
             292,
-            293
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-assembly-3",
-          "title": "Assembly",
-          "sourcePages": [
+            293,
             294,
             295
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-installationoverview-3",
-          "title": "Installationoverview",
-          "sourcePages": [
-            296
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-cylinder-removaloverview",
           "title": "Cylinder Removaloverview",
           "sourcePages": [
-            297
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-cleaning-2",
-          "title": "Cleaning",
-          "sourcePages": [
-            297
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-inspection",
-          "title": "Inspection",
-          "sourcePages": [
+            297,
             298
           ]
         },
@@ -2014,54 +819,13 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-installationoverview-4",
-          "title": "Installationoverview",
-          "sourcePages": [
-            301
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-piston-removaloverview",
           "title": "Piston Removaloverview",
           "sourcePages": [
-            302
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-disassembly-5",
-          "title": "Disassembly",
-          "sourcePages": [
-            302
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-cleaning-3",
-          "title": "Cleaning",
-          "sourcePages": [
-            302
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-inspection-2",
-          "title": "Inspection",
-          "sourcePages": [
+            302,
             303,
-            304
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-assembly-4",
-          "title": "Assembly",
-          "sourcePages": [
+            304,
             305
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-installationoverview-5",
-          "title": "Installationoverview",
-          "sourcePages": [
-            306,
-            307
           ]
         },
         {
@@ -2073,7 +837,7 @@
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-camshafts",
-          "title": "Camshafts",
+          "title": "Camshaft",
           "sourcePages": [
             309,
             310,
@@ -2096,48 +860,10 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-installationoverview-6",
-          "title": "Installationoverview",
-          "sourcePages": [
-            315
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-cleaningandinspection-4",
-          "title": "Cleaningandinspection",
-          "sourcePages": [
-            315
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-oilpump-removaloverview",
           "title": "Oilpump Removaloverview",
           "sourcePages": [
             316
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-cleaningandinspection-5",
-          "title": "Cleaningandinspection",
-          "sourcePages": [
-            316
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-installationoverview-7",
-          "title": "Installationoverview",
-          "sourcePages": [
-            317
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-crankcase-3",
-          "title": "Crankcase",
-          "sourcePages": [
-            318,
-            319,
-            320,
-            321
           ]
         },
         {
@@ -2155,20 +881,6 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-cleaningandinspection-6",
-          "title": "Cleaningandinspection",
-          "sourcePages": [
-            323
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-installationoverview-8",
-          "title": "Installationoverview",
-          "sourcePages": [
-            323
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-counterbalancerassembly-removaloverview",
           "title": "Counterbalancerassembly Removaloverview",
           "sourcePages": [
@@ -2177,18 +889,11 @@
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-cleaning-inspectionand-repair",
-          "title": "Cleaning,inspectionand Repair",
+          "title": "Cleaning,Inspectionand Repair",
           "sourcePages": [
             324,
             325,
             326
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-installationoverview-9",
-          "title": "Installationoverview",
-          "sourcePages": [
-            327
           ]
         },
         {
@@ -2199,32 +904,12 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-inspection-3",
-          "title": "Inspection",
-          "sourcePages": [
-            328
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-installationoverview-10",
-          "title": "Installationoverview",
-          "sourcePages": [
-            328
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-oil-tank-removaudisassembly",
           "title": "Oil Tank Removaudisassembly",
           "sourcePages": [
             329,
             330,
-            331
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-installation",
-          "title": "Installation",
-          "sourcePages": [
+            331,
             332,
             333
           ]
@@ -2232,10 +917,33 @@
       ]
     },
     {
-      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04",
-      "title": "Chapter 4 Fuel System",
+      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
+      "sourcePageStart": 52,
+      "sourcePageEnd": 54,
+      "sections": [
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-lubrication",
+          "title": "Lubrication",
+          "sourcePages": [
+            52
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-steeringheadbearings-flstsc-general",
+          "title": "Steeringheadbearings:Flstsc General",
+          "sourcePages": [
+            53,
+            54
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
       "sourcePageStart": 334,
-      "sourcePageEnd": 389,
+      "sourcePageEnd": 388,
       "sections": [
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-i-fuelsystem",
@@ -2261,7 +969,7 @@
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-electronicfuelinjection-efi-system-general",
-          "title": "Electronicfuelinjection(efi)system General",
+          "title": "Electronicfuelinjection(EFI)System General",
           "sourcePages": [
             337
           ]
@@ -2299,13 +1007,6 @@
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-fuel-tank-general",
           "title": "Fuel Tank General",
           "sourcePages": [
-            342
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-removal",
-          "title": "Removal",
-          "sourcePages": [
             342,
             343,
             344,
@@ -2316,77 +1017,23 @@
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-cleaningandinspection",
           "title": "Cleaningandinspection",
           "sourcePages": [
-            346
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-installation",
-          "title": "Installation",
-          "sourcePages": [
             346,
             347
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-throttlepositionsensor-tp-general",
-          "title": "Throttlepositionsensor(tp) General",
+          "title": "Throttlepositionsensor(Tp) General",
           "sourcePages": [
-            348
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-removal-2",
-          "title": "Removal",
-          "sourcePages": [
-            348
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-installation-2",
-          "title": "Installation",
-          "sourcePages": [
-            348
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-general",
-          "title": "General",
-          "sourcePages": [
-            349
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-removal-3",
-          "title": "Removal",
-          "sourcePages": [
-            349
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-installation-3",
-          "title": "Installation",
-          "sourcePages": [
+            348,
             349
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-engine-temperaturesensor-et-general",
-          "title": "Engine Temperaturesensor(et) General",
+          "title": "Engine Temperaturesensor(Et) General",
           "sourcePages": [
-            350
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-removal-4",
-          "title": "Removal",
-          "sourcePages": [
-            350
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-installation-4",
-          "title": "Installation",
-          "sourcePages": [
+            350,
             351
           ]
         },
@@ -2395,75 +1042,27 @@
           "title": "Inductionmodule Removal",
           "sourcePages": [
             352,
-            353
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-installation-5",
-          "title": "Installation",
-          "sourcePages": [
+            353,
             354
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-idleaircontrol-lac-general",
-          "title": "IDLEAIRCONTROL(lAC) GENERAL",
-          "sourcePages": [
-            355
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-removal-5",
-          "title": "Removal",
-          "sourcePages": [
-            355
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-installation-6",
-          "title": "Installation",
+          "title": "Idleaircontrol(Lac) General",
           "sourcePages": [
             355
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-manifoldabsolutepressuresensor-map-general",
-          "title": "Manifoldabsolutepressuresensor(map) General",
-          "sourcePages": [
-            356
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-removal-6",
-          "title": "Removal",
-          "sourcePages": [
-            356
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-installation-7",
-          "title": "Installation",
+          "title": "Manifoldabsolutepressuresensor(MAP) General",
           "sourcePages": [
             356
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-oxygensensor",
-          "title": "Oxygensensor",
-          "sourcePages": [
-            357
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-removal-7",
-          "title": "Removal",
-          "sourcePages": [
-            357
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-installation-8",
-          "title": "Installation",
+          "title": "Oxygensens",
           "sourcePages": [
             357,
             358
@@ -2473,33 +1072,13 @@
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-fuelinjectors",
           "title": "Fuelinjectors",
           "sourcePages": [
-            359
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-removal-8",
-          "title": "Removal",
-          "sourcePages": [
-            359
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-installation-9",
-          "title": "Installation",
-          "sourcePages": [
+            359,
             360
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-fuelpump-fuelgaugesendingunit-general",
-          "title": "Fuelpump/Fuelgaugesendingunit General",
-          "sourcePages": [
-            361
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-removal-9",
-          "title": "Removal",
+          "title": "Fuelpump / Fuelgaugesendingunit General",
           "sourcePages": [
             361,
             362,
@@ -2513,26 +1092,13 @@
             364,
             365,
             366,
-            367
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-installation-10",
-          "title": "Installation",
-          "sourcePages": [
+            367,
             368
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-fuelpressure-test-general",
           "title": "Fuelpressure Test General",
-          "sourcePages": [
-            369
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-testing",
-          "title": "Testing",
           "sourcePages": [
             369,
             370,
@@ -2541,7 +1107,7 @@
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-exhaustsystem-fxst-flstcifxstb-fxstc-mufflers",
-          "title": "Exhaustsystem:fxst/Flstcifxstb/Fxstc Mufflers",
+          "title": "Exhaustsystem:Fxst / Flstcifxstb / Fxstc Mufflers",
           "sourcePages": [
             372,
             373,
@@ -2550,7 +1116,7 @@
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-exhaustsystem-fxstd-flstf-mufflers",
-          "title": "Exhaustsystem:fxstd/Flstf Mufflers",
+          "title": "Exhaustsystem:Fxstd / Flstf Mufflers",
           "sourcePages": [
             375,
             376,
@@ -2559,7 +1125,7 @@
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-exhaustsystem-flstn",
-          "title": "Exhaustsystem:flstn",
+          "title": "Exhaustsystem:Flstn",
           "sourcePages": [
             378,
             379,
@@ -2568,15 +1134,9 @@
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-exhaustsystem-flstsc-removal",
-          "title": "Exhaustsystem:flstsc Removal",
+          "title": "Exhaustsystem:Flstsc Removal",
           "sourcePages": [
-            381
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-installation-11",
-          "title": "Installation",
-          "sourcePages": [
+            381,
             382,
             383
           ]
@@ -2585,19 +1145,13 @@
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-intakeleak-test-general",
           "title": "Intakeleak Test General",
           "sourcePages": [
-            384
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-procedure",
-          "title": "Procedure",
-          "sourcePages": [
+            384,
             385
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-evaporativeemissionscontrol-camodels-general",
-          "title": "Evaporativeemissionscontrol:camodels General",
+          "title": "Evaporativeemissionscontrol:Camodels General",
           "sourcePages": [
             386
           ]
@@ -2619,11 +1173,18 @@
       ]
     },
     {
-      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch05",
-      "title": "Chapter 5 Electric Starter",
-      "sourcePageStart": 389,
-      "sourcePageEnd": 402,
+      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 73,
+      "sourcePageEnd": 465,
       "sections": [
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-transmission",
+          "title": "Transmission",
+          "sourcePages": [
+            73
+          ]
+        },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch05-i-electricstarter",
           "title": "I Electricstarter",
@@ -2635,14 +1196,16 @@
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch05-specifications",
           "title": "Specifications",
           "sourcePages": [
-            390
+            390,
+            428
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch05-torque-values",
           "title": "Torque Values",
           "sourcePages": [
-            390
+            390,
+            429
           ]
         },
         {
@@ -2662,13 +1225,6 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch05-installation",
-          "title": "Installation",
-          "sourcePages": [
-            394
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch05-starter-removal",
           "title": "Starter Removal",
           "sourcePages": [
@@ -2676,25 +1232,12 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch05-installation-2",
-          "title": "Installation",
-          "sourcePages": [
-            395
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch05-disassembly-inspection-andrepair",
-          "title": "Disassembly,inspection Andrepair",
+          "title": "Disassembly,Inspection Andrepair",
           "sourcePages": [
             396,
             397,
-            398
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch05-assembly",
-          "title": "Assembly",
-          "sourcePages": [
+            398,
             399,
             400
           ]
@@ -2707,100 +1250,8 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch05-disassembly",
-          "title": "Disassembly",
-          "sourcePages": [
-            401
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch05-assembly-2",
-          "title": "Assembly",
-          "sourcePages": [
-            401
-          ]
-        }
-      ]
-    },
-    {
-      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06",
-      "title": "Chapter 6 Drive",
-      "sourcePageStart": 402,
-      "sourcePageEnd": 427,
-      "sections": [
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-i-drive",
-          "title": "I Drive",
-          "sourcePages": [
-            402
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-specifications",
-          "title": "Specifications",
-          "sourcePages": [
-            403
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-torque-values",
-          "title": "Torque Values",
-          "sourcePages": [
-            403
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-primarychaincase-general",
-          "title": "Primarychaincase General",
-          "sourcePages": [
-            404
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-primarychaincasecover",
-          "title": "Primarychaincasecover",
-          "sourcePages": [
-            404,
-            405
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-primarychaincasehousing",
-          "title": "Primarychaincasehousing",
-          "sourcePages": [
-            406,
-            407
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-mainshaftbearingandlip-seal",
-          "title": "Mainshaftbearingandlip Seal",
-          "sourcePages": [
-            408
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-shiftershaftbushing",
-          "title": "Shiftershaftbushing",
-          "sourcePages": [
-            409
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-drivecomponents-primarychainand-compensatingspro",
-          "title": "Drivecomponents Primarychainand Compensatingsprocket",
-          "sourcePages": [
-            410,
-            411,
-            412,
-            413,
-            414,
-            415
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-clutch-removaljlnstallation",
-          "title": "CLUTCH REMOVALJlNSTALLATION",
+          "title": "Clutch Removaljlnstallation",
           "sourcePages": [
             416
           ]
@@ -2834,72 +1285,34 @@
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-cleaningandinspection",
           "title": "Cleaningandinspection",
           "sourcePages": [
-            423
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-installation",
-          "title": "Installation",
-          "sourcePages": [
             423,
-            424
+            424,
+            435,
+            446,
+            447,
+            448,
+            449,
+            450,
+            453,
+            454,
+            455,
+            456,
+            457,
+            458,
+            459,
+            460,
+            463,
+            464,
+            465
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-drivebelt-removal",
           "title": "Drivebelt Removal",
           "sourcePages": [
-            425
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-inspection",
-          "title": "Inspection",
-          "sourcePages": [
-            425
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-installation-2",
-          "title": "Installation",
-          "sourcePages": [
-            426
-          ]
-        }
-      ]
-    },
-    {
-      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch07",
-      "title": "Chapter 7 Transmission",
-      "sourcePageStart": 427,
-      "sourcePageEnd": 466,
-      "sections": [
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch07-overview",
-          "title": "Overview",
-          "sourcePages": [
+            425,
+            426,
             427
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch07-itransmission",
-          "title": "Itransmission",
-          "sourcePages": [
-            427
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch07-specifications",
-          "title": "Specifications",
-          "sourcePages": [
-            428
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch07-torque-values",
-          "title": "Torque Values",
-          "sourcePages": [
-            429
           ]
         },
         {
@@ -2932,24 +1345,11 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch07-cleaningandinspection",
-          "title": "Cleaningandinspection",
-          "sourcePages": [
-            435
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch07-transmissionassembly-removal",
           "title": "Transmissionassembly Removal",
           "sourcePages": [
             436,
-            437
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch07-disassembly",
-          "title": "Disassembly",
-          "sourcePages": [
+            437,
             438,
             439,
             440,
@@ -2961,29 +1361,6 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch07-cleaningandinspection-2",
-          "title": "Cleaningandinspection",
-          "sourcePages": [
-            446
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch07-assembly",
-          "title": "Assembly",
-          "sourcePages": [
-            447,
-            448
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch07-installation",
-          "title": "Installation",
-          "sourcePages": [
-            449,
-            450
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch07-maindrivegearandbearing-removal",
           "title": "Maindrivegearandbearing Removal",
           "sourcePages": [
@@ -2992,67 +1369,644 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch07-cleaningandinspection-3",
-          "title": "Cleaningandinspection",
-          "sourcePages": [
-            453,
-            454,
-            455,
-            456
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch07-installation-2",
-          "title": "Installation",
-          "sourcePages": [
-            457,
-            458,
-            459,
-            460
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch07-transmissioncase-removal",
           "title": "Transmissioncase Removal",
           "sourcePages": [
-            461
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch07-disassembly-2",
-          "title": "Disassembly",
-          "sourcePages": [
             461,
             462
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch07-cleaningandinspection-4",
-          "title": "Cleaningandinspection",
-          "sourcePages": [
-            463
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch07-assembly-2",
-          "title": "Assembly",
-          "sourcePages": [
-            464,
-            465
           ]
         }
       ]
     },
     {
-      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08",
-      "title": "Chapter 8 Electrical",
-      "sourcePageStart": 466,
-      "sourcePageEnd": 553,
+      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 75,
+      "sourcePageEnd": 209,
       "sections": [
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-overview",
-          "title": "Overview",
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-i-chassis",
+          "title": "I Chassis",
           "sourcePages": [
+            75
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-specifications",
+          "title": "Specifications",
+          "sourcePages": [
+            76,
+            77,
+            78
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-torquevalues",
+          "title": "Torque Values",
+          "sourcePages": [
+            79,
+            80,
+            81
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-vehicleidentificationnumber-v-i-n-general",
+          "title": "Vehicleidentificationnumber(V.I.N.) General",
+          "sourcePages": [
+            82,
+            83
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-frontwheel-allbutflstsc-fxstd-removal",
+          "title": "Frontwheel:Allbutflstsc / Fxstd Removal",
+          "sourcePages": [
+            84,
+            85
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-cleaningandinspection",
+          "title": "Cleaningandinspection",
+          "sourcePages": [
+            86,
+            87,
+            88,
+            94,
+            113,
+            114,
+            121,
+            122,
+            130,
+            131,
+            132,
+            146,
+            147,
+            148,
+            149,
+            150,
+            162,
+            163,
+            164,
+            165,
+            166,
+            168
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-front-wheel-fxstd-removal",
+          "title": "Front Wheel:Fxstd Removal",
+          "sourcePages": [
+            87
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-front-wheel-flstsc-removal",
+          "title": "Front Wheel:Flstsc Removal",
+          "sourcePages": [
+            89,
+            90,
+            91,
+            92,
+            93
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-sealed-wheelbearings-inspection",
+          "title": "Sealed Wheelbearings Inspection",
+          "sourcePages": [
+            95,
+            96
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-wheellacing-16in-rim-general",
+          "title": "Wheellacing:16IN.Rim General",
+          "sourcePages": [
+            97,
+            98,
+            99
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-wheellacing-21in-rim-procedure",
+          "title": "Wheellacing:21IN.Rim Procedure",
+          "sourcePages": [
+            100,
+            101,
+            102
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-truinglacedwheel-general",
+          "title": "Truinglacedwheel General",
+          "sourcePages": [
+            103
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-lateraltruing",
+          "title": "Lateraltruing",
+          "sourcePages": [
+            103,
+            104,
+            105
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-radialtruing",
+          "title": "Radialtruing",
+          "sourcePages": [
+            106
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-discrimrunout-general",
+          "title": "Discrimrunout General",
+          "sourcePages": [
+            107
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-lateralrunout",
+          "title": "Lateralrunout",
+          "sourcePages": [
+            107
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-tires-general",
+          "title": "Tyres General",
+          "sourcePages": [
+            108,
+            109
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-cleaning-inspectionand-repair",
+          "title": "Cleaning,Inspectionand Repair",
+          "sourcePages": [
+            109,
+            110,
+            126,
+            127,
+            128,
+            138,
+            139,
+            143,
+            144,
+            145
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-vehiclealignment-inspection",
+          "title": "Vehiclealignment Inspection",
+          "sourcePages": [
+            111
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-frontbrakemastercylinder-general",
+          "title": "Frontbrakemastercylinder General",
+          "sourcePages": [
+            112
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-removaudisassembly",
+          "title": "Removaudisassembly",
+          "sourcePages": [
+            112
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-assembly-installation",
+          "title": "Assembly / Installation",
+          "sourcePages": [
+            115,
+            116,
+            168
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rearbrakemastercylinder-reservoir",
+          "title": "Rearbrakemastercylinder / Reservoir",
+          "sourcePages": [
+            117,
+            118,
+            119,
+            120
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-frontbrakecaliper-allbutflstsc-removal",
+          "title": "Frontbrakecaliper:Allbutflstsc Removal",
+          "sourcePages": [
+            123,
+            124,
+            125
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-frontbrakecaliper-flstsc",
+          "title": "Frontbrakecaliper:Flstsc",
+          "sourcePages": [
+            129
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-brakereactionlink",
+          "title": "Brakereactionlink",
+          "sourcePages": [
+            133,
+            134
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rearbrakecaliper-allbut",
+          "title": "Rearbrakecaliper:Allbut",
+          "sourcePages": [
+            135,
+            136,
+            137
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rearbrakecaliper-fxstifxstbifxstc-flstf-removal",
+          "title": "Rearbrakecaliper:Fxstifxstbifxstc / Flstf Removal",
+          "sourcePages": [
+            140,
+            141,
+            142
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-frontforks-allbutflstsc-general",
+          "title": "Frontforks:Allbutflstsc General",
+          "sourcePages": [
+            146
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-springerfork-flstsc-general",
+          "title": "Springerfork:Flstsc General",
+          "sourcePages": [
+            151
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-handlebarandrisers",
+          "title": "Handlebarandrisers",
+          "sourcePages": [
+            151,
+            152
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-frontshockabsorber",
+          "title": "Frontshockabsorber",
+          "sourcePages": [
+            153
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rigidfork",
+          "title": "Rigidfork",
+          "sourcePages": [
+            154
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-springfork",
+          "title": "Springfork",
+          "sourcePages": [
+            155,
+            156,
+            157,
+            158
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-forkrockers",
+          "title": "Forkrockers",
+          "sourcePages": [
+            159
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-forkstembearings",
+          "title": "Forkstembearings",
+          "sourcePages": [
+            160
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-steeringhead",
+          "title": "Steering Head",
+          "sourcePages": [
+            161
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rearfork-removal",
+          "title": "Rearfork Removal",
+          "sourcePages": [
+            165
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rearshockabsorbers-general",
+          "title": "Rearshockabsorbers General",
+          "sourcePages": [
+            167
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-throttlecontrol-removaudisassembly",
+          "title": "Throttlecontrol Removaudisassembly",
+          "sourcePages": [
+            168
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-cablerouting",
+          "title": "Cablerouting",
+          "sourcePages": [
+            169
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-handlebars-allbutflstf-flstsc-removal",
+          "title": "Handlebars:Allbutflstf / Flstsc Removal",
+          "sourcePages": [
+            170,
+            171,
+            172,
+            173
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-handlebarsflstf-removal",
+          "title": "Handlebarsflstf Removal",
+          "sourcePages": [
+            174,
+            175,
+            176
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-clutchhandcontrol-removal",
+          "title": "Clutchhandcontrol Removal",
+          "sourcePages": [
+            177
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-frontfender-allbutflstsc-fxst-fxstb-fxstcmodels",
+          "title": "Frontfender:Allbutflstsc Fxst,Fxstb,Fxstcmodels",
+          "sourcePages": [
+            178
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-flstc-flstn-models",
+          "title": "Flstc,Flstn,Models",
+          "sourcePages": [
+            178
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-flstfmodels",
+          "title": "Flstfmodels",
+          "sourcePages": [
+            179
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-fxstdmodels",
+          "title": "Fxstdmodels",
+          "sourcePages": [
+            179
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-frontfender-flstsc-removal",
+          "title": "Frontfender:Flstsc Removal",
+          "sourcePages": [
+            180,
+            181
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rearfender-flstc-removal",
+          "title": "Rearfender:Flstc Removal",
+          "sourcePages": [
+            182,
+            183
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rearfender-flstf-removal",
+          "title": "Rearfender:Flstf Removal",
+          "sourcePages": [
+            184,
+            185
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rearfender-fxstifxstb-fxstc-removal",
+          "title": "Rearfender:Fxstifxstb / Fxstc Removal",
+          "sourcePages": [
+            186,
+            187
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rearfender-fxstd-removal",
+          "title": "Rearfender:Fxstd Removal",
+          "sourcePages": [
+            188,
+            189
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rearfender-flstsc-removal",
+          "title": "Rearfender:Flstsc Removal",
+          "sourcePages": [
+            190,
+            191
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rearfender-flstn-removal",
+          "title": "Rearfender:Flstn Removal",
+          "sourcePages": [
+            192,
+            193,
+            194
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-rearfender-wireconduit-allbutfxstd-installation",
+          "title": "Rearfender Wireconduit:Allbutfxstd Installation",
+          "sourcePages": [
+            195,
+            196
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-beltguardidebrisdeflector-removal",
+          "title": "Beltguardidebrisdeflector Removal",
+          "sourcePages": [
+            197
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-jiffystand-cleaning",
+          "title": "Jiffystand Cleaning",
+          "sourcePages": [
+            198,
+            199
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-forklock-removal",
+          "title": "Forklock Removal",
+          "sourcePages": [
+            200
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-seat-strapretentionnut-replacement",
+          "title": "Seat / Strapretentionnut Replacement",
+          "sourcePages": [
+            201
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-seat-fxstifxstb-removauinstallation",
+          "title": "Seat:Fxstifxstb Removauinstallation",
+          "sourcePages": [
+            202,
+            203
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-removauinstallation",
+          "title": "Removauinstallation",
+          "sourcePages": [
+            204
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-seat-flstsc-flstnlflstf-flstc-removauinstallatio",
+          "title": "Seat: Flstsc / Flstnlflstf / Flstc Removauinstallation",
+          "sourcePages": [
+            205
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-luggagerack-flstn-removauinstallation",
+          "title": "Luggagerack:Flstn Removauinstallation",
+          "sourcePages": [
+            206
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-saddlebags-flstc-removal",
+          "title": "Saddlebags:Flstc Removal",
+          "sourcePages": [
+            207
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-windshield-flstc-removal",
+          "title": "Windshield:Flstc Removal",
+          "sourcePages": [
+            208,
+            209
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--std-wheels-tyres",
+      "title": "Wheels & Tyres",
+      "sourcePageStart": 39,
+      "sourcePageEnd": 46,
+      "sections": [
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-tiresandwheels-tires",
+          "title": "Tiresandwheels Tyres",
+          "sourcePages": [
+            39
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-tirereplacement",
+          "title": "Tirereplacement",
+          "sourcePages": [
+            40
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-wheelbearings",
+          "title": "Wheelbearings",
+          "sourcePages": [
+            40
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-wheelspokes",
+          "title": "Wheelspokes",
+          "sourcePages": [
+            40
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-primarychain-general",
+          "title": "Primarychain General",
+          "sourcePages": [
+            41
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-primarychaincaselubricant-changinglubricant",
+          "title": "Primarychaincaselubricant Changinglubricant",
+          "sourcePages": [
+            42,
+            43,
+            44,
+            45
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-transmissionlubricant",
+          "title": "Transmissionlubricant",
+          "sourcePages": [
+            46
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 73,
+      "sourcePageEnd": 639,
+      "sections": [
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-electricalsystem",
+          "title": "Electrical System Overview",
+          "sourcePages": [
+            73
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-handling",
+          "title": "Handling",
+          "sourcePages": [
+            74,
             467
           ]
         },
@@ -3082,62 +2036,17 @@
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-electricalpanel-general",
           "title": "Electricalpanel General",
           "sourcePages": [
-            471
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-removal",
-          "title": "Removal",
-          "sourcePages": [
-            471
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-installation",
-          "title": "Installation",
-          "sourcePages": [
-            472
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-electroniccontrolmodule-ecm-general",
-          "title": "Electroniccontrolmodule(ecm) General",
-          "sourcePages": [
-            473
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-removal-2",
-          "title": "Removal",
-          "sourcePages": [
-            473
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-installation-2",
-          "title": "Installation",
-          "sourcePages": [
+            471,
+            472,
+            473,
             474
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-crankpositionsensor-ckp-general",
-          "title": "Crankpositionsensor(ckp) General",
+          "title": "Crankpositionsensor(Ckp) General",
           "sourcePages": [
-            475
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-removal-3",
-          "title": "Removal",
-          "sourcePages": [
-            475
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-installation-3",
-          "title": "Installation",
-          "sourcePages": [
+            475,
             476
           ]
         },
@@ -3145,40 +2054,13 @@
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-sparkplugcables-general",
           "title": "Sparkplugcables General",
           "sourcePages": [
-            477
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-removal-4",
-          "title": "Removal",
-          "sourcePages": [
-            477
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-inspection",
-          "title": "Inspection",
-          "sourcePages": [
-            478
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-installation-4",
-          "title": "Installation",
-          "sourcePages": [
+            477,
             478
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-ignitioncoil-removal",
           "title": "Ignitioncoil Removal",
-          "sourcePages": [
-            479
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-installation-5",
-          "title": "Installation",
           "sourcePages": [
             479
           ]
@@ -3191,36 +2073,8 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-removal-5",
-          "title": "Removal",
-          "sourcePages": [
-            480
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-installation-6",
-          "title": "Installation",
-          "sourcePages": [
-            480
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-relays-general",
           "title": "Relays General",
-          "sourcePages": [
-            481
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-removal-6",
-          "title": "Removal",
-          "sourcePages": [
-            481
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-installation-7",
-          "title": "Installation",
           "sourcePages": [
             481
           ]
@@ -3233,15 +2087,8 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-installation-8",
-          "title": "Installation",
-          "sourcePages": [
-            482
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-ignition-light-switch-general",
-          "title": "Ignition/Light Switch General",
+          "title": "Ignition / Light Switch General",
           "sourcePages": [
             483
           ]
@@ -3250,7 +2097,8 @@
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-replacement",
           "title": "Replacement",
           "sourcePages": [
-            483
+            483,
+            532
           ]
         },
         {
@@ -3269,7 +2117,7 @@
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-assembly-installation",
-          "title": "Assembly/Installation",
+          "title": "Assembly / Installation",
           "sourcePages": [
             484
           ]
@@ -3286,21 +2134,8 @@
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-frontelectricalcaddy-general",
           "title": "Frontelectricalcaddy General",
           "sourcePages": [
-            487
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-disassembly",
-          "title": "Disassembly",
-          "sourcePages": [
             487,
-            488
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-assembly",
-          "title": "Assembly",
-          "sourcePages": [
+            488,
             489,
             490
           ]
@@ -3332,7 +2167,7 @@
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-removaljlnstallation",
-          "title": "REMOVALJlNSTALLATION",
+          "title": "Removaljlnstallation",
           "sourcePages": [
             497,
             498,
@@ -3341,7 +2176,7 @@
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-taillamp-allbutfxstd-flstsc-flstn-general",
-          "title": "Taillamp:allbutfxstd/Flstsc/Flstn General",
+          "title": "Taillamp:Allbutfxstd / Flstsc / Flstn General",
           "sourcePages": [
             500
           ]
@@ -3363,21 +2198,15 @@
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-taillamp-fxstd-removal",
-          "title": "Taillamp:fxstd Removal",
+          "title": "Taillamp:Fxstd Removal",
           "sourcePages": [
-            502
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-installation-9",
-          "title": "Installation",
-          "sourcePages": [
+            502,
             503
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-taillamp-flstsc-flstn-bulbreplacement",
-          "title": "Taillamp:flstsc/Flstn Bulbreplacement",
+          "title": "Taillamp:Flstsc / Flstn Bulbreplacement",
           "sourcePages": [
             504
           ]
@@ -3392,7 +2221,7 @@
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-auxiliarylamps-flstc-flstn",
-          "title": "Auxiliarylamps:flstc/Flstn",
+          "title": "Auxiliarylamps:Flstc / Flstn",
           "sourcePages": [
             506
           ]
@@ -3410,35 +2239,28 @@
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-8-23-turnsignals-runninglights",
-          "title": "8.23 TurnSignals/RunningLights",
+          "title": "Turnsignals / Runninglights",
           "sourcePages": [
             512
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-frontfenderlamp-flstsc-removal",
-          "title": "Frontfenderlamp:flstsc Removal",
-          "sourcePages": [
-            513
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-installation-10",
-          "title": "Installation",
+          "title": "Frontfenderlamp:Flstsc Removal",
           "sourcePages": [
             513
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-turnsignalsirunninglights-bulbreplacement-allbut",
-          "title": "Turnsignalsirunninglights Bulbreplacement:allbut Flstc",
+          "title": "Turnsignalsirunninglights Bulbreplacement:Allbut Flstc",
           "sourcePages": [
             514
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-bulbreplacement-flstc",
-          "title": "Bulbreplacement:flstc",
+          "title": "Bulbreplacement:Flstc",
           "sourcePages": [
             514
           ]
@@ -3456,28 +2278,14 @@
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-tsmltssmlhfsm-general",
-          "title": "TSMlTSSMlHFSM GENERAL",
-          "sourcePages": [
-            519
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-removal-7",
-          "title": "Removal",
-          "sourcePages": [
-            519
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-installation-11",
-          "title": "Installation",
+          "title": "Tsmltssmlhfsm General",
           "sourcePages": [
             519
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-tsmltssmconfiguration",
-          "title": "TSMlTSSMCONFIGURATION",
+          "title": "Tsmltssmconfiguration",
           "sourcePages": [
             520
           ]
@@ -3486,61 +2294,21 @@
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-fuelgauge-general",
           "title": "Fuelgauge General",
           "sourcePages": [
-            521
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-removal-8",
-          "title": "Removal",
-          "sourcePages": [
-            521
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-installation-12",
-          "title": "Installation",
-          "sourcePages": [
+            521,
             522
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-instrument-console-fxstd-removal",
-          "title": "Instrument Console:fxstd Removal",
+          "title": "Instrument Console:Fxstd Removal",
           "sourcePages": [
-            523
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-installation-13",
-          "title": "Installation",
-          "sourcePages": [
-            523
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-removal-9",
-          "title": "Removal",
-          "sourcePages": [
-            524
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-installation-14",
-          "title": "Installation",
-          "sourcePages": [
+            523,
             524
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-speedometer-fxstd",
-          "title": "Speedometer:fxstd",
-          "sourcePages": [
-            525
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-installation-15",
-          "title": "Installation",
+          "title": "Speedometer:Fxstd",
           "sourcePages": [
             525
           ]
@@ -3553,57 +2321,15 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-removal-10",
-          "title": "Removal",
-          "sourcePages": [
-            526
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-installation-16",
-          "title": "Installation",
-          "sourcePages": [
-            526
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-indicatorlamps-allbutfxstd-general",
-          "title": "Indicatorlamps:allbutfxstd General",
-          "sourcePages": [
-            527
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-removal-11",
-          "title": "Removal",
-          "sourcePages": [
-            527
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-installation-17",
-          "title": "Installation",
+          "title": "Indicatorlamps:Allbutfxstd General",
           "sourcePages": [
             527
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-indicatorlamps-fxstd",
-          "title": "Indicatorlamps:fxstd",
-          "sourcePages": [
-            528
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-removal-12",
-          "title": "Removal",
-          "sourcePages": [
-            528
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-installation-18",
-          "title": "Installation",
+          "title": "Indicatorlamps:Fxstd",
           "sourcePages": [
             528
           ]
@@ -3616,36 +2342,8 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-removal-13",
-          "title": "Removal",
-          "sourcePages": [
-            529
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-installation-19",
-          "title": "Installation",
-          "sourcePages": [
-            529
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-oilpressureswitch-general",
           "title": "Oilpressureswitch General",
-          "sourcePages": [
-            530
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-removal-14",
-          "title": "Removal",
-          "sourcePages": [
-            530
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-installation-20",
-          "title": "Installation",
           "sourcePages": [
             530
           ]
@@ -3658,29 +2356,8 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-removal-15",
-          "title": "Removal",
-          "sourcePages": [
-            531
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-installation-21",
-          "title": "Installation",
-          "sourcePages": [
-            531
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-horn-inspection",
           "title": "Horn Inspection",
-          "sourcePages": [
-            532
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-replacement-2",
-          "title": "Replacement",
           "sourcePages": [
             532
           ]
@@ -3689,20 +2366,7 @@
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-activeexhaustmodule",
           "title": "Activeexhaustmodule",
           "sourcePages": [
-            533
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-removal-16",
-          "title": "Removal",
-          "sourcePages": [
-            533
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-installation-22",
-          "title": "Installation",
-          "sourcePages": [
+            533,
             534
           ]
         },
@@ -3711,13 +2375,7 @@
           "title": "Main Wiringharness Removal",
           "sourcePages": [
             535,
-            536
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-installation-23",
-          "title": "Installation",
-          "sourcePages": [
+            536,
             537,
             538
           ]
@@ -3740,21 +2398,8 @@
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-righthandlebarswitch-removal",
           "title": "Righthandlebarswitch Removal",
           "sourcePages": [
-            540
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-installation-24",
-          "title": "Installation",
-          "sourcePages": [
             540,
-            541
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-disassembly-2",
-          "title": "Disassembly",
-          "sourcePages": [
+            541,
             542
           ]
         },
@@ -3763,14 +2408,13 @@
           "title": "Switchrepairireplacement",
           "sourcePages": [
             543,
-            544
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-assembly-2",
-          "title": "Assembly",
-          "sourcePages": [
-            545
+            544,
+            545,
+            547,
+            548,
+            549,
+            550,
+            551
           ]
         },
         {
@@ -3781,85 +2425,117 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-installation-25",
-          "title": "Installation",
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-t-models-horn-instruments",
+          "title": "T.Models,Horn&Instruments",
           "sourcePages": [
-            546
+            629
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-switchrepairireplacement-2",
-          "title": "Switchrepairireplacement",
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-2007allsoftaildom-andin",
+          "title": "2007ALLSOFTAILDOM.Andin",
           "sourcePages": [
-            547
+            630
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-disassembly-3",
-          "title": "Disassembly",
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-maxi-fuse",
+          "title": "Maxi-Fuse",
           "sourcePages": [
-            547,
-            548,
-            549
+            631,
+            632
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-assembly-3",
-          "title": "Assembly",
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-starter",
+          "title": "Starter",
           "sourcePages": [
-            550,
-            551
+            631,
+            632
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-iappendix",
-          "title": "Iappendix",
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-voltageregul",
+          "title": "Voltageregul",
           "sourcePages": [
-            552
+            633
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-2007allsoftaildom-andi",
+          "title": "2007ALLSOFTAILDOM.Andi",
+          "sourcePages": [
+            633
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-dels-securitycircuit-sheet1-of2",
+          "title": "Dels,Securitycircuit:SHEET1 OF2",
+          "sourcePages": [
+            634
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-2007allsoftaildom-andint-me",
+          "title": "2007ALLSOFTAILDOM.Andint.Me",
+          "sourcePages": [
+            635
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-dels-securitycircuit-sheet2of-2",
+          "title": "Dels,Securitycircuit:SHEET2OF 2",
+          "sourcePages": [
+            636
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-appendixc-metricconversions",
+          "title": "Appendixc-Metricconversions",
+          "sourcePages": [
+            638
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-fluidconversions-unitedstates-system",
+          "title": "Fluidconversions Unitedstates System",
+          "sourcePages": [
+            639
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-metricsystem",
+          "title": "Metricsystem",
+          "sourcePages": [
+            639
           ]
         }
       ]
     },
     {
-      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch09",
-      "title": "Appendix A",
-      "sourcePageStart": 553,
-      "sourcePageEnd": 571,
+      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--std-diagnostics",
+      "title": "Diagnostics & Fault Codes",
+      "sourcePageStart": 473,
+      "sourcePageEnd": 473,
       "sections": [
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch09-overview",
-          "title": "Overview",
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-electroniccontrolmodule-ecm-general",
+          "title": "Electroniccontrolmodule(ECM) General",
           "sourcePages": [
-            554,
-            555,
-            556,
-            557,
-            558,
-            559,
-            560,
-            561,
-            562,
-            563,
-            564,
-            565,
-            566,
-            567,
-            568,
-            569,
-            570
+            473
           ]
         }
       ]
     },
     {
-      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10",
-      "title": "Appendix B",
+      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--std-wiring-diagrams",
+      "title": "Wiring Diagrams",
       "sourcePageStart": 571,
-      "sourcePageEnd": 643,
+      "sourcePageEnd": 612,
       "sections": [
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-appendixb-wiring-amp1-place-connector",
-          "title": "Appendixb-wiring AMP1-PLACE Connector",
+          "title": "Appendixb-Wiring AMP1-Place Connect",
           "sourcePages": [
             571
           ]
@@ -3868,7 +2544,14 @@
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-pinandsockethousings",
           "title": "Pinandsockethousings",
           "sourcePages": [
-            571
+            571,
+            573,
+            578,
+            591,
+            593,
+            595,
+            597,
+            606
           ]
         },
         {
@@ -3876,7 +2559,20 @@
           "title": "Wire Terminals",
           "sourcePages": [
             571,
-            572
+            572,
+            574,
+            575,
+            576,
+            578,
+            579,
+            580,
+            582,
+            583,
+            591,
+            604,
+            605,
+            606,
+            607
           ]
         },
         {
@@ -3887,60 +2583,16 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-pinandsockethousings-2",
-          "title": "Pinandsockethousings",
-          "sourcePages": [
-            573
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-wire-terminals-2",
-          "title": "Wire Terminals",
-          "sourcePages": [
-            574,
-            575,
-            576
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-inspect-crimp",
           "title": "Inspect Crimp",
           "sourcePages": [
-            577
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-general",
-          "title": "General",
-          "sourcePages": [
+            577,
             578
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-pinandsockethousings-3",
-          "title": "Pinandsockethousings",
-          "sourcePages": [
-            578
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-wire-terminals-3",
-          "title": "Wire Terminals",
-          "sourcePages": [
-            578,
-            579
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-deutsch1-place-housing",
-          "title": "DEUTSCH1-PLACE Housing",
-          "sourcePages": [
-            580
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-wire-terminals-4",
-          "title": "Wire Terminals",
+          "title": "DEUTSCH1-Place Housing",
           "sourcePages": [
             580
           ]
@@ -3953,18 +2605,19 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-wire-terminals-5",
-          "title": "Wire Terminals",
-          "sourcePages": [
-            582,
-            583
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-terminalcrimps",
           "title": "Terminalcrimps",
           "sourcePages": [
-            584
+            584,
+            590,
+            591,
+            592,
+            594,
+            599,
+            601,
+            602,
+            603,
+            608
           ]
         },
         {
@@ -3991,72 +2644,22 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-terminalcrimps-2",
-          "title": "Terminalcrimps",
-          "sourcePages": [
-            590
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-150metri-pack-general",
-          "title": "150METRI-PACK General",
+          "title": "150METRI-Pack General",
           "sourcePages": [
             591
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-pinandsockethousings-4",
-          "title": "Pinandsockethousings",
-          "sourcePages": [
-            591
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-wire-terminals-6",
-          "title": "Wire Terminals",
-          "sourcePages": [
-            591
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-terminalcrimps-3",
-          "title": "Terminalcrimps",
-          "sourcePages": [
-            591,
-            592
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-280metri-pack-general",
-          "title": "280METRI-PACK General",
+          "title": "280METRI-Pack General",
           "sourcePages": [
             593
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-pinandsockethousings-5",
-          "title": "Pinandsockethousings",
-          "sourcePages": [
-            593
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-terminalcrimps-4",
-          "title": "Terminalcrimps",
-          "sourcePages": [
-            594
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-480metri-pack-general",
-          "title": "480METRI-PACK General",
-          "sourcePages": [
-            595
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-pinandsockethousings-6",
-          "title": "Pinandsockethousings",
+          "title": "480METRI-Pack General",
           "sourcePages": [
             595
           ]
@@ -4071,21 +2674,14 @@
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-630metri-pack-general",
-          "title": "630METRI-PACK General",
-          "sourcePages": [
-            597
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-pinandsockethousings-7",
-          "title": "Pinandsockethousings",
+          "title": "630METRI-Pack General",
           "sourcePages": [
             597
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-800metri-pack",
-          "title": "800METRI-PACK",
+          "title": "800METRI-Pack",
           "sourcePages": [
             598
           ]
@@ -4098,24 +2694,10 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-terminalcrimps-5",
-          "title": "Terminalcrimps",
-          "sourcePages": [
-            599
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-metri-pack-terminalcrimps-match-terminal-tocrimp",
-          "title": "Metri-pack Terminalcrimps Match Terminal Tocrimper",
+          "title": "Metri-Pack Terminalcrimps Match Terminal Tocrimper",
           "sourcePages": [
             600
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-terminalcrimps-6",
-          "title": "Terminalcrimps",
-          "sourcePages": [
-            601
           ]
         },
         {
@@ -4133,14 +2715,6 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-terminalcrimps-7",
-          "title": "Terminalcrimps",
-          "sourcePages": [
-            602,
-            603
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-molex-pinandsockethousings",
           "title": "Molex Pinandsockethousings",
           "sourcePages": [
@@ -4148,40 +2722,10 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-wire-terminals-7",
-          "title": "Wire Terminals",
-          "sourcePages": [
-            604,
-            605
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-packardmicro64-general",
           "title": "PACKARDMICRO64 General",
           "sourcePages": [
             606
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-pinandsockethousings-8",
-          "title": "Pinandsockethousings",
-          "sourcePages": [
-            606
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-wire-terminals-8",
-          "title": "Wire Terminals",
-          "sourcePages": [
-            606,
-            607
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-terminalcrimps-8",
-          "title": "Terminalcrimps",
-          "sourcePages": [
-            608
           ]
         },
         {
@@ -4219,6 +2763,59 @@
             611,
             612
           ]
+        }
+      ]
+    },
+    {
+      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--std-troubleshooting",
+      "title": "Troubleshooting",
+      "sourcePageStart": 71,
+      "sourcePageEnd": 72,
+      "sections": [
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-troubleshooting-general",
+          "title": "Troubleshooting General",
+          "sourcePages": [
+            71
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-lubricationsystem",
+          "title": "Lubricationsystem",
+          "sourcePages": [
+            72
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--std-appendix-index",
+      "title": "Appendix & Index",
+      "sourcePageStart": 554,
+      "sourcePageEnd": 652,
+      "sections": [
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch09-overview",
+          "title": "Appendix a",
+          "sourcePages": [
+            554,
+            555,
+            556,
+            557,
+            558,
+            559,
+            560,
+            561,
+            562,
+            563,
+            564,
+            565,
+            566,
+            567,
+            568,
+            569,
+            570
+          ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-index-to-wiringdiagrams-wirecolorcodes",
@@ -4237,212 +2834,89 @@
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-odels-mainharness-sheet1of3",
-          "title": "ODELS,MAINHARNESS:SHEET1OF3",
+          "title": "Odels,Mainharness:SHEET1OF3",
           "sourcePages": [
             615
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-2007allsoftaildom-andint-n",
-          "title": "2007ALLSOFTAILDOM.andINT.N",
+          "title": "2007ALLSOFTAILDOM.Andint.N",
           "sourcePages": [
-            616
+            616,
+            626
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-iodels-mainharness-sheet2of3",
-          "title": "IODELS,MAINHARNESS:SHEET2OF3",
+          "title": "Iodels,Mainharness:SHEET2OF3",
           "sourcePages": [
             617
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-2007allsoftaildom-andint-1",
-          "title": "2007ALLSOFTAILDOM.andINT.1\\",
+          "title": "2007ALLSOFTAILDOM.Andint.1\\",
           "sourcePages": [
             618
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-iodels-mainharness-sheet-3of3",
-          "title": "Iodels,mainharness:sheet 3OF3",
+          "title": "Iodels,Mainharness:Sheet 3OF3",
           "sourcePages": [
             619
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-2007allsoftaildom-andint",
-          "title": "2007ALLSOFTAILDOM.andINT",
+          "title": "2007ALLSOFTAILDOM.Andint",
           "sourcePages": [
             620
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-int-models-ignitioncircuit",
-          "title": "Int.models,ignitioncircuit",
+          "title": "Int.Models,Ignitioncircuit",
           "sourcePages": [
-            621
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-2007allsoftaildom-an",
-          "title": "2007ALLSOFTAILDOM.an",
-          "sourcePages": [
+            621,
             622
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-jdels-lightingcircuit-page1of2",
-          "title": "JDELS,LIGHTINGCIRCUIT:PAGE1of2",
+          "title": "Jdels,Lightingcircuit:PAGE1of2",
           "sourcePages": [
             623
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-2007allsoftaildom-andint-m",
-          "title": "2007ALLSOFTAILDOM.andINT.M",
+          "title": "2007ALLSOFTAILDOM.Andint.M",
           "sourcePages": [
             624
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-odels-lightingcircuit-page2of2",
-          "title": "ODELS,LIGHTINGCIRCUIT:PAGE2of2",
+          "title": "Odels,Lightingcircuit:PAGE2of2",
           "sourcePages": [
             625
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-w-fol",
-          "title": "w-fOl",
-          "sourcePages": [
-            626
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-2007allsoftaildom-andint-n-2",
-          "title": "2007ALLSOFTAILDOM.andINT.N",
+          "title": "W-Fol",
           "sourcePages": [
             626
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-int-models-startingcircuit",
-          "title": "Int.models,startingcircuit",
+          "title": "Int.Models,Startingcircuit",
           "sourcePages": [
-            627
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-2007allsoftaildom-and",
-          "title": "2007ALLSOFTAILDOM. and",
-          "sourcePages": [
+            627,
             628
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-t-models-horn-instruments",
-          "title": "T.models,horn&instruments",
-          "sourcePages": [
-            629
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-2007allsoftaildom-andin",
-          "title": "2007ALLSOFTAILDOM.andIN",
-          "sourcePages": [
-            630
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-maxi-fuse",
-          "title": "Maxi-fuse",
-          "sourcePages": [
-            631
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-starter",
-          "title": "Starter",
-          "sourcePages": [
-            631
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-maxi-fuse-2",
-          "title": "Maxi-fuse",
-          "sourcePages": [
-            632
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-starter-2",
-          "title": "Starter",
-          "sourcePages": [
-            632
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-voltageregul",
-          "title": "Voltageregul",
-          "sourcePages": [
-            633
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-2007allsoftaildom-andi",
-          "title": "2007ALLSOFTAILDOM.andI",
-          "sourcePages": [
-            633
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-dels-securitycircuit-sheet1-of2",
-          "title": "DELS,SECURITYCIRCUIT:SHEET1 OF2",
-          "sourcePages": [
-            634
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-2007allsoftaildom-andint-me",
-          "title": "2007ALLSOFTAILDOM.andINT.Me",
-          "sourcePages": [
-            635
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-dels-securitycircuit-sheet2of-2",
-          "title": "DElS,SECURITYCIRCUIT:SHEET2OF 2",
-          "sourcePages": [
-            636
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-2007allsoftaildom-andint-mc",
-          "title": "2007ALLSOFTAILDOM.andINT.MC",
-          "sourcePages": [
-            637
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-appendixc-metricconversions",
-          "title": "Appendixc-metricconversions",
-          "sourcePages": [
-            638
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-fluidconversions-unitedstates-system",
-          "title": "Fluidconversions Unitedstates System",
-          "sourcePages": [
-            639
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-metricsystem",
-          "title": "Metricsystem",
-          "sourcePages": [
-            639
           ]
         },
         {
@@ -4451,27 +2925,13 @@
           "sourcePages": [
             640,
             641,
-            642
-          ]
-        }
-      ]
-    },
-    {
-      "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch11",
-      "title": "Index",
-      "sourcePageStart": 643,
-      "sourcePageEnd": 653,
-      "sections": [
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch11-overview",
-          "title": "Overview",
-          "sourcePages": [
+            642,
             643
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch11-symbols",
-          "title": "Symbols",
+          "title": "Bolts",
           "sourcePages": [
             643,
             644,
@@ -4493,19 +2953,88 @@
       "label": "Specifications",
       "topics": [
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-specifications",
-          "title": "Specifications",
-          "chapter": "Chapter 2 Chassis",
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-i-drive",
+          "title": "I Drive",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
-            76,
-            77,
-            78
+            402
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-specifications",
+          "title": "Specifications",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            403
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-torque-values",
+          "title": "Torque Values",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            403
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-primarychaincase-general",
+          "title": "Primarychaincase General",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            404
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-primarychaincasecover",
+          "title": "Primarychaincasecover",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            404,
+            405
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-primarychaincasehousing",
+          "title": "Primarychaincasehousing",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            406,
+            407
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-mainshaftbearingandlip-seal",
+          "title": "Mainshaftbearingandlip Seal",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            408
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-shiftershaftbushing",
+          "title": "Shiftershaftbushing",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            409
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-drivecomponents-primarychainand-compensatingspro",
+          "title": "Drivecomponents Primarychainand Compensatingsprocket",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            410,
+            411,
+            412,
+            413,
+            414,
+            415
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-specifications",
           "title": "Specifications",
-          "chapter": "Chapter 3 Engine",
+          "chapter": "Engine Mechanical",
           "sourcePages": [
             211,
             212
@@ -4514,7 +3043,7 @@
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-specifications",
           "title": "Specifications",
-          "chapter": "Chapter 4 Fuel System",
+          "chapter": "Fuel, Air & Exhaust",
           "sourcePages": [
             335
           ]
@@ -4522,33 +3051,10 @@
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch05-specifications",
           "title": "Specifications",
-          "chapter": "Chapter 5 Electric Starter",
+          "chapter": "Transmission, Clutch & Final Drive",
           "sourcePages": [
-            390
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-specifications",
-          "title": "Specifications",
-          "chapter": "Chapter 6 Drive",
-          "sourcePages": [
-            403
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch07-specifications",
-          "title": "Specifications",
-          "chapter": "Chapter 7 Transmission",
-          "sourcePages": [
+            390,
             428
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-specifications",
-          "title": "Specifications",
-          "chapter": "Chapter 8 Electrical",
-          "sourcePages": [
-            468
           ]
         }
       ]
@@ -4557,19 +3063,25 @@
       "label": "Torque & Tightening",
       "topics": [
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-torquevalues",
-          "title": "Torquevalues",
-          "chapter": "Chapter 2 Chassis",
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-torque-values",
+          "title": "Torque Values",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
-            79,
-            80,
-            81
+            403
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-criticalfasteners-inspection",
+          "title": "Criticalfasteners Inspection",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            68
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-engine-torque-values",
           "title": "Engine Torque Values",
-          "chapter": "Chapter 3 Engine",
+          "chapter": "Engine Mechanical",
           "sourcePages": [
             213
           ]
@@ -4577,7 +3089,7 @@
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-torque-values",
           "title": "Torque Values",
-          "chapter": "Chapter 4 Fuel System",
+          "chapter": "Fuel, Air & Exhaust",
           "sourcePages": [
             335,
             336
@@ -4586,31 +3098,26 @@
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch05-torque-values",
           "title": "Torque Values",
-          "chapter": "Chapter 5 Electric Starter",
+          "chapter": "Transmission, Clutch & Final Drive",
           "sourcePages": [
-            390
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch06-torque-values",
-          "title": "Torque Values",
-          "chapter": "Chapter 6 Drive",
-          "sourcePages": [
-            403
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch07-torque-values",
-          "title": "Torque Values",
-          "chapter": "Chapter 7 Transmission",
-          "sourcePages": [
+            390,
             429
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch02-torquevalues",
+          "title": "Torque Values",
+          "chapter": "Frame & Bodywork",
+          "sourcePages": [
+            79,
+            80,
+            81
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-torque-values",
           "title": "Torque Values",
-          "chapter": "Chapter 8 Electrical",
+          "chapter": "Electrical System",
           "sourcePages": [
             468,
             469
@@ -4622,9 +3129,17 @@
       "label": "Fluids & Consumables",
       "topics": [
         {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-fluidinspection",
+          "title": "Fluidinspection",
+          "chapter": "General Information",
+          "sourcePages": [
+            32
+          ]
+        },
+        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-fuelandoil-fuel",
           "title": "Fuelandoil Fuel",
-          "chapter": "Chapter 1 Maintenenace",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             21
           ]
@@ -4632,7 +3147,7 @@
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-engineoilandfilter-checkingandaddingoil",
           "title": "Engineoilandfilter Checkingandaddingoil",
-          "chapter": "Chapter 1 Maintenenace",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             27
           ]
@@ -4640,24 +3155,16 @@
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-changingoilandfilter",
           "title": "Changingoilandfilter",
-          "chapter": "Chapter 1 Maintenenace",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             28,
             29
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-fluidinspection",
-          "title": "Fluidinspection",
-          "chapter": "Chapter 1 Maintenenace",
-          "sourcePages": [
-            32
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-frontforkoil-replacingforkoil",
           "title": "Frontforkoil Replacingforkoil",
-          "chapter": "Chapter 1 Maintenenace",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             57,
             58
@@ -4666,7 +3173,7 @@
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-engineoilflow-oilfeed",
           "title": "Engineoilflow Oilfeed",
-          "chapter": "Chapter 3 Engine",
+          "chapter": "Engine Mechanical",
           "sourcePages": [
             216
           ]
@@ -4674,7 +3181,7 @@
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-oilpumpoperation-general",
           "title": "Oilpumpoperation General",
-          "chapter": "Chapter 3 Engine",
+          "chapter": "Engine Mechanical",
           "sourcePages": [
             222
           ]
@@ -4682,7 +3189,7 @@
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-oilpressure-oilpressureindicatorlamp",
           "title": "Oilpressure Oilpressureindicatorlamp",
-          "chapter": "Chapter 3 Engine",
+          "chapter": "Engine Mechanical",
           "sourcePages": [
             224
           ]
@@ -4690,7 +3197,7 @@
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-checkingoilpressure",
           "title": "Checkingoilpressure",
-          "chapter": "Chapter 3 Engine",
+          "chapter": "Engine Mechanical",
           "sourcePages": [
             224
           ]
@@ -4698,7 +3205,7 @@
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-diagnosing-smokingengine-or-highoilconsumption",
           "title": "Diagnosing Smokingengine or Highoilconsumption",
-          "chapter": "Chapter 3 Engine",
+          "chapter": "Engine Mechanical",
           "sourcePages": [
             230
           ]
@@ -4706,7 +3213,7 @@
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-oilpressurerelief-valve",
           "title": "Oilpressurerelief Valve",
-          "chapter": "Chapter 3 Engine",
+          "chapter": "Engine Mechanical",
           "sourcePages": [
             312
           ]
@@ -4714,7 +3221,7 @@
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-oilpump-removaloverview",
           "title": "Oilpump Removaloverview",
-          "chapter": "Chapter 3 Engine",
+          "chapter": "Engine Mechanical",
           "sourcePages": [
             316
           ]
@@ -4725,25 +3232,75 @@
       "label": "Maintenance",
       "topics": [
         {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-fluidinspection",
+          "title": "Fluidinspection",
+          "chapter": "General Information",
+          "sourcePages": [
+            32
+          ]
+        },
+        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-i-maintenance",
-          "title": "I Maintenance",
-          "chapter": "Chapter 1 Maintenenace",
+          "title": "Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             16
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-safeoperating-maintenance",
-          "title": "Safeoperating Maintenance",
-          "chapter": "Chapter 1 Maintenenace",
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-general-servicinganew-motorcycle",
+          "title": "General Servicinganew Motorcycle",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             17
           ]
         },
         {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-safeoperating-maintenance",
+          "title": "Safeoperating Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            17
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-repairandreplacement-procedures",
+          "title": "Repairandreplacement Procedures",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            18,
+            19
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-toolsafety",
+          "title": "Toolsafety",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            19,
+            20
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-fuelandoil-fuel",
+          "title": "Fuelandoil Fuel",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            21
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-gasolineblends",
+          "title": "Gasolineblends",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            21
+          ]
+        },
+        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-maintenanceschedule",
-          "title": "Maintenanceschedule",
-          "chapter": "Chapter 1 Maintenenace",
+          "title": "Maintenance Schedule",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             22,
             23,
@@ -4753,153 +3310,49 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-inspection",
-          "title": "Inspection",
-          "chapter": "Chapter 1 Maintenenace",
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-engineoilandfilter-checkingandaddingoil",
+          "title": "Engineoilandfilter Checkingandaddingoil",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            31
+            27
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-fluidinspection",
-          "title": "Fluidinspection",
-          "chapter": "Chapter 1 Maintenenace",
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-changingoilandfilter",
+          "title": "Changingoilandfilter",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            32
+            28,
+            29
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-brakepads-anddiscs-inspection",
-          "title": "Brakepads Anddiscs Inspection",
-          "chapter": "Chapter 1 Maintenenace",
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-disconnectionandremoval",
+          "title": "Disconnectionandremoval",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            35
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-rearbeltdeflection-inspection",
-          "title": "Rearbeltdeflection Inspection",
-          "chapter": "Chapter 1 Maintenenace",
-          "sourcePages": [
-            47
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-inspection-2",
-          "title": "Inspection",
-          "chapter": "Chapter 1 Maintenenace",
-          "sourcePages": [
-            49,
-            50
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-rockerbearings-flstsc-inspection",
-          "title": "Rockerbearings:flstsc Inspection",
-          "chapter": "Chapter 1 Maintenenace",
-          "sourcePages": [
-            55,
-            56
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-sparkplugs-inspection",
-          "title": "Sparkplugs Inspection",
-          "chapter": "Chapter 1 Maintenenace",
-          "sourcePages": [
-            59
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-throttlecables-cableinspection-lubricationandadj",
-          "title": "Throttlecables Cableinspection, Lubricationandadjustment",
-          "chapter": "Chapter 1 Maintenenace",
-          "sourcePages": [
-            63,
-            64
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-enginemounts-inspection",
-          "title": "Enginemounts Inspection",
-          "chapter": "Chapter 1 Maintenenace",
-          "sourcePages": [
-            65
+            30
           ]
         }
       ]
     },
     {
-      "label": "Special Tools",
+      "label": "Diagnostics & DTCs",
       "topics": [
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch00-appendixa-tools",
-          "title": "Appendixa-tools",
-          "chapter": "Front Matter",
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch03-diagnosing-smokingengine-or-highoilconsumption",
+          "title": "Diagnosing Smokingengine or Highoilconsumption",
+          "chapter": "Engine Mechanical",
           "sourcePages": [
-            14
+            230
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-toolsafety",
-          "title": "Toolsafety",
-          "chapter": "Chapter 1 Maintenenace",
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-electroniccontrolmodule-ecm-general",
+          "title": "Electroniccontrolmodule(ECM) General",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
-            19,
-            20
-          ]
-        }
-      ]
-    },
-    {
-      "label": "DTCs & Diagnostics",
-      "topics": [
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-throttlepositionsensor-tp-general",
-          "title": "Throttlepositionsensor(tp) General",
-          "chapter": "Chapter 4 Fuel System",
-          "sourcePages": [
-            348
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-engine-temperaturesensor-et-general",
-          "title": "Engine Temperaturesensor(et) General",
-          "chapter": "Chapter 4 Fuel System",
-          "sourcePages": [
-            350
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-manifoldabsolutepressuresensor-map-general",
-          "title": "Manifoldabsolutepressuresensor(map) General",
-          "chapter": "Chapter 4 Fuel System",
-          "sourcePages": [
-            356
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-oxygensensor",
-          "title": "Oxygensensor",
-          "chapter": "Chapter 4 Fuel System",
-          "sourcePages": [
-            357
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-crankpositionsensor-ckp-general",
-          "title": "Crankpositionsensor(ckp) General",
-          "chapter": "Chapter 8 Electrical",
-          "sourcePages": [
-            475
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-vehiclespeedsensor-vss-general",
-          "title": "Vehiclespeedsensor: Vss General",
-          "chapter": "Chapter 8 Electrical",
-          "sourcePages": [
-            526
+            473
           ]
         }
       ]
@@ -4909,7 +3362,7 @@
       "topics": [
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch00-appendixb-wiring",
-          "title": "Appendixb-wiring",
+          "title": "Appendixb-Wiring",
           "chapter": "Front Matter",
           "sourcePages": [
             14,
@@ -4919,44 +3372,125 @@
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch08-main-wiringharness-removal",
           "title": "Main Wiringharness Removal",
-          "chapter": "Chapter 8 Electrical",
+          "chapter": "Electrical System",
           "sourcePages": [
             535,
-            536
+            536,
+            537,
+            538
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-appendixb-wiring-amp1-place-connector",
-          "title": "Appendixb-wiring AMP1-PLACE Connector",
-          "chapter": "Appendix B",
+          "title": "Appendixb-Wiring AMP1-Place Connect",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
             571
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-connectorlocations",
-          "title": "Connectorlocations",
-          "chapter": "Appendix B",
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-pinandsockethousings",
+          "title": "Pinandsockethousings",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
-            611,
-            612
+            571,
+            573,
+            578,
+            591,
+            593,
+            595,
+            597,
+            606
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-index-to-wiringdiagrams-wirecolorcodes",
-          "title": "Index to Wiringdiagrams Wirecolorcodes",
-          "chapter": "Appendix B",
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-wire-terminals",
+          "title": "Wire Terminals",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
-            613
+            571,
+            572,
+            574,
+            575,
+            576,
+            578,
+            579,
+            580,
+            582,
+            583,
+            591,
+            604,
+            605,
+            606,
+            607
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-wiringdiagramsymbols",
-          "title": "Wiringdiagramsymbols",
-          "chapter": "Appendix B",
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-ampmultilock-general",
+          "title": "Ampmultilock General",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
-            613,
-            614
+            573
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-inspect-crimp",
+          "title": "Inspect Crimp",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            577,
+            578
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-deutsch1-place-housing",
+          "title": "DEUTSCH1-Place Housing",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            580
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-deutsch-general",
+          "title": "Deutsch General",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            581
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-terminalcrimps",
+          "title": "Terminalcrimps",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            584,
+            590,
+            591,
+            592,
+            594,
+            599,
+            601,
+            602,
+            603,
+            608
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-deutschstandard-terminalcrimps-terminalcrimps",
+          "title": "Deutschstandard Terminalcrimps Terminalcrimps",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            585,
+            586
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch10-deutschsolidbarrel-terminalcrimps-wire-terminals",
+          "title": "Deutschsolidbarrel Terminalcrimps Wire Terminals",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            587,
+            588
           ]
         }
       ]
@@ -4965,33 +3499,42 @@
       "label": "Troubleshooting",
       "topics": [
         {
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-troubleshooting",
+          "title": "Troubleshooting",
+          "chapter": "Fuel, Air & Exhaust",
+          "sourcePages": [
+            337,
+            338
+          ]
+        },
+        {
           "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-troubleshooting-general",
           "title": "Troubleshooting General",
-          "chapter": "Chapter 1 Maintenenace",
+          "chapter": "Troubleshooting",
           "sourcePages": [
             71
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch04-troubleshooting",
-          "title": "Troubleshooting",
-          "chapter": "Chapter 4 Fuel System",
+          "id": "harley-davidson-harley-davidson-softail-2007-9205681e-service--ch01-lubricationsystem",
+          "title": "Lubricationsystem",
+          "chapter": "Troubleshooting",
           "sourcePages": [
-            337,
-            338
+            72
           ]
         }
       ]
     }
   ],
   "stats": {
-    "chapters": 12,
-    "sections": 591,
+    "chapters": 15,
+    "sections": 347,
     "pages": 652,
     "figures": 645,
     "tables": 165,
     "words": 138036
   },
   "generatedAt": "2026-12-02T06:13:11",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

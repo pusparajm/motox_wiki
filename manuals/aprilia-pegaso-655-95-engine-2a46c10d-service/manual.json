@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "aprilia-pegaso-655-95-engine-2a46c10d-service--ch01",
-      "title": "Aprilia_Pegaso_655_'95_Repair_Manual",
+      "id": "aprilia-pegaso-655-95-engine-2a46c10d-service--std-general-information",
+      "title": "General Information",
       "sourcePageStart": 1,
-      "sourcePageEnd": 150,
+      "sourcePageEnd": 149,
       "sections": [
         {
           "id": "aprilia-pegaso-655-95-engine-2a46c10d-service--ch01-overview",
-          "title": "Overview",
+          "title": "General Information Overview",
           "sourcePages": [
             1,
             2,
@@ -139,33 +139,21 @@
         },
         {
           "id": "aprilia-pegaso-655-95-engine-2a46c10d-service--ch01-molykote-g-n",
-          "title": "Molykote G-n",
+          "title": "Molykote G-N",
           "sourcePages": [
             116,
             117,
             118,
             119,
             120,
-            121
-          ]
-        },
-        {
-          "id": "aprilia-pegaso-655-95-engine-2a46c10d-service--ch01-122-1995-type-655",
-          "title": "(122 - 1995 (type 655 (",
-          "sourcePages": [
+            121,
             122,
             123,
             124,
             125,
             126,
             127,
-            128
-          ]
-        },
-        {
-          "id": "aprilia-pegaso-655-95-engine-2a46c10d-service--ch01-129-1995-type-655",
-          "title": "129 - 1995 | | Type 655",
-          "sourcePages": [
+            128,
             129,
             130,
             131,
@@ -195,12 +183,13 @@
   "quickReference": [],
   "stats": {
     "chapters": 1,
-    "sections": 4,
+    "sections": 2,
     "pages": 149,
     "figures": 153,
     "tables": 0,
     "words": 33165
   },
   "generatedAt": "2026-12-01T04:08:11",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

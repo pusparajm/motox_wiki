@@ -13,21 +13,14 @@
   },
   "chapters": [
     {
-      "id": "ducati-1000-multistrada-ds-2003-2008-677bfa32-service--ch01",
-      "title": "Kopia av Multistrada1000(2003-08) Workshop Manual ITA-ENG",
+      "id": "ducati-1000-multistrada-ds-2003-2008-677bfa32-service--std-general-information",
+      "title": "General Information",
       "sourcePageStart": 1,
-      "sourcePageEnd": 595,
+      "sourcePageEnd": 594,
       "sections": [
         {
           "id": "ducati-1000-multistrada-ds-2003-2008-677bfa32-service--ch01-overview",
-          "title": "Overview",
-          "sourcePages": [
-            1
-          ]
-        },
-        {
-          "id": "ducati-1000-multistrada-ds-2003-2008-677bfa32-service--ch01-ducati",
-          "title": "Ducati(",
+          "title": "General Information Overview",
           "sourcePages": [
             1,
             3,
@@ -625,12 +618,13 @@
   "quickReference": [],
   "stats": {
     "chapters": 1,
-    "sections": 2,
+    "sections": 1,
     "pages": 594,
     "figures": 381,
     "tables": 208,
     "words": 131626
   },
   "generatedAt": "2026-12-19T06:56:23",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

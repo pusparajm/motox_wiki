@@ -13,21 +13,14 @@
   },
   "chapters": [
     {
-      "id": "aeon-cobra-220-ce5bd127-service--ch01",
-      "title": "Aeon COBRA 220 repair_manual",
+      "id": "aeon-cobra-220-ce5bd127-service--std-front-matter",
+      "title": "Front Matter",
       "sourcePageStart": 1,
-      "sourcePageEnd": 106,
+      "sourcePageEnd": 17,
       "sections": [
         {
-          "id": "aeon-cobra-220-ce5bd127-service--ch01-aeon-motor-co-ltd",
-          "title": "Aeon Motor Co., Ltd",
-          "sourcePages": [
-            1
-          ]
-        },
-        {
           "id": "aeon-cobra-220-ce5bd127-service--ch01-service-manual",
-          "title": "Service Manual",
+          "title": "Front Matter Overview",
           "sourcePages": [
             1,
             2,
@@ -47,34 +40,33 @@
             16,
             17
           ]
+        }
+      ]
+    },
+    {
+      "id": "aeon-cobra-220-ce5bd127-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 1,
+      "sourcePageEnd": 49,
+      "sections": [
+        {
+          "id": "aeon-cobra-220-ce5bd127-service--ch01-aeon-motor-co-ltd",
+          "title": "Aeon Motor CO., Ltd",
+          "sourcePages": [
+            1
+          ]
         },
         {
           "id": "aeon-cobra-220-ce5bd127-service--ch01-3-engine-removals-and-installation",
-          "title": "3 Engine Removals and Installation",
+          "title": "Engine Removal / Installation",
           "sourcePages": [
             18,
             19
           ]
         },
         {
-          "id": "aeon-cobra-220-ce5bd127-service--ch01-4-lubrication",
-          "title": "4. Lubrication",
-          "sourcePages": [
-            20,
-            21,
-            22,
-            23,
-            24,
-            25,
-            26,
-            27,
-            28,
-            29
-          ]
-        },
-        {
           "id": "aeon-cobra-220-ce5bd127-service--ch01-5-cylinder-head-valves",
-          "title": "5. Cylinder Head / Valves",
+          "title": "Cylinder Head / Valves",
           "sourcePages": [
             30,
             31,
@@ -91,7 +83,7 @@
         },
         {
           "id": "aeon-cobra-220-ce5bd127-service--ch01-6-cylinder-and-piston",
-          "title": "6. Cylinder and Piston",
+          "title": "Cylinder and Piston",
           "sourcePages": [
             41,
             42,
@@ -103,10 +95,59 @@
             48,
             49
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "aeon-cobra-220-ce5bd127-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
+      "sourcePageStart": 20,
+      "sourcePageEnd": 29,
+      "sections": [
+        {
+          "id": "aeon-cobra-220-ce5bd127-service--ch01-4-lubrication",
+          "title": "Lubrication",
+          "sourcePages": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aeon-cobra-220-ce5bd127-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
+      "sourcePageStart": 92,
+      "sourcePageEnd": 94,
+      "sections": [
+        {
+          "id": "aeon-cobra-220-ce5bd127-service--ch01-10-fender-and-exhaust-pipe",
+          "title": "Fender and Exhaust Pipe",
+          "sourcePages": [
+            92,
+            93,
+            94
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aeon-cobra-220-ce5bd127-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 50,
+      "sourcePageEnd": 61,
+      "sections": [
         {
           "id": "aeon-cobra-220-ce5bd127-service--ch01-7-transmission-kick-starter",
-          "title": "7. Transmission & Kick Starter",
+          "title": "Transmission & Kick Starter",
           "sourcePages": [
             50,
             51,
@@ -121,10 +162,18 @@
             60,
             61
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "aeon-cobra-220-ce5bd127-service--std-wheels-tyres",
+      "title": "Wheels & Tyres",
+      "sourcePageStart": 62,
+      "sourcePageEnd": 91,
+      "sections": [
         {
           "id": "aeon-cobra-220-ce5bd127-service--ch01-8-front-wheel-supension-and-steering",
-          "title": "8. Front Wheel, Supension and Steering",
+          "title": "Front Wheel, Supension and Steering",
           "sourcePages": [
             62,
             63,
@@ -149,7 +198,7 @@
         },
         {
           "id": "aeon-cobra-220-ce5bd127-service--ch01-9-rear-wheel-system",
-          "title": "9. Rear Wheel System",
+          "title": "Rear Wheel System",
           "sourcePages": [
             81,
             82,
@@ -163,19 +212,18 @@
             90,
             91
           ]
-        },
-        {
-          "id": "aeon-cobra-220-ce5bd127-service--ch01-10-fender-and-exhaust-pipe",
-          "title": "10. Fender and Exhaust Pipe",
-          "sourcePages": [
-            92,
-            93,
-            94
-          ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "aeon-cobra-220-ce5bd127-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 95,
+      "sourcePageEnd": 105,
+      "sections": [
         {
           "id": "aeon-cobra-220-ce5bd127-service--ch01-11-electrical-system",
-          "title": "11. Electrical System",
+          "title": "Electrical System Overview",
           "sourcePages": [
             95,
             96,
@@ -195,7 +243,7 @@
   ],
   "quickReference": [],
   "stats": {
-    "chapters": 1,
+    "chapters": 7,
     "sections": 11,
     "pages": 105,
     "figures": 199,
@@ -203,5 +251,6 @@
     "words": 9852
   },
   "generatedAt": "2026-12-01T03:36:08",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

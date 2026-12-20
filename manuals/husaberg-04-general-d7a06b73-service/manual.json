@@ -13,25 +13,19 @@
   },
   "chapters": [
     {
-      "id": "husaberg-04-general-d7a06b73-service--ch01",
-      "title": "Husaberg_'04_General_Service_Manual",
+      "id": "husaberg-04-general-d7a06b73-service--std-general-information",
+      "title": "General Information",
       "sourcePageStart": 1,
-      "sourcePageEnd": 117,
+      "sourcePageEnd": 12,
       "sections": [
         {
           "id": "husaberg-04-general-d7a06b73-service--ch01-overview",
-          "title": "Overview",
+          "title": "General Information Overview",
           "sourcePages": [
             1,
             2,
             4,
-            5
-          ]
-        },
-        {
-          "id": "husaberg-04-general-d7a06b73-service--ch01-general-information",
-          "title": "General Information",
-          "sourcePages": [
+            5,
             6,
             7,
             8,
@@ -40,7 +34,59 @@
             11,
             12
           ]
+        }
+      ]
+    },
+    {
+      "id": "husaberg-04-general-d7a06b73-service--std-specifications",
+      "title": "Specifications & Torque Data",
+      "sourcePageStart": 98,
+      "sourcePageEnd": 103,
+      "sections": [
+        {
+          "id": "husaberg-04-general-d7a06b73-service--ch01-technical-specifications-engine",
+          "title": "Technical Specifications - Engine",
+          "sourcePages": [
+            98,
+            99,
+            101,
+            103
+          ]
         },
+        {
+          "id": "husaberg-04-general-d7a06b73-service--ch01-technical-specifications-chassis",
+          "title": "Technical Specifications - Chassis",
+          "sourcePages": [
+            100,
+            102
+          ]
+        }
+      ]
+    },
+    {
+      "id": "husaberg-04-general-d7a06b73-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
+      "sourcePageStart": 104,
+      "sourcePageEnd": 107,
+      "sections": [
+        {
+          "id": "husaberg-04-general-d7a06b73-service--ch01-periodic-maintenance-schedule",
+          "title": "Periodic Maintenance Schedule",
+          "sourcePages": [
+            104,
+            105,
+            106,
+            107
+          ]
+        }
+      ]
+    },
+    {
+      "id": "husaberg-04-general-d7a06b73-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 14,
+      "sourcePageEnd": 68,
+      "sections": [
         {
           "id": "husaberg-04-general-d7a06b73-service--ch01-dismounting-and-mounting-the-engine",
           "title": "Dismounting and Mounting the Engine",
@@ -117,24 +163,15 @@
             67,
             68
           ]
-        },
-        {
-          "id": "husaberg-04-general-d7a06b73-service--ch01-electric-system",
-          "title": "Electric System",
-          "sourcePages": [
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76,
-            77,
-            78,
-            79,
-            80
-          ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "husaberg-04-general-d7a06b73-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
+      "sourcePageStart": 82,
+      "sourcePageEnd": 94,
+      "sections": [
         {
           "id": "husaberg-04-general-d7a06b73-service--ch01-fuel-system",
           "title": "Fuel System",
@@ -153,64 +190,43 @@
             93,
             94
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "husaberg-04-general-d7a06b73-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 70,
+      "sourcePageEnd": 80,
+      "sections": [
         {
-          "id": "husaberg-04-general-d7a06b73-service--ch01-troubleshooting",
-          "title": "Troubleshooting",
+          "id": "husaberg-04-general-d7a06b73-service--ch01-electric-system",
+          "title": "Electrical System Overview",
           "sourcePages": [
-            96,
-            97
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
           ]
-        },
-        {
-          "id": "husaberg-04-general-d7a06b73-service--ch01-technical-specifications-engine",
-          "title": "Technical Specifications - Engine",
-          "sourcePages": [
-            98,
-            99
-          ]
-        },
-        {
-          "id": "husaberg-04-general-d7a06b73-service--ch01-technical-specifications-chassis",
-          "title": "Technical Specifications - Chassis",
-          "sourcePages": [
-            100
-          ]
-        },
-        {
-          "id": "husaberg-04-general-d7a06b73-service--ch01-technical-specifications-engine-2",
-          "title": "Technical Specifications - Engine",
-          "sourcePages": [
-            101
-          ]
-        },
-        {
-          "id": "husaberg-04-general-d7a06b73-service--ch01-technical-specifications-chassis-2",
-          "title": "Technical Specifications - Chassis",
-          "sourcePages": [
-            102
-          ]
-        },
-        {
-          "id": "husaberg-04-general-d7a06b73-service--ch01-technical-specifications-engine-3",
-          "title": "Technical Specifications - Engine",
-          "sourcePages": [
-            103
-          ]
-        },
-        {
-          "id": "husaberg-04-general-d7a06b73-service--ch01-periodic-maintenance-schedule",
-          "title": "Periodic Maintenance Schedule",
-          "sourcePages": [
-            104,
-            105,
-            106,
-            107
-          ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "husaberg-04-general-d7a06b73-service--std-wiring-diagrams",
+      "title": "Wiring Diagrams",
+      "sourcePageStart": 108,
+      "sourcePageEnd": 116,
+      "sections": [
         {
           "id": "husaberg-04-general-d7a06b73-service--ch01-wiring-diagrams",
-          "title": "Wiring Diagrams",
+          "title": "Wiring Diagrams Overview",
           "sourcePages": [
             108,
             109,
@@ -224,6 +240,22 @@
           ]
         }
       ]
+    },
+    {
+      "id": "husaberg-04-general-d7a06b73-service--std-troubleshooting",
+      "title": "Troubleshooting",
+      "sourcePageStart": 96,
+      "sourcePageEnd": 97,
+      "sections": [
+        {
+          "id": "husaberg-04-general-d7a06b73-service--ch01-troubleshooting",
+          "title": "Troubleshooting Overview",
+          "sourcePages": [
+            96,
+            97
+          ]
+        }
+      ]
     }
   ],
   "quickReference": [
@@ -233,42 +265,21 @@
         {
           "id": "husaberg-04-general-d7a06b73-service--ch01-technical-specifications-engine",
           "title": "Technical Specifications - Engine",
-          "chapter": "Husaberg_'04_General_Service_Manual",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             98,
-            99
+            99,
+            101,
+            103
           ]
         },
         {
           "id": "husaberg-04-general-d7a06b73-service--ch01-technical-specifications-chassis",
           "title": "Technical Specifications - Chassis",
-          "chapter": "Husaberg_'04_General_Service_Manual",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
-            100
-          ]
-        },
-        {
-          "id": "husaberg-04-general-d7a06b73-service--ch01-technical-specifications-engine-2",
-          "title": "Technical Specifications - Engine",
-          "chapter": "Husaberg_'04_General_Service_Manual",
-          "sourcePages": [
-            101
-          ]
-        },
-        {
-          "id": "husaberg-04-general-d7a06b73-service--ch01-technical-specifications-chassis-2",
-          "title": "Technical Specifications - Chassis",
-          "chapter": "Husaberg_'04_General_Service_Manual",
-          "sourcePages": [
+            100,
             102
-          ]
-        },
-        {
-          "id": "husaberg-04-general-d7a06b73-service--ch01-technical-specifications-engine-3",
-          "title": "Technical Specifications - Engine",
-          "chapter": "Husaberg_'04_General_Service_Manual",
-          "sourcePages": [
-            103
           ]
         }
       ]
@@ -279,7 +290,7 @@
         {
           "id": "husaberg-04-general-d7a06b73-service--ch01-periodic-maintenance-schedule",
           "title": "Periodic Maintenance Schedule",
-          "chapter": "Husaberg_'04_General_Service_Manual",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             104,
             105,
@@ -294,8 +305,8 @@
       "topics": [
         {
           "id": "husaberg-04-general-d7a06b73-service--ch01-wiring-diagrams",
-          "title": "Wiring Diagrams",
-          "chapter": "Husaberg_'04_General_Service_Manual",
+          "title": "Wiring Diagrams Overview",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
             108,
             109,
@@ -315,8 +326,8 @@
       "topics": [
         {
           "id": "husaberg-04-general-d7a06b73-service--ch01-troubleshooting",
-          "title": "Troubleshooting",
-          "chapter": "Husaberg_'04_General_Service_Manual",
+          "title": "Troubleshooting Overview",
+          "chapter": "Troubleshooting",
           "sourcePages": [
             96,
             97
@@ -326,13 +337,14 @@
     }
   ],
   "stats": {
-    "chapters": 1,
-    "sections": 16,
+    "chapters": 8,
+    "sections": 12,
     "pages": 116,
     "figures": 289,
     "tables": 21,
     "words": 16184
   },
   "generatedAt": "2026-12-02T23:10:40",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

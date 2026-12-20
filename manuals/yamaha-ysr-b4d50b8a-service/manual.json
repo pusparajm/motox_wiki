@@ -13,98 +13,37 @@
   },
   "chapters": [
     {
-      "id": "yamaha-ysr-b4d50b8a-service--front-matter",
+      "id": "yamaha-ysr-b4d50b8a-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
-      "sourcePageEnd": 13,
+      "sourcePageEnd": 11,
       "sections": [
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch00-illustrated-symbols-refer-to-the-illustration",
-          "title": "ILLUSTRATED SYMBOLS (Refer to the illustration)",
+          "title": "Illustrated Symbols (Refer to the Illustration)",
           "sourcePages": [
             4
-          ]
-        },
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch00-general-information",
-          "title": "General Information",
-          "sourcePages": [
-            5
-          ]
-        },
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch00-gen-info",
-          "title": "Gen Info",
-          "sourcePages": [
-            5
-          ]
-        },
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch00-specifications",
-          "title": "Specifications",
-          "sourcePages": [
-            5
           ]
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch00-periodic-inspection-and-adjustment",
           "title": "Periodic Inspection and Adjustment",
           "sourcePages": [
-            5
+            5,
+            7
           ]
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch00-engine-overhaul",
           "title": "Engine Overhaul",
           "sourcePages": [
-            5
-          ]
-        },
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch00-chassis",
-          "title": "Chassis",
-          "sourcePages": [
-            5
-          ]
-        },
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch00-el",
-          "title": "El",
-          "sourcePages": [
-            5
-          ]
-        },
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch00-electrical",
-          "title": "Electrical",
-          "sourcePages": [
-            5
-          ]
-        },
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch00-troubleshooting",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            5
-          ]
-        },
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch00-contents-chapter-1",
-          "title": "Contents Chapter 1",
-          "sourcePages": [
-            6
+            5,
+            8
           ]
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch00-general-information-2",
           "title": "General Information",
-          "sourcePages": [
-            6
-          ]
-        },
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch00-chapter-2",
-          "title": "Chapter 2",
           "sourcePages": [
             6
           ]
@@ -117,36 +56,8 @@
           ]
         },
         {
-          "id": "yamaha-ysr-b4d50b8a-service--ch00-chapter-3",
-          "title": "Chapter 3",
-          "sourcePages": [
-            7
-          ]
-        },
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch00-periodic-inspection-and-adjustment-2",
-          "title": "Periodic Inspection and Adjustment",
-          "sourcePages": [
-            7
-          ]
-        },
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch00-chapter-4",
-          "title": "Chapter 4",
-          "sourcePages": [
-            8
-          ]
-        },
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch00-engine-overhaul-2",
-          "title": "Engine Overhaul",
-          "sourcePages": [
-            8
-          ]
-        },
-        {
           "id": "yamaha-ysr-b4d50b8a-service--ch00-chapter-5-carburetion",
-          "title": "Chapter 5. Carburetion",
+          "title": "Fuel System",
           "sourcePages": [
             9
           ]
@@ -176,21 +87,21 @@
       ]
     },
     {
-      "id": "yamaha-ysr-b4d50b8a-service--ch01",
-      "title": "1 - General Information",
+      "id": "yamaha-ysr-b4d50b8a-service--std-general-information",
+      "title": "General Information",
       "sourcePageStart": 13,
-      "sourcePageEnd": 21,
+      "sourcePageEnd": 19,
       "sections": [
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch01-overview",
-          "title": "Overview",
+          "title": "General Information Overview",
           "sourcePages": [
             13
           ]
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch01-important-information-i",
-          "title": "Important Information I",
+          "title": "Important Information",
           "sourcePages": [
             14,
             15
@@ -198,7 +109,7 @@
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch01-speclal-tools-1",
-          "title": "SPEClAL TOOLS -1",
+          "title": "Speclal Tools -1",
           "sourcePages": [
             16
           ]
@@ -216,21 +127,21 @@
       ]
     },
     {
-      "id": "yamaha-ysr-b4d50b8a-service--ch02",
-      "title": "2 - Specifications",
+      "id": "yamaha-ysr-b4d50b8a-service--std-specifications",
+      "title": "Specifications & Torque Data",
       "sourcePageStart": 21,
-      "sourcePageEnd": 41,
+      "sourcePageEnd": 40,
       "sections": [
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch02-general-specifications-i-spec-pf-i-specification",
-          "title": "GENERAL SPECIFICATIONS I SPEC / pf I SPECIFICATIONS",
+          "title": "General Specifications I Spec / Pf I Specifications",
           "sourcePages": [
             21
           ]
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch02-general-specifications-i-spec-pf-i",
-          "title": "GENERAL SPECIFICATIONS I SPEC / pf I",
+          "title": "General Specifications I Spec / Pf I",
           "sourcePages": [
             22
           ]
@@ -244,7 +155,7 @@
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch02-maintenance-specifications-i-spec-1-p9-i",
-          "title": "MAINTENANCE SPECIFICATIONS I SPEC 1 p9 I",
+          "title": "Maintenance Specifications I Spec 1 P9 I",
           "sourcePages": [
             24,
             25
@@ -259,14 +170,14 @@
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch02-maintenance-specifications-i-spec-p9-i",
-          "title": "MAINTENANCE SPECIFICATIONS I SPEC / p9 I",
+          "title": "Maintenance Specifications I Spec / P9 I",
           "sourcePages": [
             27
           ]
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch02-maintenance-specifications-pi-q",
-          "title": "MAINTENANCE SPECIFICATIONS pi+q",
+          "title": "Maintenance Specifications Pi+Q",
           "sourcePages": [
             28,
             29,
@@ -277,7 +188,7 @@
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch02-maintenance-specifications-i-spec-i-p-i",
-          "title": "MAINTENANCE SPECIFICATIONS I SPEC I p? I",
+          "title": "Maintenance Specifications I Spec I P? I",
           "sourcePages": [
             33
           ]
@@ -297,13 +208,6 @@
           ]
         },
         {
-          "id": "yamaha-ysr-b4d50b8a-service--ch02-lubrlcatlon-points-and-lubricant-type-i-spec-1-p",
-          "title": "LUBRlCATlON POINTS AND LUBRICANT TYPE I SPEC 1 pf I",
-          "sourcePages": [
-            35
-          ]
-        },
-        {
           "id": "yamaha-ysr-b4d50b8a-service--ch02-lubrication-points-and-lubricant-type",
           "title": "Lubrication Points and Lubricant Type",
           "sourcePages": [
@@ -312,7 +216,7 @@
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch02-cable-routing-i-spec-p9-i",
-          "title": "CABLE ROUTING I SPEC / p9 I",
+          "title": "Cable Routing I Spec / P9 I",
           "sourcePages": [
             36
           ]
@@ -330,18 +234,11 @@
       ]
     },
     {
-      "id": "yamaha-ysr-b4d50b8a-service--ch03",
-      "title": "3 - Inspection / Adjustment",
+      "id": "yamaha-ysr-b4d50b8a-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
       "sourcePageStart": 41,
-      "sourcePageEnd": 71,
+      "sourcePageEnd": 69,
       "sections": [
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch03-lntroductlonlperlodlc-maintenance1",
-          "title": "lNTRODUCTlONlPERlODlC MAINTENANCE1",
-          "sourcePages": [
-            41
-          ]
-        },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch03-periodic-inspection-and-adjustment",
           "title": "Periodic Inspection and Adjustment",
@@ -358,7 +255,7 @@
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch03-introduction-periodic-maintenance1",
-          "title": "Introduction/Periodic MAINTENANCE1",
+          "title": "Introduction / Periodic MAINTENANCE1",
           "sourcePages": [
             42,
             44,
@@ -384,23 +281,16 @@
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch03-tlre-inspection-lml",
-          "title": "TlRE INSPECTION lml",
+          "title": "Tlre Inspection Lml",
           "sourcePages": [
             63
           ]
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch03-wheel-inspectionicable-inspection-and",
-          "title": "Wheel Inspectionicable Inspection and",
+          "title": "Wheel Inspectionicable Inspection",
           "sourcePages": [
             64
-          ]
-        },
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch03-cable-inspection-and-lubricationilever-and",
-          "title": "Cable Inspection and Lubricationilever and",
-          "sourcePages": [
-            65
           ]
         },
         {
@@ -417,14 +307,14 @@
       ]
     },
     {
-      "id": "yamaha-ysr-b4d50b8a-service--ch04",
-      "title": "4 - Engine",
+      "id": "yamaha-ysr-b4d50b8a-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
       "sourcePageStart": 71,
-      "sourcePageEnd": 113,
+      "sourcePageEnd": 112,
       "sections": [
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch04-overview",
-          "title": "Overview",
+          "title": "Engine Mechanical Overview",
           "sourcePages": [
             71,
             72,
@@ -436,19 +326,13 @@
             78,
             79,
             80,
-            81
-          ]
-        },
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch04-engine-disassembly-eng",
-          "title": "Engine Disassembly | Eng",
-          "sourcePages": [
+            81,
             82
           ]
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch04-inspection-and-repair-i-eng-o",
-          "title": "INSPECTION AND REPAIR I ENG / ~o)(",
+          "title": "Inspection and Repair I Eng / ~O)(",
           "sourcePages": [
             83
           ]
@@ -457,25 +341,7 @@
           "id": "yamaha-ysr-b4d50b8a-service--ch04-inspection-and-repair",
           "title": "Inspection and Repair",
           "sourcePages": [
-            84
-          ]
-        },
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch04-inspection-and-repair-i-eng-i-j",
-          "title": "INSPECTION AND REPAIR I ENG I \\j(",
-          "sourcePages": [
-            85,
-            86,
-            87,
-            88,
-            89,
-            90
-          ]
-        },
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch04-inspection-and-repair-2",
-          "title": "Inspection and Repair",
-          "sourcePages": [
+            84,
             91,
             92,
             93,
@@ -486,6 +352,18 @@
             98,
             99,
             100
+          ]
+        },
+        {
+          "id": "yamaha-ysr-b4d50b8a-service--ch04-inspection-and-repair-i-eng-i-j",
+          "title": "Inspection and Repair I Eng I \\J(",
+          "sourcePages": [
+            85,
+            86,
+            87,
+            88,
+            89,
+            90
           ]
         },
         {
@@ -509,14 +387,14 @@
       ]
     },
     {
-      "id": "yamaha-ysr-b4d50b8a-service--ch05",
-      "title": "5 - Carb",
+      "id": "yamaha-ysr-b4d50b8a-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
       "sourcePageStart": 113,
-      "sourcePageEnd": 123,
+      "sourcePageEnd": 221,
       "sections": [
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch05-overview",
-          "title": "Overview",
+          "title": "Fuel, Air & Exhaust Overview",
           "sourcePages": [
             113,
             114,
@@ -534,18 +412,47 @@
           "sourcePages": [
             121
           ]
+        },
+        {
+          "id": "yamaha-ysr-b4d50b8a-service--ch08-poor-idle-speed-performance",
+          "title": "Poor Idle Speed Performance",
+          "sourcePages": [
+            221
+          ]
         }
       ]
     },
     {
-      "id": "yamaha-ysr-b4d50b8a-service--ch06",
-      "title": "6 - Chassis",
+      "id": "yamaha-ysr-b4d50b8a-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 224,
+      "sourcePageEnd": 225,
+      "sections": [
+        {
+          "id": "yamaha-ysr-b4d50b8a-service--ch08-faulty-gear-shifting",
+          "title": "Faulty Gear Shifting",
+          "sourcePages": [
+            224
+          ]
+        },
+        {
+          "id": "yamaha-ysr-b4d50b8a-service--ch08-clutch-slippingidragging-lshtg",
+          "title": "Clutch Slippingidragging Lshtg",
+          "sourcePages": [
+            225
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-ysr-b4d50b8a-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
       "sourcePageStart": 123,
-      "sourcePageEnd": 163,
+      "sourcePageEnd": 162,
       "sections": [
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch06-overview",
-          "title": "Overview",
+          "title": "Chassis",
           "sourcePages": [
             123,
             124,
@@ -592,28 +499,36 @@
       ]
     },
     {
-      "id": "yamaha-ysr-b4d50b8a-service--ch07",
-      "title": "7 - Electrical",
-      "sourcePageStart": 163,
-      "sourcePageEnd": 219,
+      "id": "yamaha-ysr-b4d50b8a-service--std-suspension",
+      "title": "Suspension",
+      "sourcePageStart": 227,
+      "sourcePageEnd": 227,
       "sections": [
         {
-          "id": "yamaha-ysr-b4d50b8a-service--ch07-ysrsot-circuit-diagram-i-elec-i",
-          "title": "Ysrsot Circuit Diagram I Elec I",
+          "id": "yamaha-ysr-b4d50b8a-service--ch08-faulty-brakeifront-fork-oil-leakage",
+          "title": "Faulty Brakeifront Fork Oil Leakage",
           "sourcePages": [
-            163
+            227
           ]
         },
         {
-          "id": "yamaha-ysr-b4d50b8a-service--ch07-ysrsot-circuit-diagram",
-          "title": "Ysrsot Circuit Diagram",
+          "id": "yamaha-ysr-b4d50b8a-service--ch08-front-fork-oil-leakage-and-front-fork-malfunctio",
+          "title": "Front Fork Oil Leakage and Front Fork Malfunction",
           "sourcePages": [
-            164
+            227
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "yamaha-ysr-b4d50b8a-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 165,
+      "sourcePageEnd": 217,
+      "sections": [
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch07-electrical-components-i-elec-1-el-1",
-          "title": "ELECTRICAL COMPONENTS I ELEC 1 El 1",
+          "title": "Electrical Components I Elec 1 El 1",
           "sourcePages": [
             165,
             166
@@ -636,7 +551,7 @@
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch07-blue-a",
-          "title": "blue a",
+          "title": "Blue a",
           "sourcePages": [
             176
           ]
@@ -645,13 +560,7 @@
           "id": "yamaha-ysr-b4d50b8a-service--ch07-ignition-and-starting-system",
           "title": "Ignition and Starting System",
           "sourcePages": [
-            177
-          ]
-        },
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch07-charging-system-elec",
-          "title": "Charging System | Elec",
-          "sourcePages": [
+            177,
             178,
             179,
             180,
@@ -667,13 +576,7 @@
           "id": "yamaha-ysr-b4d50b8a-service--ch07-lighting-system-i-elec-i",
           "title": "Lighting System I Elec I",
           "sourcePages": [
-            187
-          ]
-        },
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch07-1-e-l-k-m-1",
-          "title": "1 E L K / m 1",
-          "sourcePages": [
+            187,
             188
           ]
         },
@@ -683,13 +586,7 @@
           "sourcePages": [
             189,
             190,
-            191
-          ]
-        },
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch07-signal-system-elec",
-          "title": "Signal System | Elec",
-          "sourcePages": [
+            191,
             192,
             193
           ]
@@ -703,7 +600,7 @@
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch07-elec-1",
-          "title": "(elec 1",
+          "title": "Elec 1",
           "sourcePages": [
             195
           ]
@@ -712,12 +609,16 @@
           "id": "yamaha-ysr-b4d50b8a-service--ch07-signal-system-i-elk",
           "title": "Signal System I Elk",
           "sourcePages": [
-            196
+            196,
+            201,
+            202,
+            203,
+            204
           ]
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch07-signal-system-i-elec-1-s-1",
-          "title": "SIGNAL SYSTEM I ELEC 1 s 1",
+          "title": "Signal System I Elec 1 S 1",
           "sourcePages": [
             197,
             198,
@@ -726,20 +627,13 @@
           ]
         },
         {
-          "id": "yamaha-ysr-b4d50b8a-service--ch07-signal-system-i-elk-2",
-          "title": "Signal System I Elk",
-          "sourcePages": [
-            201,
-            202,
-            203,
-            204
-          ]
-        },
-        {
           "id": "yamaha-ysr-b4d50b8a-service--ch07-display-system-i-elec-1",
           "title": "Display System I Elec 1",
           "sourcePages": [
-            205
+            205,
+            207,
+            208,
+            209
           ]
         },
         {
@@ -750,17 +644,8 @@
           ]
         },
         {
-          "id": "yamaha-ysr-b4d50b8a-service--ch07-display-system-i-elec-1-2",
-          "title": "Display System I Elec 1",
-          "sourcePages": [
-            207,
-            208,
-            209
-          ]
-        },
-        {
           "id": "yamaha-ysr-b4d50b8a-service--ch07-display-system-i-e-l-k-1-m-i",
-          "title": "DISPLAY SYSTEM I E L K 1 m I",
+          "title": "Display System I E L K 1 M I",
           "sourcePages": [
             210
           ]
@@ -783,21 +668,43 @@
             216,
             217
           ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-ysr-b4d50b8a-service--std-wiring-diagrams",
+      "title": "Wiring Diagrams",
+      "sourcePageStart": 163,
+      "sourcePageEnd": 232,
+      "sections": [
+        {
+          "id": "yamaha-ysr-b4d50b8a-service--ch07-ysrsot-circuit-diagram-i-elec-i",
+          "title": "Ysrsot Circuit Diagram I Elec I",
+          "sourcePages": [
+            163
+          ]
         },
         {
-          "id": "yamaha-ysr-b4d50b8a-service--ch07-elec",
-          "title": "Elec | |",
+          "id": "yamaha-ysr-b4d50b8a-service--ch07-ysrsot-circuit-diagram",
+          "title": "Ysrsot Circuit Diagram",
           "sourcePages": [
-            218
+            164
+          ]
+        },
+        {
+          "id": "yamaha-ysr-b4d50b8a-service--ch09-overview",
+          "title": "Wiring Diagram",
+          "sourcePages": [
+            232
           ]
         }
       ]
     },
     {
-      "id": "yamaha-ysr-b4d50b8a-service--ch08",
-      "title": "8 - Troubleshooting",
+      "id": "yamaha-ysr-b4d50b8a-service--std-troubleshooting",
+      "title": "Troubleshooting",
       "sourcePageStart": 219,
-      "sourcePageEnd": 232,
+      "sourcePageEnd": 231,
       "sections": [
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch08-starting-failureihard-starting",
@@ -808,52 +715,24 @@
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch08-starting-fallure-hard-starting-lshtg-1-i",
-          "title": "STARTING FAlLURE/HARD STARTING lSHTG 1. I",
+          "title": "Starting Fallure / Hard Starting Lshtg 1. I",
           "sourcePages": [
             220
           ]
         },
         {
-          "id": "yamaha-ysr-b4d50b8a-service--ch08-idle-speed-performance-r",
-          "title": "IDLE SPEED PERFORMANCE r",
-          "sourcePages": [
-            221
-          ]
-        },
-        {
           "id": "yamaha-ysr-b4d50b8a-service--ch08-starting-failureihard-startingipoor",
-          "title": "Starting Failureihard Startingipoor",
-          "sourcePages": [
-            221
-          ]
-        },
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch08-poor-idle-speed-performance",
-          "title": "Poor Idle Speed Performance",
+          "title": "Starting Failureihard Startingipo",
           "sourcePages": [
             221
           ]
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch08-poor-medium-and-hlgh-speed-performance",
-          "title": "POOR MEDIUM AND HlGH SPEED PERFORMANCE",
+          "title": "Poor Medium and Hlgh Speed Performance",
           "sourcePages": [
             222,
             223
-          ]
-        },
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch08-faulty-gear-shifting",
-          "title": "Faulty Gear Shifting",
-          "sourcePages": [
-            224
-          ]
-        },
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch08-clutch-slippingidragging-lshtg",
-          "title": "CLUTCH SLIPPINGIDRAGGING lSHTG",
-          "sourcePages": [
-            225
           ]
         },
         {
@@ -861,20 +740,6 @@
           "title": "Improper Kicking",
           "sourcePages": [
             226
-          ]
-        },
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch08-faulty-brakeifront-fork-oil-leakage",
-          "title": "Faulty Brakeifront Fork Oil Leakage",
-          "sourcePages": [
-            227
-          ]
-        },
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch08-front-fork-oil-leakage-and-front-fork-malfunctio",
-          "title": "Front Fork Oil Leakage and Front Fork Malfunction",
-          "sourcePages": [
-            227
           ]
         },
         {
@@ -900,35 +765,12 @@
           ]
         }
       ]
-    },
-    {
-      "id": "yamaha-ysr-b4d50b8a-service--ch09",
-      "title": "Wiring Diagram",
-      "sourcePageStart": 232,
-      "sourcePageEnd": 233,
-      "sections": [
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch09-overview",
-          "title": "Overview",
-          "sourcePages": [
-            232
-          ]
-        }
-      ]
     }
   ],
   "quickReference": [
     {
       "label": "Specifications",
       "topics": [
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch00-specifications",
-          "title": "Specifications",
-          "chapter": "Front Matter",
-          "sourcePages": [
-            5
-          ]
-        },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch00-specifications-2",
           "title": "Specifications",
@@ -939,16 +781,16 @@
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch02-general-specifications-i-spec-pf-i-specification",
-          "title": "GENERAL SPECIFICATIONS I SPEC / pf I SPECIFICATIONS",
-          "chapter": "2 - Specifications",
+          "title": "General Specifications I Spec / Pf I Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             21
           ]
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch02-general-specifications-i-spec-pf-i",
-          "title": "GENERAL SPECIFICATIONS I SPEC / pf I",
-          "chapter": "2 - Specifications",
+          "title": "General Specifications I Spec / Pf I",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             22
           ]
@@ -956,15 +798,15 @@
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch02-general-specifications-1",
           "title": "General Specifications -1",
-          "chapter": "2 - Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             23
           ]
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch02-maintenance-specifications-i-spec-1-p9-i",
-          "title": "MAINTENANCE SPECIFICATIONS I SPEC 1 p9 I",
-          "chapter": "2 - Specifications",
+          "title": "Maintenance Specifications I Spec 1 P9 I",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             24,
             25
@@ -973,23 +815,23 @@
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch02-maintenance-specifications-1",
           "title": "Maintenance Specifications -1",
-          "chapter": "2 - Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             26
           ]
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch02-maintenance-specifications-i-spec-p9-i",
-          "title": "MAINTENANCE SPECIFICATIONS I SPEC / p9 I",
-          "chapter": "2 - Specifications",
+          "title": "Maintenance Specifications I Spec / P9 I",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             27
           ]
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch02-maintenance-specifications-pi-q",
-          "title": "MAINTENANCE SPECIFICATIONS pi+q",
-          "chapter": "2 - Specifications",
+          "title": "Maintenance Specifications Pi+Q",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             28,
             29,
@@ -1000,8 +842,8 @@
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch02-maintenance-specifications-i-spec-i-p-i",
-          "title": "MAINTENANCE SPECIFICATIONS I SPEC I p? I",
-          "chapter": "2 - Specifications",
+          "title": "Maintenance Specifications I Spec I P? I",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             33
           ]
@@ -1009,9 +851,25 @@
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch02-general-torque-specifications1",
           "title": "General Torque SPECIFICATIONS1",
-          "chapter": "2 - Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             34
+          ]
+        },
+        {
+          "id": "yamaha-ysr-b4d50b8a-service--ch02-definition-of-units",
+          "title": "Definition of Units",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            34
+          ]
+        },
+        {
+          "id": "yamaha-ysr-b4d50b8a-service--ch02-lubrication-points-and-lubricant-type",
+          "title": "Lubrication Points and Lubricant Type",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            35
           ]
         }
       ]
@@ -1022,7 +880,7 @@
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch02-general-torque-specifications1",
           "title": "General Torque SPECIFICATIONS1",
-          "chapter": "2 - Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             34
           ]
@@ -1033,9 +891,17 @@
       "label": "Fluids & Consumables",
       "topics": [
         {
+          "id": "yamaha-ysr-b4d50b8a-service--ch02-lubrication-points-and-lubricant-type",
+          "title": "Lubrication Points and Lubricant Type",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            35
+          ]
+        },
+        {
           "id": "yamaha-ysr-b4d50b8a-service--ch08-faulty-brakeifront-fork-oil-leakage",
           "title": "Faulty Brakeifront Fork Oil Leakage",
-          "chapter": "8 - Troubleshooting",
+          "chapter": "Suspension",
           "sourcePages": [
             227
           ]
@@ -1043,7 +909,7 @@
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch08-front-fork-oil-leakage-and-front-fork-malfunctio",
           "title": "Front Fork Oil Leakage and Front Fork Malfunction",
-          "chapter": "8 - Troubleshooting",
+          "chapter": "Suspension",
           "sourcePages": [
             227
           ]
@@ -1058,21 +924,14 @@
           "title": "Periodic Inspection and Adjustment",
           "chapter": "Front Matter",
           "sourcePages": [
-            5
-          ]
-        },
-        {
-          "id": "yamaha-ysr-b4d50b8a-service--ch00-periodic-inspection-and-adjustment-2",
-          "title": "Periodic Inspection and Adjustment",
-          "chapter": "Front Matter",
-          "sourcePages": [
+            5,
             7
           ]
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch02-maintenance-specifications-i-spec-1-p9-i",
-          "title": "MAINTENANCE SPECIFICATIONS I SPEC 1 p9 I",
-          "chapter": "2 - Specifications",
+          "title": "Maintenance Specifications I Spec 1 P9 I",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             24,
             25
@@ -1081,23 +940,23 @@
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch02-maintenance-specifications-1",
           "title": "Maintenance Specifications -1",
-          "chapter": "2 - Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             26
           ]
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch02-maintenance-specifications-i-spec-p9-i",
-          "title": "MAINTENANCE SPECIFICATIONS I SPEC / p9 I",
-          "chapter": "2 - Specifications",
+          "title": "Maintenance Specifications I Spec / P9 I",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             27
           ]
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch02-maintenance-specifications-pi-q",
-          "title": "MAINTENANCE SPECIFICATIONS pi+q",
-          "chapter": "2 - Specifications",
+          "title": "Maintenance Specifications Pi+Q",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             28,
             29,
@@ -1108,24 +967,16 @@
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch02-maintenance-specifications-i-spec-i-p-i",
-          "title": "MAINTENANCE SPECIFICATIONS I SPEC I p? I",
-          "chapter": "2 - Specifications",
+          "title": "Maintenance Specifications I Spec I P? I",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             33
           ]
         },
         {
-          "id": "yamaha-ysr-b4d50b8a-service--ch03-lntroductlonlperlodlc-maintenance1",
-          "title": "lNTRODUCTlONlPERlODlC MAINTENANCE1",
-          "chapter": "3 - Inspection / Adjustment",
-          "sourcePages": [
-            41
-          ]
-        },
-        {
           "id": "yamaha-ysr-b4d50b8a-service--ch03-periodic-inspection-and-adjustment",
           "title": "Periodic Inspection and Adjustment",
-          "chapter": "3 - Inspection / Adjustment",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             41
           ]
@@ -1133,15 +984,15 @@
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch03-periodic-maintenanceilubrication-intervals",
           "title": "Periodic Maintenanceilubrication Intervals",
-          "chapter": "3 - Inspection / Adjustment",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             41
           ]
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch03-introduction-periodic-maintenance1",
-          "title": "Introduction/Periodic MAINTENANCE1",
-          "chapter": "3 - Inspection / Adjustment",
+          "title": "Introduction / Periodic MAINTENANCE1",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             42,
             44,
@@ -1167,10 +1018,30 @@
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch03-tlre-inspection-lml",
-          "title": "TlRE INSPECTION lml",
-          "chapter": "3 - Inspection / Adjustment",
+          "title": "Tlre Inspection Lml",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             63
+          ]
+        },
+        {
+          "id": "yamaha-ysr-b4d50b8a-service--ch03-wheel-inspectionicable-inspection-and",
+          "title": "Wheel Inspectionicable Inspection",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            64
+          ]
+        },
+        {
+          "id": "yamaha-ysr-b4d50b8a-service--ch03-pedal-lubricationisidestand-lubrication",
+          "title": "Pedal Lubricationisidestand Lubrication",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            65,
+            66,
+            67,
+            68,
+            69
           ]
         }
       ]
@@ -1179,17 +1050,9 @@
       "label": "Special Tools",
       "topics": [
         {
-          "id": "yamaha-ysr-b4d50b8a-service--ch01-speclal-tools-1",
-          "title": "SPEClAL TOOLS -1",
-          "chapter": "1 - General Information",
-          "sourcePages": [
-            16
-          ]
-        },
-        {
           "id": "yamaha-ysr-b4d50b8a-service--ch01-special-tools",
           "title": "Special Tools",
-          "chapter": "1 - General Information",
+          "chapter": "General Information",
           "sourcePages": [
             16,
             17,
@@ -1200,16 +1063,37 @@
       ]
     },
     {
-      "label": "Troubleshooting",
+      "label": "Wiring & Connectors",
       "topics": [
         {
-          "id": "yamaha-ysr-b4d50b8a-service--ch00-troubleshooting",
-          "title": "Troubleshooting",
-          "chapter": "Front Matter",
+          "id": "yamaha-ysr-b4d50b8a-service--ch07-ysrsot-circuit-diagram-i-elec-i",
+          "title": "Ysrsot Circuit Diagram I Elec I",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
-            5
+            163
           ]
         },
+        {
+          "id": "yamaha-ysr-b4d50b8a-service--ch07-ysrsot-circuit-diagram",
+          "title": "Ysrsot Circuit Diagram",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            164
+          ]
+        },
+        {
+          "id": "yamaha-ysr-b4d50b8a-service--ch09-overview",
+          "title": "Wiring Diagram",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            232
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Troubleshooting",
+      "topics": [
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch00-troubleshooting-2",
           "title": "Troubleshooting",
@@ -1220,41 +1104,83 @@
           ]
         },
         {
-          "id": "yamaha-ysr-b4d50b8a-service--ch08-faulty-gear-shifting",
-          "title": "Faulty Gear Shifting",
-          "chapter": "8 - Troubleshooting",
+          "id": "yamaha-ysr-b4d50b8a-service--ch08-starting-failureihard-starting",
+          "title": "Starting Failureihard Starting",
+          "chapter": "Troubleshooting",
           "sourcePages": [
-            224
+            219
           ]
         },
         {
-          "id": "yamaha-ysr-b4d50b8a-service--ch08-faulty-brakeifront-fork-oil-leakage",
-          "title": "Faulty Brakeifront Fork Oil Leakage",
-          "chapter": "8 - Troubleshooting",
+          "id": "yamaha-ysr-b4d50b8a-service--ch08-starting-fallure-hard-starting-lshtg-1-i",
+          "title": "Starting Fallure / Hard Starting Lshtg 1. I",
+          "chapter": "Troubleshooting",
           "sourcePages": [
-            227
+            220
+          ]
+        },
+        {
+          "id": "yamaha-ysr-b4d50b8a-service--ch08-starting-failureihard-startingipoor",
+          "title": "Starting Failureihard Startingipo",
+          "chapter": "Troubleshooting",
+          "sourcePages": [
+            221
+          ]
+        },
+        {
+          "id": "yamaha-ysr-b4d50b8a-service--ch08-poor-medium-and-hlgh-speed-performance",
+          "title": "Poor Medium and Hlgh Speed Performance",
+          "chapter": "Troubleshooting",
+          "sourcePages": [
+            222,
+            223
+          ]
+        },
+        {
+          "id": "yamaha-ysr-b4d50b8a-service--ch08-improper-kicking",
+          "title": "Improper Kicking",
+          "chapter": "Troubleshooting",
+          "sourcePages": [
+            226
+          ]
+        },
+        {
+          "id": "yamaha-ysr-b4d50b8a-service--ch08-instable-handling",
+          "title": "Instable Handling",
+          "chapter": "Troubleshooting",
+          "sourcePages": [
+            228
           ]
         },
         {
           "id": "yamaha-ysr-b4d50b8a-service--ch08-faulty-signal-and-lighting-system",
           "title": "Faulty Signal and Lighting System",
-          "chapter": "8 - Troubleshooting",
+          "chapter": "Troubleshooting",
           "sourcePages": [
             229,
             230
+          ]
+        },
+        {
+          "id": "yamaha-ysr-b4d50b8a-service--ch08-overheating",
+          "title": "Overheating",
+          "chapter": "Troubleshooting",
+          "sourcePages": [
+            231
           ]
         }
       ]
     }
   ],
   "stats": {
-    "chapters": 10,
-    "sections": 96,
+    "chapters": 12,
+    "sections": 71,
     "pages": 232,
     "figures": 431,
     "tables": 23,
     "words": 12777
   },
   "generatedAt": "2026-12-03T11:38:18",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

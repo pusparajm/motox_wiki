@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--front-matter",
+      "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
-      "sourcePageEnd": 26,
+      "sourcePageEnd": 25,
       "sections": [
         {
           "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch00-front-matter",
-          "title": "Front Matter",
+          "title": "Front Matter Overview",
           "sourcePages": [
             4,
             5,
@@ -54,14 +54,14 @@
       ]
     },
     {
-      "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch01",
-      "title": "Periodic Maintenance",
+      "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
       "sourcePageStart": 26,
-      "sourcePageEnd": 70,
+      "sourcePageEnd": 69,
       "sections": [
         {
           "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch01-overview",
-          "title": "Overview",
+          "title": "Maintenance & Periodic Checks Overview",
           "sourcePages": [
             26,
             27,
@@ -76,13 +76,7 @@
             36,
             37,
             38,
-            39
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch01-periodico-y-puesta-a-punto-2-12",
-          "title": "Periodico Y Puesta a Punto 2-12",
-          "sourcePages": [
+            39,
             40,
             41,
             42,
@@ -118,42 +112,22 @@
       ]
     },
     {
-      "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch02",
-      "title": "Engine",
+      "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
       "sourcePageStart": 70,
-      "sourcePageEnd": 173,
+      "sourcePageEnd": 172,
       "sections": [
         {
           "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch02-overview",
-          "title": "Overview",
+          "title": "Engine Mechanical Overview",
           "sourcePages": [
-            70
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch02-motore",
-          "title": "Motore. |",
-          "sourcePages": [
-            71
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch02-2-reinstallazione-del-motore-3-13",
-          "title": "2. Reinstallazione Del Motore... 3-13",
-          "sourcePages": [
+            70,
             71
           ]
         },
         {
           "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch02-extraccion-y-re-instalacion",
-          "title": "Extraccion Y Re-instalacion",
-          "sourcePages": [
-            72
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch02-segmentos-del-embolo-3-60",
-          "title": "Segmentos Del Embolo. 3-60",
+          "title": "Extraccion Y Re-Instalacion",
           "sourcePages": [
             72,
             73,
@@ -240,13 +214,7 @@
             154,
             155,
             156,
-            157
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch02-engine-motor-3-92",
-          "title": "Engine Motor 3-92",
-          "sourcePages": [
+            157,
             158,
             159,
             160,
@@ -258,13 +226,7 @@
             166,
             167,
             168,
-            169
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch02-engine-motor-3-104",
-          "title": "Engine Motor 3-104",
-          "sourcePages": [
+            169,
             170,
             171,
             172
@@ -273,14 +235,14 @@
       ]
     },
     {
-      "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch03",
-      "title": "Fuel & Lubrication Systems",
+      "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
       "sourcePageStart": 173,
-      "sourcePageEnd": 202,
+      "sourcePageEnd": 201,
       "sections": [
         {
           "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch03-overview",
-          "title": "Overview",
+          "title": "Fuel & Lubrication Systems",
           "sourcePages": [
             173,
             174,
@@ -316,23 +278,17 @@
       ]
     },
     {
-      "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch04",
+      "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--std-cooling-system",
       "title": "Cooling System",
       "sourcePageStart": 202,
-      "sourcePageEnd": 213,
+      "sourcePageEnd": 482,
       "sections": [
         {
           "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch04-overview",
-          "title": "Overview",
+          "title": "Cooling System Overview",
           "sourcePages": [
             202,
-            203
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch04-coolant-sensor-control-5-6",
-          "title": "Coolant Sensor Control 5-6",
-          "sourcePages": [
+            203,
             204,
             205,
             206,
@@ -341,149 +297,122 @@
             209,
             210,
             211,
-            212
+            212,
+            393,
+            394,
+            395,
+            396,
+            397,
+            398,
+            399,
+            400,
+            401,
+            402,
+            403,
+            404,
+            405,
+            406,
+            407,
+            408,
+            409,
+            410,
+            411,
+            412,
+            413,
+            414,
+            415,
+            416,
+            417,
+            418,
+            419,
+            420,
+            421,
+            422,
+            423,
+            424,
+            425,
+            426,
+            427,
+            428,
+            429,
+            430,
+            431,
+            432,
+            433,
+            434,
+            435,
+            436,
+            437,
+            438,
+            439,
+            440,
+            441,
+            442,
+            443,
+            444,
+            445,
+            446,
+            447,
+            448,
+            449,
+            450,
+            451
+          ]
+        },
+        {
+          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch08-impianto-di-raffreddamento-s-stema-de-refrigerac",
+          "title": "Impianto Di Raffreddamento / S / Stema De Refrigeracion / Cooling System RS 250",
+          "sourcePages": [
+            452,
+            453,
+            454,
+            455,
+            456,
+            457,
+            458
+          ]
+        },
+        {
+          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch08-aggiornamenti",
+          "title": "Aggiornamenti",
+          "sourcePages": [
+            459,
+            460,
+            461,
+            462,
+            463,
+            464,
+            465,
+            466,
+            467,
+            468,
+            469,
+            470,
+            471,
+            472,
+            473,
+            474,
+            475,
+            476,
+            477,
+            478,
+            479,
+            480,
+            481,
+            482
           ]
         }
       ]
     },
     {
-      "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch05",
-      "title": "Electrical System",
-      "sourcePageStart": 213,
-      "sourcePageEnd": 258,
-      "sections": [
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch05-overview",
-          "title": "Overview",
-          "sourcePages": [
-            213,
-            214
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch05-sensor-del-acelerador-6-18",
-          "title": "Sensor Del Acelerador. 6-18",
-          "sourcePages": [
-            215
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch05-substitucion-de-las",
-          "title": "Substitucion De Las",
-          "sourcePages": [
-            215,
-            216,
-            217,
-            218,
-            219,
-            220,
-            221,
-            222,
-            223,
-            224,
-            225,
-            226,
-            227,
-            228,
-            229,
-            230,
-            231
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch05-motorino-attuatore-valvole-allo",
-          "title": "Motorino Attuatore Valvole Allo",
-          "sourcePages": [
-            232
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch05-electrical-system-instalacion-electrica-6-18",
-          "title": "Electrical System Instalacion Electrica 6-18",
-          "sourcePages": [
-            233
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch05-caution-advertencia",
-          "title": "Caution: | Advertencia",
-          "sourcePages": [
-            233,
-            234,
-            235,
-            236,
-            237,
-            238
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch05-left-light-switch-unit-grupo-izqu",
-          "title": "Left Light Switch Unit Grupo Izqu °",
-          "sourcePages": [
-            239
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch05-ofo-hi-lo",
-          "title": "| Ofo Hi-lo |",
-          "sourcePages": [
-            239
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch05-lap-lap-oc-c-r-turn-oc-c-turnr-o-o-turn-turn-l-c",
-          "title": "Lap © © Lap Oc C) R Turn Oc) C) Turnr O O Turn Turn L Cho",
-          "sourcePages": [
-            239,
-            240,
-            241,
-            242,
-            243,
-            244,
-            245,
-            246,
-            247
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch05-contagiri-elettronico",
-          "title": "Contagiri Elettronico",
-          "sourcePages": [
-            248
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch05-electronic-rev-counter-cuentarrevoluciones",
-          "title": "Electronic Rev Counter Cuentarrevoluciones",
-          "sourcePages": [
-            249
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch05-sostituzione-lampade",
-          "title": "Sostituzione Lampade",
-          "sourcePages": [
-            250,
-            251,
-            252,
-            253,
-            254,
-            255,
-            256,
-            257
-          ]
-        }
-      ]
-    },
-    {
-      "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch06",
-      "title": "Chassis",
+      "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
       "sourcePageStart": 258,
-      "sourcePageEnd": 331,
+      "sourcePageEnd": 392,
       "sections": [
         {
           "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch06-overview",
-          "title": "Overview",
+          "title": "Frame & Bodywork Overview",
           "sourcePages": [
             258,
             259,
@@ -502,33 +431,15 @@
           "title": "Sjubluppo",
           "sourcePages": [
             262,
-            263
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch06-chassis-chasis-7-4",
-          "title": "Chassis Chasis 7-4",
-          "sourcePages": [
+            263,
             264,
             265,
             266,
             267,
-            268
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch06-08-wn-o08",
-          "title": "0’8) Wn O08",
-          "sourcePages": [
+            268,
             269,
             270,
-            271
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch06-chassis-chasis-7-12",
-          "title": "Chassis Chasis 7-12",
-          "sourcePages": [
+            271,
             272,
             273,
             274,
@@ -577,13 +488,7 @@
             317,
             318,
             319,
-            320
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch06-wn-06",
-          "title": "=) Wn 06",
-          "sourcePages": [
+            320,
             321,
             322,
             323,
@@ -593,28 +498,8 @@
             327,
             328,
             329,
-            330
-          ]
-        }
-      ]
-    },
-    {
-      "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch07",
-      "title": "Servicing Information",
-      "sourcePageStart": 331,
-      "sourcePageEnd": 393,
-      "sections": [
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch07-overview",
-          "title": "Overview",
-          "sourcePages": [
-            331
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch07-8-laterale-8-27",
-          "title": "8 Laterale 8-27",
-          "sourcePages": [
+            330,
+            331,
             332
           ]
         },
@@ -646,7 +531,7 @@
         },
         {
           "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch07-aai-io-4josuas",
-          "title": "[aai [io 4JOSUAS",
+          "title": "[Aai [Io 4JOSUAS",
           "sourcePages": [
             353
           ]
@@ -707,161 +592,148 @@
       ]
     },
     {
-      "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch08",
-      "title": "Updates",
-      "sourcePageStart": 393,
-      "sourcePageEnd": 581,
+      "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--std-steering-controls",
+      "title": "Steering & Controls",
+      "sourcePageStart": 575,
+      "sourcePageEnd": 580,
       "sections": [
         {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch08-overview",
-          "title": "Overview",
+          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch08-semimanubri-e-comandi-semimanillares-y-mandos-ha",
+          "title": "Semimanubri E Comandi / Semimanillares Y Mandos / Half-Handlebars and Controls",
           "sourcePages": [
-            393,
-            394,
-            395,
-            396,
-            397,
-            398,
-            399,
-            400,
-            401,
-            402,
-            403,
-            404,
-            405,
-            406,
-            407,
-            408,
-            409,
-            410,
-            411,
-            412,
-            413,
-            414,
-            415,
-            416,
-            417,
-            418,
-            419,
-            420,
-            421,
-            422,
-            423,
-            424,
-            425,
-            426
+            575,
+            576,
+            577,
+            578,
+            579,
+            580
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--std-brakes",
+      "title": "Brakes",
+      "sourcePageStart": 571,
+      "sourcePageEnd": 574,
+      "sections": [
+        {
+          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch08-impianti-frenanti-sistemas-de-frenado-braking-sy",
+          "title": "Impianti Frenanti / Sistemas De Frenado / Braking Systems",
+          "sourcePages": [
+            571,
+            572,
+            573,
+            574
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 213,
+      "sourcePageEnd": 570,
+      "sections": [
+        {
+          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch05-overview",
+          "title": "Electrical System Overview",
+          "sourcePages": [
+            213,
+            214
           ]
         },
         {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch08-a-0-120-60-zr",
-          "title": "A 0) | 120/60 Zr",
+          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch05-substitucion-de-las",
+          "title": "Substitucion De Las",
           "sourcePages": [
-            427,
-            428,
-            429,
-            430,
-            431,
-            432,
-            433,
-            434
+            215,
+            216,
+            217,
+            218,
+            219,
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            230,
+            231
           ]
         },
         {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch08-ej-43",
-          "title": "Ej - 43",
+          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch05-motorino-attuatore-valvole-allo",
+          "title": "Motorino Attuatore Valvole Allo",
           "sourcePages": [
-            435,
-            436,
-            437,
-            438,
-            439,
-            440,
-            441,
-            442,
-            443,
-            444,
-            445,
-            446,
-            447,
-            448,
-            449,
-            450,
-            451
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238
           ]
         },
         {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch08-impianto-di-raffreddamento-s-stema-de-refrigerac",
-          "title": "Impianto Di Raffreddamento / S/Stema De Refrigeracion / Cooling System Rs 250",
+          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch05-left-light-switch-unit-grupo-izqu",
+          "title": "Left Light Switch Unit Grupo Izqu °",
           "sourcePages": [
-            452,
-            453,
-            454,
-            455,
-            456,
-            457,
-            458
+            239
           ]
         },
         {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch08-aggiornamenti",
-          "title": "Aggiornamenti",
+          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch05-lap-lap-oc-c-r-turn-oc-c-turnr-o-o-turn-turn-l-c",
+          "title": "Lap © © Lap Oc C) R Turn Oc) C) Turnr O O Turn Turn L Cho",
           "sourcePages": [
-            459,
-            460,
-            461,
-            462,
-            463,
-            464,
-            465,
-            466,
-            467,
-            468,
-            469,
-            470,
-            471,
-            472,
-            473,
-            474,
-            475,
-            476
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247
           ]
         },
         {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch08-ej-85",
-          "title": "Ej - 85",
+          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch05-contagiri-elettronico",
+          "title": "Contagiri Elettronico",
           "sourcePages": [
-            477,
-            478
+            248
           ]
         },
         {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch08-e-37",
-          "title": "E} - 37",
+          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch05-electronic-rev-counter-cuentarrevoluciones",
+          "title": "Electronic Rev Counter Cuentarrevoluciones",
           "sourcePages": [
-            479,
-            480,
-            481,
-            482
+            249
           ]
         },
         {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch08-ej-91",
-          "title": "Ej - 91",
+          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch05-sostituzione-lampade",
+          "title": "Sostituzione Lampade",
           "sourcePages": [
-            483
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257
           ]
         },
         {
           "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch08-impianto-elettrico-instalacion-electrica-electri",
-          "title": "Impianto Elettrico / Instalacion Electrica / Electrical System Rs 250",
+          "title": "Impianto Elettrico / Instalacion Electrica / Electrical System RS 250",
           "sourcePages": [
-            484
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch08-ej-93",
-          "title": "Ej - 93",
-          "sourcePages": [
+            484,
             485,
             486,
             487,
@@ -873,13 +745,7 @@
             493,
             494,
             495,
-            496
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch08-ej-105",
-          "title": "Ej - 105",
-          "sourcePages": [
+            496,
             497,
             498,
             499,
@@ -913,13 +779,7 @@
             521,
             522,
             523,
-            524
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch08-ej-133",
-          "title": "Ej - 133",
-          "sourcePages": [
+            524,
             525,
             526,
             527,
@@ -963,7 +823,7 @@
         },
         {
           "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch08-servicing-information-rs-250",
-          "title": "Servicing Information Rs 250",
+          "title": "Servicing Information RS 250",
           "sourcePages": [
             564,
             565,
@@ -973,27 +833,20 @@
             569,
             570
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--std-diagnostics",
+      "title": "Diagnostics & Fault Codes",
+      "sourcePageStart": 215,
+      "sourcePageEnd": 215,
+      "sections": [
         {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch08-impianti-frenanti-sistemas-de-frenado-braking-sy",
-          "title": "Impianti Frenanti/ Sistemas De Frenado/ Braking Systems",
+          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch05-sensor-del-acelerador-6-18",
+          "title": "Diagnostics & Fault Codes Overview",
           "sourcePages": [
-            571,
-            572,
-            573,
-            574
-          ]
-        },
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch08-semimanubri-e-comandi-semimanillares-y-mandos-ha",
-          "title": "Semimanubri E Comandi/ Semimanillares Y Mandos / Half-handlebars and Controls",
-          "sourcePages": [
-            575,
-            576,
-            577,
-            578,
-            579,
-            580
+            215
           ]
         }
       ]
@@ -1001,34 +854,27 @@
   ],
   "quickReference": [
     {
-      "label": "Fluids & Consumables",
-      "topics": [
-        {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch04-coolant-sensor-control-5-6",
-          "title": "Coolant Sensor Control 5-6",
-          "chapter": "Cooling System",
-          "sourcePages": [
-            204,
-            205,
-            206,
-            207,
-            208,
-            209,
-            210,
-            211,
-            212
-          ]
-        }
-      ]
-    },
-    {
       "label": "Maintenance",
       "topics": [
         {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch01-periodico-y-puesta-a-punto-2-12",
-          "title": "Periodico Y Puesta a Punto 2-12",
-          "chapter": "Periodic Maintenance",
+          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch01-overview",
+          "title": "Maintenance & Periodic Checks Overview",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
             40,
             41,
             42,
@@ -1064,28 +910,12 @@
       ]
     },
     {
-      "label": "DTCs & Diagnostics",
+      "label": "Diagnostics & DTCs",
       "topics": [
         {
-          "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch04-coolant-sensor-control-5-6",
-          "title": "Coolant Sensor Control 5-6",
-          "chapter": "Cooling System",
-          "sourcePages": [
-            204,
-            205,
-            206,
-            207,
-            208,
-            209,
-            210,
-            211,
-            212
-          ]
-        },
-        {
           "id": "aprilia-rs250-1995-1997-ital-c8dd0410-service--ch05-sensor-del-acelerador-6-18",
-          "title": "Sensor Del Acelerador. 6-18",
-          "chapter": "Electrical System",
+          "title": "Diagnostics & Fault Codes Overview",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             215
           ]
@@ -1094,13 +924,14 @@
     }
   ],
   "stats": {
-    "chapters": 9,
-    "sections": 55,
+    "chapters": 10,
+    "sections": 30,
     "pages": 580,
     "figures": 804,
     "tables": 0,
     "words": 166712
   },
   "generatedAt": "2026-12-01T04:01:48",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

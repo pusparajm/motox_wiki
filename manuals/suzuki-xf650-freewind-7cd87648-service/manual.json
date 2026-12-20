@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "suzuki-xf650-freewind-7cd87648-service--front-matter",
+      "id": "suzuki-xf650-freewind-7cd87648-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
-      "sourcePageEnd": 15,
+      "sourcePageEnd": 14,
       "sections": [
         {
           "id": "suzuki-xf650-freewind-7cd87648-service--ch00-front-matter",
-          "title": "Front Matter",
+          "title": "Front Matter Overview",
           "sourcePages": [
             4
           ]
@@ -43,10 +43,83 @@
       ]
     },
     {
-      "id": "suzuki-xf650-freewind-7cd87648-service--ch01",
-      "title": "Periodic Mantenance",
+      "id": "suzuki-xf650-freewind-7cd87648-service--std-specifications",
+      "title": "Specifications & Torque Data",
+      "sourcePageStart": 289,
+      "sourcePageEnd": 327,
+      "sections": [
+        {
+          "id": "suzuki-xf650-freewind-7cd87648-service--ch06-xf650y-2000-model",
+          "title": "XF650Y (2000-Model)",
+          "sourcePages": [
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303,
+            304,
+            305,
+            306,
+            307
+          ]
+        },
+        {
+          "id": "suzuki-xf650-freewind-7cd87648-service--ch06-yum-48083",
+          "title": "Yum 48083",
+          "sourcePages": [
+            308
+          ]
+        },
+        {
+          "id": "suzuki-xf650-freewind-7cd87648-service--ch06-ong-uhm-2008-2",
+          "title": "Ong Uhm 2008.2",
+          "sourcePages": [
+            308,
+            309,
+            310,
+            311,
+            312,
+            313,
+            314,
+            315,
+            316
+          ]
+        },
+        {
+          "id": "suzuki-xf650-freewind-7cd87648-service--ch06-item-specification",
+          "title": "Item Specification",
+          "sourcePages": [
+            316,
+            317,
+            318,
+            319,
+            320,
+            321,
+            322,
+            323,
+            324,
+            325,
+            326,
+            327
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suzuki-xf650-freewind-7cd87648-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
       "sourcePageStart": 15,
-      "sourcePageEnd": 35,
+      "sourcePageEnd": 34,
       "sections": [
         {
           "id": "suzuki-xf650-freewind-7cd87648-service--ch01-periodic-maintenance",
@@ -74,14 +147,14 @@
       ]
     },
     {
-      "id": "suzuki-xf650-freewind-7cd87648-service--ch02",
-      "title": "Engine",
+      "id": "suzuki-xf650-freewind-7cd87648-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
       "sourcePageStart": 35,
-      "sourcePageEnd": 109,
+      "sourcePageEnd": 108,
       "sections": [
         {
           "id": "suzuki-xf650-freewind-7cd87648-service--ch02-overview",
-          "title": "Overview",
+          "title": "Engine Mechanical Overview",
           "sourcePages": [
             35,
             36,
@@ -203,21 +276,14 @@
       ]
     },
     {
-      "id": "suzuki-xf650-freewind-7cd87648-service--ch03",
-      "title": "Fuel & Lubrication",
+      "id": "suzuki-xf650-freewind-7cd87648-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
       "sourcePageStart": 109,
-      "sourcePageEnd": 138,
+      "sourcePageEnd": 137,
       "sections": [
         {
           "id": "suzuki-xf650-freewind-7cd87648-service--ch03-fuel-and-lubrication-system",
           "title": "Fuel and Lubrication System",
-          "sourcePages": [
-            109
-          ]
-        },
-        {
-          "id": "suzuki-xf650-freewind-7cd87648-service--ch03-ld-no-location-4-6-4",
-          "title": "Ld. No. Location 4-6 4",
           "sourcePages": [
             109,
             110,
@@ -234,13 +300,7 @@
             121,
             122,
             123,
-            124
-          ]
-        },
-        {
-          "id": "suzuki-xf650-freewind-7cd87648-service--ch03-caution",
-          "title": "[& Caution |",
-          "sourcePages": [
+            124,
             125,
             126,
             127,
@@ -249,13 +309,7 @@
             130,
             131,
             132,
-            133
-          ]
-        },
-        {
-          "id": "suzuki-xf650-freewind-7cd87648-service--ch03-arm-shaft-cover-left-side-right-side-no-cam",
-          "title": "Arm Shaft | Cover Left-side Right-side | | | No Cam",
-          "sourcePages": [
+            133,
             134,
             135,
             136,
@@ -265,10 +319,10 @@
       ]
     },
     {
-      "id": "suzuki-xf650-freewind-7cd87648-service--ch04",
-      "title": "Chassis",
+      "id": "suzuki-xf650-freewind-7cd87648-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
       "sourcePageStart": 138,
-      "sourcePageEnd": 277,
+      "sourcePageEnd": 288,
       "sections": [
         {
           "id": "suzuki-xf650-freewind-7cd87648-service--ch04-chassis",
@@ -301,13 +355,7 @@
             162,
             163,
             164,
-            165
-          ]
-        },
-        {
-          "id": "suzuki-xf650-freewind-7cd87648-service--ch04-caution",
-          "title": "Caution |",
-          "sourcePages": [
+            165,
             166,
             167,
             168,
@@ -344,18 +392,10 @@
             275,
             276
           ]
-        }
-      ]
-    },
-    {
-      "id": "suzuki-xf650-freewind-7cd87648-service--ch05",
-      "title": "XF650 W/UWX/UX (98,99- Models)",
-      "sourcePageStart": 277,
-      "sourcePageEnd": 289,
-      "sections": [
+        },
         {
           "id": "suzuki-xf650-freewind-7cd87648-service--ch05-overview",
-          "title": "Overview",
+          "title": "XF650 W / Uwx / Ux (98,99- Models)",
           "sourcePages": [
             277,
             278,
@@ -374,163 +414,14 @@
       ]
     },
     {
-      "id": "suzuki-xf650-freewind-7cd87648-service--ch06",
-      "title": "XF650 Y (2000 - Model)",
-      "sourcePageStart": 289,
-      "sourcePageEnd": 320,
-      "sections": [
-        {
-          "id": "suzuki-xf650-freewind-7cd87648-service--ch06-xf650y-2000-model",
-          "title": "XF650Y (2000-MODEL)",
-          "sourcePages": [
-            289,
-            290,
-            291,
-            292,
-            293,
-            294,
-            295
-          ]
-        },
-        {
-          "id": "suzuki-xf650-freewind-7cd87648-service--ch06-ring-plate",
-          "title": "Ring | |: Plate",
-          "sourcePages": [
-            296,
-            297,
-            298,
-            299,
-            300
-          ]
-        },
-        {
-          "id": "suzuki-xf650-freewind-7cd87648-service--ch06-xf650y-2000-model-95-3",
-          "title": "XF650Y (2000-MODEL) 95-3",
-          "sourcePages": [
-            301,
-            302,
-            303,
-            304,
-            305,
-            306,
-            307
-          ]
-        },
-        {
-          "id": "suzuki-xf650-freewind-7cd87648-service--ch06-yum-48083",
-          "title": "Yum 48083",
-          "sourcePages": [
-            308
-          ]
-        },
-        {
-          "id": "suzuki-xf650-freewind-7cd87648-service--ch06-ong-uhm-2008-2",
-          "title": "Ong Uhm 2008.2",
-          "sourcePages": [
-            308
-          ]
-        },
-        {
-          "id": "suzuki-xf650-freewind-7cd87648-service--ch06-t0nvh-4",
-          "title": "T0NVH (4)",
-          "sourcePages": [
-            308
-          ]
-        },
-        {
-          "id": "suzuki-xf650-freewind-7cd87648-service--ch06-twnedis-bl",
-          "title": "Twnedis Bl",
-          "sourcePages": [
-            308
-          ]
-        },
-        {
-          "id": "suzuki-xf650-freewind-7cd87648-service--ch06-2000-model-9-7-3",
-          "title": "(2000-MODEL) 9-7-3",
-          "sourcePages": [
-            309,
-            310,
-            311,
-            312,
-            313,
-            314
-          ]
-        },
-        {
-          "id": "suzuki-xf650-freewind-7cd87648-service--ch06-xp650y-2000-model-9-7-9",
-          "title": "XP650Y (2000-MODEL) 9-7-9",
-          "sourcePages": [
-            315
-          ]
-        },
-        {
-          "id": "suzuki-xf650-freewind-7cd87648-service--ch06-item-e-02-04-17-22-24-25-34-p-09-e-18",
-          "title": "Item E-02, 04, 17, 22, 24, 25, 34, P-09 E-18",
-          "sourcePages": [
-            316
-          ]
-        },
-        {
-          "id": "suzuki-xf650-freewind-7cd87648-service--ch06-item-specification",
-          "title": "Item Specification",
-          "sourcePages": [
-            316,
-            317,
-            318
-          ]
-        },
-        {
-          "id": "suzuki-xf650-freewind-7cd87648-service--ch06-xp650y-2000-model-9-7-13",
-          "title": "XP650Y (2000-MODEL) 9-7-13",
-          "sourcePages": [
-            319
-          ]
-        }
-      ]
-    },
-    {
-      "id": "suzuki-xf650-freewind-7cd87648-service--ch07",
-      "title": "XF650 K1 (01 - Model)",
-      "sourcePageStart": 320,
-      "sourcePageEnd": 328,
-      "sections": [
-        {
-          "id": "suzuki-xf650-freewind-7cd87648-service--ch07-xf650k1",
-          "title": "XF650K1",
-          "sourcePages": [
-            320,
-            321,
-            322,
-            323
-          ]
-        },
-        {
-          "id": "suzuki-xf650-freewind-7cd87648-service--ch07-item-e-02-04-17-22-24-34-e-18",
-          "title": "Item E-02, 04, 17, 22, 24, 34 E-18",
-          "sourcePages": [
-            324
-          ]
-        },
-        {
-          "id": "suzuki-xf650-freewind-7cd87648-service--ch07-item-specification",
-          "title": "Item Specification",
-          "sourcePages": [
-            325,
-            326,
-            327
-          ]
-        }
-      ]
-    },
-    {
-      "id": "suzuki-xf650-freewind-7cd87648-service--ch08",
-      "title": "MCN Suspension setup Article",
+      "id": "suzuki-xf650-freewind-7cd87648-service--std-suspension",
+      "title": "Suspension",
       "sourcePageStart": 328,
-      "sourcePageEnd": 344,
+      "sourcePageEnd": 343,
       "sections": [
         {
           "id": "suzuki-xf650-freewind-7cd87648-service--ch08-overview",
-          "title": "Overview",
+          "title": "Suspension Overview",
           "sourcePages": [
             328
           ]
@@ -560,28 +451,14 @@
       ]
     },
     {
-      "id": "suzuki-xf650-freewind-7cd87648-service--ch09",
-      "title": "WP front Forks",
-      "sourcePageStart": 344,
-      "sourcePageEnd": 331,
-      "sections": []
-    },
-    {
-      "id": "suzuki-xf650-freewind-7cd87648-service--ch10",
-      "title": "WP Rear Shock",
-      "sourcePageStart": 331,
-      "sourcePageEnd": 329,
-      "sections": []
-    },
-    {
-      "id": "suzuki-xf650-freewind-7cd87648-service--ch11",
-      "title": "CCM 644 Wiring Diagram",
+      "id": "suzuki-xf650-freewind-7cd87648-service--std-wiring-diagrams",
+      "title": "Wiring Diagrams",
       "sourcePageStart": 329,
-      "sourcePageEnd": 349,
+      "sourcePageEnd": 348,
       "sections": [
         {
           "id": "suzuki-xf650-freewind-7cd87648-service--ch11-overview",
-          "title": "Overview",
+          "title": "Ccm 644 Wiring Diagram",
           "sourcePages": [
             329,
             330,
@@ -606,13 +483,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "suzuki-xf650-freewind-7cd87648-service--ch12",
-      "title": "Useful Links",
-      "sourcePageStart": 349,
-      "sourcePageEnd": 350,
-      "sections": []
     }
   ],
   "quickReference": [
@@ -620,20 +490,69 @@
       "label": "Specifications",
       "topics": [
         {
-          "id": "suzuki-xf650-freewind-7cd87648-service--ch06-item-specification",
-          "title": "Item Specification",
-          "chapter": "XF650 Y (2000 - Model)",
+          "id": "suzuki-xf650-freewind-7cd87648-service--ch06-xf650y-2000-model",
+          "title": "XF650Y (2000-Model)",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
-            316,
-            317,
-            318
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303,
+            304,
+            305,
+            306,
+            307
           ]
         },
         {
-          "id": "suzuki-xf650-freewind-7cd87648-service--ch07-item-specification",
-          "title": "Item Specification",
-          "chapter": "XF650 K1 (01 - Model)",
+          "id": "suzuki-xf650-freewind-7cd87648-service--ch06-yum-48083",
+          "title": "Yum 48083",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
+            308
+          ]
+        },
+        {
+          "id": "suzuki-xf650-freewind-7cd87648-service--ch06-ong-uhm-2008-2",
+          "title": "Ong Uhm 2008.2",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            308,
+            309,
+            310,
+            311,
+            312,
+            313,
+            314,
+            315,
+            316
+          ]
+        },
+        {
+          "id": "suzuki-xf650-freewind-7cd87648-service--ch06-item-specification",
+          "title": "Item Specification",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            316,
+            317,
+            318,
+            319,
+            320,
+            321,
+            322,
+            323,
+            324,
             325,
             326,
             327
@@ -647,7 +566,7 @@
         {
           "id": "suzuki-xf650-freewind-7cd87648-service--ch01-periodic-maintenance",
           "title": "Periodic Maintenance",
-          "chapter": "Periodic Mantenance",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             15,
             16,
@@ -669,16 +588,49 @@
           ]
         }
       ]
+    },
+    {
+      "label": "Wiring & Connectors",
+      "topics": [
+        {
+          "id": "suzuki-xf650-freewind-7cd87648-service--ch11-overview",
+          "title": "Ccm 644 Wiring Diagram",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            329,
+            330,
+            331,
+            332,
+            333,
+            334,
+            335,
+            336,
+            337,
+            338,
+            339,
+            340,
+            341,
+            342,
+            343,
+            344,
+            345,
+            346,
+            347,
+            348
+          ]
+        }
+      ]
     }
   ],
   "stats": {
-    "chapters": 13,
-    "sections": 36,
+    "chapters": 8,
+    "sections": 21,
     "pages": 349,
     "figures": 680,
     "tables": 1,
     "words": 39980
   },
   "generatedAt": "2026-12-19T12:56:29",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

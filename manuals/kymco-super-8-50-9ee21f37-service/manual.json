@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "kymco-super-8-50-9ee21f37-service--ch01",
-      "title": "Kymco_Super_8_50_Service_Manual",
+      "id": "kymco-super-8-50-9ee21f37-service--std-front-matter",
+      "title": "Front Matter",
       "sourcePageStart": 1,
-      "sourcePageEnd": 187,
+      "sourcePageEnd": 1,
       "sections": [
         {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-overview",
-          "title": "Overview",
+          "title": "Front Matter Overview",
           "sourcePages": [
             1
           ]
@@ -31,19 +31,127 @@
           "sourcePages": [
             1
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "kymco-super-8-50-9ee21f37-service--std-general-information",
+      "title": "General Information",
+      "sourcePageStart": 2,
+      "sourcePageEnd": 27,
+      "sections": [
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-kwang-yang-motor-co-ltd",
-          "title": "Kwang Yang Motor Co., Ltd",
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-1-general-information",
+          "title": "General Information Overview",
           "sourcePages": [
-            1
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-1-general-information",
-          "title": "1. General Information",
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-1-general-information-specifications",
+          "title": "General Information Specifications",
           "sourcePages": [
-            2
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kymco-super-8-50-9ee21f37-service--std-specifications",
+      "title": "Specifications & Torque Data",
+      "sourcePageStart": 45,
+      "sourcePageEnd": 45,
+      "sections": [
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-nuts-bolts-fasteners",
+          "title": "Nuts / Bolts / Fasteners",
+          "sourcePages": [
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kymco-super-8-50-9ee21f37-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
+      "sourcePageStart": 35,
+      "sourcePageEnd": 186,
+      "sections": [
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-3-inspection-adjustment-3",
+          "title": "Inspection / Adjustment 3",
+          "sourcePages": [
+            35
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-3-inspection-adjustment",
+          "title": "Inspection / Adjustment",
+          "sourcePages": [
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-cdi-unit-inspection",
+          "title": "CDI Unit Inspection",
+          "sourcePages": [
+            164
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-exhaust-emission-related-system-inspection",
+          "title": "Exhaust Emission Related System Inspection",
+          "sourcePages": [
+            186
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kymco-super-8-50-9ee21f37-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 1,
+      "sourcePageEnd": 184,
+      "sections": [
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-kwang-yang-motor-co-ltd",
+          "title": "Kwang Yang Motor CO., Ltd",
+          "sourcePages": [
+            1
           ]
         },
         {
@@ -54,347 +162,10 @@
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-1-general-information-specifications",
-          "title": "1. General Information Specifications",
-          "sourcePages": [
-            3
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-1-general-information-2",
-          "title": "1. General Information",
-          "sourcePages": [
-            4
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            5
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-1-general-information-3",
-          "title": "1. General Information",
-          "sourcePages": [
-            6
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-2",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            7
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-1-general-information-4",
-          "title": "1. General Information",
-          "sourcePages": [
-            8
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-3",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            9
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-1-general-information-5",
-          "title": "1. General Information",
-          "sourcePages": [
-            10
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-4",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            11
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-1-general-information-6",
-          "title": "1. General Information",
-          "sourcePages": [
-            12
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-5",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            13
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-1-general-information-7",
-          "title": "1. General Information",
-          "sourcePages": [
-            14
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-6",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            15
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-1-general-information-8",
-          "title": "1. General Information",
-          "sourcePages": [
-            16
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-7",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            17
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-1-general-information-9",
-          "title": "1. General Information",
-          "sourcePages": [
-            18
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-8",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            19
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-1-general-information-10",
-          "title": "1. General Information",
-          "sourcePages": [
-            20,
-            21
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-9",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            22
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-1-general-information-11",
-          "title": "1. General Information",
-          "sourcePages": [
-            23
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-10",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            24
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-1-general-information-12",
-          "title": "1. General Information",
-          "sourcePages": [
-            25
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-11",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            26
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-1-general-information-13",
-          "title": "1. General Information",
-          "sourcePages": [
-            27
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-2-frame-covers-exhaust-muffler",
-          "title": "2. Frame Covers/Exhaust Muffler",
-          "sourcePages": [
-            28
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-12",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            29
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-service-information",
-          "title": "Service Information",
-          "sourcePages": [
-            29
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-2-frame-covers-exhaust-muffler-2",
-          "title": "2. Frame Covers/Exhaust Muffler",
-          "sourcePages": [
-            30
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-frame-covers",
-          "title": "Frame Covers",
-          "sourcePages": [
-            30
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-2-frame-covers-exhaust-muffler-3",
-          "title": "2. Frame Covers/Exhaust Muffler",
-          "sourcePages": [
-            31
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-13",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            32
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-2-frame-covers-exhaust-muffler-4",
-          "title": "2. Frame Covers/Exhaust Muffler",
-          "sourcePages": [
-            33
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-14",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            34
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-exhaust-muffler-removal",
-          "title": "Exhaust Muffler Removal",
-          "sourcePages": [
-            34
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-3-inspection-adjustment-3",
-          "title": "3. Inspection/Adjustment 3",
-          "sourcePages": [
-            35
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-service-information-2",
-          "title": "Service Information",
-          "sourcePages": [
-            35
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-3-inspection-adjustment",
-          "title": "3. Inspection/Adjustment",
-          "sourcePages": [
-            36
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-15",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            37
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-3-inspection-adjustment-2",
-          "title": "3. Inspection/Adjustment",
-          "sourcePages": [
-            38
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-fuel-filter",
-          "title": "Fuel Filter",
-          "sourcePages": [
-            38
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-throttle-operation",
-          "title": "Throttle Operation",
-          "sourcePages": [
-            38
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-3-inspection-adjustment-4",
-          "title": "3. Inspection/Adjustment",
-          "sourcePages": [
-            39
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-air-cleaner",
-          "title": "Air Cleaner",
-          "sourcePages": [
-            39
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-spark-plug",
-          "title": "Spark Plug",
-          "sourcePages": [
-            39
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-3-inspection-adjustment-5",
-          "title": "3. Inspection/Adjustment",
-          "sourcePages": [
-            40
-          ]
-        },
-        {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-valve-clearance",
           "title": "Valve Clearance",
           "sourcePages": [
             40
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-carburetor-idle-speed",
-          "title": "Carburetor Idle Speed",
-          "sourcePages": [
-            40
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-3-inspection-adjustment-6",
-          "title": "3. Inspection/Adjustment",
-          "sourcePages": [
-            41
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-ignition-timing",
-          "title": "Ignition Timing",
-          "sourcePages": [
-            41
           ]
         },
         {
@@ -405,381 +176,21 @@
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-3-inspection-adjustment-7",
-          "title": "3. Inspection/Adjustment",
-          "sourcePages": [
-            42
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-drive-belt",
-          "title": "Drive Belt",
-          "sourcePages": [
-            42
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-3-inspection-adjustment-8",
-          "title": "3. Inspection/Adjustment",
-          "sourcePages": [
-            43
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-brake-adjusting-nut",
-          "title": "Brake Adjusting Nut",
-          "sourcePages": [
-            43
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-brake-fluid",
-          "title": "Brake Fluid",
-          "sourcePages": [
-            43
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-3-inspection-adjustment-9",
-          "title": "3. Inspection/Adjustment",
-          "sourcePages": [
-            44
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-headlight-aim",
-          "title": "Headlight Aim",
-          "sourcePages": [
-            44
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-clutch-shoe-wear",
-          "title": "Clutch Shoe Wear",
-          "sourcePages": [
-            44
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-suspension",
-          "title": "Suspension",
-          "sourcePages": [
-            44
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-3-inspection-adjustment-10",
-          "title": "3. Inspection/Adjustment",
-          "sourcePages": [
-            45
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-nuts-bolts-fasteners",
-          "title": "Nuts/Bolts/Fasteners",
-          "sourcePages": [
-            45
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-wheels-tires",
-          "title": "Wheels/Tires",
-          "sourcePages": [
-            45
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-3-inspection-adjustment-11",
-          "title": "3. Inspection/Adjustment",
-          "sourcePages": [
-            46
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-4-lubrication-system-4-lubrication-system",
-          "title": "4. Lubrication System 4 Lubrication System",
-          "sourcePages": [
-            47
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-4-lubrication-system",
-          "title": "4. Lubrication System",
-          "sourcePages": [
-            48
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-troubleshooting",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            48
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-4-lubrication-system-2",
-          "title": "4. Lubrication System",
-          "sourcePages": [
-            49
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-16",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            50
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-oil-pump",
-          "title": "Oil Pump",
-          "sourcePages": [
-            50
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-4-lubrication-system-3",
-          "title": "4. Lubrication System",
-          "sourcePages": [
-            51
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-disassembly",
-          "title": "Disassembly",
-          "sourcePages": [
-            51
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-inspection",
-          "title": "Inspection",
-          "sourcePages": [
-            51
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-4-lubrication-system-4",
-          "title": "4. Lubrication System",
-          "sourcePages": [
-            52
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-assembly",
-          "title": "Assembly",
-          "sourcePages": [
-            52
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-installation",
-          "title": "Installation",
-          "sourcePages": [
-            52
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-4-lubrication-system-5",
-          "title": "4. Lubrication System",
-          "sourcePages": [
-            53
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-kymco",
-          "title": "«© Kymco",
-          "sourcePages": [
-            54
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-2y-battle",
-          "title": "2Y Battle",
-          "sourcePages": [
-            55
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-5-fuel-system",
-          "title": "5. Fuel System",
-          "sourcePages": [
-            56
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-service-information-3",
-          "title": "Service Information",
-          "sourcePages": [
-            56
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-5-fuel-system-2",
-          "title": "5. Fuel System",
-          "sourcePages": [
-            57
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-17",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            58
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-auto-bystarter",
-          "title": "Auto Bystarter",
-          "sourcePages": [
-            58
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-5-fuel-system-3",
-          "title": "5. Fuel System",
-          "sourcePages": [
-            59
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-18",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            60
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-vacuum-chamber",
-          "title": "Vacuum Chamber",
-          "sourcePages": [
-            60
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-5-fuel-system-4",
-          "title": "5. Fuel System",
-          "sourcePages": [
-            61
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-19",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            62
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-float-chamber",
-          "title": "Float Chamber",
-          "sourcePages": [
-            62
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-5-fuel-system-5",
-          "title": "5. Fuel System",
-          "sourcePages": [
-            63
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-20",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            64
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-accelerating-pump",
-          "title": "Accelerating Pump",
-          "sourcePages": [
-            64
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-5-fuel-system-6",
-          "title": "5. Fuel System",
-          "sourcePages": [
-            65
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-21",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            66
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-5-fuel-system-7",
-          "title": "5. Fuel System",
-          "sourcePages": [
-            67
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-fuel-tank-remove",
-          "title": "Fuel Tank Remove",
-          "sourcePages": [
-            67
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-fuel-strainer-removal",
-          "title": "Fuel Strainer Removal",
-          "sourcePages": [
-            67
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-5-fuel-system-8",
-          "title": "5. Fuel System",
-          "sourcePages": [
-            68
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-air-cleaner-2",
-          "title": "Air Cleaner",
-          "sourcePages": [
-            68
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-5-fuel-system-9",
-          "title": "5. Fuel System",
-          "sourcePages": [
-            69
-          ]
-        },
-        {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-6-engine-removal-installation-supers-50",
-          "title": "6. Engine Removal/Installation Supers 50",
+          "title": "Engine Removal / Installation Supers 50",
           "sourcePages": [
             70
           ]
         },
         {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-6-engine-removal-installation",
-          "title": "6. Engine Removal/Installation",
+          "title": "Engine Removal / Installation",
           "sourcePages": [
-            71
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-service-information-4",
-          "title": "Service Information",
-          "sourcePages": [
-            71
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-6-engine-removal-installation-2",
-          "title": "6. Engine Removal/Installation",
-          "sourcePages": [
-            72
+            71,
+            72,
+            73,
+            74,
+            75
           ]
         },
         {
@@ -790,20 +201,6 @@
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-6-engine-removal-installation-3",
-          "title": "6. Engine Removal/Installation",
-          "sourcePages": [
-            73
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-22",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            74
-          ]
-        },
-        {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-engine-installation",
           "title": "Engine Installation",
           "sourcePages": [
@@ -811,52 +208,25 @@
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-6-engine-removal-installation-4",
-          "title": "6. Engine Removal/Installation",
-          "sourcePages": [
-            75
-          ]
-        },
-        {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-7-cylinder-head-valves-supers-50",
-          "title": "7. Cylinder Head/Valves Supers 50",
+          "title": "Cylinder Head / Valves Supers 50",
           "sourcePages": [
             76
           ]
         },
         {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-7-cylinder-head-valves",
-          "title": "7. Cylinder Head/Valves",
+          "title": "Cylinder Head / Valves",
           "sourcePages": [
-            77
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-service-information-5",
-          "title": "Service Information",
-          "sourcePages": [
-            77
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-7-cylinder-head-valves-2",
-          "title": "7. Cylinder Head/Valves",
-          "sourcePages": [
-            78
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-troubleshooting-2",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            78
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-7-cylinder-head-valves-3",
-          "title": "7. Cylinder Head/Valves",
-          "sourcePages": [
-            79
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            84,
+            85,
+            86
           ]
         },
         {
@@ -867,20 +237,6 @@
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-7-cylinder-head-valves-4",
-          "title": "7. Cylinder Head/Valves",
-          "sourcePages": [
-            80
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-23",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            81
-          ]
-        },
-        {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-cylinder-head-removal",
           "title": "Cylinder Head Removal",
           "sourcePages": [
@@ -888,24 +244,10 @@
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-7-cylinder-head-valves-5",
-          "title": "7. Cylinder Head/Valves",
-          "sourcePages": [
-            82
-          ]
-        },
-        {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-cylinder-head-disassembly",
           "title": "Cylinder Head Disassembly",
           "sourcePages": [
             83
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-7-cylinder-head-valves-6",
-          "title": "7. Cylinder Head/Valves",
-          "sourcePages": [
-            84
           ]
         },
         {
@@ -923,13 +265,6 @@
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-7-cylinder-head-valves-7",
-          "title": "7. Cylinder Head/Valves",
-          "sourcePages": [
-            85
-          ]
-        },
-        {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-camshaft-installation",
           "title": "Camshaft Installation",
           "sourcePages": [
@@ -937,45 +272,23 @@
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-7-cylinder-head-valves-8",
-          "title": "7. Cylinder Head/Valves",
-          "sourcePages": [
-            86
-          ]
-        },
-        {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-8-cylinder-piston-8",
-          "title": "8. Cylinder/Piston 8",
+          "title": "Cylinder / Piston 8",
           "sourcePages": [
-            87
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-24",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            88
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-service-information-6",
-          "title": "Service Information",
-          "sourcePages": [
-            88
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-troubleshooting-3",
-          "title": "Troubleshooting",
-          "sourcePages": [
+            87,
             88
           ]
         },
         {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-8-cylinder-piston",
-          "title": "8. Cylinder/Piston",
+          "title": "Cylinder / Piston",
           "sourcePages": [
-            89
+            89,
+            90,
+            91,
+            92,
+            93,
+            94
           ]
         },
         {
@@ -993,34 +306,6 @@
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-8-cylinder-piston-2",
-          "title": "8. Cylinder/Piston",
-          "sourcePages": [
-            90
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-25",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            91
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-8-cylinder-piston-3",
-          "title": "8. Cylinder/Piston",
-          "sourcePages": [
-            92
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-26",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            93
-          ]
-        },
-        {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-cylinder-installation",
           "title": "Cylinder Installation",
           "sourcePages": [
@@ -1028,73 +313,11 @@
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-8-cylinder-piston-4",
-          "title": "8. Cylinder/Piston",
-          "sourcePages": [
-            94
-          ]
-        },
-        {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-9-drive-and-driven-pulleys",
-          "title": "9.DRIVE and Driven Pulleys/",
+          "title": "9.Drive and Driven Pulleys",
           "sourcePages": [
-            95
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-kick-starter",
-          "title": "Kick Starter",
-          "sourcePages": [
-            96
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-service-information-7",
-          "title": "Service Information",
-          "sourcePages": [
-            96
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-troubleshooting-4",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            96
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-9-drive-and-driven-pulleys-2",
-          "title": "9.DRIVE and Driven Pulleys/",
-          "sourcePages": [
-            97
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-kick-starter-left-crankcase-cover",
-          "title": "Kick Starter Left Crankcase Cover",
-          "sourcePages": [
-            97
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-kick-starter-2",
-          "title": "Kick Starter",
-          "sourcePages": [
-            97
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-9-drive-and-driven-pulleys-3",
-          "title": "9.DRIVE and Driven Pulleys/",
-          "sourcePages": [
-            98
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-kick-starter-3",
-          "title": "Kick Starter",
-          "sourcePages": [
-            99
+            95,
+            100
           ]
         },
         {
@@ -1105,24 +328,294 @@
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-9-drive-and-driven-pulleys-4",
-          "title": "9.DRIVE and Driven Pulleys/",
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-bearing-replacement-left-crankcase",
+          "title": "Bearing Replacement(Left Crankcase)",
           "sourcePages": [
-            100
+            113
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-drive-belt-2",
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-11-crankcase-crankshaft-supers-50",
+          "title": "Crankcase / Crankshaft Supers 50",
+          "sourcePages": [
+            115
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-11-crankcase-crankshaft",
+          "title": "Crankcase / Crankshaft",
+          "sourcePages": [
+            116,
+            117,
+            118,
+            119,
+            120,
+            121
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-crankshaft",
+          "title": "Crankshaft",
+          "sourcePages": [
+            118
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-crankcase-assembly",
+          "title": "Crankcase Assembly",
+          "sourcePages": [
+            119
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-reed-valve",
+          "title": "Reed Valve",
+          "sourcePages": [
+            184
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kymco-super-8-50-9ee21f37-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
+      "sourcePageStart": 47,
+      "sourcePageEnd": 55,
+      "sections": [
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-4-lubrication-system-4-lubrication-system",
+          "title": "Lubrication System 4 Lubrication System",
+          "sourcePages": [
+            47
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-4-lubrication-system",
+          "title": "Lubrication System",
+          "sourcePages": [
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-oil-pump",
+          "title": "Oil Pump",
+          "sourcePages": [
+            50
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-2y-battle",
+          "title": "2Y Battle",
+          "sourcePages": [
+            55
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kymco-super-8-50-9ee21f37-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
+      "sourcePageStart": 28,
+      "sourcePageEnd": 185,
+      "sections": [
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-2-frame-covers-exhaust-muffler",
+          "title": "Frame Covers / Exhaust Muffler",
+          "sourcePages": [
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-exhaust-muffler-removal",
+          "title": "Exhaust Muffler Removal",
+          "sourcePages": [
+            34
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-fuel-filter",
+          "title": "Fuel Filter",
+          "sourcePages": [
+            38
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-air-cleaner",
+          "title": "Air Cleaner",
+          "sourcePages": [
+            39,
+            68
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-carburetor-idle-speed",
+          "title": "Carburettor Idle Speed",
+          "sourcePages": [
+            40
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-5-fuel-system",
+          "title": "Fuel System",
+          "sourcePages": [
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-auto-bystarter",
+          "title": "Auto Bystarter",
+          "sourcePages": [
+            58
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-vacuum-chamber",
+          "title": "Vacuum Chamber",
+          "sourcePages": [
+            60
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-float-chamber",
+          "title": "Float Chamber",
+          "sourcePages": [
+            62
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-accelerating-pump",
+          "title": "Accelerating Pump",
+          "sourcePages": [
+            64
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-fuel-tank-remove",
+          "title": "Fuel Tank Remove",
+          "sourcePages": [
+            67
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-fuel-strainer-removal",
+          "title": "Fuel Strainer Removal",
+          "sourcePages": [
+            67
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-18-evaporative-exhaust-emission",
+          "title": "Evaporative / Exhaust Emission",
+          "sourcePages": [
+            179,
+            181
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-exhaust-emission-control-system-diagram",
+          "title": "Exhaust Emission Control System Diagram",
+          "sourcePages": [
+            179
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-exhaust-emission-control-system",
+          "title": "Exhaust Emission Control System",
+          "sourcePages": [
+            180
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-secondary-air-cleaner",
+          "title": "Secondary Air Cleaner",
+          "sourcePages": [
+            182
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-exhaust-muffler",
+          "title": "Exhaust Muffler",
+          "sourcePages": [
+            185
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kymco-super-8-50-9ee21f37-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 42,
+      "sourcePageEnd": 114,
+      "sections": [
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-drive-belt",
           "title": "Drive Belt",
           "sourcePages": [
+            42,
             100
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-9-drive-and-driven-pulleys-5",
-          "title": "9.DRIVE and Driven Pulleys/",
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-clutch-shoe-wear",
+          "title": "Clutch Shoe Wear",
           "sourcePages": [
-            101
+            44
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-kick-starter",
+          "title": "Kick Starter",
+          "sourcePages": [
+            96,
+            97,
+            99,
+            103,
+            106,
+            108,
+            109
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-kick-starter-left-crankcase-cover",
+          "title": "Kick Starter Left Crankcase Cover",
+          "sourcePages": [
+            97
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-9-drive-and-driven-pulleys-3",
+          "title": "9.Drive and Driven Pulleys",
+          "sourcePages": [
+            98,
+            101,
+            102,
+            105,
+            107
           ]
         },
         {
@@ -1133,95 +626,20 @@
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-9-drive-and-driven-pulleys-6",
-          "title": "9.DRIVE and Driven Pulleys/",
-          "sourcePages": [
-            102
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-kick-starter-4",
-          "title": "Kick Starter",
-          "sourcePages": [
-            103
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-starter-pinion",
-          "title": "Starter Pinion",
-          "sourcePages": [
-            103
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-9-drive-and-driven-pulleys-7",
-          "title": "9.DRIVE and Driven Pulleys/",
-          "sourcePages": [
-            104
-          ]
-        },
-        {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-clutch-driven-pulley",
-          "title": "Clutch/Driven Pulley",
+          "title": "Clutch / Driven Pulley",
           "sourcePages": [
             104
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-9-drive-and-driven-pulleys-8",
-          "title": "9.DRIVE and Driven Pulleys/",
-          "sourcePages": [
-            105
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-kick-starter-5",
-          "title": "Kick Starter",
-          "sourcePages": [
-            106
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-9-drive-and-driven-pulleys-9",
-          "title": "9.DRIVE and Driven Pulleys/",
-          "sourcePages": [
-            107
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-kick-starter-6",
-          "title": "Kick Starter",
-          "sourcePages": [
-            108,
-            109
           ]
         },
         {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-10-final-reduction",
-          "title": "10. Final Reduction",
+          "title": "Final Reduction",
           "sourcePages": [
-            110
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-service-information-8",
-          "title": "Service Information",
-          "sourcePages": [
-            110
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-troubleshooting-5",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            110
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-10-final-reduction-2",
-          "title": "10. Final Reduction",
-          "sourcePages": [
-            111
+            110,
+            111,
+            112,
+            114
           ]
         },
         {
@@ -1239,31 +657,10 @@
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-10-final-reduction-3",
-          "title": "10. Final Reduction",
-          "sourcePages": [
-            112
-          ]
-        },
-        {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-bearing-replacement-transmission-case-cover",
-          "title": "Bearing Replacement (transmission Case Cover)",
+          "title": "Bearing Replacement (Transmission Case Cover)",
           "sourcePages": [
             112
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-10-final-reduction-4",
-          "title": "10. Final Reduction",
-          "sourcePages": [
-            113
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-bearing-replacement-left-crankcase",
-          "title": "Bearing Replacement(left Crankcase)",
-          "sourcePages": [
-            113
           ]
         },
         {
@@ -1272,229 +669,50 @@
           "sourcePages": [
             113
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "kymco-super-8-50-9ee21f37-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 30,
+      "sourcePageEnd": 30,
+      "sections": [
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-10-final-reduction-5",
-          "title": "10. Final Reduction",
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-frame-covers",
+          "title": "Frame Covers",
           "sourcePages": [
-            114
+            30
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "kymco-super-8-50-9ee21f37-service--std-suspension",
+      "title": "Suspension",
+      "sourcePageStart": 44,
+      "sourcePageEnd": 149,
+      "sections": [
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-kymco-2",
-          "title": "«© Kymco",
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-suspension",
+          "title": "Suspension Overview",
           "sourcePages": [
-            115
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-11-crankcase-crankshaft-supers-50",
-          "title": "11. Crankcase/Crankshaft Supers 50",
-          "sourcePages": [
-            115
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-11-crankcase-crankshaft",
-          "title": "11. Crankcase/Crankshaft",
-          "sourcePages": [
-            116
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-service-information-9",
-          "title": "Service Information",
-          "sourcePages": [
-            116
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-troubleshooting-6",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            116
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-11-crankcase-crankshaft-2",
-          "title": "11. Crankcase/Crankshaft",
-          "sourcePages": [
-            117
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-27",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            118
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-crankshaft",
-          "title": "Crankshaft",
-          "sourcePages": [
-            118
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-11-crankcase-crankshaft-3",
-          "title": "11. Crankcase/Crankshaft",
-          "sourcePages": [
-            119
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-crankcase-assembly",
-          "title": "Crankcase Assembly",
-          "sourcePages": [
-            119
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-11-crankcase-crankshaft-4",
-          "title": "11. Crankcase/Crankshaft",
-          "sourcePages": [
-            120
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-28",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            121
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-12-front-wheel-front-brake",
-          "title": "12. Front Wheel/Front Brake/",
-          "sourcePages": [
-            122
+            44
           ]
         },
         {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-front-suspension",
           "title": "Front Suspension",
           "sourcePages": [
-            123
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-service-information-10",
-          "title": "Service Information",
-          "sourcePages": [
-            123
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-12-front-wheel-front-brake-2",
-          "title": "12. Front Wheel/Front Brake/",
-          "sourcePages": [
-            124
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-front-suspension-2",
-          "title": "Front Suspension",
-          "sourcePages": [
-            125
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-12-front-wheel-front-brake-3",
-          "title": "12. Front Wheel/Front Brake/",
-          "sourcePages": [
-            126
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-front-wheel",
-          "title": "Front Wheel",
-          "sourcePages": [
-            126
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-12-front-wheel-front-brake-4",
-          "title": "12. Front Wheel/Front Brake/",
-          "sourcePages": [
-            127
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-front-suspension-3",
-          "title": "Front Suspension",
-          "sourcePages": [
-            128
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-12-front-wheel-front-brake-5",
-          "title": "12. Front Wheel/Front Brake/",
-          "sourcePages": [
-            129
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-front-suspension-4",
-          "title": "Front Suspension",
-          "sourcePages": [
-            130
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-12-front-wheel-front-brake-6",
-          "title": "12. Front Wheel/Front Brake/",
-          "sourcePages": [
-            131
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-front-suspension-5",
-          "title": "Front Suspension",
-          "sourcePages": [
-            132
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-12-front-wheel-front-brake-7",
-          "title": "12. Front Wheel/Front Brake/",
-          "sourcePages": [
-            133
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-front-suspension-6",
-          "title": "Front Suspension",
-          "sourcePages": [
-            134
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-12-front-wheel-front-brake-8",
-          "title": "12. Front Wheel/Front Brake/",
-          "sourcePages": [
-            135
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-front-suspension-7",
-          "title": "Front Suspension",
-          "sourcePages": [
-            136
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-12-front-wheel-front-brake-9",
-          "title": "12. Front Wheel/Front Brake/",
-          "sourcePages": [
-            137
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-front-suspension-8",
-          "title": "Front Suspension",
-          "sourcePages": [
-            138
+            123,
+            125,
+            128,
+            130,
+            132,
+            134,
+            136,
+            138,
+            140
           ]
         },
         {
@@ -1505,27 +723,6 @@
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-12-front-wheel-front-brake-10",
-          "title": "12. Front Wheel/Front Brake/",
-          "sourcePages": [
-            139
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-front-suspension-9",
-          "title": "Front Suspension",
-          "sourcePages": [
-            140
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-12-front-wheel-front-brake-11",
-          "title": "12. Front Wheel/Front Brake/",
-          "sourcePages": [
-            141
-          ]
-        },
-        {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-front-fork",
           "title": "Front Fork",
           "sourcePages": [
@@ -1533,52 +730,120 @@
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-12-front-wheel-front-brake-12",
-          "title": "12. Front Wheel/Front Brake/",
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-rear-suspension",
+          "title": "Rear Suspension",
           "sourcePages": [
+            144,
+            146,
+            149
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-left-rear-shock-absorber",
+          "title": "Rear Shock Absorber",
+          "sourcePages": [
+            147
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kymco-super-8-50-9ee21f37-service--std-steering-controls",
+      "title": "Steering & Controls",
+      "sourcePageStart": 38,
+      "sourcePageEnd": 176,
+      "sections": [
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-throttle-operation",
+          "title": "Throttle Operation",
+          "sourcePages": [
+            38
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-handlebar-switches",
+          "title": "Handlebar Switches",
+          "sourcePages": [
+            175
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-ignition-switch",
+          "title": "Ignition Switch",
+          "sourcePages": [
+            176
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kymco-super-8-50-9ee21f37-service--std-wheels-tyres",
+      "title": "Wheels & Tyres",
+      "sourcePageStart": 45,
+      "sourcePageEnd": 148,
+      "sections": [
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-wheels-tires",
+          "title": "Wheels & Tyres Overview",
+          "sourcePages": [
+            45
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-12-front-wheel-front-brake",
+          "title": "Front Wheel / Front Brake",
+          "sourcePages": [
+            122,
+            124,
+            126,
+            127,
+            129,
+            131,
+            133,
+            135,
+            137,
+            139,
+            141,
             142
           ]
         },
         {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-front-wheel",
+          "title": "Front Wheel",
+          "sourcePages": [
+            126
+          ]
+        },
+        {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-13-rear-wheel-rear-brake",
-          "title": "13. Rear Wheel/Rear Brake/",
+          "title": "Rear Wheel / Rear Brake",
           "sourcePages": [
-            143
+            143,
+            145,
+            147,
+            148
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kymco-super-8-50-9ee21f37-service--std-brakes",
+      "title": "Brakes",
+      "sourcePageStart": 43,
+      "sourcePageEnd": 146,
+      "sections": [
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-brake-adjusting-nut",
+          "title": "Brake Adjusting Nut",
+          "sourcePages": [
+            43
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-rear-suspension",
-          "title": "Rear Suspension",
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-brake-fluid",
+          "title": "Brake Fluid",
           "sourcePages": [
-            144
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-service-information-11",
-          "title": "Service Information",
-          "sourcePages": [
-            144
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-troubleshooting-7",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            144
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-13-rear-wheel-rear-brake-2",
-          "title": "13. Rear Wheel/Rear Brake/",
-          "sourcePages": [
-            145
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-rear-suspension-2",
-          "title": "Rear Suspension",
-          "sourcePages": [
-            146
+            43
           ]
         },
         {
@@ -1587,103 +852,79 @@
           "sourcePages": [
             146
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "kymco-super-8-50-9ee21f37-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 39,
+      "sourcePageEnd": 185,
+      "sections": [
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-13-rear-wheel-rear-brake-3",
-          "title": "13. Rear Wheel/Rear Brake/",
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-spark-plug",
+          "title": "Spark Plug",
           "sourcePages": [
-            147
+            39
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-left-rear-shock-absorber",
-          "title": "Left Rear Shock Absorber",
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-ignition-timing",
+          "title": "Ignition Timing",
           "sourcePages": [
-            147
+            41
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-13-rear-wheel-rear-brake-4",
-          "title": "13. Rear Wheel/Rear Brake/",
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-headlight-aim",
+          "title": "Headlight Aim",
           "sourcePages": [
-            148
+            44
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-rear-suspension-3",
-          "title": "Rear Suspension",
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-starter-pinion",
+          "title": "Starter Pinion",
           "sourcePages": [
-            149
+            103
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-9-drive-and-driven-pulleys-7",
+          "title": "9.Drive and Driven Pulleys",
+          "sourcePages": [
+            104
           ]
         },
         {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-14-battery-charging-system",
-          "title": "14. Battery/Charging System/",
+          "title": "Battery / Charging System",
           "sourcePages": [
-            150
+            150,
+            152,
+            153,
+            155,
+            156,
+            157,
+            159
           ]
         },
         {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-a-c-generator",
-          "title": "A.C. Generator",
+          "title": "A.C. Generat",
           "sourcePages": [
-            151
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-service-information-12",
-          "title": "Service Information",
-          "sourcePages": [
-            151
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-14-battery-charging-system-2",
-          "title": "14. Battery/Charging System/",
-          "sourcePages": [
-            152
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-troubleshooting-8",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            152
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-14-battery-charging-system-3",
-          "title": "14. Battery/Charging System/",
-          "sourcePages": [
-            153
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-a-c-generator-2",
-          "title": "A.C. Generator",
-          "sourcePages": [
-            154
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-14-battery-charging-system-4",
-          "title": "14. Battery/Charging System/",
-          "sourcePages": [
-            155
+            151,
+            154,
+            156,
+            158,
+            160
           ]
         },
         {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-regulator-rectifier",
-          "title": "Regulator/Rectifier",
+          "title": "Regulator / Rectifier",
           "sourcePages": [
             155
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-14-battery-charging-system-5",
-          "title": "14. Battery/Charging System/",
-          "sourcePages": [
-            156
           ]
         },
         {
@@ -1694,27 +935,6 @@
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-a-c-generator-3",
-          "title": "A.C. Generator",
-          "sourcePages": [
-            156
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-14-battery-charging-system-6",
-          "title": "14. Battery/Charging System/",
-          "sourcePages": [
-            157
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-a-c-generator-4",
-          "title": "A.C. Generator",
-          "sourcePages": [
-            158
-          ]
-        },
-        {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-a-c-gnerator-installation",
           "title": "A.C. Gnerator Installation",
           "sourcePages": [
@@ -1722,73 +942,19 @@
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-14-battery-charging-system-7",
-          "title": "14. Battery/Charging System/",
-          "sourcePages": [
-            159
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-a-c-generator-5",
-          "title": "A.C. Generator",
-          "sourcePages": [
-            160
-          ]
-        },
-        {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-15-ignition-system-15",
-          "title": "15. Ignition System 15",
+          "title": "Ignition System",
           "sourcePages": [
-            161
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-29",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            162
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-service-information-13",
-          "title": "Service Information",
-          "sourcePages": [
-            162
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-15-ignition-system",
-          "title": "15. Ignition System",
-          "sourcePages": [
-            163
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-30",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            164
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-cdi-unit-inspection",
-          "title": "CDI Unit Inspection",
-          "sourcePages": [
-            164
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-15-ignition-system-2",
-          "title": "15. Ignition System",
-          "sourcePages": [
-            165
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-31",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            166
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            182,
+            183,
+            184,
+            185
           ]
         },
         {
@@ -1800,58 +966,21 @@
         },
         {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-16-starting-system",
-          "title": "16. Starting System",
+          "title": "Starting System",
           "sourcePages": [
-            167
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-32",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            168
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-service-information-14",
-          "title": "Service Information",
-          "sourcePages": [
-            168
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-troubleshooting-9",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            168
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-16-starting-system-2",
-          "title": "16. Starting System",
-          "sourcePages": [
-            169
+            167,
+            168,
+            169,
+            170,
+            171,
+            172
           ]
         },
         {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-starter-motor",
-          "title": "Starter Motor",
+          "title": "Starter Mot",
           "sourcePages": [
             169
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-16-starting-system-3",
-          "title": "16. Starting System",
-          "sourcePages": [
-            170
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-33",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            171
           ]
         },
         {
@@ -1862,38 +991,15 @@
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-16-starting-system-4",
-          "title": "16. Starting System",
-          "sourcePages": [
-            172
-          ]
-        },
-        {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-17-lights-instruments-switches",
-          "title": "17. Lights/Instruments/Switches",
+          "title": "Lights / Instruments / Switches",
           "sourcePages": [
-            173
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-service-information-15",
-          "title": "Service Information",
-          "sourcePages": [
-            173
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-troubleshooting-10",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            173
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-17-lights-instruments-switches-2",
-          "title": "17. Lights/Instruments/Switches",
-          "sourcePages": [
-            174
+            173,
+            174,
+            175,
+            176,
+            177,
+            178
           ]
         },
         {
@@ -1904,164 +1010,35 @@
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-17-lights-instruments-switches-3",
-          "title": "17. Lights/Instruments/Switches",
-          "sourcePages": [
-            175
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-handlebar-switches",
-          "title": "Handlebar Switches",
-          "sourcePages": [
-            175
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-17-lights-instruments-switches-4",
-          "title": "17. Lights/Instruments/Switches",
-          "sourcePages": [
-            176
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-ignition-switch",
-          "title": "Ignition Switch",
-          "sourcePages": [
-            176
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-17-lights-instruments-switches-5",
-          "title": "17. Lights/Instruments/Switches",
-          "sourcePages": [
-            177
-          ]
-        },
-        {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-instruments",
           "title": "Instruments",
           "sourcePages": [
             177
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "kymco-super-8-50-9ee21f37-service--std-troubleshooting",
+      "title": "Troubleshooting",
+      "sourcePageStart": 48,
+      "sourcePageEnd": 180,
+      "sections": [
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-17-lights-instruments-switches-6",
-          "title": "17. Lights/Instruments/Switches",
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-troubleshooting",
+          "title": "Troubleshooting Overview",
           "sourcePages": [
-            178
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-18-evaporative-exhaust-emission",
-          "title": "18. Evaporative/Exhaust Emission",
-          "sourcePages": [
-            179
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-exhaust-emission-control-system-diagram",
-          "title": "Exhaust Emission Control System Diagram",
-          "sourcePages": [
-            179
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-18-evaporative-exhaust-emission-2",
-          "title": "18. Evaporative/Exhaust Emission",
-          "sourcePages": [
+            48,
+            78,
+            88,
+            96,
+            110,
+            116,
+            144,
+            152,
+            168,
+            173,
             180
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-exhaust-emission-control-system",
-          "title": "Exhaust Emission Control System",
-          "sourcePages": [
-            180
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-service-information-16",
-          "title": "Service Information",
-          "sourcePages": [
-            180
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-troubleshooting-11",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            180
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-18-evaporative-exhaust-emission-3",
-          "title": "18. Evaporative/Exhaust Emission",
-          "sourcePages": [
-            181
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-18-ignition-system",
-          "title": "18. Ignition System",
-          "sourcePages": [
-            182
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-secondary-air-cleaner",
-          "title": "Secondary Air Cleaner",
-          "sourcePages": [
-            182
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-18-ignition-system-2",
-          "title": "18. Ignition System",
-          "sourcePages": [
-            183
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-super8-50-34",
-          "title": "SUPER8 50",
-          "sourcePages": [
-            184
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-reed-valve",
-          "title": "Reed Valve",
-          "sourcePages": [
-            184
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-18-ignition-system-3",
-          "title": "18. Ignition System",
-          "sourcePages": [
-            185
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-exhaust-muffler",
-          "title": "Exhaust Muffler",
-          "sourcePages": [
-            185
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-18-ignition-system-4",
-          "title": "18. Ignition System",
-          "sourcePages": [
-            186
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-exhaust-emission-related-system-inspection",
-          "title": "Exhaust Emission Related System Inspection",
-          "sourcePages": [
-            186
           ]
         }
       ]
@@ -2073,10 +1050,31 @@
       "topics": [
         {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-1-general-information-specifications",
-          "title": "1. General Information Specifications",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
+          "title": "General Information Specifications",
+          "chapter": "General Information",
           "sourcePages": [
             3
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-nuts-bolts-fasteners",
+          "title": "Nuts / Bolts / Fasteners",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Torque & Tightening",
+      "topics": [
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-nuts-bolts-fasteners",
+          "title": "Nuts / Bolts / Fasteners",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            45
           ]
         }
       ]
@@ -2085,25 +1083,25 @@
       "label": "Fluids & Consumables",
       "topics": [
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-brake-fluid",
-          "title": "Brake Fluid",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
-          "sourcePages": [
-            43
-          ]
-        },
-        {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-oil-pump",
           "title": "Oil Pump",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             50
           ]
         },
         {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-brake-fluid",
+          "title": "Brake Fluid",
+          "chapter": "Brakes",
+          "sourcePages": [
+            43
+          ]
+        },
+        {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-a-c-generator-charging-coil",
           "title": "A.C. Generator Charging Coil",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
+          "chapter": "Electrical System",
           "sourcePages": [
             156
           ]
@@ -2111,7 +1109,7 @@
         {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-pulser-coil",
           "title": "Pulser Coil",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
+          "chapter": "Electrical System",
           "sourcePages": [
             166
           ]
@@ -2123,98 +1121,52 @@
       "topics": [
         {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-3-inspection-adjustment-3",
-          "title": "3. Inspection/Adjustment 3",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
+          "title": "Inspection / Adjustment 3",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             35
           ]
         },
         {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-3-inspection-adjustment",
-          "title": "3. Inspection/Adjustment",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
+          "title": "Inspection / Adjustment",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            36
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-3-inspection-adjustment-2",
-          "title": "3. Inspection/Adjustment",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
-          "sourcePages": [
-            38
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-3-inspection-adjustment-4",
-          "title": "3. Inspection/Adjustment",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
-          "sourcePages": [
-            39
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-3-inspection-adjustment-5",
-          "title": "3. Inspection/Adjustment",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
-          "sourcePages": [
-            40
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-3-inspection-adjustment-6",
-          "title": "3. Inspection/Adjustment",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
-          "sourcePages": [
-            41
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-3-inspection-adjustment-7",
-          "title": "3. Inspection/Adjustment",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
-          "sourcePages": [
-            42
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-3-inspection-adjustment-8",
-          "title": "3. Inspection/Adjustment",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
-          "sourcePages": [
-            43
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-3-inspection-adjustment-9",
-          "title": "3. Inspection/Adjustment",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
-          "sourcePages": [
-            44
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-3-inspection-adjustment-10",
-          "title": "3. Inspection/Adjustment",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
-          "sourcePages": [
-            45
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-3-inspection-adjustment-11",
-          "title": "3. Inspection/Adjustment",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
-          "sourcePages": [
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
             46
           ]
         },
         {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-inspection",
-          "title": "Inspection",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-cdi-unit-inspection",
+          "title": "CDI Unit Inspection",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            51
+            164
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-exhaust-emission-related-system-inspection",
+          "title": "Exhaust Emission Related System Inspection",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            186
+          ]
+        },
+        {
+          "id": "kymco-super-8-50-9ee21f37-service--ch01-final-reduction-inspection",
+          "title": "Final Reduction Inspection",
+          "chapter": "Transmission, Clutch & Final Drive",
+          "sourcePages": [
+            111
           ]
         }
       ]
@@ -2224,89 +1176,19 @@
       "topics": [
         {
           "id": "kymco-super-8-50-9ee21f37-service--ch01-troubleshooting",
-          "title": "Troubleshooting",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
+          "title": "Troubleshooting Overview",
+          "chapter": "Troubleshooting",
           "sourcePages": [
-            48
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-troubleshooting-2",
-          "title": "Troubleshooting",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
-          "sourcePages": [
-            78
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-troubleshooting-3",
-          "title": "Troubleshooting",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
-          "sourcePages": [
-            88
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-troubleshooting-4",
-          "title": "Troubleshooting",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
-          "sourcePages": [
-            96
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-troubleshooting-5",
-          "title": "Troubleshooting",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
-          "sourcePages": [
-            110
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-troubleshooting-6",
-          "title": "Troubleshooting",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
-          "sourcePages": [
-            116
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-troubleshooting-7",
-          "title": "Troubleshooting",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
-          "sourcePages": [
-            144
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-troubleshooting-8",
-          "title": "Troubleshooting",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
-          "sourcePages": [
-            152
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-troubleshooting-9",
-          "title": "Troubleshooting",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
-          "sourcePages": [
-            168
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-troubleshooting-10",
-          "title": "Troubleshooting",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
-          "sourcePages": [
-            173
-          ]
-        },
-        {
-          "id": "kymco-super-8-50-9ee21f37-service--ch01-troubleshooting-11",
-          "title": "Troubleshooting",
-          "chapter": "Kymco_Super_8_50_Service_Manual",
-          "sourcePages": [
+            48,
+            78,
+            88,
+            96,
+            110,
+            116,
+            144,
+            152,
+            168,
+            173,
             180
           ]
         }
@@ -2314,13 +1196,14 @@
     }
   ],
   "stats": {
-    "chapters": 1,
-    "sections": 292,
+    "chapters": 15,
+    "sections": 107,
     "pages": 186,
     "figures": 440,
     "tables": 33,
     "words": 19586
   },
   "generatedAt": "2026-12-02T23:32:51",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

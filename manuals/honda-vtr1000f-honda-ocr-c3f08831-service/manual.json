@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--front-matter",
+      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
-      "sourcePageEnd": 30,
+      "sourcePageEnd": 360,
       "sections": [
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch00-front-matter",
-          "title": "Front Matter",
+          "title": "Front Matter Overview",
           "sourcePages": [
             4
           ]
@@ -33,17 +33,13 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch00-general-information",
-          "title": "General Information",
-          "sourcePages": [
-            6
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch00-model-identification",
           "title": "Model Identification",
           "sourcePages": [
-            6
+            6,
+            341,
+            359,
+            360
           ]
         },
         {
@@ -59,16 +55,18 @@
           "title": "General Information",
           "sourcePages": [
             9,
-            10
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch00-general-information-3",
-          "title": "General Information",
-          "sourcePages": [
+            10,
             11,
             12,
-            13
+            13,
+            15,
+            16,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
           ]
         },
         {
@@ -76,20 +74,6 @@
           "title": "Torque Values",
           "sourcePages": [
             14
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch00-general-information-4",
-          "title": "General Information",
-          "sourcePages": [
-            15
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch00-general-information-5",
-          "title": "General Information",
-          "sourcePages": [
-            16
           ]
         },
         {
@@ -116,114 +100,62 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch00-general-information-6",
-          "title": "General Information",
-          "sourcePages": [
-            22
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch00-general-information-7",
-          "title": "General Information",
-          "sourcePages": [
-            23,
-            24
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch00-general-information-8",
-          "title": "General Information",
-          "sourcePages": [
-            25,
-            26,
-            27
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch00-emission-control-systems",
           "title": "Emission Control Systems",
           "sourcePages": [
             28,
-            29
+            29,
+            340
           ]
         }
       ]
     },
     {
-      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch01",
-      "title": "2. Frame/Body Panels/Exhaust System",
-      "sourcePageStart": 30,
-      "sourcePageEnd": 36,
+      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--std-specifications",
+      "title": "Specifications & Torque Data",
+      "sourcePageStart": 342,
+      "sourcePageEnd": 370,
       "sections": [
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch01-2-frame-body-panels-exhaust-system",
-          "title": "2. Frame/Body Panels/Exhaust System",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch22-specifications",
+          "title": "Specifications",
           "sourcePages": [
-            30
+            342,
+            343,
+            344,
+            345,
+            346,
+            347,
+            348,
+            361,
+            362,
+            363,
+            364,
+            365,
+            366,
+            367,
+            368,
+            369
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch01-service-information",
-          "title": "Service Information",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-vtr1000f-1-addendum",
+          "title": "VTR1000F (1) Addendum",
           "sourcePages": [
-            30
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch01-troubleshooting",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            30,
-            31
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch01-front-fairing",
-          "title": "Front Fairing",
-          "sourcePages": [
-            32
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch01-engine-under-cover",
-          "title": "Engine Under Cover",
-          "sourcePages": [
-            33
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch01-fuel-tank",
-          "title": "Fuel Tank",
-          "sourcePages": [
-            33
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch01-frame-body-panels-exhaust-system",
-          "title": "Frame/Body Panels/Exhaust System",
-          "sourcePages": [
-            34
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch01-removal",
-          "title": "Removal",
-          "sourcePages": [
-            34,
-            35
+            370
           ]
         }
       ]
     },
     {
-      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02",
-      "title": "3. Maintenance",
+      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
       "sourcePageStart": 36,
-      "sourcePageEnd": 62,
+      "sourcePageEnd": 385,
       "sections": [
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-overview",
-          "title": "Overview",
+          "title": "Maintenance & Periodic Checks Overview",
           "sourcePages": [
             36
           ]
@@ -232,14 +164,26 @@
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-maintenance",
           "title": "Maintenance",
           "sourcePages": [
-            37
+            37,
+            40,
+            41,
+            43,
+            44,
+            46,
+            47,
+            49,
+            52,
+            54,
+            56,
+            60
           ]
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-maintenance-schedule",
           "title": "Maintenance Schedule",
           "sourcePages": [
-            38
+            38,
+            380
           ]
         },
         {
@@ -257,24 +201,10 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-maintenance-2",
-          "title": "Maintenance",
-          "sourcePages": [
-            40
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-carburetor-choke",
-          "title": "Carburetor Choke",
+          "title": "Carburettor Choke",
           "sourcePages": [
             40
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-maintenance-3",
-          "title": "Maintenance",
-          "sourcePages": [
-            41
           ]
         },
         {
@@ -285,39 +215,10 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-maintenance-4",
-          "title": "Maintenance",
-          "sourcePages": [
-            43
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-adjustment",
-          "title": "Adjustment",
-          "sourcePages": [
-            43
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-maintenance-5",
-          "title": "Maintenance",
-          "sourcePages": [
-            44
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-engine-oil",
           "title": "Engine Oil",
           "sourcePages": [
             45
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-maintenance-6",
-          "title": "Maintenance",
-          "sourcePages": [
-            46,
-            47
           ]
         },
         {
@@ -342,13 +243,6 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-maintenance-7",
-          "title": "Maintenance",
-          "sourcePages": [
-            49
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-secondary-air-supply-system",
           "title": "Secondary Air Supply System",
           "sourcePages": [
@@ -365,13 +259,6 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-maintenance-8",
-          "title": "Maintenance",
-          "sourcePages": [
-            52
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-drive-chain-slider",
           "title": "Drive Chain Slider",
           "sourcePages": [
@@ -383,13 +270,6 @@
           "title": "Brake Fluid",
           "sourcePages": [
             53
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-maintenance-9",
-          "title": "Maintenance",
-          "sourcePages": [
-            54
           ]
         },
         {
@@ -428,13 +308,6 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-maintenance-10",
-          "title": "Maintenance",
-          "sourcePages": [
-            56
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-clutch-system",
           "title": "Clutch System",
           "sourcePages": [
@@ -457,7 +330,7 @@
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-side-stand",
-          "title": "Side Stand",
+          "title": "Side St",
           "sourcePages": [
             57
           ]
@@ -471,39 +344,233 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-maintenance-11",
-          "title": "Maintenance",
-          "sourcePages": [
-            60
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-steering-head-bearings",
           "title": "Steering Head Bearings",
           "sourcePages": [
             60,
             61
           ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-power-ground-line-inspection",
+          "title": "Power / Ground Line Inspection",
+          "sourcePages": [
+            385
+          ]
         }
       ]
     },
     {
-      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch03",
-      "title": "4. Lubrication System",
-      "sourcePageStart": 62,
-      "sourcePageEnd": 75,
+      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 112,
+      "sourcePageEnd": 207,
       "sections": [
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch03-4-lubrication-system",
-          "title": "4. Lubrication System",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch06-7-engine-removal-installation",
+          "title": "Engine Removal / Installation",
           "sourcePages": [
-            62
+            112,
+            113,
+            121,
+            122,
+            123,
+            124
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch03-service-information",
-          "title": "Service Information",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch06-engine-removal",
+          "title": "Engine Removal",
           "sourcePages": [
+            114
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch06-engine-removal-lnslalla-lion",
+          "title": "Engine Removal / Lnslalla Lion",
+          "sourcePages": [
+            115,
+            116,
+            117
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch06-engine-installation",
+          "title": "Engine Installation",
+          "sourcePages": [
+            118,
+            119,
+            120
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-8-cylinder-head-valve",
+          "title": "Cylinder Head / Valve",
+          "sourcePages": [
+            125,
+            132,
+            138,
+            139,
+            140,
+            142,
+            144,
+            145,
+            146,
+            148,
+            149
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-troubleshooting",
+          "title": "Troubleshooting",
+          "sourcePages": [
+            126,
+            196
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-cylinder-compression",
+          "title": "Cylinder Compression",
+          "sourcePages": [
+            127
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-cyunderheadcoverremoval",
+          "title": "Cyunderheadcoverremoval",
+          "sourcePages": [
+            127
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-camshaft-removal",
+          "title": "Camshaft Removal",
+          "sourcePages": [
+            128,
+            129,
+            130
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-cylinder-head-removal",
+          "title": "Cylinder Head Removal",
+          "sourcePages": [
+            131
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-cylinder-head-disassembly",
+          "title": "Cylinder Head Disassembly",
+          "sourcePages": [
+            132,
+            133
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-cyunder-head-valve",
+          "title": "Cyunder Head / Valve",
+          "sourcePages": [
+            134,
+            135,
+            136
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-valve-seat-inspection-refacing",
+          "title": "Valve Seat Inspection / Refacing",
+          "sourcePages": [
+            137
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-cylinder-head-installation",
+          "title": "Cylinder Head Installation",
+          "sourcePages": [
+            141
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-camshaft-installation",
+          "title": "Camshaft Installation",
+          "sourcePages": [
+            143
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-cylinder-head-cover-installation",
+          "title": "Cylinder Head Cover Installation",
+          "sourcePages": [
+            147
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-clutch-gearshift-linkage",
+          "title": "Clutch / Gearshift Linkage",
+          "sourcePages": [
+            150
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch11-12-crankshaft-piston-cylinder",
+          "title": "Crankshaft / Piston / Cylinder",
+          "sourcePages": [
+            195
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch11-crankshaft",
+          "title": "Crankshaft",
+          "sourcePages": [
+            197
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch11-main-journal-bearing",
+          "title": "Main Journal Bearing",
+          "sourcePages": [
+            198,
+            199
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch11-crankpin-bearing",
+          "title": "Crankpin Bearing",
+          "sourcePages": [
+            200,
+            201
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch11-piston-cylinder",
+          "title": "Piston / Cylinder",
+          "sourcePages": [
+            202,
+            203,
+            204,
+            205,
+            206
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch11-front-wheel-suspension-steering",
+          "title": "Front Wheel / Suspension / Steering",
+          "sourcePages": [
+            207
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
+      "sourcePageStart": 62,
+      "sourcePageEnd": 325,
+      "sections": [
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch03-4-lubrication-system",
+          "title": "Lubrication System",
+          "sourcePages": [
+            62,
             63
           ]
         },
@@ -522,15 +589,8 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch03-lubrication-system",
-          "title": "Lubrication System",
-          "sourcePages": [
-            66
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch03-oil-strainer-pressure-relief-valve",
-          "title": "Oil Strainer/Pressure Relief Valve",
+          "title": "Oil Strainer / Pressure Relief Valve",
           "sourcePages": [
             66
           ]
@@ -569,25 +629,120 @@
             73,
             74
           ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-oil-pressure-indicator",
+          "title": "Oil Pressure Indicat",
+          "sourcePages": [
+            325
+          ]
         }
       ]
     },
     {
-      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch04",
-      "title": "5. Fuel System",
-      "sourcePageStart": 75,
-      "sourcePageEnd": 96,
+      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--std-cooling-system",
+      "title": "Cooling System",
+      "sourcePageStart": 96,
+      "sourcePageEnd": 324,
       "sections": [
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch04-5-fuel-system",
-          "title": "5. Fuel System",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch05-6-cooling-system",
+          "title": "Cooling System Overview",
           "sourcePages": [
-            75
+            96,
+            100,
+            103,
+            106,
+            107,
+            108,
+            109,
+            110
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch04-service-information",
-          "title": "Service Information",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch05-troubleshooting",
+          "title": "Troubleshooting",
+          "sourcePages": [
+            97,
+            98
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch05-coolant-replacement",
+          "title": "Coolant Replacement",
+          "sourcePages": [
+            99
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch05-radiator-cooling-fan",
+          "title": "Radiator / Cooling Fan",
+          "sourcePages": [
+            101,
+            102
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch05-radiator-reserve-tank",
+          "title": "Radiator Reserve Tank",
+          "sourcePages": [
+            104
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch05-removal-installation",
+          "title": "Removal / Installation",
+          "sourcePages": [
+            104
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch05-thermostat",
+          "title": "Thermostat",
+          "sourcePages": [
+            105
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch05-engine-removal-inslalla-lion",
+          "title": "Engine Removal / Installation",
+          "sourcePages": [
+            111
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch16-engine-coolant-temperature-ect-sensor",
+          "title": "Engine Coolant Temperature (Ect) Sens",
+          "sourcePages": [
+            300,
+            301
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-coolant-temperature-gauge-thermosensor",
+          "title": "Coolant Temperature Gauge / Thermosens",
+          "sourcePages": [
+            322
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-cooling-fan-motor-switch",
+          "title": "Cooling Fan Motor Switch",
+          "sourcePages": [
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
+      "sourcePageStart": 75,
+      "sourcePageEnd": 384,
+      "sections": [
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch04-5-fuel-system",
+          "title": "Fuel System",
           "sourcePages": [
             75,
             76
@@ -604,19 +759,20 @@
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch04-air-cleaner-housing",
           "title": "Air Cleaner Housing",
           "sourcePages": [
-            78
+            78,
+            381
           ]
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch04-carburetor-removal",
-          "title": "Carburetor Removal",
+          "title": "Carburettor Removal",
           "sourcePages": [
             79
           ]
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch04-carburetor-separation",
-          "title": "Carburetor Separation",
+          "title": "Carburettor Separation",
           "sourcePages": [
             80
           ]
@@ -625,27 +781,24 @@
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch04-fuelsvstem",
           "title": "Fuelsvstem",
           "sourcePages": [
-            81
+            81,
+            82,
+            83,
+            89,
+            94,
+            95
           ]
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch04-carburetor-disassembl-v-iinspection",
-          "title": "Carburetor Disassembl V Iinspection",
+          "title": "Carburettor Disassembl V Iinspection",
           "sourcePages": [
             81
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch04-fuelsvstem-2",
-          "title": "Fuelsvstem",
-          "sourcePages": [
-            82,
-            83
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch04-carburetor-assembl-v",
-          "title": "Carburetor Assembl V",
+          "title": "Carburettor Assembl V",
           "sourcePages": [
             84,
             85
@@ -667,22 +820,15 @@
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch04-carburetor-combination",
-          "title": "Carburetor Combination",
+          "title": "Carburettor Combination",
           "sourcePages": [
             87,
             88
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch04-fuelsvstem-3",
-          "title": "Fuelsvstem",
-          "sourcePages": [
-            89
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch04-carburetor-installation",
-          "title": "Carburetor Installation",
+          "title": "Carburettor Installation",
           "sourcePages": [
             90
           ]
@@ -698,364 +844,61 @@
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch04-pilot-screw-adjustment",
           "title": "Pilot Screw Adjustment",
           "sourcePages": [
-            92
+            92,
+            357,
+            384
           ]
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch04-secondary-air-supply-system-sw-ar-iig-type-only",
-          "title": "SECONDARY AIR SUPPLY SYSTEM (SW, AR, IIG type only)",
+          "title": "Secondary Air Supply System (Sw, Ar, Iig Type Only)",
           "sourcePages": [
             93
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch04-fuelsvstem-4",
-          "title": "Fuelsvstem",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-carburetor",
+          "title": "Carburett",
           "sourcePages": [
-            94,
-            95
+            382,
+            383
           ]
         }
       ]
     },
     {
-      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch05",
-      "title": "6. Cooling System",
-      "sourcePageStart": 96,
-      "sourcePageEnd": 112,
-      "sections": [
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch05-6-cooling-system",
-          "title": "6. Cooling System",
-          "sourcePages": [
-            96
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch05-service-information",
-          "title": "Service Information",
-          "sourcePages": [
-            96
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch05-troubleshooting",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            97,
-            98
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch05-coolant-replacement",
-          "title": "Coolant Replacement",
-          "sourcePages": [
-            99
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch05-cooling-system",
-          "title": "Cooling System",
-          "sourcePages": [
-            100
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch05-radiator-cooling-fan",
-          "title": "Radiator/Cooling Fan",
-          "sourcePages": [
-            101,
-            102
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch05-cooling-system-2",
-          "title": "Cooling System",
-          "sourcePages": [
-            103
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch05-radiator-reserve-tank",
-          "title": "Radiator Reserve Tank",
-          "sourcePages": [
-            104
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch05-removal-installation",
-          "title": "Removal/Installation",
-          "sourcePages": [
-            104
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch05-thermostat",
-          "title": "Thermostat",
-          "sourcePages": [
-            105
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch05-cooling-system-3",
-          "title": "Cooling System",
-          "sourcePages": [
-            106,
-            107,
-            108,
-            109,
-            110
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch05-engine-removal-inslalla-lion",
-          "title": "ENGINE REMOVAL/INSlALLA liON",
-          "sourcePages": [
-            111
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch06",
-      "title": "7. Engine Removal/Installation",
-      "sourcePageStart": 112,
-      "sourcePageEnd": 125,
-      "sections": [
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch06-7-engine-removal-installation",
-          "title": "7. Engine Removal/Installation",
-          "sourcePages": [
-            112
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch06-service-information",
-          "title": "Service Information",
-          "sourcePages": [
-            112
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch06-engine-removal-installation",
-          "title": "Engine Removal/Installation",
-          "sourcePages": [
-            113
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch06-engine-removal",
-          "title": "Engine Removal",
-          "sourcePages": [
-            114
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch06-engine-removal-lnslalla-lion",
-          "title": "ENGINE REMOVAL/lNSlALLA liON",
-          "sourcePages": [
-            115,
-            116,
-            117
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch06-engine-installation",
-          "title": "Engine Installation",
-          "sourcePages": [
-            118,
-            119,
-            120
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch06-engine-removal-installation-2",
-          "title": "Engine Removal/Installation",
-          "sourcePages": [
-            121,
-            122,
-            123,
-            124
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07",
-      "title": "8. Cylinder Head/Valve",
-      "sourcePageStart": 125,
-      "sourcePageEnd": 151,
-      "sections": [
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-8-cylinder-head-valve",
-          "title": "8. Cylinder Head/Valve",
-          "sourcePages": [
-            125
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-service-information",
-          "title": "Service Information",
-          "sourcePages": [
-            125
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-troubleshooting",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            126
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-cylinder-compression",
-          "title": "Cylinder Compression",
-          "sourcePages": [
-            127
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-cyunderheadcoverremoval",
-          "title": "Cyunderheadcoverremoval",
-          "sourcePages": [
-            127
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-camshaft-removal",
-          "title": "Camshaft Removal",
-          "sourcePages": [
-            128,
-            129,
-            130
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-cylinder-head-removal",
-          "title": "Cylinder Head Removal",
-          "sourcePages": [
-            131
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-cylinder-head-valve",
-          "title": "Cylinder Head/Valve",
-          "sourcePages": [
-            132
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-cylinder-head-disassembly",
-          "title": "Cylinder Head Disassembly",
-          "sourcePages": [
-            132,
-            133
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-cyunder-head-valve",
-          "title": "Cyunder Head/Valve",
-          "sourcePages": [
-            134,
-            135,
-            136
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-valve-seat-inspection-refacing",
-          "title": "Valve Seat Inspection/Refacing",
-          "sourcePages": [
-            137
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-cylinder-head-valve-2",
-          "title": "Cylinder Head/Valve",
-          "sourcePages": [
-            138,
-            139,
-            140
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-cylinder-head-installation",
-          "title": "Cylinder Head Installation",
-          "sourcePages": [
-            141
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-cylinder-head-valve-3",
-          "title": "Cylinder Head/Valve",
-          "sourcePages": [
-            142
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-camshaft-installation",
-          "title": "Camshaft Installation",
-          "sourcePages": [
-            143
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-cylinder-head-valve-4",
-          "title": "Cylinder Head/Valve",
-          "sourcePages": [
-            144,
-            145,
-            146
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-cylinder-head-cover-installation",
-          "title": "Cylinder Head Cover Installation",
-          "sourcePages": [
-            147
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-cylinder-head-valve-5",
-          "title": "Cylinder Head/Valve",
-          "sourcePages": [
-            148,
-            149
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-clutch-gearshift-linkage",
-          "title": "Clutch/Gearshift Linkage",
-          "sourcePages": [
-            150
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch08",
-      "title": "9. Clutch/Gearshift Linkage",
+      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
       "sourcePageStart": 151,
-      "sourcePageEnd": 175,
+      "sourcePageEnd": 312,
       "sections": [
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch08-9-clutch-gearshift-linkage",
-          "title": "9. Clutch/Gearshift Linkage",
+          "title": "Clutch / Gearshift Linkage",
           "sourcePages": [
-            151
+            151,
+            153,
+            155,
+            157,
+            158,
+            159,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            172
           ]
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch08-clutch-gearshift-linkage-service-information",
-          "title": "Clutch/Gearshift Linkage Service Information",
+          "title": "Clutch / Gearshift Linkage Service Information",
           "sourcePages": [
             152
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch08-clutch-gearshift-linkage",
-          "title": "Clutch/Gearshift Linkage",
-          "sourcePages": [
-            153
           ]
         },
         {
@@ -1063,13 +906,6 @@
           "title": "Clutch Fluid Replacement I Air Bleeding",
           "sourcePages": [
             154
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch08-clutch-gearshift-linkage-2",
-          "title": "Clutch/Gearshift Linkage",
-          "sourcePages": [
-            155
           ]
         },
         {
@@ -1081,71 +917,10 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch08-clutch-gearshift-linkage-3",
-          "title": "Clutch/Gearshift Linkage",
-          "sourcePages": [
-            157
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch08-assembly",
-          "title": "Assembly",
-          "sourcePages": [
-            157
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch08-clutch-gearshift-linkage-4",
-          "title": "Clutch/Gearshift Linkage",
-          "sourcePages": [
-            158,
-            159
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch08-clutch-slave-cylinder",
           "title": "Clutch Slave Cylinder",
           "sourcePages": [
             160
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch08-clutch-gearshift-linkage-5",
-          "title": "Clutch/Gearshift Linkage",
-          "sourcePages": [
-            161
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch08-disassembly",
-          "title": "Disassembly",
-          "sourcePages": [
-            162
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch08-clutch-gearshift-linkage-6",
-          "title": "Clutch/Gearshift Linkage",
-          "sourcePages": [
-            163,
-            164,
-            165,
-            166
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch08-assembly-2",
-          "title": "Assembly",
-          "sourcePages": [
-            167,
-            168
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch08-clutch-gearshift-linkage-7",
-          "title": "Clutch/Gearshift Linkage",
-          "sourcePages": [
-            169
           ]
         },
         {
@@ -1157,22 +932,8 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch08-clutch-gearshift-linkage-8",
-          "title": "Clutch/Gearshift Linkage",
-          "sourcePages": [
-            172
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch08-primary-drive-gear",
           "title": "Primary Drive Gear",
-          "sourcePages": [
-            172
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch08-removal",
-          "title": "Removal",
           "sourcePages": [
             172,
             173
@@ -1182,27 +943,15 @@
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch08-al-ternatoristarter-clutch",
           "title": "Al Ternatoristarter Clutch",
           "sourcePages": [
-            174
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch09",
-      "title": "10. Alternator/Starter Clutch",
-      "sourcePageStart": 175,
-      "sourcePageEnd": 183,
-      "sections": [
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch09-10-al-ternatoristarter-cluch",
-          "title": "10. Al Ternatoristarter Cluch",
-          "sourcePages": [
-            175
+            174,
+            179,
+            180,
+            181
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch09-service-information",
-          "title": "Service Information",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch09-10-al-ternatoristarter-cluch",
+          "title": "Al Ternatoristarter Cluch",
           "sourcePages": [
             175
           ]
@@ -1216,16 +965,9 @@
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch09-alternator-starter-clutch-alternator-stator",
-          "title": "Alternator/Starter Clutch Alternator Stator",
+          "title": "Alternator / Starter Clutch Alternator Stat",
           "sourcePages": [
             176
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch09-al-ternatoristarter-clutch",
-          "title": "Al Ternatoristarter Clutch",
-          "sourcePages": [
-            177
           ]
         },
         {
@@ -1237,7 +979,7 @@
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch09-al-ternatoristarter-clutch-fl-vwheel-removal",
-          "title": "AL TERNATORISTARTER CLUTCH Fl VWHEEL REMOVAL",
+          "title": "Al Ternatoristarter Clutch FL Vwheel Removal",
           "sourcePages": [
             178
           ]
@@ -1250,41 +992,6 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch09-removal",
-          "title": "Removal",
-          "sourcePages": [
-            178
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch09-al-ternatoristarter-clutch-2",
-          "title": "Al Ternatoristarter Clutch",
-          "sourcePages": [
-            179
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch09-inspection",
-          "title": "Inspection",
-          "sourcePages": [
-            179
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch09-installation",
-          "title": "Installation",
-          "sourcePages": [
-            179
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch09-al-ternatoristarter-clutch-3",
-          "title": "Al Ternatoristarter Clutch",
-          "sourcePages": [
-            180
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch09-starter-reduction-gear",
           "title": "Starter Reduction Gear",
           "sourcePages": [
@@ -1292,51 +999,25 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch09-al-ternatoristarter-clutch-4",
-          "title": "Al Ternatoristarter Clutch",
-          "sourcePages": [
-            181
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch09-flywheel-installation",
-          "title": "Flywheel Installation",
+          "title": "Wheel Installation",
           "sourcePages": [
             181
           ]
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch09-crankcase-transmission",
-          "title": "Crankcase/Transmission",
+          "title": "Crankcase / Transmission",
           "sourcePages": [
-            182
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch10",
-      "title": "11. Crankcase/Transmission",
-      "sourcePageStart": 183,
-      "sourcePageEnd": 195,
-      "sections": [
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch10-11-crankcase-transmission",
-          "title": "11. Crankcase/Transmission",
-          "sourcePages": [
-            183
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch10-service-information",
-          "title": "Service Information",
-          "sourcePages": [
-            183
+            182,
+            183,
+            190,
+            191
           ]
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch10-crankcase-transmission-troubleshooting",
-          "title": "Crankcase/Transmission Troubleshooting",
+          "title": "Crankcase / Transmission Troubleshooting",
           "sourcePages": [
             184
           ]
@@ -1350,7 +1031,7 @@
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch10-shift-fork-shift-drum",
-          "title": "Shift Fork/Shift Drum",
+          "title": "Shift Fork / Shift Drum",
           "sourcePages": [
             186,
             187
@@ -1365,105 +1046,145 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch10-crankcase-transmission",
-          "title": "Crankcase/Transmission",
-          "sourcePages": [
-            190,
-            191
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch10-crankcase-assembl-v",
-          "title": "CRANKCASE ASSEMBl V",
+          "title": "Crankcase Assembl V",
           "sourcePages": [
             192,
             193,
             194
           ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch17-18-electric-starter",
+          "title": "Electric Starter",
+          "sourcePages": [
+            302,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch17-electric-starter-troubleshooting",
+          "title": "Electric Starter Troubleshooting",
+          "sourcePages": [
+            303
+          ]
         }
       ]
     },
     {
-      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch11",
-      "title": "12. Crankshaft/Piston/Cylinder",
-      "sourcePageStart": 195,
-      "sourcePageEnd": 208,
+      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 30,
+      "sourcePageEnd": 35,
       "sections": [
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch11-12-crankshaft-piston-cylinder",
-          "title": "12. Crankshaft/Piston/Cylinder",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch01-2-frame-body-panels-exhaust-system",
+          "title": "Frame / Body Panels / Exhaust System",
           "sourcePages": [
-            195
+            30,
+            34,
+            35
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch11-service-information",
-          "title": "Service Information",
-          "sourcePages": [
-            195
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch11-troubleshooting",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch01-troubleshooting",
           "title": "Troubleshooting",
           "sourcePages": [
-            196
+            30,
+            31
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch11-crankshaft",
-          "title": "Crankshaft",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch01-front-fairing",
+          "title": "Front Fairing",
           "sourcePages": [
-            197
+            32
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch11-main-journal-bearing",
-          "title": "Main Journal Bearing",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch01-engine-under-cover",
+          "title": "Engine under Cover",
           "sourcePages": [
-            198,
-            199
+            33
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch11-crankpin-bearing",
-          "title": "Crankpin Bearing",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch01-fuel-tank",
+          "title": "Fuel Tank",
           "sourcePages": [
-            200,
-            201
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch11-piston-cylinder",
-          "title": "Piston/Cylinder",
-          "sourcePages": [
-            202,
-            203,
-            204,
-            205,
-            206
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch11-front-wheel-suspension-steering",
-          "title": "Front Wheel/Suspension/Steering",
-          "sourcePages": [
-            207
+            33
           ]
         }
       ]
     },
     {
-      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12",
-      "title": "13. Front Wheel/Suspension/Steering",
+      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--std-steering-controls",
+      "title": "Steering & Controls",
+      "sourcePageStart": 298,
+      "sourcePageEnd": 326,
+      "sections": [
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch16-throttle-sensor",
+          "title": "Throttle Sens",
+          "sourcePages": [
+            298
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-ignition-switch",
+          "title": "Ignition Switch",
+          "sourcePages": [
+            325
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-handlebar-switches",
+          "title": "Handlebar Switches",
+          "sourcePages": [
+            326
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--std-wheels-tyres",
+      "title": "Wheels & Tyres",
       "sourcePageStart": 208,
-      "sourcePageEnd": 237,
+      "sourcePageEnd": 258,
       "sections": [
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-13-front-wheel-suspension-steering",
-          "title": "13. Front Wheel/Suspension/Steering",
+          "title": "Front Wheel / Suspension / Steering",
           "sourcePages": [
-            208
+            208,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219,
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            230,
+            235
           ]
         },
         {
@@ -1475,7 +1196,7 @@
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-speci-fications",
-          "title": "Speci Fications",
+          "title": "Specifications",
           "sourcePages": [
             208
           ]
@@ -1489,7 +1210,7 @@
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-front-wheel-suspension-steering-tools",
-          "title": "Front Wheel/Suspension/Steering Tools",
+          "title": "Front Wheel / Suspension / Steering Tools",
           "sourcePages": [
             209
           ]
@@ -1498,44 +1219,9 @@
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-troubleshooting",
           "title": "Troubleshooting",
           "sourcePages": [
-            209
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-front-wheel-suspension-steering",
-          "title": "Front Wheel/Suspension/Steering",
-          "sourcePages": [
-            210,
-            211,
-            212
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-removal",
-          "title": "Removal",
-          "sourcePages": [
-            213
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-front-wheel-suspension-steering-2",
-          "title": "Front Wheel/Suspension/Steering",
-          "sourcePages": [
-            214
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-inspection",
-          "title": "Inspection",
-          "sourcePages": [
-            214
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-front-wheel-suspension-steering-3",
-          "title": "Front Wheel/Suspension/Steering",
-          "sourcePages": [
-            215
+            209,
+            238,
+            239
           ]
         },
         {
@@ -1546,92 +1232,11 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-front-wheel-suspension-steering-4",
-          "title": "Front Wheel/Suspension/Steering",
-          "sourcePages": [
-            216
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-installation",
-          "title": "Installation",
-          "sourcePages": [
-            217
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-front-wheel-suspension-steering-5",
-          "title": "Front Wheel/Suspension/Steering",
-          "sourcePages": [
-            218
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-removal-2",
-          "title": "Removal",
-          "sourcePages": [
-            219,
-            220
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-front-wheel-suspension-steering-6",
-          "title": "Front Wheel/Suspension/Steering",
-          "sourcePages": [
-            221
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-inspection-2",
-          "title": "Inspection",
-          "sourcePages": [
-            222
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-front-wheel-suspension-steering-7",
-          "title": "Front Wheel/Suspension/Steering",
-          "sourcePages": [
-            223
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-assembly",
-          "title": "Assembly",
-          "sourcePages": [
-            223
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-front-wheel-suspension-steering-8",
-          "title": "Front Wheel/Suspension/Steering",
-          "sourcePages": [
-            224,
-            225,
-            226,
-            227
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-steering-stem",
           "title": "Steering Stem",
           "sourcePages": [
-            228
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-removal-3",
-          "title": "Removal",
-          "sourcePages": [
             228,
             229
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-front-wheel-suspension-steering-9",
-          "title": "Front Wheel/Suspension/Steering",
-          "sourcePages": [
-            230
           ]
         },
         {
@@ -1646,13 +1251,6 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-front-wheel-suspension-steering-10",
-          "title": "Front Wheel/Suspension/Steering",
-          "sourcePages": [
-            235
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-steering-bearing-preload",
           "title": "Steering Bearing Preload",
           "sourcePages": [
@@ -1661,78 +1259,44 @@
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-rear-wheel-suspension",
-          "title": "Rear Wheel/Suspension",
+          "title": "Rear Wheel / Suspension",
           "sourcePages": [
-            236
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch13",
-      "title": "14. Rear Wheel/Suspension",
-      "sourcePageStart": 237,
-      "sourcePageEnd": 259,
-      "sections": [
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch13-14-rear-wheel-suspention",
-          "title": "14. Rear Wheel/Suspention",
-          "sourcePages": [
-            237
+            236,
+            240,
+            241,
+            242,
+            243,
+            246,
+            249,
+            250,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch13-service-information",
-          "title": "Service Information",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch13-14-rear-wheel-suspention",
+          "title": "Rear Wheel / Suspention",
           "sourcePages": [
             237
           ]
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch13-rear-wheel-suspension-tools",
-          "title": "Rear Wheel/Suspension Tools",
+          "title": "Rear Wheel / Suspension Tools",
           "sourcePages": [
             238
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch13-troubleshooting",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            238,
-            239
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch13-rear-wheel-suspension",
-          "title": "Rear Wheel/Suspension",
-          "sourcePages": [
-            240,
-            241,
-            242,
-            243
           ]
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch13-shock-absorber",
           "title": "Shock Absorber",
           "sourcePages": [
-            244
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch13-removal",
-          "title": "Removal",
-          "sourcePages": [
             244,
             245
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch13-rear-wheel-suspension-2",
-          "title": "Rear Wheel/Suspension",
-          "sourcePages": [
-            246
           ]
         },
         {
@@ -1751,42 +1315,10 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch13-rear-wheel-suspension-3",
-          "title": "Rear Wheel/Suspension",
-          "sourcePages": [
-            249
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch13-installation",
-          "title": "Installation",
-          "sourcePages": [
-            250
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch13-swingarm",
           "title": "Swingarm",
           "sourcePages": [
             251
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch13-rear-wheel-suspension-4",
-          "title": "Rear Wheel/Suspension",
-          "sourcePages": [
-            252,
-            253,
-            254
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch13-installation-2",
-          "title": "Installation",
-          "sourcePages": [
-            255,
-            256,
-            257
           ]
         },
         {
@@ -1799,23 +1331,31 @@
       ]
     },
     {
-      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch14",
-      "title": "15. Hydraulic Brake",
+      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--std-brakes",
+      "title": "Brakes",
       "sourcePageStart": 259,
-      "sourcePageEnd": 282,
+      "sourcePageEnd": 327,
       "sections": [
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch14-15-hydraulic-brake",
-          "title": "15. Hydraulic Brake",
+          "title": "Hydraulic Brake",
           "sourcePages": [
-            259
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch14-service-information",
-          "title": "Service Information",
-          "sourcePages": [
-            259
+            259,
+            262,
+            266,
+            267,
+            268,
+            269,
+            270,
+            271,
+            272,
+            273,
+            276,
+            277,
+            278,
+            279,
+            280,
+            281
           ]
         },
         {
@@ -1833,15 +1373,8 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch14-hydraulic-brake",
-          "title": "Hydraulic Brake",
-          "sourcePages": [
-            262
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch14-brake-pad-disc",
-          "title": "Brake Pad/Disc",
+          "title": "Brake Pad / Disc",
           "sourcePages": [
             263
           ]
@@ -1868,39 +1401,6 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch14-hydraulic-brake-2",
-          "title": "Hydraulic Brake",
-          "sourcePages": [
-            266,
-            267,
-            268,
-            269,
-            270
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch14-inspection",
-          "title": "Inspection",
-          "sourcePages": [
-            271
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch14-assembly",
-          "title": "Assembly",
-          "sourcePages": [
-            271
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch14-hydraulic-brake-3",
-          "title": "Hydraulic Brake",
-          "sourcePages": [
-            272,
-            273
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch14-front-brake-caliper",
           "title": "Front Brake Caliper",
           "sourcePages": [
@@ -1916,27 +1416,6 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch14-hydraulic-brake-4",
-          "title": "Hydraulic Brake",
-          "sourcePages": [
-            276
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch14-assembly-2",
-          "title": "Assembly",
-          "sourcePages": [
-            276
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch14-hydraulic-brake-5",
-          "title": "Hydraulic Brake",
-          "sourcePages": [
-            277
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch14-rear-brake-caliper",
           "title": "Rear Brake Caliper",
           "sourcePages": [
@@ -1944,56 +1423,27 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch14-disassembly",
-          "title": "Disassembly",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-brake-switch",
+          "title": "Brake Switch",
           "sourcePages": [
-            277
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch14-hydraulic-brake-6",
-          "title": "Hydraulic Brake",
-          "sourcePages": [
-            278
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch14-inspection-2",
-          "title": "Inspection",
-          "sourcePages": [
-            278
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch14-hydraulic-brake-7",
-          "title": "Hydraulic Brake",
-          "sourcePages": [
-            279,
-            280,
-            281
+            327
           ]
         }
       ]
     },
     {
-      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch15",
-      "title": "16. Battery/Charging System",
+      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--std-electrical-system",
+      "title": "Electrical System",
       "sourcePageStart": 282,
-      "sourcePageEnd": 291,
+      "sourcePageEnd": 393,
       "sections": [
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch15-16-battery-icharging-system",
-          "title": "16. Battery Icharging System",
-          "sourcePages": [
-            282
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch15-service-information",
-          "title": "Service Information",
+          "title": "Battery Icharging System",
           "sourcePages": [
             282,
-            283
+            283,
+            288
           ]
         },
         {
@@ -2040,13 +1490,6 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch15-battery-icharging-system",
-          "title": "Battery Icharging System",
-          "sourcePages": [
-            288
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch15-alternator-charging-coil",
           "title": "Alternator Charging Coil",
           "sourcePages": [
@@ -2055,45 +1498,26 @@
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch15-regulator-rectifier",
-          "title": "Regulator/Rectifier",
+          "title": "Regulator / Rectifier",
           "sourcePages": [
             289,
             290
           ]
-        }
-      ]
-    },
-    {
-      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch16",
-      "title": "17. Ignition System",
-      "sourcePageStart": 291,
-      "sourcePageEnd": 302,
-      "sections": [
+        },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch16-17-ignition-system",
-          "title": "17. Ignition System",
-          "sourcePages": [
-            291
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch16-service-information",
-          "title": "Service Information",
-          "sourcePages": [
-            291,
-            292
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch16-ignition-system",
           "title": "Ignition System",
           "sourcePages": [
-            293
+            291,
+            292,
+            293,
+            297,
+            299
           ]
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch16-no-spark-at-spark-plugs",
-          "title": "No Spark At Spark Plugs",
+          "title": "No Spark at Spark Plugs",
           "sourcePages": [
             293
           ]
@@ -2108,7 +1532,7 @@
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch16-ignmon-system",
-          "title": "IGNmON SYSTEM",
+          "title": "Ignmon System",
           "sourcePages": [
             296
           ]
@@ -2121,15 +1545,8 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch16-ignition-system-2",
-          "title": "Ignition System",
-          "sourcePages": [
-            297
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch16-ignition-pulse-generator",
-          "title": "Ignition Pulse Generator",
+          "title": "Ignition Pulse Generat",
           "sourcePages": [
             297
           ]
@@ -2138,7 +1555,9 @@
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch16-replacement",
           "title": "Replacement",
           "sourcePages": [
-            297
+            297,
+            299,
+            316
           ]
         },
         {
@@ -2149,146 +1568,21 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch16-throttle-sensor",
-          "title": "Throttle Sensor",
-          "sourcePages": [
-            298
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch16-ignition-system-3",
-          "title": "Ignition System",
-          "sourcePages": [
-            299
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch16-replacement-2",
-          "title": "Replacement",
-          "sourcePages": [
-            299
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch16-engine-coolant-temperature-ect-sensor",
-          "title": "Engine Coolant Temperature (ect) Sensor",
-          "sourcePages": [
-            300,
-            301
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch17",
-      "title": "18. Electric Starter",
-      "sourcePageStart": 302,
-      "sourcePageEnd": 313,
-      "sections": [
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch17-18-electric-starter",
-          "title": "18. Electric Starter",
-          "sourcePages": [
-            302
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch17-service-information",
-          "title": "Service Information",
-          "sourcePages": [
-            302
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch17-electric-starter-troubleshooting",
-          "title": "Electric Starter Troubleshooting",
-          "sourcePages": [
-            303
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch17-electric-starter",
-          "title": "Electric Starter",
-          "sourcePages": [
-            304,
-            305
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch17-inspection",
-          "title": "Inspection",
-          "sourcePages": [
-            306
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch17-electric-starter-2",
-          "title": "Electric Starter",
-          "sourcePages": [
-            307
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch17-assembly",
-          "title": "Assembly",
-          "sourcePages": [
-            308
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch17-electric-starter-3",
-          "title": "Electric Starter",
-          "sourcePages": [
-            309,
-            310
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch17-inspection-2",
-          "title": "Inspection",
-          "sourcePages": [
-            311
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch17-electric-starter-4",
-          "title": "Electric Starter",
-          "sourcePages": [
-            312
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch17-inspection-3",
-          "title": "Inspection",
-          "sourcePages": [
-            312
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18",
-      "title": "19. Lights/Meters/Switches",
-      "sourcePageStart": 313,
-      "sourcePageEnd": 332,
-      "sections": [
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-19-lights-meters-switches",
-          "title": "19. Lights/Meters/Switches",
+          "title": "Lights / Meters / Switches",
           "sourcePages": [
-            313
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-service-information",
-          "title": "Service Information",
-          "sourcePages": [
-            313
+            313,
+            319,
+            321,
+            323,
+            327,
+            329,
+            331
           ]
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-lights-meters-switches-specifications",
-          "title": "Lights/Meters/Switches Specifications",
+          "title": "Lights / Meters / Switches Specifications",
           "sourcePages": [
             314
           ]
@@ -2309,7 +1603,7 @@
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-lights-meters-switches-position-light-except-u-t",
-          "title": "LIGHTS/METERS/SWITCHES POSITION LIGHT (Except U type)",
+          "title": "Lights / Meters / Switches Position Light (Except U Type)",
           "sourcePages": [
             316
           ]
@@ -2322,13 +1616,6 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-replacement",
-          "title": "Replacement",
-          "sourcePages": [
-            316
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-turn-signal-light",
           "title": "Turn Signal Light",
           "sourcePages": [
@@ -2336,15 +1623,8 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-bulb-replacement-2",
-          "title": "Bulb Replacement",
-          "sourcePages": [
-            316
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-brake-taillight",
-          "title": "Brake/Taillight",
+          "title": "Brake / Taillight",
           "sourcePages": [
             317
           ]
@@ -2357,101 +1637,28 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-lights-meters-switches",
-          "title": "Lights/Meters/Switches",
-          "sourcePages": [
-            319
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-assembly",
-          "title": "Assembly",
-          "sourcePages": [
-            319
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-speedometer-speed-sensor",
-          "title": "Speedometer/Speed Sensor",
+          "title": "Speedometer / Speed Sens",
           "sourcePages": [
             320
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-lights-meters-switches-2",
-          "title": "Lights/Meters/Switches",
-          "sourcePages": [
-            321
           ]
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-tachometer",
           "title": "Tachometer",
           "sourcePages": [
-            321
+            321,
+            387,
+            388,
+            389
           ]
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-system-inspection",
           "title": "System Inspection",
           "sourcePages": [
-            321
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-coolant-temperature-gauge-thermosensor",
-          "title": "Coolant Temperature Gauge/ Thermosensor",
-          "sourcePages": [
-            322
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-lights-meters-switches-3",
-          "title": "Lights/Meters/Switches",
-          "sourcePages": [
-            323
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-cooling-fan-motor-switch",
-          "title": "Cooling Fan Motor Switch",
-          "sourcePages": [
-            324
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-oil-pressure-indicator",
-          "title": "Oil Pressure Indicator",
-          "sourcePages": [
-            325
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-ignition-switch",
-          "title": "Ignition Switch",
-          "sourcePages": [
-            325
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-handlebar-switches",
-          "title": "Handlebar Switches",
-          "sourcePages": [
-            326
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-lights-meters-switches-4",
-          "title": "Lights/Meters/Switches",
-          "sourcePages": [
-            327
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-brake-switch",
-          "title": "Brake Switch",
-          "sourcePages": [
-            327
+            321,
+            329
           ]
         },
         {
@@ -2469,36 +1676,15 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-lights-meters-switches-5",
-          "title": "Lights/Meters/Switches",
-          "sourcePages": [
-            329
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-inspection",
-          "title": "Inspection",
-          "sourcePages": [
-            329
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-removal-installation",
-          "title": "Removal/Installation",
+          "title": "Removal / Installation",
           "sourcePages": [
             329
           ]
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-low-fuel-indicator-fuel-reserve-sensor",
-          "title": "Low Fuel Indicator/Fuel Reserve Sensor",
-          "sourcePages": [
-            329
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-system-inspection-2",
-          "title": "System Inspection",
+          "title": "Low Fuel Indicator / Fuel Reserve Sens",
           "sourcePages": [
             329
           ]
@@ -2508,105 +1694,6 @@
           "title": "Turn Signal Relay",
           "sourcePages": [
             330
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-lights-meters-switches-6",
-          "title": "Lights/Meters/Switches",
-          "sourcePages": [
-            331
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch19",
-      "title": "20. Wiring Diagram",
-      "sourcePageStart": 332,
-      "sourcePageEnd": 333,
-      "sections": []
-    },
-    {
-      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch20",
-      "title": "21. Troubleshooting",
-      "sourcePageStart": 333,
-      "sourcePageEnd": 337,
-      "sections": [
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch20-troubleshooting-engine-lacks-power",
-          "title": "Troubleshooting Engine Lacks Power",
-          "sourcePages": [
-            334
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch20-troubleshooting",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            335
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch20-poor-performance-at-low-and-idle-speed",
-          "title": "Poor Performance At Low and Idle Speed",
-          "sourcePages": [
-            335
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch20-troubleshooting-poor-performance-at-high-speed",
-          "title": "Troubleshooting Poor Performance At High Speed",
-          "sourcePages": [
-            336
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch20-poor-handling",
-          "title": "Poor Handling",
-          "sourcePages": [
-            336
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch21",
-      "title": "22. Index",
-      "sourcePageStart": 337,
-      "sourcePageEnd": 339,
-      "sections": []
-    },
-    {
-      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch22",
-      "title": "23. VTR1000F (w) Addendum",
-      "sourcePageStart": 339,
-      "sourcePageEnd": 358,
-      "sections": [
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch22-overview",
-          "title": "Overview",
-          "sourcePages": [
-            340
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch22-model-identification",
-          "title": "Model Identification",
-          "sourcePages": [
-            341
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch22-specifications",
-          "title": "Specifications",
-          "sourcePages": [
-            342,
-            343,
-            344,
-            345,
-            346,
-            347,
-            348
           ]
         },
         {
@@ -2620,64 +1707,7 @@
             353,
             354,
             355,
-            356
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch22-pilot-screw-adjustment",
-          "title": "Pilot Screw Adjustment",
-          "sourcePages": [
-            357
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23",
-      "title": "24. VTR1000F (1) Addendum",
-      "sourcePageStart": 358,
-      "sourcePageEnd": 406,
-      "sections": [
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-overview",
-          "title": "Overview",
-          "sourcePages": [
-            359
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-model-identification",
-          "title": "Model Identification",
-          "sourcePages": [
-            360
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-specifications",
-          "title": "Specifications",
-          "sourcePages": [
-            361,
-            362,
-            363,
-            364,
-            365,
-            366,
-            367,
-            368,
-            369
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-vtr1000f-1-addendum",
-          "title": "VTR1000F (1) Addendum",
-          "sourcePages": [
-            370
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-cable-harness-routing",
-          "title": "Cable &. Harness Routing",
-          "sourcePages": [
+            356,
             371
           ]
         },
@@ -2692,36 +1722,9 @@
             376,
             377,
             378,
-            379
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-maintenance-schedule",
-          "title": "Maintenance Schedule",
-          "sourcePages": [
-            380
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-air-cleaner-housing",
-          "title": "Air Cleaner Housing",
-          "sourcePages": [
-            381
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-carburetor",
-          "title": "Carburetor",
-          "sourcePages": [
-            382,
-            383
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-pilot-screw-adjustment",
-          "title": "Pilot Screw Adjustment",
-          "sourcePages": [
-            384
+            379,
+            392,
+            393
           ]
         },
         {
@@ -2733,7 +1736,7 @@
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-removal-installa-tion",
-          "title": "Removal/Installa Tion",
+          "title": "Removal / Installa Tion",
           "sourcePages": [
             385
           ]
@@ -2746,26 +1749,10 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-power-ground-line-inspection",
-          "title": "Power/Ground Line Inspection",
-          "sourcePages": [
-            385
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-speedometer",
           "title": "Speedometer",
           "sourcePages": [
             386
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-tachometer",
-          "title": "Tachometer",
-          "sourcePages": [
-            387,
-            388,
-            389
           ]
         },
         {
@@ -2775,15 +1762,15 @@
             390,
             391
           ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-vtr1000f-1-addendum-3",
-          "title": "VTR1000F (1) Addendum",
-          "sourcePages": [
-            392,
-            393
-          ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--std-diagnostics",
+      "title": "Diagnostics & Fault Codes",
+      "sourcePageStart": 394,
+      "sourcePageEnd": 405,
+      "sections": [
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-diagnostic-code-indication",
           "title": "Diagnostic Code Indication",
@@ -2814,7 +1801,7 @@
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-additional-information-for-vtr1-ooof-3-page-2-5",
-          "title": "Additional Information For VTR1 OOOF-3 Page 2/5",
+          "title": "Additional Information for VTR1 Ooof-3 Page 2 / 5",
           "sourcePages": [
             403,
             404
@@ -2822,9 +1809,52 @@
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-to-print-chapters-click-on-the-printer-icon-and",
-          "title": "To print chapters, click on the printer icon and fill in the page range",
+          "title": "To Print Chapters, Click on the Printer Icon and Fill in the Page Range",
           "sourcePages": [
             405
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-vtr1000f-honda-ocr-c3f08831-service--std-troubleshooting",
+      "title": "Troubleshooting",
+      "sourcePageStart": 334,
+      "sourcePageEnd": 336,
+      "sections": [
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch20-troubleshooting-engine-lacks-power",
+          "title": "Troubleshooting Engine Lacks Power",
+          "sourcePages": [
+            334
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch20-troubleshooting",
+          "title": "Troubleshooting Overview",
+          "sourcePages": [
+            335
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch20-poor-performance-at-low-and-idle-speed",
+          "title": "Poor Performance at Low and Idle Speed",
+          "sourcePages": [
+            335
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch20-troubleshooting-poor-performance-at-high-speed",
+          "title": "Troubleshooting Poor Performance at High Speed",
+          "sourcePages": [
+            336
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch20-poor-handling",
+          "title": "Poor Handling",
+          "sourcePages": [
+            336
           ]
         }
       ]
@@ -2844,17 +1874,9 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-lights-meters-switches-specifications",
-          "title": "Lights/Meters/Switches Specifications",
-          "chapter": "19. Lights/Meters/Switches",
-          "sourcePages": [
-            314
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch22-specifications",
           "title": "Specifications",
-          "chapter": "23. VTR1000F (w) Addendum",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             342,
             343,
@@ -2862,14 +1884,7 @@
             345,
             346,
             347,
-            348
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-specifications",
-          "title": "Specifications",
-          "chapter": "24. VTR1000F (1) Addendum",
-          "sourcePages": [
+            348,
             361,
             362,
             363,
@@ -2879,6 +1894,30 @@
             367,
             368,
             369
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-vtr1000f-1-addendum",
+          "title": "VTR1000F (1) Addendum",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            370
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-speci-fications",
+          "title": "Specifications",
+          "chapter": "Wheels & Tyres",
+          "sourcePages": [
+            208
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-lights-meters-switches-specifications",
+          "title": "Lights / Meters / Switches Specifications",
+          "chapter": "Electrical System",
+          "sourcePages": [
+            314
           ]
         }
       ]
@@ -2897,7 +1936,7 @@
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-torque-values",
           "title": "Torque Values",
-          "chapter": "13. Front Wheel/Suspension/Steering",
+          "chapter": "Wheels & Tyres",
           "sourcePages": [
             208
           ]
@@ -2905,7 +1944,7 @@
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-torque-values",
           "title": "Torque Values",
-          "chapter": "19. Lights/Meters/Switches",
+          "chapter": "Electrical System",
           "sourcePages": [
             314
           ]
@@ -2918,7 +1957,7 @@
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-engine-oil",
           "title": "Engine Oil",
-          "chapter": "3. Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             45
           ]
@@ -2926,7 +1965,7 @@
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-radiator-coolant",
           "title": "Radiator Coolant",
-          "chapter": "3. Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             48
           ]
@@ -2934,7 +1973,7 @@
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-brake-fluid",
           "title": "Brake Fluid",
-          "chapter": "3. Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             53
           ]
@@ -2942,7 +1981,7 @@
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-maintenance-clutch-fluid",
           "title": "Maintenance Clutch Fluid",
-          "chapter": "3. Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             57
           ]
@@ -2950,15 +1989,15 @@
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch03-oil-pressure-check",
           "title": "Oil Pressure Check",
-          "chapter": "4. Lubrication System",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             65
           ]
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch03-oil-strainer-pressure-relief-valve",
-          "title": "Oil Strainer/Pressure Relief Valve",
-          "chapter": "4. Lubrication System",
+          "title": "Oil Strainer / Pressure Relief Valve",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             66
           ]
@@ -2966,7 +2005,7 @@
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch03-oil-pan-removal",
           "title": "Oil Pan Removal",
-          "chapter": "4. Lubrication System",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             66
           ]
@@ -2974,7 +2013,7 @@
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch03-oil-strainer",
           "title": "Oil Strainer",
-          "chapter": "4. Lubrication System",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             66
           ]
@@ -2982,7 +2021,7 @@
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch03-oil-pressure-relief-valve",
           "title": "Oil Pressure Relief Valve",
-          "chapter": "4. Lubrication System",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             66,
             67
@@ -2991,7 +2030,7 @@
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch03-oil-pump",
           "title": "Oil Pump",
-          "chapter": "4. Lubrication System",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             68,
             69,
@@ -3003,19 +2042,19 @@
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch05-coolant-replacement",
-          "title": "Coolant Replacement",
-          "chapter": "6. Cooling System",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-oil-pressure-indicator",
+          "title": "Oil Pressure Indicat",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
-            99
+            325
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch08-clutch-fluid-replacement-i-air-bleeding",
-          "title": "Clutch Fluid Replacement I Air Bleeding",
-          "chapter": "9. Clutch/Gearshift Linkage",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch05-coolant-replacement",
+          "title": "Coolant Replacement",
+          "chapter": "Cooling System",
           "sourcePages": [
-            154
+            99
           ]
         }
       ]
@@ -3024,182 +2063,122 @@
       "label": "Maintenance",
       "topics": [
         {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-overview",
+          "title": "Maintenance & Periodic Checks Overview",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            36
+          ]
+        },
+        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-maintenance",
           "title": "Maintenance",
-          "chapter": "3. Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            37
+            37,
+            40,
+            41,
+            43,
+            44,
+            46,
+            47,
+            49,
+            52,
+            54,
+            56,
+            60
           ]
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-maintenance-schedule",
           "title": "Maintenance Schedule",
-          "chapter": "3. Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            38
+            38,
+            380
           ]
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-maintenance-fuel-line",
           "title": "Maintenance Fuel Line",
-          "chapter": "3. Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             39
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-maintenance-2",
-          "title": "Maintenance",
-          "chapter": "3. Maintenance",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-throttle-operation",
+          "title": "Throttle Operation",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            39
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-carburetor-choke",
+          "title": "Carburettor Choke",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             40
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-maintenance-3",
-          "title": "Maintenance",
-          "chapter": "3. Maintenance",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-valve-clearance",
+          "title": "Valve Clearance",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            41
+            42
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-maintenance-4",
-          "title": "Maintenance",
-          "chapter": "3. Maintenance",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-engine-oil",
+          "title": "Engine Oil",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            43
+            45
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-maintenance-5",
-          "title": "Maintenance",
-          "chapter": "3. Maintenance",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-engine-idle-speed",
+          "title": "Engine Idle Speed",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            44
+            48
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-maintenance-6",
-          "title": "Maintenance",
-          "chapter": "3. Maintenance",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-radiator-coolant",
+          "title": "Radiator Coolant",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            46,
-            47
+            48
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-maintenance-7",
-          "title": "Maintenance",
-          "chapter": "3. Maintenance",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-cooling-system",
+          "title": "Cooling System",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            48
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-secondary-air-supply-system",
+          "title": "Secondary Air Supply System",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             49
           ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-maintenance-8",
-          "title": "Maintenance",
-          "chapter": "3. Maintenance",
-          "sourcePages": [
-            52
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-maintenance-9",
-          "title": "Maintenance",
-          "chapter": "3. Maintenance",
-          "sourcePages": [
-            54
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch02-maintenance-10",
-          "title": "Maintenance",
-          "chapter": "3. Maintenance",
-          "sourcePages": [
-            56
-          ]
         }
       ]
     },
     {
-      "label": "Special Tools",
+      "label": "Diagnostics & DTCs",
       "topics": [
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch00-general-information-tools",
-          "title": "General Information Tools",
-          "chapter": "Front Matter",
-          "sourcePages": [
-            17,
-            18
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-front-wheel-suspension-steering-tools",
-          "title": "Front Wheel/Suspension/Steering Tools",
-          "chapter": "13. Front Wheel/Suspension/Steering",
-          "sourcePages": [
-            209
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch13-rear-wheel-suspension-tools",
-          "title": "Rear Wheel/Suspension Tools",
-          "chapter": "14. Rear Wheel/Suspension",
-          "sourcePages": [
-            238
-          ]
-        }
-      ]
-    },
-    {
-      "label": "DTCs & Diagnostics",
-      "topics": [
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch16-throttle-sensor",
-          "title": "Throttle Sensor",
-          "chapter": "17. Ignition System",
-          "sourcePages": [
-            298
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch16-engine-coolant-temperature-ect-sensor",
-          "title": "Engine Coolant Temperature (ect) Sensor",
-          "chapter": "17. Ignition System",
-          "sourcePages": [
-            300,
-            301
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-speedometer-speed-sensor",
-          "title": "Speedometer/Speed Sensor",
-          "chapter": "19. Lights/Meters/Switches",
-          "sourcePages": [
-            320
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-coolant-temperature-gauge-thermosensor",
-          "title": "Coolant Temperature Gauge/ Thermosensor",
-          "chapter": "19. Lights/Meters/Switches",
-          "sourcePages": [
-            322
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch18-low-fuel-indicator-fuel-reserve-sensor",
-          "title": "Low Fuel Indicator/Fuel Reserve Sensor",
-          "chapter": "19. Lights/Meters/Switches",
-          "sourcePages": [
-            329
-          ]
-        },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-diagnostic-code-indication",
           "title": "Diagnostic Code Indication",
-          "chapter": "24. VTR1000F (1) Addendum",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             394
           ]
@@ -3207,7 +2186,7 @@
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-diagnostic-code",
           "title": "Diagnostic Code",
-          "chapter": "24. VTR1000F (1) Addendum",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             394,
             395,
@@ -3216,6 +2195,33 @@
             398,
             399
           ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-vtr1000f-1-addendum-4",
+          "title": "VTR1000F (1) Addendum",
+          "chapter": "Diagnostics & Fault Codes",
+          "sourcePages": [
+            400,
+            401,
+            402
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-additional-information-for-vtr1-ooof-3-page-2-5",
+          "title": "Additional Information for VTR1 Ooof-3 Page 2 / 5",
+          "chapter": "Diagnostics & Fault Codes",
+          "sourcePages": [
+            403,
+            404
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch23-to-print-chapters-click-on-the-printer-icon-and",
+          "title": "To Print Chapters, Click on the Printer Icon and Fill in the Page Range",
+          "chapter": "Diagnostics & Fault Codes",
+          "sourcePages": [
+            405
+          ]
         }
       ]
     },
@@ -3223,84 +2229,78 @@
       "label": "Troubleshooting",
       "topics": [
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch01-troubleshooting",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-troubleshooting",
           "title": "Troubleshooting",
-          "chapter": "2. Frame/Body Panels/Exhaust System",
+          "chapter": "Engine Mechanical",
           "sourcePages": [
-            30,
-            31
+            126,
+            196
           ]
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch03-troubleshooting",
           "title": "Troubleshooting",
-          "chapter": "4. Lubrication System",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             64
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch04-troubleshooting",
-          "title": "Troubleshooting",
-          "chapter": "5. Fuel System",
-          "sourcePages": [
-            77
-          ]
-        },
-        {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch05-troubleshooting",
           "title": "Troubleshooting",
-          "chapter": "6. Cooling System",
+          "chapter": "Cooling System",
           "sourcePages": [
             97,
             98
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch07-troubleshooting",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch04-troubleshooting",
           "title": "Troubleshooting",
-          "chapter": "8. Cylinder Head/Valve",
+          "chapter": "Fuel, Air & Exhaust",
           "sourcePages": [
-            126
+            77
           ]
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch09-troubleshooting",
           "title": "Troubleshooting",
-          "chapter": "10. Alternator/Starter Clutch",
+          "chapter": "Transmission, Clutch & Final Drive",
           "sourcePages": [
             175
           ]
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch10-crankcase-transmission-troubleshooting",
-          "title": "Crankcase/Transmission Troubleshooting",
-          "chapter": "11. Crankcase/Transmission",
+          "title": "Crankcase / Transmission Troubleshooting",
+          "chapter": "Transmission, Clutch & Final Drive",
           "sourcePages": [
             184
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch11-troubleshooting",
-          "title": "Troubleshooting",
-          "chapter": "12. Crankshaft/Piston/Cylinder",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch17-electric-starter-troubleshooting",
+          "title": "Electric Starter Troubleshooting",
+          "chapter": "Transmission, Clutch & Final Drive",
           "sourcePages": [
-            196
+            303
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch01-troubleshooting",
+          "title": "Troubleshooting",
+          "chapter": "Frame & Bodywork",
+          "sourcePages": [
+            30,
+            31
           ]
         },
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch12-troubleshooting",
           "title": "Troubleshooting",
-          "chapter": "13. Front Wheel/Suspension/Steering",
+          "chapter": "Wheels & Tyres",
           "sourcePages": [
-            209
-          ]
-        },
-        {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch13-troubleshooting",
-          "title": "Troubleshooting",
-          "chapter": "14. Rear Wheel/Suspension",
-          "sourcePages": [
+            209,
             238,
             239
           ]
@@ -3308,30 +2308,39 @@
         {
           "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch14-troubleshooting",
           "title": "Troubleshooting",
-          "chapter": "15. Hydraulic Brake",
+          "chapter": "Brakes",
           "sourcePages": [
             260
           ]
         },
         {
-          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch17-electric-starter-troubleshooting",
-          "title": "Electric Starter Troubleshooting",
-          "chapter": "18. Electric Starter",
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch20-troubleshooting-engine-lacks-power",
+          "title": "Troubleshooting Engine Lacks Power",
+          "chapter": "Troubleshooting",
           "sourcePages": [
-            303
+            334
+          ]
+        },
+        {
+          "id": "honda-vtr1000f-honda-ocr-c3f08831-service--ch20-troubleshooting",
+          "title": "Troubleshooting Overview",
+          "chapter": "Troubleshooting",
+          "sourcePages": [
+            335
           ]
         }
       ]
     }
   ],
   "stats": {
-    "chapters": 24,
-    "sections": 354,
+    "chapters": 15,
+    "sections": 210,
     "pages": 405,
     "figures": 936,
     "tables": 103,
     "words": 53573
   },
   "generatedAt": "2026-12-02T06:34:39",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

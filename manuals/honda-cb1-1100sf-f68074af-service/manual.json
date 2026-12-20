@@ -13,21 +13,21 @@
   },
   "chapters": [
     {
-      "id": "honda-cb1-1100sf-f68074af-service--front-matter",
+      "id": "honda-cb1-1100sf-f68074af-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
-      "sourcePageEnd": 45,
+      "sourcePageEnd": 44,
       "sections": [
         {
           "id": "honda-cb1-1100sf-f68074af-service--ch00-front-matter",
-          "title": "Front Matter",
+          "title": "Front Matter Overview",
           "sourcePages": [
             4
           ]
         },
         {
           "id": "honda-cb1-1100sf-f68074af-service--ch00-1-general-information",
-          "title": "1. General Information",
+          "title": "General Information",
           "sourcePages": [
             5,
             6,
@@ -35,13 +35,7 @@
             8,
             9,
             10,
-            11
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch00-clutch-gearshift-linkage",
-          "title": "Clutch/Gearshift Linkage |",
-          "sourcePages": [
+            11,
             12,
             13,
             14,
@@ -50,16 +44,10 @@
         },
         {
           "id": "honda-cb1-1100sf-f68074af-service--ch00-lights-meters-switches",
-          "title": "Lights/Meters/Switches",
+          "title": "Lights / Meters / Switches",
           "sourcePages": [
             16,
-            17
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch00-nh-nh-wn",
-          "title": "Nh Nh Wn",
-          "sourcePages": [
+            17,
             18,
             19,
             20,
@@ -75,13 +63,7 @@
             33,
             35,
             36,
-            37
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch00-rear-brake-caliper",
-          "title": "Rear Brake Caliper \\|",
-          "sourcePages": [
+            37,
             38,
             40,
             41,
@@ -92,51 +74,14 @@
       ]
     },
     {
-      "id": "honda-cb1-1100sf-f68074af-service--ch01",
-      "title": "Section 2 - Frame/Body Panels/Exhaust System",
-      "sourcePageStart": 45,
-      "sourcePageEnd": 63,
-      "sections": [
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch01-2-frame-body-panels-exhaust-system",
-          "title": "2. Frame/Body Panels/Exhaust System",
-          "sourcePages": [
-            45,
-            46,
-            47,
-            48
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch01-rear-fender-engine-stop-relays-main-fuse-case",
-          "title": "Rear Fender Engine Stop Relays Main Fuse Case",
-          "sourcePages": [
-            49,
-            50,
-            51,
-            52,
-            53,
-            54,
-            55,
-            56,
-            57,
-            58,
-            59,
-            60,
-            61
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-cb1-1100sf-f68074af-service--ch02",
-      "title": "Section 3 - Maintenance",
+      "id": "honda-cb1-1100sf-f68074af-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
       "sourcePageStart": 63,
-      "sourcePageEnd": 95,
+      "sourcePageEnd": 94,
       "sections": [
         {
           "id": "honda-cb1-1100sf-f68074af-service--ch02-3-maintenance",
-          "title": "3. Maintenance",
+          "title": "Maintenance",
           "sourcePages": [
             63,
             64,
@@ -146,7 +91,7 @@
         },
         {
           "id": "honda-cb1-1100sf-f68074af-service--ch02-choke-operation-off-on",
-          "title": "Choke Operation Off: on",
+          "title": "Choke Operation off: on",
           "sourcePages": [
             67,
             68
@@ -175,13 +120,7 @@
           "title": "Secondary Air Supply System Cylinder Head Cover",
           "sourcePages": [
             81,
-            82
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch02-8090-gear-oilor-ya",
-          "title": "+ 80—90 Gear Oilor Ya ~",
-          "sourcePages": [
+            82,
             83,
             84,
             85,
@@ -199,14 +138,153 @@
       ]
     },
     {
-      "id": "honda-cb1-1100sf-f68074af-service--ch03",
-      "title": "Section 4 - Lubrication System",
+      "id": "honda-cb1-1100sf-f68074af-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 217,
+      "sourcePageEnd": 322,
+      "sections": [
+        {
+          "id": "honda-cb1-1100sf-f68074af-service--ch06-7-engine-removal-installation",
+          "title": "Engine Removal / Installation",
+          "sourcePages": [
+            217,
+            218,
+            219,
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228
+          ]
+        },
+        {
+          "id": "honda-cb1-1100sf-f68074af-service--ch07-8-cylinder-head-valves",
+          "title": "Cylinder Head / Valves",
+          "sourcePages": [
+            229,
+            230,
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247
+          ]
+        },
+        {
+          "id": "honda-cb1-1100sf-f68074af-service--ch07-outer-valve",
+          "title": "Outer Valve $<",
+          "sourcePages": [
+            248,
+            249,
+            250,
+            251,
+            252
+          ]
+        },
+        {
+          "id": "honda-cb1-1100sf-f68074af-service--ch07-marks",
+          "title": "Marks",
+          "sourcePages": [
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260
+          ]
+        },
+        {
+          "id": "honda-cb1-1100sf-f68074af-service--ch10-11-crankcase-piston-cylinder",
+          "title": "Crankcase / Piston / Cylinder",
+          "sourcePages": [
+            289,
+            290,
+            291
+          ]
+        },
+        {
+          "id": "honda-cb1-1100sf-f68074af-service--ch10-piston-connecting-rod-bearing-cap-nuts",
+          "title": "Piston / Connecting Rod Bearing Cap Nuts",
+          "sourcePages": [
+            292,
+            293,
+            294,
+            295,
+            296
+          ]
+        },
+        {
+          "id": "honda-cb1-1100sf-f68074af-service--ch10-connecting-rod-1i-d-code",
+          "title": "Connecting Rod 1I.D. Code",
+          "sourcePages": [
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309
+          ]
+        },
+        {
+          "id": "honda-cb1-1100sf-f68074af-service--ch11-installation-main-journal-bearings",
+          "title": "Installation Main Journal Bearings",
+          "sourcePages": [
+            310,
+            311,
+            312,
+            313,
+            314,
+            315
+          ]
+        },
+        {
+          "id": "honda-cb1-1100sf-f68074af-service--ch11-disassembly-washer-a-balancer-weight-gear",
+          "title": "Disassembly Washer a Balancer Weight / Gear",
+          "sourcePages": [
+            316,
+            317,
+            318,
+            319,
+            320,
+            322
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-cb1-1100sf-f68074af-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
       "sourcePageStart": 95,
-      "sourcePageEnd": 111,
+      "sourcePageEnd": 110,
       "sections": [
         {
           "id": "honda-cb1-1100sf-f68074af-service--ch03-4-lubrication-system",
-          "title": "4. Lubrication System",
+          "title": "Lubrication System",
           "sourcePages": [
             95,
             96,
@@ -229,14 +307,45 @@
       ]
     },
     {
-      "id": "honda-cb1-1100sf-f68074af-service--ch04",
-      "title": "Section 5 - Fuel System (Programmed Fuel Injection)",
+      "id": "honda-cb1-1100sf-f68074af-service--std-cooling-system",
+      "title": "Cooling System",
+      "sourcePageStart": 199,
+      "sourcePageEnd": 216,
+      "sections": [
+        {
+          "id": "honda-cb1-1100sf-f68074af-service--ch05-6-cooling-system",
+          "title": "Cooling System Overview",
+          "sourcePages": [
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            216
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-cb1-1100sf-f68074af-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
       "sourcePageStart": 111,
-      "sourcePageEnd": 199,
+      "sourcePageEnd": 198,
       "sections": [
         {
           "id": "honda-cb1-1100sf-f68074af-service--ch04-overview",
-          "title": "Overview",
+          "title": "Fuel, Air & Exhaust Overview",
           "sourcePages": [
             111,
             112,
@@ -250,7 +359,7 @@
         },
         {
           "id": "honda-cb1-1100sf-f68074af-service--ch04-a-ab-a-22p-black-connector",
-          "title": "A (-+)—ab(—} A: 22P (black) Connector",
+          "title": "A (-+)-Ab(-} a: 22P (Black) Connect",
           "sourcePages": [
             119,
             120,
@@ -265,7 +374,7 @@
         },
         {
           "id": "honda-cb1-1100sf-f68074af-service--ch04-pgm-fi-malfunction-indicator-8-blinks-tp-sensor",
-          "title": "Pgm-fi Malfunction Indicator 8 Blinks (tp Sensor)",
+          "title": "Pgm-FI Malfunction Indicator 8 Blinks (Tp Sensor)",
           "sourcePages": [
             128,
             129,
@@ -331,13 +440,7 @@
             183,
             184,
             185,
-            186
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch04-output-voltage-inspection-ly",
-          "title": "Output Voltage Inspection Ly | |",
-          "sourcePages": [
+            186,
             187,
             188,
             189,
@@ -354,163 +457,14 @@
       ]
     },
     {
-      "id": "honda-cb1-1100sf-f68074af-service--ch05",
-      "title": "Section 6 - Cooling System",
-      "sourcePageStart": 199,
-      "sourcePageEnd": 217,
-      "sections": [
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch05-6-cooling-system",
-          "title": "6. Cooling System",
-          "sourcePages": [
-            199
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch05-item-specifications",
-          "title": "Item Specifications |",
-          "sourcePages": [
-            199,
-            200,
-            201,
-            202,
-            203,
-            204,
-            205,
-            206,
-            207,
-            208,
-            209,
-            210,
-            211,
-            212,
-            213
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch05-mounting-bolt-grommet",
-          "title": "Mounting Bolt Grommet |",
-          "sourcePages": [
-            214,
-            216
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-cb1-1100sf-f68074af-service--ch06",
-      "title": "Section 7 - Engine Removal / Installation",
-      "sourcePageStart": 217,
-      "sourcePageEnd": 229,
-      "sections": [
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch06-7-engine-removal-installation",
-          "title": "7. Engine Removal/Installation",
-          "sourcePages": [
-            217,
-            218,
-            219,
-            220,
-            221,
-            222,
-            223,
-            224,
-            225,
-            226,
-            227,
-            228
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-cb1-1100sf-f68074af-service--ch07",
-      "title": "Section 8 - Cylinder Head / Valves",
-      "sourcePageStart": 229,
-      "sourcePageEnd": 261,
-      "sections": [
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch07-8-cylinder-head-valves",
-          "title": "8. Cylinder Head/Valves",
-          "sourcePages": [
-            229,
-            230,
-            231,
-            232,
-            233,
-            234,
-            235,
-            236,
-            237,
-            238,
-            239,
-            240,
-            241,
-            242,
-            243,
-            244,
-            245,
-            246,
-            247
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch07-outer-valve",
-          "title": "Outer Valve $<",
-          "sourcePages": [
-            248,
-            249,
-            250,
-            251,
-            252
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch07-marks",
-          "title": "Marks",
-          "sourcePages": [
-            253,
-            254,
-            255,
-            256,
-            257,
-            258,
-            259,
-            260
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-cb1-1100sf-f68074af-service--ch08",
-      "title": "Section 9 - Clutch / Gearshift Linkage",
+      "id": "honda-cb1-1100sf-f68074af-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
       "sourcePageStart": 261,
-      "sourcePageEnd": 279,
+      "sourcePageEnd": 458,
       "sections": [
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch08-9-clutch-gearshift-linkage",
-          "title": "9. Clutch/Gearshift Linkage",
-          "sourcePages": [
-            261
-          ]
-        },
         {
           "id": "honda-cb1-1100sf-f68074af-service--ch08-troubleshooting-9-2-gearshift-linkage-9-12",
-          "title": "Troubleshooting 9-2 Gearshift Linkage 9-12",
-          "sourcePages": [
-            261
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch08-removal-9-3-installation-9-17",
-          "title": "Removal 9-3 Installation 9-17",
-          "sourcePages": [
-            261
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch08-item-standard-service-limit",
-          "title": "Item Standard Service Limit |",
+          "title": "Transmission, Clutch & Final Drive Overview",
           "sourcePages": [
             261,
             262,
@@ -536,7 +490,7 @@
         },
         {
           "id": "honda-cb1-1100sf-f68074af-service--ch08-clutch-gearshift-linkage",
-          "title": "Clutch/Gearshift Linkage",
+          "title": "Clutch / Gearshift Linkage",
           "sourcePages": [
             275
           ]
@@ -547,28 +501,7 @@
           "sourcePages": [
             276,
             277,
-            278
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-cb1-1100sf-f68074af-service--ch09",
-      "title": "Section 10 - Alternator / Starter Clutch",
-      "sourcePageStart": 279,
-      "sourcePageEnd": 289,
-      "sections": [
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch09-10-alternator-starter-clutch",
-          "title": "10. Alternator/Starter Clutch",
-          "sourcePages": [
-            279
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch09-troubleshooting-10-1-starter-clutch-10-5",
-          "title": "Troubleshooting 10-1 Starter Clutch 10-5",
-          "sourcePages": [
+            278,
             279,
             280,
             281,
@@ -579,14 +512,14 @@
         },
         {
           "id": "honda-cb1-1100sf-f68074af-service--ch09-alternator-starter-clutch",
-          "title": "Alternator/Starter Clutch",
+          "title": "Alternator / Starter Clutch",
           "sourcePages": [
             285
           ]
         },
         {
           "id": "honda-cb1-1100sf-f68074af-service--ch09-flywheel-installation",
-          "title": "Flywheel Installation",
+          "title": "Wheel Installation",
           "sourcePages": [
             285
           ]
@@ -599,124 +532,79 @@
             287,
             288
           ]
+        },
+        {
+          "id": "honda-cb1-1100sf-f68074af-service--ch17-18-electric-starter",
+          "title": "Electric Starter",
+          "sourcePages": [
+            447,
+            448,
+            449,
+            450,
+            451,
+            452,
+            453,
+            454,
+            455,
+            456,
+            457
+          ]
+        },
+        {
+          "id": "honda-cb1-1100sf-f68074af-service--ch17-clutch-switch",
+          "title": "Clutch Switch ()",
+          "sourcePages": [
+            458
+          ]
         }
       ]
     },
     {
-      "id": "honda-cb1-1100sf-f68074af-service--ch10",
-      "title": "Section 11 - Crankcase / Piston / Cylinder",
-      "sourcePageStart": 289,
-      "sourcePageEnd": 303,
+      "id": "honda-cb1-1100sf-f68074af-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 45,
+      "sourcePageEnd": 61,
       "sections": [
         {
-          "id": "honda-cb1-1100sf-f68074af-service--ch10-11-crankcase-piston-cylinder",
-          "title": "11. Crankcase/Piston/Cylinder",
+          "id": "honda-cb1-1100sf-f68074af-service--ch01-2-frame-body-panels-exhaust-system",
+          "title": "Frame / Body Panels / Exhaust System",
           "sourcePages": [
-            289,
-            290,
-            291
+            45,
+            46,
+            47,
+            48
           ]
         },
         {
-          "id": "honda-cb1-1100sf-f68074af-service--ch10-piston-connecting-rod-bearing-cap-nuts",
-          "title": "Piston/Connecting Rod Bearing Cap Nuts",
+          "id": "honda-cb1-1100sf-f68074af-service--ch01-rear-fender-engine-stop-relays-main-fuse-case",
+          "title": "Rear Fender Engine Stop Relays Main Fuse Case",
           "sourcePages": [
-            292,
-            293,
-            294,
-            295,
-            296
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch10-connecting-rod-1i-d-code",
-          "title": "Connecting Rod 1I.D. Code",
-          "sourcePages": [
-            297
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch10-z-39-995-40-003-b",
-          "title": "Z 39.995 — 40.003 B",
-          "sourcePages": [
-            297,
-            298,
-            299,
-            300,
-            301,
-            302
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61
           ]
         }
       ]
     },
     {
-      "id": "honda-cb1-1100sf-f68074af-service--ch11",
-      "title": "Section 12 - Crankshaft / Transmission / Balancer",
-      "sourcePageStart": 303,
-      "sourcePageEnd": 323,
-      "sections": [
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch11-12-crankshaft-transmission-balancer",
-          "title": "12. Crankshaft/Transmission/Balancer",
-          "sourcePages": [
-            303
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch11-troubleshooting-12-2-balancer-12-14-crankshaft-1",
-          "title": "Troubleshooting 12-2 Balancer 12-14 Crankshaft 12-3",
-          "sourcePages": [
-            303,
-            304,
-            305,
-            306,
-            307,
-            308,
-            309
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch11-installation-main-journal-bearings",
-          "title": "Installation Main Journal Bearings",
-          "sourcePages": [
-            310,
-            311,
-            312,
-            313,
-            314,
-            315
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch11-disassembly-washer-a-balancer-weight-gear",
-          "title": "Disassembly Washer a Balancer Weight/Gear",
-          "sourcePages": [
-            316,
-            317,
-            318,
-            319,
-            320,
-            322
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-cb1-1100sf-f68074af-service--ch12",
-      "title": "Section 13 - Front Wheel / Suspension / Steering",
+      "id": "honda-cb1-1100sf-f68074af-service--std-wheels-tyres",
+      "title": "Wheels & Tyres",
       "sourcePageStart": 323,
-      "sourcePageEnd": 361,
+      "sourcePageEnd": 382,
       "sections": [
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch12-13-front-wheel-suspension-steering",
-          "title": "13. Front Wheel/Suspension/Steering",
-          "sourcePages": [
-            323
-          ]
-        },
         {
           "id": "honda-cb1-1100sf-f68074af-service--ch12-troubleshooting-13-2-fork-13-17",
-          "title": "Troubleshooting 13-2 Fork 13-17",
+          "title": "Wheels & Tyres Overview",
           "sourcePages": [
             323,
             324,
@@ -752,22 +640,24 @@
             348,
             349,
             350,
-            351
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch12-nutb-g",
-          "title": "Nutb | G",
-          "sourcePages": [
+            351,
             352
           ]
         },
         {
           "id": "honda-cb1-1100sf-f68074af-service--ch12-front-wheel-suspension-steering",
-          "title": "Front Wheel/Suspension/ Steering",
+          "title": "Front Wheel / Suspension / Steering",
           "sourcePages": [
             353,
-            354
+            354,
+            357,
+            358,
+            360,
+            361,
+            362,
+            363,
+            364,
+            365
           ]
         },
         {
@@ -779,55 +669,14 @@
           ]
         },
         {
-          "id": "honda-cb1-1100sf-f68074af-service--ch12-front-wheel-suspension-steering-2",
-          "title": "Front Wheel/Suspension/ Steering",
-          "sourcePages": [
-            357,
-            358,
-            360
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-cb1-1100sf-f68074af-service--ch13",
-      "title": "Section 14 - Rear Wheel / Suspension",
-      "sourcePageStart": 361,
-      "sourcePageEnd": 383,
-      "sections": [
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch13-14-rear-wheel-suspension",
-          "title": "14. Rear Wheel/Suspension",
-          "sourcePages": [
-            361
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch13-service-information-14-1-shock-absorber-14-9-tro",
-          "title": "Service Information 14-1. Shock Absorber 14-9 Troubleshooting 14-2. Swingarm 14-12",
-          "sourcePages": [
-            361,
-            362,
-            363,
-            364,
-            365
-          ]
-        },
-        {
           "id": "honda-cb1-1100sf-f68074af-service--ch13-6304uu-driven-sprocket",
-          "title": "(6304UU) Driven Sprocket",
+          "title": "Driven Sprocket",
           "sourcePages": [
             366,
             367,
             368,
             369,
-            370
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch13-awarning-i-7",
-          "title": "| Awarning I 7",
-          "sourcePages": [
+            370,
             371,
             372,
             373,
@@ -845,28 +694,14 @@
       ]
     },
     {
-      "id": "honda-cb1-1100sf-f68074af-service--ch14",
-      "title": "Section 15 - Hydraulic Brake",
+      "id": "honda-cb1-1100sf-f68074af-service--std-brakes",
+      "title": "Brakes",
       "sourcePageStart": 383,
-      "sourcePageEnd": 425,
+      "sourcePageEnd": 424,
       "sections": [
         {
-          "id": "honda-cb1-1100sf-f68074af-service--ch14-15-hydraulic-brake",
-          "title": "15. Hydraulic Brake",
-          "sourcePages": [
-            383
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch14-service-information-15-2-rear-master-cylinder-15",
-          "title": "| Service Information 15-2 Rear Master Cylinder 15-23",
-          "sourcePages": [
-            383
-          ]
-        },
-        {
           "id": "honda-cb1-1100sf-f68074af-service--ch14-troubleshooting-15-4-proportional-control-valve",
-          "title": "Troubleshooting 15-4 Proportional Control Valve 15-28 Brake Fluid Replacement/ Delay Valve 15-28",
+          "title": "Brakes Overview",
           "sourcePages": [
             383,
             384
@@ -904,13 +739,7 @@
             404,
             405,
             406,
-            407
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch14-installation",
-          "title": "Installation",
-          "sourcePages": [
+            407,
             408,
             409,
             410,
@@ -939,28 +768,14 @@
       ]
     },
     {
-      "id": "honda-cb1-1100sf-f68074af-service--ch15",
-      "title": "Section 16 - Battery / Charging System",
+      "id": "honda-cb1-1100sf-f68074af-service--std-electrical-system",
+      "title": "Electrical System",
       "sourcePageStart": 425,
-      "sourcePageEnd": 435,
+      "sourcePageEnd": 488,
       "sections": [
         {
-          "id": "honda-cb1-1100sf-f68074af-service--ch15-16-battery-charging-system",
-          "title": "16. Battery/Charging System",
-          "sourcePages": [
-            425
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch15-system-diagram-16-0-charging-system-inspection-1",
-          "title": "| System Diagram 16-0 Charging System Inspection 16-6",
-          "sourcePages": [
-            425
-          ]
-        },
-        {
           "id": "honda-cb1-1100sf-f68074af-service--ch15-troubleshooting-16-3-regulator-rectifier-16-8",
-          "title": "Troubleshooting 16-3 Regulator/Rectifier 16-8",
+          "title": "Electrical System Overview",
           "sourcePages": [
             425,
             426,
@@ -973,18 +788,10 @@
             433,
             434
           ]
-        }
-      ]
-    },
-    {
-      "id": "honda-cb1-1100sf-f68074af-service--ch16",
-      "title": "Section 17 - Ignition System",
-      "sourcePageStart": 435,
-      "sourcePageEnd": 447,
-      "sections": [
+        },
         {
           "id": "honda-cb1-1100sf-f68074af-service--ch16-17-ignition-system",
-          "title": "17. Ignition System",
+          "title": "Ignition System",
           "sourcePages": [
             435,
             436,
@@ -996,59 +803,13 @@
             442,
             443,
             444,
-            445
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch16-r-bi-r",
-          "title": "R/Bi R [",
-          "sourcePages": [
+            445,
             446
           ]
-        }
-      ]
-    },
-    {
-      "id": "honda-cb1-1100sf-f68074af-service--ch17",
-      "title": "Section 18 - Electric Starter",
-      "sourcePageStart": 447,
-      "sourcePageEnd": 459,
-      "sections": [
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch17-18-electric-starter",
-          "title": "18. Electric Starter",
-          "sourcePages": [
-            447,
-            448,
-            449,
-            450,
-            451,
-            452,
-            453,
-            454,
-            455,
-            456,
-            457
-          ]
         },
         {
-          "id": "honda-cb1-1100sf-f68074af-service--ch17-clutch-switch",
-          "title": "Clutch Switch ()",
-          "sourcePages": [
-            458
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-cb1-1100sf-f68074af-service--ch18",
-      "title": "Section 19 - Lights / Meters / Switches",
-      "sourcePageStart": 459,
-      "sourcePageEnd": 485,
-      "sections": [
-        {
           "id": "honda-cb1-1100sf-f68074af-service--ch18-19-lights-meters-switches",
-          "title": "19. Lights/Meters/Switches",
+          "title": "Lights / Meters / Switches",
           "sourcePages": [
             459,
             460,
@@ -1082,18 +843,10 @@
             482,
             484
           ]
-        }
-      ]
-    },
-    {
-      "id": "honda-cb1-1100sf-f68074af-service--ch19",
-      "title": "Section 20 - Immobilizer System (HISS)",
-      "sourcePageStart": 485,
-      "sourcePageEnd": 499,
-      "sections": [
+        },
         {
           "id": "honda-cb1-1100sf-f68074af-service--ch19-20-immobilizer-system-hiss",
-          "title": "20. Immobilizer System (hiss)",
+          "title": "Immobilizer System (Hiss)",
           "sourcePages": [
             485
           ]
@@ -1106,10 +859,18 @@
             487,
             488
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "honda-cb1-1100sf-f68074af-service--std-diagnostics",
+      "title": "Diagnostics & Fault Codes",
+      "sourcePageStart": 489,
+      "sourcePageEnd": 496,
+      "sections": [
         {
           "id": "honda-cb1-1100sf-f68074af-service--ch19-diagnostic-code-indication-2p-red-connector",
-          "title": "Diagnostic Code Indication 2P (red) Connector",
+          "title": "Diagnostic Code Indication 2P (Red) Connect",
           "sourcePages": [
             489,
             490,
@@ -1120,7 +881,7 @@
         },
         {
           "id": "honda-cb1-1100sf-f68074af-service--ch19-engine-control-module-ecm",
-          "title": "Engine Control Module (ecm)",
+          "title": "Engine Control Module (ECM)",
           "sourcePages": [
             494,
             495,
@@ -1130,21 +891,14 @@
       ]
     },
     {
-      "id": "honda-cb1-1100sf-f68074af-service--ch20",
-      "title": "Section 21 - Wiring Diagrams",
+      "id": "honda-cb1-1100sf-f68074af-service--std-wiring-diagrams",
+      "title": "Wiring Diagrams",
       "sourcePageStart": 499,
-      "sourcePageEnd": 501,
+      "sourcePageEnd": 500,
       "sections": [
         {
           "id": "honda-cb1-1100sf-f68074af-service--ch20-overview",
-          "title": "Overview",
-          "sourcePages": [
-            499
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch20-neutral-indicator-j-33-motorstopp-relais-bw",
-          "title": "Neutral Indicator | J 33 Motorstopp- Relais Bw",
+          "title": "Wiring Diagrams Overview",
           "sourcePages": [
             499,
             500
@@ -1153,14 +907,14 @@
       ]
     },
     {
-      "id": "honda-cb1-1100sf-f68074af-service--ch21",
-      "title": "Section 22 - Troubleshooting",
+      "id": "honda-cb1-1100sf-f68074af-service--std-troubleshooting",
+      "title": "Troubleshooting",
       "sourcePageStart": 501,
-      "sourcePageEnd": 505,
+      "sourcePageEnd": 504,
       "sections": [
         {
           "id": "honda-cb1-1100sf-f68074af-service--ch21-22-troubleshooting",
-          "title": "22. Troubleshooting",
+          "title": "Troubleshooting Overview",
           "sourcePages": [
             501,
             502,
@@ -1171,14 +925,14 @@
       ]
     },
     {
-      "id": "honda-cb1-1100sf-f68074af-service--ch22",
-      "title": "Index",
+      "id": "honda-cb1-1100sf-f68074af-service--std-appendix-index",
+      "title": "Appendix & Index",
       "sourcePageStart": 505,
-      "sourcePageEnd": 508,
+      "sourcePageEnd": 507,
       "sections": [
         {
           "id": "honda-cb1-1100sf-f68074af-service--ch22-overview",
-          "title": "Overview",
+          "title": "Index",
           "sourcePages": [
             505,
             506,
@@ -1190,53 +944,54 @@
   ],
   "quickReference": [
     {
-      "label": "Specifications",
+      "label": "Maintenance",
       "topics": [
         {
-          "id": "honda-cb1-1100sf-f68074af-service--ch05-item-specifications",
-          "title": "Item Specifications |",
-          "chapter": "Section 6 - Cooling System",
+          "id": "honda-cb1-1100sf-f68074af-service--ch02-3-maintenance",
+          "title": "Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            199,
-            200,
-            201,
-            202,
-            203,
-            204,
-            205,
-            206,
-            207,
-            208,
-            209,
-            210,
-            211,
-            212,
-            213
+            63,
+            64,
+            65,
+            66
           ]
         },
         {
-          "id": "honda-cb1-1100sf-f68074af-service--ch11-disassembly-washer-a-balancer-weight-gear",
-          "title": "Disassembly Washer a Balancer Weight/Gear",
-          "chapter": "Section 12 - Crankshaft / Transmission / Balancer",
+          "id": "honda-cb1-1100sf-f68074af-service--ch02-choke-operation-off-on",
+          "title": "Choke Operation off: on",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            316,
-            317,
-            318,
-            319,
-            320,
-            322
+            67,
+            68
           ]
-        }
-      ]
-    },
-    {
-      "label": "Fluids & Consumables",
-      "topics": [
+        },
         {
-          "id": "honda-cb1-1100sf-f68074af-service--ch02-8090-gear-oilor-ya",
-          "title": "+ 80—90 Gear Oilor Ya ~",
-          "chapter": "Section 3 - Maintenance",
+          "id": "honda-cb1-1100sf-f68074af-service--ch02-spark-plug-side-grill",
+          "title": "Spark Plug Side Grill",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ]
+        },
+        {
+          "id": "honda-cb1-1100sf-f68074af-service--ch02-secondary-air-supply-system-cylinder-head-cover",
+          "title": "Secondary Air Supply System Cylinder Head Cover",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            81,
+            82,
             83,
             84,
             85,
@@ -1250,131 +1005,32 @@
             93,
             94
           ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch14-troubleshooting-15-4-proportional-control-valve",
-          "title": "Troubleshooting 15-4 Proportional Control Valve 15-28 Brake Fluid Replacement/ Delay Valve 15-28",
-          "chapter": "Section 15 - Hydraulic Brake",
-          "sourcePages": [
-            383,
-            384
-          ]
         }
       ]
     },
     {
-      "label": "Maintenance",
+      "label": "Diagnostics & DTCs",
       "topics": [
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch02-3-maintenance",
-          "title": "3. Maintenance",
-          "chapter": "Section 3 - Maintenance",
-          "sourcePages": [
-            63,
-            64,
-            65,
-            66
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch04-output-voltage-inspection-ly",
-          "title": "Output Voltage Inspection Ly | |",
-          "chapter": "Section 5 - Fuel System (Programmed Fuel Injection)",
-          "sourcePages": [
-            187,
-            188,
-            189,
-            190,
-            191,
-            192,
-            193,
-            194,
-            195,
-            196,
-            198
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch15-system-diagram-16-0-charging-system-inspection-1",
-          "title": "| System Diagram 16-0 Charging System Inspection 16-6",
-          "chapter": "Section 16 - Battery / Charging System",
-          "sourcePages": [
-            425
-          ]
-        }
-      ]
-    },
-    {
-      "label": "DTCs & Diagnostics",
-      "topics": [
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch04-pgm-fi-malfunction-indicator-8-blinks-tp-sensor",
-          "title": "Pgm-fi Malfunction Indicator 8 Blinks (tp Sensor)",
-          "chapter": "Section 5 - Fuel System (Programmed Fuel Injection)",
-          "sourcePages": [
-            128,
-            129,
-            130,
-            131,
-            132,
-            133,
-            134,
-            135,
-            136,
-            137,
-            138,
-            139,
-            140,
-            141,
-            142,
-            143,
-            144,
-            145,
-            146,
-            147,
-            148,
-            149,
-            150,
-            151,
-            152,
-            153,
-            154,
-            155,
-            156,
-            157,
-            158,
-            159,
-            160,
-            161,
-            162,
-            163,
-            164,
-            165,
-            166,
-            167,
-            168,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174,
-            175,
-            176,
-            177,
-            178
-          ]
-        },
         {
           "id": "honda-cb1-1100sf-f68074af-service--ch19-diagnostic-code-indication-2p-red-connector",
-          "title": "Diagnostic Code Indication 2P (red) Connector",
-          "chapter": "Section 20 - Immobilizer System (HISS)",
+          "title": "Diagnostic Code Indication 2P (Red) Connect",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             489,
             490,
             491,
             492,
             493
+          ]
+        },
+        {
+          "id": "honda-cb1-1100sf-f68074af-service--ch19-engine-control-module-ecm",
+          "title": "Engine Control Module (ECM)",
+          "chapter": "Diagnostics & Fault Codes",
+          "sourcePages": [
+            494,
+            495,
+            496
           ]
         }
       ]
@@ -1383,31 +1039,12 @@
       "label": "Wiring & Connectors",
       "topics": [
         {
-          "id": "honda-cb1-1100sf-f68074af-service--ch04-a-ab-a-22p-black-connector",
-          "title": "A (-+)—ab(—} A: 22P (black) Connector",
-          "chapter": "Section 5 - Fuel System (Programmed Fuel Injection)",
+          "id": "honda-cb1-1100sf-f68074af-service--ch20-overview",
+          "title": "Wiring Diagrams Overview",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
-            119,
-            120,
-            121,
-            122,
-            123,
-            124,
-            125,
-            126,
-            127
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch19-diagnostic-code-indication-2p-red-connector",
-          "title": "Diagnostic Code Indication 2P (red) Connector",
-          "chapter": "Section 20 - Immobilizer System (HISS)",
-          "sourcePages": [
-            489,
-            490,
-            491,
-            492,
-            493
+            499,
+            500
           ]
         }
       ]
@@ -1416,95 +1053,9 @@
       "label": "Troubleshooting",
       "topics": [
         {
-          "id": "honda-cb1-1100sf-f68074af-service--ch08-troubleshooting-9-2-gearshift-linkage-9-12",
-          "title": "Troubleshooting 9-2 Gearshift Linkage 9-12",
-          "chapter": "Section 9 - Clutch / Gearshift Linkage",
-          "sourcePages": [
-            261
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch09-troubleshooting-10-1-starter-clutch-10-5",
-          "title": "Troubleshooting 10-1 Starter Clutch 10-5",
-          "chapter": "Section 10 - Alternator / Starter Clutch",
-          "sourcePages": [
-            279,
-            280,
-            281,
-            282,
-            283,
-            284
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch11-troubleshooting-12-2-balancer-12-14-crankshaft-1",
-          "title": "Troubleshooting 12-2 Balancer 12-14 Crankshaft 12-3",
-          "chapter": "Section 12 - Crankshaft / Transmission / Balancer",
-          "sourcePages": [
-            303,
-            304,
-            305,
-            306,
-            307,
-            308,
-            309
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch12-troubleshooting-13-2-fork-13-17",
-          "title": "Troubleshooting 13-2 Fork 13-17",
-          "chapter": "Section 13 - Front Wheel / Suspension / Steering",
-          "sourcePages": [
-            323,
-            324,
-            325,
-            326,
-            327,
-            328
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch13-service-information-14-1-shock-absorber-14-9-tro",
-          "title": "Service Information 14-1. Shock Absorber 14-9 Troubleshooting 14-2. Swingarm 14-12",
-          "chapter": "Section 14 - Rear Wheel / Suspension",
-          "sourcePages": [
-            361,
-            362,
-            363,
-            364,
-            365
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch14-troubleshooting-15-4-proportional-control-valve",
-          "title": "Troubleshooting 15-4 Proportional Control Valve 15-28 Brake Fluid Replacement/ Delay Valve 15-28",
-          "chapter": "Section 15 - Hydraulic Brake",
-          "sourcePages": [
-            383,
-            384
-          ]
-        },
-        {
-          "id": "honda-cb1-1100sf-f68074af-service--ch15-troubleshooting-16-3-regulator-rectifier-16-8",
-          "title": "Troubleshooting 16-3 Regulator/Rectifier 16-8",
-          "chapter": "Section 16 - Battery / Charging System",
-          "sourcePages": [
-            425,
-            426,
-            427,
-            428,
-            429,
-            430,
-            431,
-            432,
-            433,
-            434
-          ]
-        },
-        {
           "id": "honda-cb1-1100sf-f68074af-service--ch21-22-troubleshooting",
-          "title": "22. Troubleshooting",
-          "chapter": "Section 22 - Troubleshooting",
+          "title": "Troubleshooting Overview",
+          "chapter": "Troubleshooting",
           "sourcePages": [
             501,
             502,
@@ -1516,13 +1067,14 @@
     }
   ],
   "stats": {
-    "chapters": 23,
-    "sections": 81,
+    "chapters": 15,
+    "sections": 53,
     "pages": 507,
     "figures": 1187,
     "tables": 0,
     "words": 70802
   },
   "generatedAt": "2026-12-02T07:02:48",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

@@ -13,21 +13,14 @@
   },
   "chapters": [
     {
-      "id": "bmw-tbs4dv1-0-cb8a709a-service--ch01",
-      "title": "BMW - TBS4Dv1.0",
+      "id": "bmw-tbs4dv1-0-cb8a709a-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
       "sourcePageStart": 1,
-      "sourcePageEnd": 23,
+      "sourcePageEnd": 22,
       "sections": [
         {
           "id": "bmw-tbs4dv1-0-cb8a709a-service--ch01-overview",
-          "title": "Overview",
-          "sourcePages": [
-            1
-          ]
-        },
-        {
-          "id": "bmw-tbs4dv1-0-cb8a709a-service--ch01-chapter-two",
-          "title": "Chapter Two",
+          "title": "Fuel, Air & Exhaust Overview",
           "sourcePages": [
             1
           ]
@@ -82,7 +75,7 @@
         {
           "id": "bmw-tbs4dv1-0-cb8a709a-service--ch01-oilhead-throttle-body-synching-for-dummies",
           "title": "Oilhead Throttle Body Synching for Dummies",
-          "chapter": "BMW - TBS4Dv1.0",
+          "chapter": "Fuel, Air & Exhaust",
           "sourcePages": [
             1
           ]
@@ -92,12 +85,13 @@
   ],
   "stats": {
     "chapters": 1,
-    "sections": 5,
+    "sections": 4,
     "pages": 22,
     "figures": 11,
     "tables": 0,
     "words": 7531
   },
   "generatedAt": "2026-12-01T06:22:27",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

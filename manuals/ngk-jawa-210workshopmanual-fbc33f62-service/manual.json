@@ -13,35 +13,21 @@
   },
   "chapters": [
     {
-      "id": "ngk-jawa-210workshopmanual-fbc33f62-service--ch01",
-      "title": "Classic-Jawa-210WorkshopManual",
+      "id": "ngk-jawa-210workshopmanual-fbc33f62-service--std-general-information",
+      "title": "General Information",
       "sourcePageStart": 1,
-      "sourcePageEnd": 28,
+      "sourcePageEnd": 27,
       "sections": [
         {
           "id": "ngk-jawa-210workshopmanual-fbc33f62-service--ch01-overview",
-          "title": "Overview",
-          "sourcePages": [
-            1
-          ]
-        },
-        {
-          "id": "ngk-jawa-210workshopmanual-fbc33f62-service--ch01-workshop-manual",
-          "title": "Workshop Manual",
+          "title": "General Information Overview",
           "sourcePages": [
             1
           ]
         },
         {
           "id": "ngk-jawa-210workshopmanual-fbc33f62-service--ch01-moped-model-210",
-          "title": "moped model 210",
-          "sourcePages": [
-            1
-          ]
-        },
-        {
-          "id": "ngk-jawa-210workshopmanual-fbc33f62-service--ch01-contents",
-          "title": "Contents",
+          "title": "Moped Model 210",
           "sourcePages": [
             1,
             2,
@@ -84,12 +70,13 @@
   "quickReference": [],
   "stats": {
     "chapters": 1,
-    "sections": 5,
+    "sections": 3,
     "pages": 27,
     "figures": 39,
     "tables": 3,
     "words": 5428
   },
   "generatedAt": "2026-12-03T01:58:04",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

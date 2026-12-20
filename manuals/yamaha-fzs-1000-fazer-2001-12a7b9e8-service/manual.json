@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--front-matter",
+      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
-      "sourcePageEnd": 10,
+      "sourcePageEnd": 6,
       "sections": [
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch00-front-matter",
-          "title": "Front Matter",
+          "title": "Front Matter Overview",
           "sourcePages": [
             4
           ]
@@ -28,13 +28,6 @@
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch00-important-information",
           "title": "Important Information",
-          "sourcePages": [
-            4
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch00-caution",
-          "title": "Caution",
           "sourcePages": [
             4
           ]
@@ -48,45 +41,25 @@
         },
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch00-symbols",
-          "title": "Symbols",
+          "title": "Bolts",
           "sourcePages": [
             6
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch00-eas00012table-of-contents",
-          "title": "EAS00012TABLE of Contents",
-          "sourcePages": [
-            7
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch00-info1-gen-spec2",
-          "title": "INFO1 Gen SPEC2",
-          "sourcePages": [
-            7
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch00-chk-adj-chas4-eng5-cool6-carb7-elec8-shtg9-trbl",
-          "title": "Chk Adj CHAS4 ENG5 COOL6 CARB7 ELEC8 SHTG9 Trbl",
-          "sourcePages": [
-            7
           ]
         }
       ]
     },
     {
-      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch01",
+      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--std-general-information",
       "title": "General Information",
       "sourcePageStart": 10,
-      "sourcePageEnd": 21,
+      "sourcePageEnd": 19,
       "sections": [
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch01-gen-info",
-          "title": "Gen Info",
+          "title": "General Information Overview",
           "sourcePages": [
-            10
+            10,
+            12
           ]
         },
         {
@@ -97,23 +70,10 @@
           ]
         },
         {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch01-general-information",
-          "title": "General Information",
-          "sourcePages": [
-            12
-          ]
-        },
-        {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch01-important-information",
           "title": "Important Information",
           "sourcePages": [
-            13
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch01-caution",
-          "title": "Caution",
-          "sourcePages": [
+            13,
             14
           ]
         },
@@ -137,14 +97,14 @@
       ]
     },
     {
-      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch02",
-      "title": "Specifications",
+      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--std-specifications",
+      "title": "Specifications & Torque Data",
       "sourcePageStart": 21,
-      "sourcePageEnd": 66,
+      "sourcePageEnd": 64,
       "sections": [
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch02-chapter-2",
-          "title": "Chapter 2",
+          "title": "Specifications & Torque Data Overview",
           "sourcePages": [
             21,
             22
@@ -255,56 +215,30 @@
       ]
     },
     {
-      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03",
-      "title": "Periodic Checks and Adjustments",
+      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
       "sourcePageStart": 66,
-      "sourcePageEnd": 129,
+      "sourcePageEnd": 126,
       "sections": [
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-chk-adj",
-          "title": "Chk Adj",
-          "sourcePages": [
-            66
-          ]
-        },
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-periodic-checks-and-adjustments",
           "title": "Periodic Checks and Adjustments",
           "sourcePages": [
-            66
+            66,
+            68
           ]
         },
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-chk-adj-2",
-          "title": "Chk Adj",
+          "title": "Checks and Adjustments",
           "sourcePages": [
-            67
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-introduction",
-          "title": "Introduction",
-          "sourcePages": [
-            68
+            67,
+            92
           ]
         },
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-periodic-maintenance-lubrication-intervals",
-          "title": "Periodic Maintenance/Lubrication Intervals",
-          "sourcePages": [
-            68
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-periodic-checks-and-adjustments-2",
-          "title": "Periodic Checks and Adjustments",
-          "sourcePages": [
-            68
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-periodic-maintenance-lubrication-intervals-2",
-          "title": "Periodic Maintenance/Lubrication Intervals",
+          "title": "Periodic Maintenance / Lubrication Intervals",
           "sourcePages": [
             68,
             69
@@ -331,7 +265,7 @@
         },
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-synchronizing-the-carburetors",
-          "title": "Synchronizing the Carburetors",
+          "title": "Synchronizing the Carburettors",
           "sourcePages": [
             77,
             78
@@ -356,48 +290,15 @@
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-checking-the-spark-plugs",
           "title": "Checking the Spark Plugs",
           "sourcePages": [
-            82
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-caution",
-          "title": "Caution",
-          "sourcePages": [
-            82
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-checking-the-spark-plugs-2",
-          "title": "Checking the Spark Plugs/",
-          "sourcePages": [
+            82,
             83
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-checking-the-ignition-timing",
-          "title": "Checking the Ignition Timing/",
-          "sourcePages": [
-            84
           ]
         },
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-measuring-the-compression-pressure",
           "title": "Measuring the Compression Pressure",
           "sourcePages": [
-            84
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-caution-2",
-          "title": "Caution",
-          "sourcePages": [
-            84
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-measuring-the-compression-pressure-2",
-          "title": "Measuring the Compression Pressure",
-          "sourcePages": [
+            84,
             85
           ]
         },
@@ -412,20 +313,7 @@
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-changing-the-engine-oil",
           "title": "Changing the Engine Oil",
           "sourcePages": [
-            87
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-caution-3",
-          "title": "Caution",
-          "sourcePages": [
-            87
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-changing-the-engine-oil-2",
-          "title": "Changing the Engine Oil",
-          "sourcePages": [
+            87,
             88
           ]
         },
@@ -440,29 +328,8 @@
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-cleaning-the-air-filter-element",
           "title": "Cleaning the Air Filter Element",
           "sourcePages": [
-            90
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-caution-4",
-          "title": "Caution",
-          "sourcePages": [
             90,
             91
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-chk-adj-3",
-          "title": "Chk Adj",
-          "sourcePages": [
-            92
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-caution-5",
-          "title": "Caution",
-          "sourcePages": [
-            92
           ]
         },
         {
@@ -473,15 +340,8 @@
           ]
         },
         {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-caution-6",
-          "title": "Caution",
-          "sourcePages": [
-            93
-          ]
-        },
-        {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-adjusting-the-exup-cables-checking-the-coolant-l",
-          "title": "Adjusting the Exup Cables/ Checking the Coolant Level",
+          "title": "Adjusting the Exup Cables / Checking the Coolant Level",
           "sourcePages": [
             94
           ]
@@ -505,13 +365,7 @@
           "title": "Changing the Coolant",
           "sourcePages": [
             97,
-            98
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-caution-7",
-          "title": "Caution",
-          "sourcePages": [
+            98,
             99
           ]
         },
@@ -530,31 +384,10 @@
           ]
         },
         {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-caution-8",
-          "title": "Caution",
-          "sourcePages": [
-            100
-          ]
-        },
-        {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-adjusting-the-rear-brake",
           "title": "Adjusting the Rear Brake",
           "sourcePages": [
             101
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-caution-9",
-          "title": "Caution",
-          "sourcePages": [
-            101
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-adjusting-the-rear-brake-2",
-          "title": "Adjusting the Rear Brake/",
-          "sourcePages": [
-            102
           ]
         },
         {
@@ -565,31 +398,10 @@
           ]
         },
         {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-caution-10",
-          "title": "Caution",
-          "sourcePages": [
-            102
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-checking-the-brake-pads",
-          "title": "Checking the Brake Pads/",
-          "sourcePages": [
-            103
-          ]
-        },
-        {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-adjusting-the-rear-brake-light-switch",
           "title": "Adjusting the Rear Brake Light Switch",
           "sourcePages": [
             103
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-checking-the-brake-hoses",
-          "title": "Checking the Brake Hoses/",
-          "sourcePages": [
-            104
           ]
         },
         {
@@ -610,28 +422,8 @@
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-adjusting-the-drive-chain-slack",
           "title": "Adjusting the Drive Chain Slack",
           "sourcePages": [
-            106
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-caution-11",
-          "title": "Caution",
-          "sourcePages": [
-            106
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-adjusting-the-drive-chain-slack-2",
-          "title": "Adjusting the Drive Chain Slack",
-          "sourcePages": [
+            106,
             107
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-lubricating-the-drive-chain",
-          "title": "Lubricating the Drive Chain/",
-          "sourcePages": [
-            108
           ]
         },
         {
@@ -639,13 +431,7 @@
           "title": "Checking and Adjusting the Steering Head",
           "sourcePages": [
             108,
-            109
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-caution-12",
-          "title": "Caution",
-          "sourcePages": [
+            109,
             110
           ]
         },
@@ -657,64 +443,17 @@
           ]
         },
         {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-caution-13",
-          "title": "Caution",
-          "sourcePages": [
-            111
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-adjusting-the-front-fork-legs-2",
-          "title": "Adjusting the Front Fork Legs/",
-          "sourcePages": [
-            112
-          ]
-        },
-        {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-adjusting-the-rear-shock-absorber-assembly",
           "title": "Adjusting the Rear Shock Absorber Assembly",
           "sourcePages": [
-            112
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-caution-14",
-          "title": "Caution",
-          "sourcePages": [
-            112
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-adjusting-the-rear-shock-absorber-assembly-2",
-          "title": "Adjusting the Rear Shock Absorber Assembly",
-          "sourcePages": [
-            113
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-caution-15",
-          "title": "Caution",
-          "sourcePages": [
-            113
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-adjusting-the-rear-shock-absorber-assembly-3",
-          "title": "Adjusting the Rear Shock Absorber Assembly/",
-          "sourcePages": [
-            114
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-caution-16",
-          "title": "Caution",
-          "sourcePages": [
+            112,
+            113,
             114
           ]
         },
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-checking-the-tires",
-          "title": "Checking the Tires",
+          "title": "Checking the Tyres",
           "sourcePages": [
             115,
             116,
@@ -725,7 +464,11 @@
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-checking-and-charging-the-battery",
           "title": "Checking and Charging the Battery",
           "sourcePages": [
-            118
+            118,
+            119,
+            120,
+            121,
+            122
           ]
         },
         {
@@ -736,66 +479,10 @@
           ]
         },
         {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-caution-17",
-          "title": "Caution",
-          "sourcePages": [
-            118
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-checking-and-charging-the-battery-2",
-          "title": "Checking and Charging the Battery",
-          "sourcePages": [
-            119
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-caution-18",
-          "title": "Caution",
-          "sourcePages": [
-            119
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-checking-and-charging-the-battery-3",
-          "title": "Checking and Charging the Battery",
-          "sourcePages": [
-            120
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-caution-19",
-          "title": "Caution",
-          "sourcePages": [
-            120
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-checking-and-charging-the-battery-4",
-          "title": "Checking and Charging the Battery",
-          "sourcePages": [
-            121,
-            122
-          ]
-        },
-        {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-checking-the-fuses",
           "title": "Checking the Fuses",
           "sourcePages": [
-            123
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-caution-20",
-          "title": "Caution",
-          "sourcePages": [
-            123
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-checking-the-fuses-2",
-          "title": "Checking the Fuses",
-          "sourcePages": [
+            123,
             124
           ]
         },
@@ -807,15 +494,8 @@
           ]
         },
         {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-caution-21",
-          "title": "Caution",
-          "sourcePages": [
-            125
-          ]
-        },
-        {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-adjusting-the-headlight-beams",
-          "title": "Adjusting the Headlight Beams/",
+          "title": "Adjusting the Headlight Beams",
           "sourcePages": [
             126
           ]
@@ -823,376 +503,14 @@
       ]
     },
     {
-      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04",
-      "title": "Chassis",
-      "sourcePageStart": 129,
-      "sourcePageEnd": 204,
-      "sections": [
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-chapter-4-chassis",
-          "title": "Chapter 4 Chassis",
-          "sourcePages": [
-            129,
-            130
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-front-wheel-and-brake-discs",
-          "title": "Front Wheel and Brake Discs",
-          "sourcePages": [
-            131
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-chassis",
-          "title": "Chassis",
-          "sourcePages": [
-            131
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-front-wheel-and-brake-discs-2",
-          "title": "Front Wheel and Brake Discs",
-          "sourcePages": [
-            132,
-            133,
-            134,
-            135
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-caution",
-          "title": "Caution",
-          "sourcePages": [
-            136
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-front-wheel-and-brake-discs-3",
-          "title": "Front Wheel and Brake Discs",
-          "sourcePages": [
-            137
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-caution-2",
-          "title": "Caution",
-          "sourcePages": [
-            137
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-front-wheel-and-brake-discs-4",
-          "title": "Front Wheel and Brake Discs",
-          "sourcePages": [
-            138
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-rear-wheel-and-brake-disc",
-          "title": "Rear Wheel and Brake Disc",
-          "sourcePages": [
-            139,
-            140,
-            141,
-            142,
-            143,
-            144,
-            145
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-front-and-rear-brakes",
-          "title": "Front and Rear Brakes",
-          "sourcePages": [
-            146,
-            147
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-caution-3",
-          "title": "Caution",
-          "sourcePages": [
-            148
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-front-and-rear-brakes-2",
-          "title": "Front and Rear Brakes",
-          "sourcePages": [
-            149,
-            150,
-            151,
-            152,
-            153,
-            154,
-            155,
-            156,
-            157,
-            158,
-            159
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-caution-4",
-          "title": "Caution",
-          "sourcePages": [
-            160
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-front-and-rear-brakes-3",
-          "title": "Front and Rear Brakes",
-          "sourcePages": [
-            161
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-caution-5",
-          "title": "Caution",
-          "sourcePages": [
-            161
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-front-and-rear-brakes-4",
-          "title": "Front and Rear Brakes",
-          "sourcePages": [
-            162,
-            163,
-            164,
-            165,
-            166,
-            167,
-            168,
-            169
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-caution-6",
-          "title": "Caution",
-          "sourcePages": [
-            170
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-front-and-rear-brakes-5",
-          "title": "Front and Rear Brakes",
-          "sourcePages": [
-            171
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-caution-7",
-          "title": "Caution",
-          "sourcePages": [
-            171
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-front-and-rear-brakes-6",
-          "title": "Front and Rear Brakes",
-          "sourcePages": [
-            172
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-caution-8",
-          "title": "Caution",
-          "sourcePages": [
-            172
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-front-and-rear-brakes-7",
-          "title": "Front and Rear Brakes",
-          "sourcePages": [
-            173
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-caution-9",
-          "title": "Caution",
-          "sourcePages": [
-            173
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-front-fork",
-          "title": "Front Fork",
-          "sourcePages": [
-            174,
-            175,
-            176
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-caution-10",
-          "title": "Caution",
-          "sourcePages": [
-            177
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-front-fork-2",
-          "title": "Front Fork",
-          "sourcePages": [
-            178
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-caution-11",
-          "title": "Caution",
-          "sourcePages": [
-            178
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-front-fork-3",
-          "title": "Front Fork",
-          "sourcePages": [
-            179
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-caution-12",
-          "title": "Caution",
-          "sourcePages": [
-            179
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-front-fork-4",
-          "title": "Front Fork",
-          "sourcePages": [
-            180
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-caution-13",
-          "title": "Caution",
-          "sourcePages": [
-            180
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-front-fork-5",
-          "title": "Front Fork",
-          "sourcePages": [
-            181
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-caution-14",
-          "title": "Caution",
-          "sourcePages": [
-            182
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-front-fork-6",
-          "title": "Front Fork",
-          "sourcePages": [
-            183
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-handlebar",
-          "title": "Handlebar",
-          "sourcePages": [
-            184,
-            185
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-caution-15",
-          "title": "Caution",
-          "sourcePages": [
-            186
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-handlebar-2",
-          "title": "Handlebar",
-          "sourcePages": [
-            187
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-steering-head",
-          "title": "Steering Head",
-          "sourcePages": [
-            188,
-            189
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-caution-16",
-          "title": "Caution",
-          "sourcePages": [
-            190
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-rear-shock-absorber-assembly",
-          "title": "Rear Shock Absorber Assembly",
-          "sourcePages": [
-            191,
-            192,
-            193,
-            194
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-swingarm-and-drive-chain",
-          "title": "Swingarm and Drive Chain",
-          "sourcePages": [
-            195,
-            196,
-            197,
-            198,
-            199
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-caution-17",
-          "title": "Caution",
-          "sourcePages": [
-            200
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-swingarm-and-drive-chain-2",
-          "title": "Swingarm and Drive Chain",
-          "sourcePages": [
-            201
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-caution-18",
-          "title": "Caution",
-          "sourcePages": [
-            202
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch05",
-      "title": "Overhauling the Engine",
+      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
       "sourcePageStart": 204,
-      "sourcePageEnd": 295,
+      "sourcePageEnd": 395,
       "sections": [
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch05-overview",
-          "title": "Overview",
-          "sourcePages": [
-            204
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch05-chapter-5",
-          "title": "Chapter 5",
+          "title": "Engine Mechanical Overview",
           "sourcePages": [
             204,
             205,
@@ -1217,37 +535,13 @@
             212,
             213,
             214,
-            215
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch05-caution",
-          "title": "Caution",
-          "sourcePages": [
-            216
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch05-camshaft-2",
-          "title": "Camshaft",
-          "sourcePages": [
+            215,
+            216,
             217,
             218,
-            219
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch05-caution-2",
-          "title": "Caution",
-          "sourcePages": [
+            219,
             220,
-            221
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch05-camshaft-3",
-          "title": "Camshaft",
-          "sourcePages": [
+            221,
             222
           ]
         },
@@ -1269,50 +563,19 @@
             228,
             229,
             230,
-            231
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch05-caution-3",
-          "title": "Caution",
-          "sourcePages": [
+            231,
             232,
             233,
-            234
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch05-valves-and-valve-springs-2",
-          "title": "Valves and Valve Springs",
-          "sourcePages": [
-            235
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch05-caution-4",
-          "title": "Caution",
-          "sourcePages": [
+            234,
             235
           ]
         },
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch05-generator",
-          "title": "Generator",
+          "title": "Generat",
           "sourcePages": [
-            236
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch05-caution-5",
-          "title": "Caution",
-          "sourcePages": [
-            237
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch05-generator-2",
-          "title": "Generator",
-          "sourcePages": [
+            236,
+            237,
             238
           ]
         },
@@ -1366,78 +629,23 @@
             264,
             265,
             266,
-            267
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch05-caution-6",
-          "title": "Caution",
-          "sourcePages": [
+            267,
             268,
-            269
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch05-crankcase-2",
-          "title": "Crankcase",
-          "sourcePages": [
+            269,
             270,
             271,
             272,
             273,
-            274
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch05-caution-7",
-          "title": "Caution",
-          "sourcePages": [
-            275
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch05-crankcase-3",
-          "title": "Crankcase",
-          "sourcePages": [
-            276
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch05-caution-8",
-          "title": "Caution",
-          "sourcePages": [
+            274,
+            275,
+            276,
             277,
-            278
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch05-crankcase-4",
-          "title": "Crankcase",
-          "sourcePages": [
+            278,
             279,
             280,
-            281
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch05-caution-9",
-          "title": "Caution",
-          "sourcePages": [
+            281,
             282,
-            283
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch05-crankcase-5",
-          "title": "Crankcase",
-          "sourcePages": [
-            284
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch05-caution-10",
-          "title": "Caution",
-          "sourcePages": [
+            283,
             284
           ]
         },
@@ -1454,41 +662,39 @@
             291,
             292
           ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-incorrect-engine-idling-speed",
+          "title": "Incorrect Engine Idling Speed",
+          "sourcePages": [
+            395
+          ]
         }
       ]
     },
     {
-      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch06",
+      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--std-cooling-system",
       "title": "Cooling System",
       "sourcePageStart": 295,
-      "sourcePageEnd": 310,
+      "sourcePageEnd": 375,
       "sections": [
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch06-chapter-6",
-          "title": "Chapter 6",
+          "title": "Cooling System Overview",
           "sourcePages": [
             295,
-            296
+            296,
+            297,
+            373,
+            374,
+            375
           ]
         },
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch06-radiator",
           "title": "Radiator",
           "sourcePages": [
-            297
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch06-cooling-system",
-          "title": "Cooling System",
-          "sourcePages": [
-            297
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch06-radiator-2",
-          "title": "Radiator",
-          "sourcePages": [
+            297,
             298,
             299
           ]
@@ -1499,13 +705,7 @@
           "sourcePages": [
             300,
             301,
-            302
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch06-caution",
-          "title": "Caution",
-          "sourcePages": [
+            302,
             303
           ]
         },
@@ -1515,41 +715,22 @@
           "sourcePages": [
             304,
             305,
-            306
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch06-caution-2",
-          "title": "Caution",
-          "sourcePages": [
-            307
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch06-water-pump-2",
-          "title": "Water Pump",
-          "sourcePages": [
-            308
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch06-caution-3",
-          "title": "Caution",
-          "sourcePages": [
+            306,
+            307,
             308
           ]
         }
       ]
     },
     {
-      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch07",
-      "title": "Carburetors",
+      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
       "sourcePageStart": 310,
-      "sourcePageEnd": 329,
+      "sourcePageEnd": 380,
       "sections": [
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch07-chapter-7",
-          "title": "Chapter 7",
+          "title": "Fuel, Air & Exhaust Overview",
           "sourcePages": [
             310,
             311
@@ -1557,7 +738,7 @@
         },
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch07-carburetors",
-          "title": "Carburetors",
+          "title": "Carburett",
           "sourcePages": [
             312,
             313,
@@ -1565,20 +746,8 @@
             315,
             316,
             317,
-            318
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch07-caution",
-          "title": "Caution",
-          "sourcePages": [
-            319
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch07-carburetors-2",
-          "title": "Carburetors",
-          "sourcePages": [
+            318,
+            319,
             320,
             321,
             322,
@@ -1594,21 +763,222 @@
             326,
             327
           ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch08-fuel-pump-system",
+          "title": "Fuel Pump System",
+          "sourcePages": [
+            376,
+            377,
+            378,
+            379,
+            380
+          ]
         }
       ]
     },
     {
-      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch08",
-      "title": "Electrical",
+      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 396,
+      "sourcePageEnd": 397,
+      "sections": [
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-faulty-gear-shifting",
+          "title": "Faulty Gear Shifting",
+          "sourcePages": [
+            396
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-faulty-clutch",
+          "title": "Faulty Clutch",
+          "sourcePages": [
+            397
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 129,
+      "sourcePageEnd": 202,
+      "sections": [
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-chapter-4-chassis",
+          "title": "Chassis",
+          "sourcePages": [
+            129,
+            130,
+            131
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-front-wheel-and-brake-discs",
+          "title": "Front Wheel and Brake Discs",
+          "sourcePages": [
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-rear-wheel-and-brake-disc",
+          "title": "Rear Wheel and Brake Disc",
+          "sourcePages": [
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-front-and-rear-brakes",
+          "title": "Front and Rear Brakes",
+          "sourcePages": [
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-front-fork",
+          "title": "Front Fork",
+          "sourcePages": [
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            183
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-handlebar",
+          "title": "Handlebar",
+          "sourcePages": [
+            184,
+            185,
+            186,
+            187
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-steering-head",
+          "title": "Steering Head",
+          "sourcePages": [
+            188,
+            189,
+            190
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-rear-shock-absorber-assembly",
+          "title": "Rear Shock Absorber Assembly",
+          "sourcePages": [
+            191,
+            192,
+            193,
+            194
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch04-swingarm-and-drive-chain",
+          "title": "Swingarm and Drive Chain",
+          "sourcePages": [
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--std-suspension",
+      "title": "Suspension",
+      "sourcePageStart": 398,
+      "sourcePageEnd": 398,
+      "sections": [
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-faulty-front-fork-legs",
+          "title": "Faulty Front Fork Legs",
+          "sourcePages": [
+            398
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--std-brakes",
+      "title": "Brakes",
+      "sourcePageStart": 398,
+      "sourcePageEnd": 398,
+      "sections": [
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-poor-braking-performance",
+          "title": "Poor Braking Performance",
+          "sourcePages": [
+            398
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--std-electrical-system",
+      "title": "Electrical System",
       "sourcePageStart": 329,
-      "sourcePageEnd": 392,
+      "sourcePageEnd": 384,
       "sections": [
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch08-chapter-8-electrical",
-          "title": "Chapter 8 Electrical",
+          "title": "Electrical",
           "sourcePages": [
             329,
-            330
+            330,
+            331
           ]
         },
         {
@@ -1619,37 +989,18 @@
           ]
         },
         {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch08-electrical",
-          "title": "Electrical",
-          "sourcePages": [
-            331
-          ]
-        },
-        {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch08-arrangement-of-the-electrical",
           "title": "Arrangement of the Electrical",
           "sourcePages": [
-            332
+            332,
+            334
           ]
         },
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch08-components-and-couplers",
           "title": "Components and Couplers",
           "sourcePages": [
-            333
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch08-arrangement-of-the-electrical-2",
-          "title": "Arrangement of the Electrical",
-          "sourcePages": [
-            334
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch08-components-and-couplers-2",
-          "title": "Components and Couplers",
-          "sourcePages": [
+            333,
             335
           ]
         },
@@ -1657,33 +1008,13 @@
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch08-instrument-functions",
           "title": "Instrument Functions",
           "sourcePages": [
-            336
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch08-caution",
-          "title": "Caution",
-          "sourcePages": [
-            336
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch08-instrument-functions-2",
-          "title": "Instrument Functions",
-          "sourcePages": [
+            336,
             337
           ]
         },
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch08-checking-switch-continuity",
           "title": "Checking Switch Continuity",
-          "sourcePages": [
-            338
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch08-caution-2",
-          "title": "Caution",
           "sourcePages": [
             338
           ]
@@ -1699,20 +1030,8 @@
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch08-checking-the-bulbs-and-bulb-sockets",
           "title": "Checking the Bulbs and Bulb Sockets",
           "sourcePages": [
-            340
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch08-caution-3",
-          "title": "Caution",
-          "sourcePages": [
-            341
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch08-checking-the-bulbs-and-bulb-sockets-2",
-          "title": "Checking the Bulbs and Bulb Sockets",
-          "sourcePages": [
+            340,
+            341,
             342
           ]
         },
@@ -1777,50 +1096,26 @@
           ]
         },
         {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch08-cooling-system",
-          "title": "Cooling System",
-          "sourcePages": [
-            373,
-            374,
-            375
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch08-fuel-pump-system",
-          "title": "Fuel Pump System",
-          "sourcePages": [
-            376,
-            377,
-            378,
-            379,
-            380
-          ]
-        },
-        {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch08-exup-system",
           "title": "Exup System",
           "sourcePages": [
             381,
-            382
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch08-caution-4",
-          "title": "Caution",
-          "sourcePages": [
-            383
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch08-exup-system-2",
-          "title": "Exup System",
-          "sourcePages": [
+            382,
+            383,
             384
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--std-diagnostics",
+      "title": "Diagnostics & Fault Codes",
+      "sourcePageStart": 385,
+      "sourcePageEnd": 390,
+      "sections": [
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch08-self-diagnosis",
-          "title": "Self-diagnosis",
+          "title": "Self-Diagnosis",
           "sourcePages": [
             385,
             386,
@@ -1833,10 +1128,32 @@
       ]
     },
     {
-      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09",
+      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--std-wiring-diagrams",
+      "title": "Wiring Diagrams",
+      "sourcePageStart": 402,
+      "sourcePageEnd": 403,
+      "sections": [
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch10-overview",
+          "title": "Wiring Diagram (Eur)",
+          "sourcePages": [
+            402
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch11-overview",
+          "title": "Wiring Diagram (Oce)",
+          "sourcePages": [
+            403
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--std-troubleshooting",
       "title": "Troubleshooting",
       "sourcePageStart": 392,
-      "sourcePageEnd": 402,
+      "sourcePageEnd": 400,
       "sections": [
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-trbl-shtg",
@@ -1848,9 +1165,15 @@
         },
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-troubleshooting",
-          "title": "Troubleshooting",
+          "title": "Troubleshooting Overview",
           "sourcePages": [
-            394
+            394,
+            395,
+            396,
+            397,
+            398,
+            399,
+            400
           ]
         },
         {
@@ -1861,52 +1184,10 @@
           ]
         },
         {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-troubleshooting-2",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            395
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-incorrect-engine-idling-speed",
-          "title": "Incorrect Engine Idling Speed",
-          "sourcePages": [
-            395
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-troubleshooting-3",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            396
-          ]
-        },
-        {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-poor-medium-and-high-speed-performance",
-          "title": "Poor Medium-and-high-speed Performance",
+          "title": "Poor Medium-and-High-Speed Performance",
           "sourcePages": [
             396
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-faulty-gear-shifting",
-          "title": "Faulty Gear Shifting",
-          "sourcePages": [
-            396
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-troubleshooting-4",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            397
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-faulty-clutch",
-          "title": "Faulty Clutch",
-          "sourcePages": [
-            397
           ]
         },
         {
@@ -1917,38 +1198,10 @@
           ]
         },
         {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-troubleshooting-5",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            398
-          ]
-        },
-        {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-overcooling",
           "title": "Overcooling",
           "sourcePages": [
             398
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-poor-braking-performance",
-          "title": "Poor Braking Performance",
-          "sourcePages": [
-            398
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-faulty-front-fork-legs",
-          "title": "Faulty Front Fork Legs",
-          "sourcePages": [
-            398
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-troubleshooting-6",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            399
           ]
         },
         {
@@ -1959,47 +1212,10 @@
           ]
         },
         {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-troubleshooting-7",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            400
-          ]
-        },
-        {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-faulty-lighting-or-signaling-system",
           "title": "Faulty Lighting or Signaling System",
           "sourcePages": [
             400
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch10",
-      "title": "Wiring Diagram (eur)",
-      "sourcePageStart": 402,
-      "sourcePageEnd": 403,
-      "sections": [
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch10-overview",
-          "title": "Overview",
-          "sourcePages": [
-            402
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch11",
-      "title": "Wiring Diagram (oce)",
-      "sourcePageStart": 403,
-      "sourcePageEnd": 404,
-      "sections": [
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch11-overview",
-          "title": "Overview",
-          "sourcePages": [
-            403
           ]
         }
       ]
@@ -2010,9 +1226,18 @@
       "label": "Specifications",
       "topics": [
         {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch02-chapter-2",
+          "title": "Specifications & Torque Data Overview",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            21,
+            22
+          ]
+        },
+        {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch02-general-specifications",
           "title": "General Specifications",
-          "chapter": "Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             23
           ]
@@ -2020,7 +1245,7 @@
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch02-engine-specifications",
           "title": "Engine Specifications",
-          "chapter": "Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             24,
             25,
@@ -2036,7 +1261,7 @@
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch02-chassis-specifications",
           "title": "Chassis Specifications",
-          "chapter": "Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             33,
             34,
@@ -2047,11 +1272,78 @@
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch02-electrical-specifications",
           "title": "Electrical Specifications",
-          "chapter": "Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             37,
             38,
             39
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch02-tightening-torques",
+          "title": "Tightening Torques",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            40,
+            41,
+            42,
+            43,
+            44
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch02-lubrication-points-and-lubricant-types",
+          "title": "Lubrication Points and Lubricant Types",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            45,
+            46
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch02-cooling-system-diagrams",
+          "title": "Cooling System Diagrams",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            47,
+            48,
+            49,
+            50
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch02-engine-oil-lubrication-chart",
+          "title": "Engine Oil Lubrication Chart",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            51
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch02-lubrication-diagrams",
+          "title": "Lubrication Diagrams",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            52,
+            53,
+            54,
+            55,
+            56
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch02-cable-routing",
+          "title": "Cable Routing",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64
           ]
         }
       ]
@@ -2060,9 +1352,18 @@
       "label": "Torque & Tightening",
       "topics": [
         {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch02-chapter-2",
+          "title": "Specifications & Torque Data Overview",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            21,
+            22
+          ]
+        },
+        {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch02-tightening-torques",
           "title": "Tightening Torques",
-          "chapter": "Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             40,
             41,
@@ -2077,9 +1378,18 @@
       "label": "Fluids & Consumables",
       "topics": [
         {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch02-lubrication-points-and-lubricant-types",
+          "title": "Lubrication Points and Lubricant Types",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            45,
+            46
+          ]
+        },
+        {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch02-engine-oil-lubrication-chart",
           "title": "Engine Oil Lubrication Chart",
-          "chapter": "Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             51
           ]
@@ -2087,7 +1397,7 @@
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-checking-the-engine-oil-level",
           "title": "Checking the Engine Oil Level",
-          "chapter": "Periodic Checks and Adjustments",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             86
           ]
@@ -2095,23 +1405,16 @@
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-changing-the-engine-oil",
           "title": "Changing the Engine Oil",
-          "chapter": "Periodic Checks and Adjustments",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            87
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-changing-the-engine-oil-2",
-          "title": "Changing the Engine Oil",
-          "chapter": "Periodic Checks and Adjustments",
-          "sourcePages": [
+            87,
             88
           ]
         },
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-adjusting-the-exup-cables-checking-the-coolant-l",
-          "title": "Adjusting the Exup Cables/ Checking the Coolant Level",
-          "chapter": "Periodic Checks and Adjustments",
+          "title": "Adjusting the Exup Cables / Checking the Coolant Level",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             94
           ]
@@ -2119,7 +1422,7 @@
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-checking-the-coolant-level",
           "title": "Checking the Coolant Level",
-          "chapter": "Periodic Checks and Adjustments",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             95
           ]
@@ -2127,16 +1430,17 @@
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-changing-the-coolant",
           "title": "Changing the Coolant",
-          "chapter": "Periodic Checks and Adjustments",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             97,
-            98
+            98,
+            99
           ]
         },
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-checking-the-brake-fluid-level",
           "title": "Checking the Brake Fluid Level",
-          "chapter": "Periodic Checks and Adjustments",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             102
           ]
@@ -2144,7 +1448,7 @@
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch05-pickup-coil",
           "title": "Pickup Coil",
-          "chapter": "Overhauling the Engine",
+          "chapter": "Engine Mechanical",
           "sourcePages": [
             239,
             240,
@@ -2167,7 +1471,7 @@
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch05-oil-pan-and-oil-pump",
           "title": "Oil Pan and Oil Pump",
-          "chapter": "Overhauling the Engine",
+          "chapter": "Engine Mechanical",
           "sourcePages": [
             257,
             258,
@@ -2186,34 +1490,110 @@
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-periodic-checks-and-adjustments",
           "title": "Periodic Checks and Adjustments",
-          "chapter": "Periodic Checks and Adjustments",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            66
+            66,
+            68
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-chk-adj-2",
+          "title": "Checks and Adjustments",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            67,
+            92
           ]
         },
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-periodic-maintenance-lubrication-intervals",
-          "title": "Periodic Maintenance/Lubrication Intervals",
-          "chapter": "Periodic Checks and Adjustments",
-          "sourcePages": [
-            68
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-periodic-checks-and-adjustments-2",
-          "title": "Periodic Checks and Adjustments",
-          "chapter": "Periodic Checks and Adjustments",
-          "sourcePages": [
-            68
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-periodic-maintenance-lubrication-intervals-2",
-          "title": "Periodic Maintenance/Lubrication Intervals",
-          "chapter": "Periodic Checks and Adjustments",
+          "title": "Periodic Maintenance / Lubrication Intervals",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             68,
             69
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-front-cowling",
+          "title": "Front Cowling",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            70,
+            71
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-adjusting-the-valve-clearance",
+          "title": "Adjusting the Valve Clearance",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            72,
+            73,
+            74,
+            75,
+            76
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-synchronizing-the-carburetors",
+          "title": "Synchronizing the Carburettors",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            77,
+            78
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-adjusting-the-engine-idling-speed",
+          "title": "Adjusting the Engine Idling Speed",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            79
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-adjusting-the-throttle-cable-free-play",
+          "title": "Adjusting the Throttle Cable Free Play",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            80,
+            81
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-checking-the-spark-plugs",
+          "title": "Checking the Spark Plugs",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            82,
+            83
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-measuring-the-compression-pressure",
+          "title": "Measuring the Compression Pressure",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            84,
+            85
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-checking-the-engine-oil-level",
+          "title": "Checking the Engine Oil Level",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            86
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch03-changing-the-engine-oil",
+          "title": "Changing the Engine Oil",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            87,
+            88
           ]
         }
       ]
@@ -2235,12 +1615,12 @@
       ]
     },
     {
-      "label": "DTCs & Diagnostics",
+      "label": "Diagnostics & DTCs",
       "topics": [
         {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch08-self-diagnosis",
-          "title": "Self-diagnosis",
-          "chapter": "Electrical",
+          "title": "Self-Diagnosis",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             385,
             386,
@@ -2253,86 +1633,90 @@
       ]
     },
     {
+      "label": "Wiring & Connectors",
+      "topics": [
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch10-overview",
+          "title": "Wiring Diagram (Eur)",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            402
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch11-overview",
+          "title": "Wiring Diagram (Oce)",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            403
+          ]
+        }
+      ]
+    },
+    {
       "label": "Troubleshooting",
       "topics": [
         {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-trbl-shtg",
+          "title": "Trbl Shtg",
+          "chapter": "Troubleshooting",
+          "sourcePages": [
+            392,
+            393
+          ]
+        },
+        {
           "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-troubleshooting",
-          "title": "Troubleshooting",
+          "title": "Troubleshooting Overview",
+          "chapter": "Troubleshooting",
+          "sourcePages": [
+            394,
+            395,
+            396,
+            397,
+            398,
+            399,
+            400
+          ]
+        },
+        {
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-starting-problems",
+          "title": "Starting Problems",
           "chapter": "Troubleshooting",
           "sourcePages": [
             394
           ]
         },
         {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-troubleshooting-2",
-          "title": "Troubleshooting",
-          "chapter": "Troubleshooting",
-          "sourcePages": [
-            395
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-troubleshooting-3",
-          "title": "Troubleshooting",
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-poor-medium-and-high-speed-performance",
+          "title": "Poor Medium-and-High-Speed Performance",
           "chapter": "Troubleshooting",
           "sourcePages": [
             396
           ]
         },
         {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-faulty-gear-shifting",
-          "title": "Faulty Gear Shifting",
-          "chapter": "Troubleshooting",
-          "sourcePages": [
-            396
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-troubleshooting-4",
-          "title": "Troubleshooting",
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-overheating",
+          "title": "Overheating",
           "chapter": "Troubleshooting",
           "sourcePages": [
             397
           ]
         },
         {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-faulty-clutch",
-          "title": "Faulty Clutch",
-          "chapter": "Troubleshooting",
-          "sourcePages": [
-            397
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-troubleshooting-5",
-          "title": "Troubleshooting",
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-overcooling",
+          "title": "Overcooling",
           "chapter": "Troubleshooting",
           "sourcePages": [
             398
           ]
         },
         {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-faulty-front-fork-legs",
-          "title": "Faulty Front Fork Legs",
-          "chapter": "Troubleshooting",
-          "sourcePages": [
-            398
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-troubleshooting-6",
-          "title": "Troubleshooting",
+          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-unstable-handling",
+          "title": "Unstable Handling",
           "chapter": "Troubleshooting",
           "sourcePages": [
             399
-          ]
-        },
-        {
-          "id": "yamaha-fzs-1000-fazer-2001-12a7b9e8-service--ch09-troubleshooting-7",
-          "title": "Troubleshooting",
-          "chapter": "Troubleshooting",
-          "sourcePages": [
-            400
           ]
         },
         {
@@ -2347,13 +1731,14 @@
     }
   ],
   "stats": {
-    "chapters": 12,
-    "sections": 241,
+    "chapters": 15,
+    "sections": 114,
     "pages": 403,
     "figures": 701,
     "tables": 129,
     "words": 40268
   },
   "generatedAt": "2026-12-19T13:03:20",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

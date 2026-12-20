@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "ducati-800-supersport-2006-86c26f52-service--front-matter",
+      "id": "ducati-800-supersport-2006-86c26f52-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
-      "sourcePageEnd": 13,
+      "sourcePageEnd": 518,
       "sections": [
         {
           "id": "ducati-800-supersport-2006-86c26f52-service--ch00-front-matter",
-          "title": "Front Matter",
+          "title": "Front Matter Overview",
           "sourcePages": [
             4,
             5,
@@ -31,34 +31,18 @@
             10,
             12
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch01",
-      "title": "1 - How to Use the Manual",
-      "sourcePageStart": 13,
-      "sourcePageEnd": 15,
-      "sections": [
+        },
         {
           "id": "ducati-800-supersport-2006-86c26f52-service--ch01-overview",
-          "title": "Overview",
+          "title": "How to Use This Manual",
           "sourcePages": [
             13,
             14
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch02",
-      "title": "2 - Symbols - Abbreviations - References",
-      "sourcePageStart": 15,
-      "sourcePageEnd": 20,
-      "sections": [
+        },
         {
           "id": "ducati-800-supersport-2006-86c26f52-service--ch02-overview",
-          "title": "Overview",
+          "title": "Bols - Abbreviations - References",
           "sourcePages": [
             15,
             16,
@@ -66,18 +50,10 @@
             18,
             19
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch03",
-      "title": "3 - Dangerous Products - Warnings",
-      "sourcePageStart": 20,
-      "sourcePageEnd": 27,
-      "sections": [
+        },
         {
           "id": "ducati-800-supersport-2006-86c26f52-service--ch03-overview",
-          "title": "Overview",
+          "title": "Dangerous Products - Warnings",
           "sourcePages": [
             20,
             21,
@@ -86,18 +62,27 @@
             25,
             26
           ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch74-overview",
+          "title": "Protection and Safety Devices",
+          "sourcePages": [
+            516,
+            517,
+            518
+          ]
         }
       ]
     },
     {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch04",
-      "title": "1 - Identification Data",
+      "id": "ducati-800-supersport-2006-86c26f52-service--std-general-information",
+      "title": "General Information",
       "sourcePageStart": 27,
-      "sourcePageEnd": 37,
+      "sourcePageEnd": 313,
       "sections": [
         {
           "id": "ducati-800-supersport-2006-86c26f52-service--ch04-overview",
-          "title": "Overview",
+          "title": "Identification Data",
           "sourcePages": [
             27,
             28,
@@ -110,18 +95,44 @@
             35,
             36
           ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch39-overview",
+          "title": "Fuel System Description",
+          "sourcePages": [
+            255,
+            256
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch50-overview",
+          "title": "Fuel Injection- Ignition System Components",
+          "sourcePages": [
+            301,
+            302,
+            303,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309,
+            311,
+            312,
+            313
+          ]
         }
       ]
     },
     {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch05",
-      "title": "1.1 - Technical Data",
+      "id": "ducati-800-supersport-2006-86c26f52-service--std-specifications",
+      "title": "Specifications & Torque Data",
       "sourcePageStart": 37,
-      "sourcePageEnd": 43,
+      "sourcePageEnd": 58,
       "sections": [
         {
           "id": "ducati-800-supersport-2006-86c26f52-service--ch05-overview",
-          "title": "Overview",
+          "title": "Technical Data",
           "sourcePages": [
             37,
             38,
@@ -130,33 +141,17 @@
             41,
             42
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch06",
-      "title": "1.2 - Dimensions",
-      "sourcePageStart": 43,
-      "sourcePageEnd": 44,
-      "sections": [
+        },
         {
           "id": "ducati-800-supersport-2006-86c26f52-service--ch06-overview",
-          "title": "Overview",
+          "title": "Dimensions",
           "sourcePages": [
             43
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch07",
-      "title": "2 - Fuels and Lubricants",
-      "sourcePageStart": 44,
-      "sourcePageEnd": 52,
-      "sections": [
+        },
         {
           "id": "ducati-800-supersport-2006-86c26f52-service--ch07-overview",
-          "title": "Overview",
+          "title": "Fuels and Lubricants",
           "sourcePages": [
             44,
             45,
@@ -167,18 +162,10 @@
             50,
             51
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch08",
-      "title": "3 - Torque Settings",
-      "sourcePageStart": 52,
-      "sourcePageEnd": 59,
-      "sections": [
+        },
         {
           "id": "ducati-800-supersport-2006-86c26f52-service--ch08-overview",
-          "title": "Overview",
+          "title": "Torque Settings",
           "sourcePages": [
             52,
             53,
@@ -192,14 +179,14 @@
       ]
     },
     {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch09",
-      "title": "4 - Service Tools",
+      "id": "ducati-800-supersport-2006-86c26f52-service--std-special-tools",
+      "title": "Special Tools & Consumables",
       "sourcePageStart": 59,
-      "sourcePageEnd": 67,
+      "sourcePageEnd": 66,
       "sections": [
         {
           "id": "ducati-800-supersport-2006-86c26f52-service--ch09-overview",
-          "title": "Overview",
+          "title": "Service Tools",
           "sourcePages": [
             59,
             60,
@@ -214,65 +201,31 @@
       ]
     },
     {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch10",
-      "title": "1 - Preliminary Checks",
+      "id": "ducati-800-supersport-2006-86c26f52-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
       "sourcePageStart": 67,
-      "sourcePageEnd": 70,
+      "sourcePageEnd": 361,
       "sections": [
         {
           "id": "ducati-800-supersport-2006-86c26f52-service--ch10-overview",
-          "title": "Overview",
+          "title": "Preliminary Checks",
           "sourcePages": [
             67,
             68,
             69
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch11",
-      "title": "2 - Starting - Engine Warm-up",
-      "sourcePageStart": 70,
-      "sourcePageEnd": 74,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch11-overview",
-          "title": "Overview",
-          "sourcePages": [
-            70,
-            71,
-            72,
-            73
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch12",
-      "title": "3 - Routine Maintenance Table",
-      "sourcePageStart": 74,
-      "sourcePageEnd": 76,
-      "sections": [
+        },
         {
           "id": "ducati-800-supersport-2006-86c26f52-service--ch12-overview",
-          "title": "Overview",
+          "title": "Routine Maintenance Table",
           "sourcePages": [
             74,
             75
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch13",
-      "title": "4 - Maintenance Operations",
-      "sourcePageStart": 76,
-      "sourcePageEnd": 101,
-      "sections": [
+        },
         {
           "id": "ducati-800-supersport-2006-86c26f52-service--ch13-overview",
-          "title": "Overview",
+          "title": "Maintenance Operations",
           "sourcePages": [
             76,
             77,
@@ -300,18 +253,618 @@
             99,
             100
           ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch37-overview",
+          "title": "Frame Inspection",
+          "sourcePages": [
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch55-overview",
+          "title": "Head Unit: Checks and Adjustments",
+          "sourcePages": [
+            331,
+            332,
+            333,
+            334,
+            335,
+            336,
+            337
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch56-overview",
+          "title": "Head Units: Side Covers / Timing System",
+          "sourcePages": [
+            338,
+            339,
+            340,
+            341,
+            342,
+            343,
+            344,
+            345,
+            346,
+            347,
+            348
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch57-overview",
+          "title": "Head Unit: Camshafts",
+          "sourcePages": [
+            349,
+            350,
+            351,
+            352,
+            353,
+            354,
+            355,
+            356,
+            357,
+            358,
+            359,
+            360,
+            361
+          ]
         }
       ]
     },
     {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch14",
-      "title": "5 - Diagnosis Instruments",
+      "id": "ducati-800-supersport-2006-86c26f52-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 70,
+      "sourcePageEnd": 387,
+      "sections": [
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch11-overview",
+          "title": "Starting - Engine Warm-up",
+          "sourcePages": [
+            70,
+            71,
+            72,
+            73
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch51-overview",
+          "title": "Removing - Reassembling the Complete Engine",
+          "sourcePages": [
+            314,
+            315,
+            316,
+            317,
+            318
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch58-overview",
+          "title": "Head Unit: Valves - Rocker Arms",
+          "sourcePages": [
+            362,
+            363,
+            364,
+            365,
+            366,
+            367,
+            368,
+            369,
+            370,
+            371,
+            372,
+            373,
+            374,
+            375,
+            376,
+            377,
+            378
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch59-overview",
+          "title": "Cylinder / Piston Assembly",
+          "sourcePages": [
+            379,
+            380,
+            381,
+            382,
+            383,
+            384,
+            385,
+            386,
+            387
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-800-supersport-2006-86c26f52-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
+      "sourcePageStart": 319,
+      "sourcePageEnd": 330,
+      "sections": [
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch52-overview",
+          "title": "Lubrication System: Oil Pump",
+          "sourcePages": [
+            319,
+            320,
+            321,
+            322,
+            323,
+            324,
+            325
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch53-overview",
+          "title": "Lubrication System: Oil Cooler",
+          "sourcePages": [
+            326,
+            327,
+            328
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch54-overview",
+          "title": "Lubrication System: Oil Breather Reservoir",
+          "sourcePages": [
+            329,
+            330
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-800-supersport-2006-86c26f52-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
+      "sourcePageStart": 257,
+      "sourcePageEnd": 292,
+      "sections": [
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch40-overview",
+          "title": "Fuel Tank",
+          "sourcePages": [
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            264
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch41-overview",
+          "title": "Fuel Pump",
+          "sourcePages": [
+            265,
+            266,
+            267,
+            268
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch42-overview",
+          "title": "Fuel Filter",
+          "sourcePages": [
+            269,
+            270
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch44-overview",
+          "title": "Throttle Body",
+          "sourcePages": [
+            273,
+            274,
+            275
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch45-overview",
+          "title": "Airbox",
+          "sourcePages": [
+            276,
+            277,
+            278,
+            279,
+            280,
+            281
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch46-overview",
+          "title": "Exhaust System",
+          "sourcePages": [
+            282,
+            283,
+            284,
+            285
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch47-overview",
+          "title": "Canister Filter",
+          "sourcePages": [
+            286,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-800-supersport-2006-86c26f52-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 163,
+      "sourcePageEnd": 425,
+      "sections": [
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch20-overview",
+          "title": "Clutch Hydraulic Control",
+          "sourcePages": [
+            163,
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch23-overview",
+          "title": "Gear Change Control",
+          "sourcePages": [
+            175,
+            176
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch32-overview",
+          "title": "Final Drive",
+          "sourcePages": [
+            219,
+            220,
+            221,
+            222,
+            223,
+            225,
+            226
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch60-overview",
+          "title": "Clutch Unit: Clutch",
+          "sourcePages": [
+            388,
+            389,
+            390,
+            391,
+            392,
+            393,
+            394,
+            395
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch61-overview",
+          "title": "Clutch Unit: Clutch Cover",
+          "sourcePages": [
+            396,
+            397,
+            398,
+            399,
+            400
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch62-overview",
+          "title": "Clutch Unit: Primary Gears",
+          "sourcePages": [
+            401,
+            402,
+            403,
+            404,
+            405,
+            406
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch63-overview",
+          "title": "Gearbox Assembly: Gear Selector Levers",
+          "sourcePages": [
+            407,
+            408,
+            409,
+            410,
+            411,
+            412
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch64-overview",
+          "title": "Gearbox Assembly: Gearbox Shafts",
+          "sourcePages": [
+            413,
+            414,
+            415,
+            416,
+            417,
+            418,
+            419,
+            420,
+            421,
+            422,
+            423,
+            424,
+            425
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-800-supersport-2006-86c26f52-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 143,
+      "sourcePageEnd": 254,
+      "sections": [
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch16-overview",
+          "title": "Fairing",
+          "sourcePages": [
+            143,
+            144,
+            145,
+            146
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch17-overview",
+          "title": "Tail Guard",
+          "sourcePages": [
+            147,
+            148,
+            149,
+            150
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch18-overview",
+          "title": "Front and Rear Mudguard",
+          "sourcePages": [
+            151,
+            152,
+            153,
+            155,
+            156
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch24-overview",
+          "title": "Seat Lock and Releasing Mechanisms",
+          "sourcePages": [
+            177,
+            178,
+            179,
+            181,
+            182
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch35-overview",
+          "title": "Footpeg Supports",
+          "sourcePages": [
+            235,
+            236,
+            237,
+            238
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch36-overview",
+          "title": "Stands",
+          "sourcePages": [
+            239,
+            240,
+            241
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch38-overview",
+          "title": "Tail Light and Number Plate Holder",
+          "sourcePages": [
+            249,
+            250,
+            251,
+            253,
+            254
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-800-supersport-2006-86c26f52-service--std-suspension",
+      "title": "Suspension",
+      "sourcePageStart": 188,
+      "sourcePageEnd": 218,
+      "sections": [
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch26-overview",
+          "title": "Front Fork",
+          "sourcePages": [
+            188,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            196
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch29-overview",
+          "title": "Rear Swingarm",
+          "sourcePages": [
+            206,
+            207,
+            208,
+            209
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch31-overview",
+          "title": "Rear Suspension",
+          "sourcePages": [
+            214,
+            215,
+            216,
+            217,
+            218
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-800-supersport-2006-86c26f52-service--std-steering-controls",
+      "title": "Steering & Controls",
+      "sourcePageStart": 157,
+      "sourcePageEnd": 234,
+      "sections": [
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch19-overview",
+          "title": "Throttle Control - Choke",
+          "sourcePages": [
+            157,
+            158,
+            159,
+            160,
+            161,
+            162
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch33-overview",
+          "title": "Handlebar",
+          "sourcePages": [
+            227,
+            228,
+            229
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch34-overview",
+          "title": "Steering",
+          "sourcePages": [
+            230,
+            231,
+            232,
+            233,
+            234
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-800-supersport-2006-86c26f52-service--std-wheels-tyres",
+      "title": "Wheels & Tyres",
+      "sourcePageStart": 183,
+      "sourcePageEnd": 205,
+      "sections": [
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch25-overview",
+          "title": "Front Wheel",
+          "sourcePages": [
+            183,
+            184,
+            185,
+            186,
+            187
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch28-overview",
+          "title": "Rear Wheel",
+          "sourcePages": [
+            202,
+            203,
+            204,
+            205
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-800-supersport-2006-86c26f52-service--std-brakes",
+      "title": "Brakes",
+      "sourcePageStart": 168,
+      "sourcePageEnd": 213,
+      "sections": [
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch21-overview",
+          "title": "Front Brake Control",
+          "sourcePages": [
+            168,
+            169,
+            170
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch22-overview",
+          "title": "Rear Brake Control",
+          "sourcePages": [
+            171,
+            172,
+            173,
+            174
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch27-overview",
+          "title": "Front Brake",
+          "sourcePages": [
+            197,
+            198,
+            199,
+            200,
+            201
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch30-overview",
+          "title": "Rear Brake",
+          "sourcePages": [
+            210,
+            211,
+            212,
+            213
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-800-supersport-2006-86c26f52-service--std-electrical-system",
+      "title": "Electrical System",
       "sourcePageStart": 101,
-      "sourcePageEnd": 139,
+      "sourcePageEnd": 543,
       "sections": [
         {
           "id": "ducati-800-supersport-2006-86c26f52-service--ch14-overview",
-          "title": "Overview",
+          "title": "Diagnosis Instruments",
           "sourcePages": [
             101,
             102,
@@ -349,632 +902,42 @@
             134,
             135,
             137,
-            138
+            138,
+            532,
+            533,
+            534,
+            535,
+            536,
+            537,
+            538,
+            539,
+            540,
+            541,
+            542,
+            543
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch15",
-      "title": "1 - Headlight Fairing - Rear-view Mirrors",
-      "sourcePageStart": 139,
-      "sourcePageEnd": 143,
-      "sections": [
+        },
         {
           "id": "ducati-800-supersport-2006-86c26f52-service--ch15-overview",
-          "title": "Overview",
+          "title": "Headlight Fairing - Rear-View Mirrors",
           "sourcePages": [
             139,
             140,
             141,
             142
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch16",
-      "title": "2 - Fairing",
-      "sourcePageStart": 143,
-      "sourcePageEnd": 147,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch16-overview",
-          "title": "Overview",
-          "sourcePages": [
-            143,
-            144,
-            145,
-            146
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch17",
-      "title": "3 - Tail Guard",
-      "sourcePageStart": 147,
-      "sourcePageEnd": 151,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch17-overview",
-          "title": "Overview",
-          "sourcePages": [
-            147,
-            148,
-            149,
-            150
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch18",
-      "title": "4 - Front and Rear Mudguard",
-      "sourcePageStart": 151,
-      "sourcePageEnd": 157,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch18-overview",
-          "title": "Overview",
-          "sourcePages": [
-            151,
-            152,
-            153,
-            155,
-            156
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch19",
-      "title": "1 - Throttle Control - Choke",
-      "sourcePageStart": 157,
-      "sourcePageEnd": 163,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch19-overview",
-          "title": "Overview",
-          "sourcePages": [
-            157,
-            158,
-            159,
-            160,
-            161,
-            162
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch20",
-      "title": "2 - Clutch Hydraulic Control",
-      "sourcePageStart": 163,
-      "sourcePageEnd": 168,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch20-overview",
-          "title": "Overview",
-          "sourcePages": [
-            163,
-            164,
-            165,
-            166,
-            167
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch21",
-      "title": "3 - Front Brake Control",
-      "sourcePageStart": 168,
-      "sourcePageEnd": 171,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch21-overview",
-          "title": "Overview",
-          "sourcePages": [
-            168,
-            169,
-            170
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch22",
-      "title": "4 - Rear Brake Control",
-      "sourcePageStart": 171,
-      "sourcePageEnd": 175,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch22-overview",
-          "title": "Overview",
-          "sourcePages": [
-            171,
-            172,
-            173,
-            174
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch23",
-      "title": "5 - Gear Change Control",
-      "sourcePageStart": 175,
-      "sourcePageEnd": 177,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch23-overview",
-          "title": "Overview",
-          "sourcePages": [
-            175,
-            176
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch24",
-      "title": "6 - Seat Lock and Releasing Mechanisms",
-      "sourcePageStart": 177,
-      "sourcePageEnd": 183,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch24-overview",
-          "title": "Overview",
-          "sourcePages": [
-            177,
-            178,
-            179,
-            181,
-            182
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch25",
-      "title": "1 - Front Wheel",
-      "sourcePageStart": 183,
-      "sourcePageEnd": 188,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch25-overview",
-          "title": "Overview",
-          "sourcePages": [
-            183,
-            184,
-            185,
-            186,
-            187
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch26",
-      "title": "2 - Front Fork",
-      "sourcePageStart": 188,
-      "sourcePageEnd": 197,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch26-overview",
-          "title": "Overview",
-          "sourcePages": [
-            188,
-            189,
-            190,
-            191,
-            192,
-            193,
-            194,
-            195,
-            196
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch27",
-      "title": "3 - Front Brake",
-      "sourcePageStart": 197,
-      "sourcePageEnd": 202,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch27-overview",
-          "title": "Overview",
-          "sourcePages": [
-            197,
-            198,
-            199,
-            200,
-            201
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch28",
-      "title": "4 - Rear Wheel",
-      "sourcePageStart": 202,
-      "sourcePageEnd": 206,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch28-overview",
-          "title": "Overview",
-          "sourcePages": [
-            202,
-            203,
-            204,
-            205
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch29",
-      "title": "5 - Rear Swingarm",
-      "sourcePageStart": 206,
-      "sourcePageEnd": 210,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch29-overview",
-          "title": "Overview",
-          "sourcePages": [
-            206,
-            207,
-            208,
-            209
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch30",
-      "title": "6 - Rear Brake",
-      "sourcePageStart": 210,
-      "sourcePageEnd": 214,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch30-overview",
-          "title": "Overview",
-          "sourcePages": [
-            210,
-            211,
-            212,
-            213
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch31",
-      "title": "7 - Rear Suspension",
-      "sourcePageStart": 214,
-      "sourcePageEnd": 219,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch31-overview",
-          "title": "Overview",
-          "sourcePages": [
-            214,
-            215,
-            216,
-            217,
-            218
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch32",
-      "title": "8 - Final Drive",
-      "sourcePageStart": 219,
-      "sourcePageEnd": 227,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch32-overview",
-          "title": "Overview",
-          "sourcePages": [
-            219,
-            220,
-            221,
-            222,
-            223,
-            225,
-            226
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch33",
-      "title": "1 - Handlebars",
-      "sourcePageStart": 227,
-      "sourcePageEnd": 230,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch33-overview",
-          "title": "Overview",
-          "sourcePages": [
-            227,
-            228,
-            229
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch34",
-      "title": "2 - Steering",
-      "sourcePageStart": 230,
-      "sourcePageEnd": 235,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch34-overview",
-          "title": "Overview",
-          "sourcePages": [
-            230,
-            231,
-            232,
-            233,
-            234
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch35",
-      "title": "4 - Footpeg Supports",
-      "sourcePageStart": 235,
-      "sourcePageEnd": 239,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch35-overview",
-          "title": "Overview",
-          "sourcePages": [
-            235,
-            236,
-            237,
-            238
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch36",
-      "title": "5 - Stands",
-      "sourcePageStart": 239,
-      "sourcePageEnd": 242,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch36-overview",
-          "title": "Overview",
-          "sourcePages": [
-            239,
-            240,
-            241
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch37",
-      "title": "6 - Frame Inspection",
-      "sourcePageStart": 242,
-      "sourcePageEnd": 249,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch37-overview",
-          "title": "Overview",
-          "sourcePages": [
-            242,
-            243,
-            244,
-            245,
-            246,
-            247,
-            248
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch38",
-      "title": "7 - Tail Light and Number Plate Holder",
-      "sourcePageStart": 249,
-      "sourcePageEnd": 255,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch38-overview",
-          "title": "Overview",
-          "sourcePages": [
-            249,
-            250,
-            251,
-            253,
-            254
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch39",
-      "title": "1 - Fuel System Description",
-      "sourcePageStart": 255,
-      "sourcePageEnd": 257,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch39-overview",
-          "title": "Overview",
-          "sourcePages": [
-            255,
-            256
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch40",
-      "title": "2 - Fuel Tank",
-      "sourcePageStart": 257,
-      "sourcePageEnd": 265,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch40-overview",
-          "title": "Overview",
-          "sourcePages": [
-            257,
-            258,
-            259,
-            260,
-            261,
-            262,
-            263,
-            264
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch41",
-      "title": "3 - Fuel Pump",
-      "sourcePageStart": 265,
-      "sourcePageEnd": 269,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch41-overview",
-          "title": "Overview",
-          "sourcePages": [
-            265,
-            266,
-            267,
-            268
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch42",
-      "title": "4 - Fuel Filter",
-      "sourcePageStart": 269,
-      "sourcePageEnd": 271,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch42-overview",
-          "title": "Overview",
-          "sourcePages": [
-            269,
-            270
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch43",
-      "title": "5 - Pressure Regulator",
-      "sourcePageStart": 271,
-      "sourcePageEnd": 273,
-      "sections": [
+        },
         {
           "id": "ducati-800-supersport-2006-86c26f52-service--ch43-overview",
-          "title": "Overview",
+          "title": "Pressure Regulat",
           "sourcePages": [
             271,
             272
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch44",
-      "title": "6 - Throttle Body",
-      "sourcePageStart": 273,
-      "sourcePageEnd": 276,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch44-overview",
-          "title": "Overview",
-          "sourcePages": [
-            273,
-            274,
-            275
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch45",
-      "title": "7 - Airbox",
-      "sourcePageStart": 276,
-      "sourcePageEnd": 282,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch45-overview",
-          "title": "Overview",
-          "sourcePages": [
-            276,
-            277,
-            278,
-            279,
-            280,
-            281
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch46",
-      "title": "8 - Exhaust System",
-      "sourcePageStart": 282,
-      "sourcePageEnd": 286,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch46-overview",
-          "title": "Overview",
-          "sourcePages": [
-            282,
-            283,
-            284,
-            285
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch47",
-      "title": "10 - Canister Filter",
-      "sourcePageStart": 286,
-      "sourcePageEnd": 293,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch47-overview",
-          "title": "Overview",
-          "sourcePages": [
-            286,
-            287,
-            288,
-            289,
-            290,
-            291,
-            292
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch48",
-      "title": "1 - Description of the Fuel Injection- Ignition System",
-      "sourcePageStart": 293,
-      "sourcePageEnd": 299,
-      "sections": [
+        },
         {
           "id": "ducati-800-supersport-2006-86c26f52-service--ch48-overview",
-          "title": "Overview",
+          "title": "Description of the Fuel Injection- Ignition System",
           "sourcePages": [
             293,
             294,
@@ -983,368 +946,10 @@
             297,
             298
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch49",
-      "title": "2 - System Diagram",
-      "sourcePageStart": 299,
-      "sourcePageEnd": 301,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch49-overview",
-          "title": "Overview",
-          "sourcePages": [
-            299,
-            300
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch50",
-      "title": "3 - Fuel Injection- Ignition System Components",
-      "sourcePageStart": 301,
-      "sourcePageEnd": 314,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch50-overview",
-          "title": "Overview",
-          "sourcePages": [
-            301,
-            302,
-            303,
-            304,
-            305,
-            306,
-            307,
-            308,
-            309,
-            311,
-            312,
-            313
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch51",
-      "title": "1 - Removing - Reassembling the Complete Engine",
-      "sourcePageStart": 314,
-      "sourcePageEnd": 319,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch51-overview",
-          "title": "Overview",
-          "sourcePages": [
-            314,
-            315,
-            316,
-            317,
-            318
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch52",
-      "title": "2.1 - Lubrication System: Oil Pump",
-      "sourcePageStart": 319,
-      "sourcePageEnd": 326,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch52-overview",
-          "title": "Overview",
-          "sourcePages": [
-            319,
-            320,
-            321,
-            322,
-            323,
-            324,
-            325
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch53",
-      "title": "2.2 - Lubrication System: Oil Cooler",
-      "sourcePageStart": 326,
-      "sourcePageEnd": 329,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch53-overview",
-          "title": "Overview",
-          "sourcePages": [
-            326,
-            327,
-            328
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch54",
-      "title": "2.3 - Lubrication System: Oil Breather Reservoir",
-      "sourcePageStart": 329,
-      "sourcePageEnd": 331,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch54-overview",
-          "title": "Overview",
-          "sourcePages": [
-            329,
-            330
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch55",
-      "title": "4.1 - Head Unit: Checks and Adjustments",
-      "sourcePageStart": 331,
-      "sourcePageEnd": 338,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch55-overview",
-          "title": "Overview",
-          "sourcePages": [
-            331,
-            332,
-            333,
-            334,
-            335,
-            336,
-            337
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch56",
-      "title": "4.2 - Head Units: Side Covers / Timing System",
-      "sourcePageStart": 338,
-      "sourcePageEnd": 349,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch56-overview",
-          "title": "Overview",
-          "sourcePages": [
-            338,
-            339,
-            340,
-            341,
-            342,
-            343,
-            344,
-            345,
-            346,
-            347,
-            348
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch57",
-      "title": "4.3 - Head Unit: Camshafts",
-      "sourcePageStart": 349,
-      "sourcePageEnd": 362,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch57-overview",
-          "title": "Overview",
-          "sourcePages": [
-            349,
-            350,
-            351,
-            352,
-            353,
-            354,
-            355,
-            356,
-            357,
-            358,
-            359,
-            360,
-            361
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch58",
-      "title": "4.4 - Head Unit: Valves - Rocker Arms",
-      "sourcePageStart": 362,
-      "sourcePageEnd": 379,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch58-overview",
-          "title": "Overview",
-          "sourcePages": [
-            362,
-            363,
-            364,
-            365,
-            366,
-            367,
-            368,
-            369,
-            370,
-            371,
-            372,
-            373,
-            374,
-            375,
-            376,
-            377,
-            378
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch59",
-      "title": "5 - Cylinder / Piston Assembly",
-      "sourcePageStart": 379,
-      "sourcePageEnd": 388,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch59-overview",
-          "title": "Overview",
-          "sourcePages": [
-            379,
-            380,
-            381,
-            382,
-            383,
-            384,
-            385,
-            386,
-            387
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch60",
-      "title": "6.1 - Clutch Unit: Clutch",
-      "sourcePageStart": 388,
-      "sourcePageEnd": 396,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch60-overview",
-          "title": "Overview",
-          "sourcePages": [
-            388,
-            389,
-            390,
-            391,
-            392,
-            393,
-            394,
-            395
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch61",
-      "title": "6.2 - Clutch Unit: Clutch Cover",
-      "sourcePageStart": 396,
-      "sourcePageEnd": 401,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch61-overview",
-          "title": "Overview",
-          "sourcePages": [
-            396,
-            397,
-            398,
-            399,
-            400
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch62",
-      "title": "6.3 - Clutch Unit: Primary Gears",
-      "sourcePageStart": 401,
-      "sourcePageEnd": 407,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch62-overview",
-          "title": "Overview",
-          "sourcePages": [
-            401,
-            402,
-            403,
-            404,
-            405,
-            406
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch63",
-      "title": "7.1 - Gearbox Assembly: Gear Selector Levers",
-      "sourcePageStart": 407,
-      "sourcePageEnd": 413,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch63-overview",
-          "title": "Overview",
-          "sourcePages": [
-            407,
-            408,
-            409,
-            410,
-            411,
-            412
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch64",
-      "title": "7.2 - Gearbox Assembly: Gearbox Shafts",
-      "sourcePageStart": 413,
-      "sourcePageEnd": 426,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch64-overview",
-          "title": "Overview",
-          "sourcePages": [
-            413,
-            414,
-            415,
-            416,
-            417,
-            418,
-            419,
-            420,
-            421,
-            422,
-            423,
-            424,
-            425
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch65",
-      "title": "8 - Flywheel - Generator",
-      "sourcePageStart": 426,
-      "sourcePageEnd": 436,
-      "sections": [
+        },
         {
           "id": "ducati-800-supersport-2006-86c26f52-service--ch65-overview",
-          "title": "Overview",
+          "title": "Flywheel - Generat",
           "sourcePages": [
             426,
             427,
@@ -1357,18 +962,10 @@
             434,
             435
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch66",
-      "title": "9.1 - Casing Unit: Outer Components",
-      "sourcePageStart": 436,
-      "sourcePageEnd": 442,
-      "sections": [
+        },
         {
           "id": "ducati-800-supersport-2006-86c26f52-service--ch66-overview",
-          "title": "Overview",
+          "title": "Casing Unit: Outer Components",
           "sourcePages": [
             436,
             437,
@@ -1377,18 +974,10 @@
             440,
             441
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch67",
-      "title": "9.2 - Casing Unit: Crankcases",
-      "sourcePageStart": 442,
-      "sourcePageEnd": 459,
-      "sections": [
+        },
         {
           "id": "ducati-800-supersport-2006-86c26f52-service--ch67-overview",
-          "title": "Overview",
+          "title": "Casing Unit: Crankcases",
           "sourcePages": [
             442,
             443,
@@ -1408,18 +997,10 @@
             457,
             458
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch68",
-      "title": "9.3 - Casing Unit: Connecting Rods",
-      "sourcePageStart": 459,
-      "sourcePageEnd": 469,
-      "sections": [
+        },
         {
           "id": "ducati-800-supersport-2006-86c26f52-service--ch68-overview",
-          "title": "Overview",
+          "title": "Casing Unit: Connecting Rods",
           "sourcePages": [
             459,
             460,
@@ -1432,18 +1013,100 @@
             467,
             468
           ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch70-overview",
+          "title": "Charging System - Battery",
+          "sourcePages": [
+            491,
+            492,
+            493,
+            494,
+            495,
+            496,
+            497,
+            498,
+            499,
+            500
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch71-overview",
+          "title": "Electric Starting",
+          "sourcePages": [
+            501,
+            502,
+            503,
+            504,
+            505,
+            506
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch72-overview",
+          "title": "Lighting Devices",
+          "sourcePages": [
+            507,
+            508,
+            509
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch73-overview",
+          "title": "Indicators and Lighting System",
+          "sourcePages": [
+            510,
+            511,
+            512,
+            513,
+            514,
+            515
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch75-overview",
+          "title": "Warning Lights and Indicators",
+          "sourcePages": [
+            519,
+            520,
+            521
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch76-overview",
+          "title": "Immobilizer and Transponder",
+          "sourcePages": [
+            522,
+            523,
+            524,
+            525,
+            526,
+            527,
+            528,
+            529,
+            530,
+            531
+          ]
         }
       ]
     },
     {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch69",
-      "title": "1 - Wiring Diagram",
-      "sourcePageStart": 469,
-      "sourcePageEnd": 491,
+      "id": "ducati-800-supersport-2006-86c26f52-service--std-wiring-diagrams",
+      "title": "Wiring Diagrams",
+      "sourcePageStart": 299,
+      "sourcePageEnd": 490,
       "sections": [
         {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch49-overview",
+          "title": "System Diagram",
+          "sourcePages": [
+            299,
+            300
+          ]
+        },
+        {
           "id": "ducati-800-supersport-2006-86c26f52-service--ch69-overview",
-          "title": "Overview",
+          "title": "Wiring Diagram",
           "sourcePages": [
             469,
             470,
@@ -1470,156 +1133,323 @@
           ]
         }
       ]
-    },
+    }
+  ],
+  "quickReference": [
     {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch70",
-      "title": "2 - Charging System - Battery",
-      "sourcePageStart": 491,
-      "sourcePageEnd": 501,
-      "sections": [
+      "label": "Specifications",
+      "topics": [
         {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch70-overview",
-          "title": "Overview",
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch05-overview",
+          "title": "Technical Data",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
-            491,
-            492,
-            493,
-            494,
-            495,
-            496,
-            497,
-            498,
-            499,
-            500
+            37,
+            38,
+            39,
+            40,
+            41,
+            42
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch06-overview",
+          "title": "Dimensions",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            43
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch07-overview",
+          "title": "Fuels and Lubricants",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch08-overview",
+          "title": "Torque Settings",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
           ]
         }
       ]
     },
     {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch71",
-      "title": "3 - Electric Starting",
-      "sourcePageStart": 501,
-      "sourcePageEnd": 507,
-      "sections": [
+      "label": "Torque & Tightening",
+      "topics": [
         {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch71-overview",
-          "title": "Overview",
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch08-overview",
+          "title": "Torque Settings",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
-            501,
-            502,
-            503,
-            504,
-            505,
-            506
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
           ]
         }
       ]
     },
     {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch72",
-      "title": "4 - Lighting Devices",
-      "sourcePageStart": 507,
-      "sourcePageEnd": 510,
-      "sections": [
+      "label": "Fluids & Consumables",
+      "topics": [
         {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch72-overview",
-          "title": "Overview",
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch07-overview",
+          "title": "Fuels and Lubricants",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
-            507,
-            508,
-            509
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch52-overview",
+          "title": "Lubrication System: Oil Pump",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            319,
+            320,
+            321,
+            322,
+            323,
+            324,
+            325
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch53-overview",
+          "title": "Lubrication System: Oil Cooler",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            326,
+            327,
+            328
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch54-overview",
+          "title": "Lubrication System: Oil Breather Reservoir",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            329,
+            330
           ]
         }
       ]
     },
     {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch73",
-      "title": "5 - Indicators and Lighting System",
-      "sourcePageStart": 510,
-      "sourcePageEnd": 516,
-      "sections": [
+      "label": "Maintenance",
+      "topics": [
         {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch73-overview",
-          "title": "Overview",
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch10-overview",
+          "title": "Preliminary Checks",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            510,
-            511,
-            512,
-            513,
-            514,
-            515
+            67,
+            68,
+            69
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch12-overview",
+          "title": "Routine Maintenance Table",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            74,
+            75
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch13-overview",
+          "title": "Maintenance Operations",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch37-overview",
+          "title": "Frame Inspection",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch55-overview",
+          "title": "Head Unit: Checks and Adjustments",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            331,
+            332,
+            333,
+            334,
+            335,
+            336,
+            337
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch56-overview",
+          "title": "Head Units: Side Covers / Timing System",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            338,
+            339,
+            340,
+            341,
+            342,
+            343,
+            344,
+            345,
+            346,
+            347,
+            348
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch57-overview",
+          "title": "Head Unit: Camshafts",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            349,
+            350,
+            351,
+            352,
+            353,
+            354,
+            355,
+            356,
+            357,
+            358,
+            359,
+            360,
+            361
           ]
         }
       ]
     },
     {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch74",
-      "title": "6 - Protection and Safety Devices",
-      "sourcePageStart": 516,
-      "sourcePageEnd": 519,
-      "sections": [
+      "label": "Special Tools",
+      "topics": [
         {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch74-overview",
-          "title": "Overview",
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch09-overview",
+          "title": "Service Tools",
+          "chapter": "Special Tools & Consumables",
           "sourcePages": [
-            516,
-            517,
-            518
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66
           ]
         }
       ]
     },
     {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch75",
-      "title": "7 - Warning Lights and Indicators",
-      "sourcePageStart": 519,
-      "sourcePageEnd": 522,
-      "sections": [
+      "label": "Diagnostics & DTCs",
+      "topics": [
         {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch75-overview",
-          "title": "Overview",
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch14-overview",
+          "title": "Diagnosis Instruments",
+          "chapter": "Electrical System",
           "sourcePages": [
-            519,
-            520,
-            521
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch76",
-      "title": "8 - Immobilizer and Transponder",
-      "sourcePageStart": 522,
-      "sourcePageEnd": 532,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch76-overview",
-          "title": "Overview",
-          "sourcePages": [
-            522,
-            523,
-            524,
-            525,
-            526,
-            527,
-            528,
-            529,
-            530,
-            531
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-800-supersport-2006-86c26f52-service--ch77",
-      "title": "9 - Diagnosis Instruments",
-      "sourcePageStart": 532,
-      "sourcePageEnd": 545,
-      "sections": [
-        {
-          "id": "ducati-800-supersport-2006-86c26f52-service--ch77-overview",
-          "title": "Overview",
-          "sourcePages": [
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            137,
+            138,
             532,
             533,
             534,
@@ -1635,17 +1465,60 @@
           ]
         }
       ]
+    },
+    {
+      "label": "Wiring & Connectors",
+      "topics": [
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch49-overview",
+          "title": "System Diagram",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            299,
+            300
+          ]
+        },
+        {
+          "id": "ducati-800-supersport-2006-86c26f52-service--ch69-overview",
+          "title": "Wiring Diagram",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            469,
+            470,
+            471,
+            472,
+            473,
+            474,
+            475,
+            476,
+            477,
+            478,
+            479,
+            480,
+            481,
+            482,
+            483,
+            484,
+            485,
+            486,
+            487,
+            488,
+            489,
+            490
+          ]
+        }
+      ]
     }
   ],
-  "quickReference": [],
   "stats": {
-    "chapters": 78,
-    "sections": 78,
+    "chapters": 16,
+    "sections": 77,
     "pages": 544,
     "figures": 328,
     "tables": 215,
     "words": 118221
   },
   "generatedAt": "2026-12-19T05:59:41",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

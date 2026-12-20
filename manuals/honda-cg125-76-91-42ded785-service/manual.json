@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "honda-cg125-76-91-42ded785-service--ch01",
-      "title": "Honda CG125 76-91 Service Manual",
+      "id": "honda-cg125-76-91-42ded785-service--std-front-matter",
+      "title": "Front Matter",
       "sourcePageStart": 1,
-      "sourcePageEnd": 129,
+      "sourcePageEnd": 5,
       "sections": [
         {
           "id": "honda-cg125-76-91-42ded785-service--ch01-overview",
-          "title": "Overview",
+          "title": "Front Matter Overview",
           "sourcePages": [
             1
           ]
@@ -34,15 +34,9 @@
         },
         {
           "id": "honda-cg125-76-91-42ded785-service--ch01-about-this-manual",
-          "title": "About this manual",
+          "title": "About This Manual",
           "sourcePages": [
-            2
-          ]
-        },
-        {
-          "id": "honda-cg125-76-91-42ded785-service--ch01-contents",
-          "title": "Contents",
-          "sourcePages": [
+            2,
             3,
             4
           ]
@@ -53,31 +47,62 @@
           "sourcePages": [
             5
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "honda-cg125-76-91-42ded785-service--std-specifications",
+      "title": "Specifications & Torque Data",
+      "sourcePageStart": 5,
+      "sourcePageEnd": 7,
+      "sections": [
         {
           "id": "honda-cg125-76-91-42ded785-service--ch01-model-dimensions-and-weight",
-          "title": "Model dimensions and weight",
+          "title": "Model Dimensions and Weight",
           "sourcePages": [
             5
           ]
         },
         {
           "id": "honda-cg125-76-91-42ded785-service--ch01-ordering-spare-parts",
-          "title": "Ordering spare parts",
+          "title": "Ordering Spare Parts",
           "sourcePages": [
             6
           ]
         },
         {
           "id": "honda-cg125-76-91-42ded785-service--ch01-safety-first",
-          "title": "Safety first!",
+          "title": "Safety First!",
           "sourcePages": [
             7
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "honda-cg125-76-91-42ded785-service--std-special-tools",
+      "title": "Special Tools & Consumables",
+      "sourcePageStart": 14,
+      "sourcePageEnd": 14,
+      "sections": [
+        {
+          "id": "honda-cg125-76-91-42ded785-service--ch01-working-conditions-and-tools",
+          "title": "Working Conditions and Tools",
+          "sourcePages": [
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-cg125-76-91-42ded785-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
+      "sourcePageStart": 8,
+      "sourcePageEnd": 13,
+      "sections": [
         {
           "id": "honda-cg125-76-91-42ded785-service--ch01-routine-maintenance",
-          "title": "Routine maintenance",
+          "title": "Routine Maintenance",
           "sourcePages": [
             8,
             9,
@@ -88,28 +113,51 @@
         },
         {
           "id": "honda-cg125-76-91-42ded785-service--ch01-quick-glance-maintenance-data",
-          "title": "Quick glance maintenance data",
+          "title": "Quick Glance Maintenance Data",
           "sourcePages": [
             13
           ]
         },
         {
           "id": "honda-cg125-76-91-42ded785-service--ch01-recommended-lubricants",
-          "title": "Recommended lubricants",
+          "title": "Recommended Lubricants",
           "sourcePages": [
             13
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "honda-cg125-76-91-42ded785-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
+      "sourcePageStart": 52,
+      "sourcePageEnd": 59,
+      "sections": [
         {
-          "id": "honda-cg125-76-91-42ded785-service--ch01-working-conditions-and-tools",
-          "title": "Working conditions and tools",
+          "id": "honda-cg125-76-91-42ded785-service--ch01-chapter-2-fuel-system-and-lubrication",
+          "title": "Fuel System and Lubrication",
           "sourcePages": [
-            14
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "honda-cg125-76-91-42ded785-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 15,
+      "sourcePageEnd": 51,
+      "sections": [
         {
           "id": "honda-cg125-76-91-42ded785-service--ch01-chapter-1-engine-clutch-and-gearbox",
-          "title": "Chapter 1 Engine, clutch and gearbox",
+          "title": "Engine, Clutch and Gearbox",
           "sourcePages": [
             15,
             16,
@@ -149,37 +197,18 @@
             50,
             51
           ]
-        },
-        {
-          "id": "honda-cg125-76-91-42ded785-service--ch01-chapter-2-fuel-system-and-lubrication",
-          "title": "Chapter 2 Fuel system and lubrication",
-          "sourcePages": [
-            52,
-            53,
-            54,
-            55,
-            56,
-            57,
-            58,
-            59
-          ]
-        },
-        {
-          "id": "honda-cg125-76-91-42ded785-service--ch01-chapter-3-ignition-system",
-          "title": "Chapter 3 Ignition system",
-          "sourcePages": [
-            60,
-            61,
-            62,
-            63,
-            64,
-            65,
-            66
-          ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "honda-cg125-76-91-42ded785-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 67,
+      "sourcePageEnd": 79,
+      "sections": [
         {
           "id": "honda-cg125-76-91-42ded785-service--ch01-chapter-4-frame-and-forks",
-          "title": "Chapter 4 Frame and forks",
+          "title": "Frame and Forks",
           "sourcePages": [
             67,
             68,
@@ -195,10 +224,18 @@
             78,
             79
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "honda-cg125-76-91-42ded785-service--std-wheels-tyres",
+      "title": "Wheels & Tyres",
+      "sourcePageStart": 80,
+      "sourcePageEnd": 92,
+      "sections": [
         {
           "id": "honda-cg125-76-91-42ded785-service--ch01-chapter-5-wheels-brakes-and-tyres",
-          "title": "Chapter 5 Wheels, brakes and tyres",
+          "title": "Wheels, Brakes and Tyres",
           "sourcePages": [
             80,
             81,
@@ -214,10 +251,31 @@
             91,
             92
           ]
+        }
+      ]
+    },
+    {
+      "id": "honda-cg125-76-91-42ded785-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 60,
+      "sourcePageEnd": 125,
+      "sections": [
+        {
+          "id": "honda-cg125-76-91-42ded785-service--ch01-chapter-3-ignition-system",
+          "title": "Ignition System",
+          "sourcePages": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66
+          ]
         },
         {
           "id": "honda-cg125-76-91-42ded785-service--ch01-chapter-6-electrical-system",
-          "title": "Chapter 6 Electrical system",
+          "title": "Electrical System Overview",
           "sourcePages": [
             93,
             94,
@@ -237,7 +295,7 @@
         },
         {
           "id": "honda-cg125-76-91-42ded785-service--ch01-chapter-7-the-1985-on-models",
-          "title": "Chapter 7 The 1985 on models",
+          "title": "The 1985 on Models",
           "sourcePages": [
             107,
             108,
@@ -255,17 +313,19 @@
             120,
             121,
             122,
-            123
-          ]
-        },
-        {
-          "id": "honda-cg125-76-91-42ded785-service--ch01-ti",
-          "title": "Ti",
-          "sourcePages": [
+            123,
             124,
             125
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "honda-cg125-76-91-42ded785-service--std-appendix-index",
+      "title": "Appendix & Index",
+      "sourcePageStart": 126,
+      "sourcePageEnd": 128,
+      "sections": [
         {
           "id": "honda-cg125-76-91-42ded785-service--ch01-index",
           "title": "Index",
@@ -284,10 +344,39 @@
       "topics": [
         {
           "id": "honda-cg125-76-91-42ded785-service--ch01-model-dimensions-and-weight",
-          "title": "Model dimensions and weight",
-          "chapter": "Honda CG125 76-91 Service Manual",
+          "title": "Model Dimensions and Weight",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             5
+          ]
+        },
+        {
+          "id": "honda-cg125-76-91-42ded785-service--ch01-ordering-spare-parts",
+          "title": "Ordering Spare Parts",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            6
+          ]
+        },
+        {
+          "id": "honda-cg125-76-91-42ded785-service--ch01-safety-first",
+          "title": "Safety First!",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Fluids & Consumables",
+      "topics": [
+        {
+          "id": "honda-cg125-76-91-42ded785-service--ch01-recommended-lubricants",
+          "title": "Recommended Lubricants",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            13
           ]
         }
       ]
@@ -297,8 +386,8 @@
       "topics": [
         {
           "id": "honda-cg125-76-91-42ded785-service--ch01-routine-maintenance",
-          "title": "Routine maintenance",
-          "chapter": "Honda CG125 76-91 Service Manual",
+          "title": "Routine Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             8,
             9,
@@ -309,8 +398,16 @@
         },
         {
           "id": "honda-cg125-76-91-42ded785-service--ch01-quick-glance-maintenance-data",
-          "title": "Quick glance maintenance data",
-          "chapter": "Honda CG125 76-91 Service Manual",
+          "title": "Quick Glance Maintenance Data",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            13
+          ]
+        },
+        {
+          "id": "honda-cg125-76-91-42ded785-service--ch01-recommended-lubricants",
+          "title": "Recommended Lubricants",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             13
           ]
@@ -322,8 +419,8 @@
       "topics": [
         {
           "id": "honda-cg125-76-91-42ded785-service--ch01-working-conditions-and-tools",
-          "title": "Working conditions and tools",
-          "chapter": "Honda CG125 76-91 Service Manual",
+          "title": "Working Conditions and Tools",
+          "chapter": "Special Tools & Consumables",
           "sourcePages": [
             14
           ]
@@ -332,13 +429,14 @@
     }
   ],
   "stats": {
-    "chapters": 1,
-    "sections": 21,
+    "chapters": 10,
+    "sections": 19,
     "pages": 128,
     "figures": 360,
     "tables": 17,
     "words": 47895
   },
   "generatedAt": "2026-12-02T06:24:00",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

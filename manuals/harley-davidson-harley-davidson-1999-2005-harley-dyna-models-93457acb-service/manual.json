@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--front-matter",
+      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
       "sourcePageEnd": 592,
       "sections": [
         {
           "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch00-front-matter",
-          "title": "Front Matter",
+          "title": "Front Matter Overview",
           "sourcePages": [
             4,
             5,
@@ -55,7 +55,9 @@
             34,
             35,
             36,
-            37
+            37,
+            591,
+            592
           ]
         },
         {
@@ -307,13 +309,6 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch00-fuel-exhaust-and",
-          "title": "Fuel, Exhaust and",
-          "sourcePages": [
-            272
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch00-emission-control-systems",
           "title": "Emission Control Systems",
           "sourcePages": [
@@ -410,7 +405,7 @@
         },
         {
           "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch00-wheels-hubs-and-tires",
-          "title": "Wheels, Hubs and Tires",
+          "title": "Wheels, Hubs and Tyres",
           "sourcePages": [
             376,
             377,
@@ -543,20 +538,7 @@
             497,
             498,
             499,
-            500
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch00-supplement",
-          "title": "Supplement",
-          "sourcePages": [
-            501
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch00-2002-2005-model-service-information",
-          "title": "2002-2005 Model Service Information",
-          "sourcePages": [
+            500,
             501,
             502,
             503,
@@ -642,96 +624,18 @@
             589,
             590
           ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch00-service-manual",
-          "title": "Service Manual",
-          "sourcePages": [
-            591
-          ]
         }
       ]
     },
     {
-      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch01",
-      "title": "Contents",
-      "sourcePageStart": 592,
-      "sourcePageEnd": 593,
-      "sections": [
-        {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch01-overview",
-          "title": "Overview",
-          "sourcePages": [
-            592
-          ]
-        }
-      ]
-    },
-    {
-      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch02",
-      "title": "IX. Quick Reference Data",
-      "sourcePageStart": 593,
-      "sourcePageEnd": 38,
-      "sections": []
-    },
-    {
-      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch03",
-      "title": "02. Troubleshooting",
-      "sourcePageStart": 38,
-      "sourcePageEnd": 66,
-      "sections": [
-        {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch03-overview",
-          "title": "Overview",
-          "sourcePages": [
-            38
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch03-troubleshooting",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            38,
-            39,
-            40,
-            41,
-            42,
-            43,
-            44,
-            45,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            53,
-            54,
-            55,
-            56,
-            57,
-            58,
-            59,
-            60,
-            61,
-            62,
-            63,
-            64,
-            65
-          ]
-        }
-      ]
-    },
-    {
-      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch04",
-      "title": "03. Lubrication, Maintenance & Tune-up",
+      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
       "sourcePageStart": 66,
-      "sourcePageEnd": 100,
+      "sourcePageEnd": 99,
       "sections": [
         {
           "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch04-overview",
-          "title": "Overview",
+          "title": "Maintenance & Periodic Checks Overview",
           "sourcePages": [
             66
           ]
@@ -779,14 +683,14 @@
       ]
     },
     {
-      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch05",
-      "title": "04. Engine",
+      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
       "sourcePageStart": 100,
-      "sourcePageEnd": 199,
+      "sourcePageEnd": 198,
       "sections": [
         {
           "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch05-overview",
-          "title": "Overview",
+          "title": "Engine",
           "sourcePages": [
             100,
             101,
@@ -892,14 +796,69 @@
       ]
     },
     {
-      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch06",
-      "title": "05. Clutch & Primary Drive",
+      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
+      "sourcePageStart": 272,
+      "sourcePageEnd": 305,
+      "sections": [
+        {
+          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch08-overview",
+          "title": "Fuel, Air & Exhaust Overview",
+          "sourcePages": [
+            272
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch08-fuel-exhaust-and",
+          "title": "Fuel, Exhaust",
+          "sourcePages": [
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279,
+            280,
+            281,
+            282,
+            283,
+            284,
+            285,
+            286,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303,
+            304,
+            305
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
       "sourcePageStart": 199,
-      "sourcePageEnd": 228,
+      "sourcePageEnd": 271,
       "sections": [
         {
           "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch06-overview",
-          "title": "Overview",
+          "title": "Transmission, Clutch & Final Drive Overview",
           "sourcePages": [
             199
           ]
@@ -936,21 +895,7 @@
             224,
             225,
             226,
-            227
-          ]
-        }
-      ]
-    },
-    {
-      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch07",
-      "title": "06. Transmission",
-      "sourcePageStart": 228,
-      "sourcePageEnd": 272,
-      "sections": [
-        {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch07-overview",
-          "title": "Overview",
-          "sourcePages": [
+            227,
             228
           ]
         },
@@ -1007,76 +952,279 @@
       ]
     },
     {
-      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch08",
-      "title": "07. Fuel, Exhaust & Emission Control Systems",
-      "sourcePageStart": 272,
-      "sourcePageEnd": 306,
+      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 499,
+      "sourcePageEnd": 563,
       "sections": [
         {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch08-overview",
-          "title": "Overview",
+          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch14-overview",
+          "title": "Body",
           "sourcePages": [
-            272
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch08-fuel-exhaust-and",
-          "title": "Fuel, Exhaust and",
-          "sourcePages": [
-            272,
-            273,
-            274,
-            275,
-            276,
-            277,
-            278,
-            279,
-            280,
-            281,
-            282,
-            283,
-            284,
-            285,
-            286,
-            287,
-            288,
-            289,
-            290,
-            291,
-            292,
-            293,
-            294,
-            295,
-            296,
-            297,
-            298,
-            299,
-            300,
-            301,
-            302,
-            303,
-            304,
-            305
+            499,
+            500,
+            501,
+            502,
+            503,
+            504,
+            505,
+            506,
+            507,
+            508,
+            509,
+            510,
+            511,
+            512,
+            513,
+            514,
+            515,
+            516,
+            517,
+            518,
+            519,
+            520,
+            521,
+            522,
+            523,
+            524,
+            525,
+            526,
+            527,
+            528,
+            529,
+            530,
+            531,
+            532,
+            533,
+            534,
+            535,
+            536,
+            537,
+            538,
+            539,
+            540,
+            541,
+            542,
+            543,
+            544,
+            545,
+            546,
+            547,
+            548,
+            549,
+            550,
+            551,
+            552,
+            553,
+            554,
+            555,
+            556,
+            557,
+            558,
+            559,
+            560,
+            561,
+            562,
+            563
           ]
         }
       ]
     },
     {
-      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch09",
-      "title": "08. Electrical System",
-      "sourcePageStart": 306,
-      "sourcePageEnd": 376,
+      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--std-suspension",
+      "title": "Suspension",
+      "sourcePageStart": 406,
+      "sourcePageEnd": 448,
       "sections": [
         {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch09-overview",
-          "title": "Overview",
+          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch11-overview",
+          "title": "Suspension Overview",
           "sourcePages": [
-            306
+            406
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch09-electrical-system",
-          "title": "Electrical System",
+          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch11-front-suspension-and-steering",
+          "title": "Front Suspension and Steering",
+          "sourcePages": [
+            406,
+            407,
+            408,
+            409,
+            410,
+            411,
+            412,
+            413,
+            414,
+            415,
+            416,
+            417,
+            418,
+            419,
+            420,
+            421,
+            422,
+            423,
+            424,
+            425,
+            426,
+            427,
+            428,
+            429,
+            430,
+            431,
+            432,
+            433,
+            434,
+            435
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch12-rear-suspension",
+          "title": "Rear Suspension",
+          "sourcePages": [
+            435,
+            436,
+            437,
+            438,
+            439,
+            440,
+            441,
+            442,
+            443,
+            444,
+            445,
+            446,
+            447,
+            448
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--std-wheels-tyres",
+      "title": "Wheels & Tyres",
+      "sourcePageStart": 376,
+      "sourcePageEnd": 405,
+      "sections": [
+        {
+          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch10-overview",
+          "title": "Wheels & Tyres Overview",
+          "sourcePages": [
+            376
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch10-wheels-hubs-and-tires",
+          "title": "Wheels, Hubs and Tyres",
+          "sourcePages": [
+            376,
+            377,
+            378,
+            379,
+            380,
+            381,
+            382,
+            383,
+            384,
+            385,
+            386,
+            387,
+            388,
+            389,
+            390,
+            391,
+            392,
+            393,
+            394,
+            395,
+            396,
+            397,
+            398,
+            399,
+            400,
+            401,
+            402,
+            403,
+            404,
+            405
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--std-brakes",
+      "title": "Brakes",
+      "sourcePageStart": 449,
+      "sourcePageEnd": 498,
+      "sections": [
+        {
+          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch13-overview",
+          "title": "Brakes Overview",
+          "sourcePages": [
+            449,
+            450,
+            451,
+            452,
+            453,
+            454,
+            455,
+            456,
+            457,
+            458,
+            459,
+            460,
+            461,
+            462,
+            463,
+            464,
+            465,
+            466,
+            467,
+            468,
+            469,
+            470,
+            471,
+            472,
+            473,
+            474,
+            475,
+            476,
+            477,
+            478,
+            479,
+            480,
+            481,
+            482,
+            483,
+            484,
+            485,
+            486,
+            487,
+            488,
+            489,
+            490,
+            491,
+            492,
+            493,
+            494,
+            495,
+            496,
+            497,
+            498
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 306,
+      "sourcePageEnd": 375,
+      "sections": [
+        {
+          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch09-overview",
+          "title": "Electrical System Overview",
           "sourcePages": [
             306,
             307,
@@ -1153,342 +1301,14 @@
       ]
     },
     {
-      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch10",
-      "title": "09. Wheels, Hubs & Tires",
-      "sourcePageStart": 376,
-      "sourcePageEnd": 406,
-      "sections": [
-        {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch10-overview",
-          "title": "Overview",
-          "sourcePages": [
-            376
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch10-wheels-hubs-and-tires",
-          "title": "Wheels, Hubs and Tires",
-          "sourcePages": [
-            376,
-            377,
-            378,
-            379,
-            380,
-            381,
-            382,
-            383,
-            384,
-            385,
-            386,
-            387,
-            388,
-            389,
-            390,
-            391,
-            392,
-            393,
-            394,
-            395,
-            396,
-            397,
-            398,
-            399,
-            400,
-            401,
-            402,
-            403,
-            404,
-            405
-          ]
-        }
-      ]
-    },
-    {
-      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch11",
-      "title": "10. Front Suspension & Steering",
-      "sourcePageStart": 406,
-      "sourcePageEnd": 435,
-      "sections": [
-        {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch11-overview",
-          "title": "Overview",
-          "sourcePages": [
-            406
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch11-front-suspension-and-steering",
-          "title": "Front Suspension and Steering",
-          "sourcePages": [
-            406,
-            407,
-            408,
-            409,
-            410,
-            411,
-            412,
-            413,
-            414,
-            415,
-            416,
-            417,
-            418,
-            419,
-            420,
-            421,
-            422,
-            423,
-            424,
-            425,
-            426,
-            427,
-            428,
-            429,
-            430,
-            431,
-            432,
-            433,
-            434
-          ]
-        }
-      ]
-    },
-    {
-      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch12",
-      "title": "11. Rear Suspension",
-      "sourcePageStart": 435,
-      "sourcePageEnd": 449,
-      "sections": [
-        {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch12-overview",
-          "title": "Overview",
-          "sourcePages": [
-            435
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch12-rear-suspension",
-          "title": "Rear Suspension",
-          "sourcePages": [
-            435,
-            436,
-            437,
-            438,
-            439,
-            440,
-            441,
-            442,
-            443,
-            444,
-            445,
-            446,
-            447,
-            448
-          ]
-        }
-      ]
-    },
-    {
-      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch13",
-      "title": "12. Brakes",
-      "sourcePageStart": 449,
-      "sourcePageEnd": 499,
-      "sections": [
-        {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch13-overview",
-          "title": "Overview",
-          "sourcePages": [
-            449,
-            450,
-            451,
-            452,
-            453,
-            454,
-            455,
-            456,
-            457,
-            458,
-            459,
-            460,
-            461,
-            462,
-            463,
-            464,
-            465,
-            466,
-            467,
-            468,
-            469,
-            470,
-            471,
-            472,
-            473,
-            474,
-            475,
-            476,
-            477,
-            478,
-            479,
-            480,
-            481,
-            482,
-            483,
-            484,
-            485,
-            486,
-            487,
-            488,
-            489,
-            490,
-            491,
-            492,
-            493,
-            494,
-            495,
-            496,
-            497,
-            498
-          ]
-        }
-      ]
-    },
-    {
-      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch14",
-      "title": "13. Body",
-      "sourcePageStart": 499,
-      "sourcePageEnd": 501,
-      "sections": [
-        {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch14-overview",
-          "title": "Overview",
-          "sourcePages": [
-            499,
-            500
-          ]
-        }
-      ]
-    },
-    {
-      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch15",
-      "title": "14. Supplement 2002-2005 Model Service Information",
-      "sourcePageStart": 501,
-      "sourcePageEnd": 564,
-      "sections": [
-        {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch15-supplement",
-          "title": "Supplement",
-          "sourcePages": [
-            501
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch15-2002-2005-model-service-information",
-          "title": "2002-2005 Model Service Information",
-          "sourcePages": [
-            501,
-            502,
-            503,
-            504,
-            505,
-            506,
-            507,
-            508,
-            509,
-            510,
-            511,
-            512,
-            513,
-            514,
-            515,
-            516,
-            517,
-            518,
-            519,
-            520,
-            521,
-            522,
-            523,
-            524,
-            525,
-            526,
-            527,
-            528,
-            529,
-            530,
-            531,
-            532,
-            533,
-            534,
-            535,
-            536,
-            537,
-            538,
-            539,
-            540,
-            541,
-            542,
-            543,
-            544,
-            545,
-            546,
-            547,
-            548,
-            549,
-            550,
-            551,
-            552,
-            553,
-            554,
-            555,
-            556,
-            557,
-            558,
-            559,
-            560,
-            561,
-            562,
-            563
-          ]
-        }
-      ]
-    },
-    {
-      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch16",
-      "title": "15. Index",
-      "sourcePageStart": 564,
-      "sourcePageEnd": 571,
-      "sections": [
-        {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch16-overview",
-          "title": "Overview",
-          "sourcePages": [
-            564,
-            565,
-            566,
-            567,
-            568,
-            569,
-            570
-          ]
-        }
-      ]
-    },
-    {
-      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch17",
-      "title": "16. Wiring Diagrams",
+      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--std-wiring-diagrams",
+      "title": "Wiring Diagrams",
       "sourcePageStart": 571,
-      "sourcePageEnd": 596,
+      "sourcePageEnd": 595,
       "sections": [
         {
           "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch17-overview",
-          "title": "Overview",
-          "sourcePages": [
-            571
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch17-wiring-diagrams",
-          "title": "Wiring Diagrams",
+          "title": "Wiring Diagrams Overview",
           "sourcePages": [
             571,
             572,
@@ -1509,18 +1329,75 @@
             587,
             588,
             589,
-            590
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch17-service-manual",
-          "title": "Service Manual",
-          "sourcePages": [
+            590,
             591,
             592,
             593,
             594,
             595
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--std-troubleshooting",
+      "title": "Troubleshooting",
+      "sourcePageStart": 38,
+      "sourcePageEnd": 65,
+      "sections": [
+        {
+          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch03-overview",
+          "title": "Troubleshooting Overview",
+          "sourcePages": [
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--std-appendix-index",
+      "title": "Appendix & Index",
+      "sourcePageStart": 564,
+      "sourcePageEnd": 570,
+      "sections": [
+        {
+          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch16-overview",
+          "title": "Index",
+          "sourcePages": [
+            564,
+            565,
+            566,
+            567,
+            568,
+            569,
+            570
           ]
         }
       ]
@@ -1664,9 +1541,17 @@
           ]
         },
         {
+          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch04-overview",
+          "title": "Maintenance & Periodic Checks Overview",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            66
+          ]
+        },
+        {
           "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch04-lubrication-maintenance-and-tune-up",
           "title": "Lubrication, Maintenance and Tune-up",
-          "chapter": "03. Lubrication, Maintenance & Tune-up",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             66,
             67,
@@ -1737,9 +1622,9 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch17-wiring-diagrams",
-          "title": "Wiring Diagrams",
-          "chapter": "16. Wiring Diagrams",
+          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch17-overview",
+          "title": "Wiring Diagrams Overview",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
             571,
             572,
@@ -1760,7 +1645,12 @@
             587,
             588,
             589,
-            590
+            590,
+            591,
+            592,
+            593,
+            594,
+            595
           ]
         }
       ]
@@ -1804,9 +1694,9 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch03-troubleshooting",
-          "title": "Troubleshooting",
-          "chapter": "02. Troubleshooting",
+          "id": "harley-davidson-harley-davidson-1999-2005-harley-dyna-models-93457acb-service--ch03-overview",
+          "title": "Troubleshooting Overview",
+          "chapter": "Troubleshooting",
           "sourcePages": [
             38,
             39,
@@ -1842,13 +1732,14 @@
     }
   ],
   "stats": {
-    "chapters": 18,
-    "sections": 43,
+    "chapters": 13,
+    "sections": 30,
     "pages": 595,
     "figures": 1510,
     "tables": 72,
     "words": 153707
   },
   "generatedAt": "2026-12-01T11:13:50",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "cagiva-350-500-t4-350r-350e-500e-8bf68952-service--ch01",
-      "title": "Cagiva 350 500 T4 350R 350E 500E Workshop Service Repair Manual",
+      "id": "cagiva-350-500-t4-350r-350e-500e-8bf68952-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
       "sourcePageStart": 1,
-      "sourcePageEnd": 236,
+      "sourcePageEnd": 156,
       "sections": [
         {
           "id": "cagiva-350-500-t4-350r-350e-500e-8bf68952-service--ch01-manuale-workshop-manual-manuel-d-atelier-werksta",
-          "title": "Manuale Workshop Manual Manuel D'atelier Werkstatthandbuch T4-350/R-e T4-500/E",
+          "title": "Engine Mechanical Overview",
           "sourcePages": [
             1,
             2,
@@ -36,20 +36,7 @@
             12,
             13,
             14,
-            15
-          ]
-        },
-        {
-          "id": "cagiva-350-500-t4-350r-350e-500e-8bf68952-service--ch01-prestazioni-350-r-350-e-500-performance-350-r-35",
-          "title": "Prestazioni 350-R | 350-E | 500-£ Performance 350-R | 350-£ | 500-E",
-          "sourcePages": [
-            16
-          ]
-        },
-        {
-          "id": "cagiva-350-500-t4-350r-350e-500e-8bf68952-service--ch01-pesi-350-r-350-e-500-e-weights-350-r-350-e-500-e",
-          "title": "Pesi 350-R | 350-E | 500-E Weights 350-R | 350-E | 500-E",
-          "sourcePages": [
+            15,
             16,
             17
           ]
@@ -112,13 +99,7 @@
             71,
             72,
             73,
-            74
-          ]
-        },
-        {
-          "id": "cagiva-350-500-t4-350r-350e-500e-8bf68952-service--ch01-motorausbau",
-          "title": "Motorausbau | |",
-          "sourcePages": [
+            74,
             75,
             76,
             77,
@@ -128,13 +109,7 @@
             81,
             82,
             83,
-            84
-          ]
-        },
-        {
-          "id": "cagiva-350-500-t4-350r-350e-500e-8bf68952-service--ch01-decomposition-moteur",
-          "title": "Decomposition Moteur |",
-          "sourcePages": [
+            84,
             85,
             86,
             87,
@@ -215,16 +190,18 @@
             152,
             153,
             154,
-            155
-          ]
-        },
-        {
-          "id": "cagiva-350-500-t4-350r-350e-500e-8bf68952-service--ch01-aufhaengung-und-raeder",
-          "title": "| Aufhaengung Und Raeder",
-          "sourcePages": [
+            155,
             156
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "cagiva-350-500-t4-350r-350e-500e-8bf68952-service--std-suspension",
+      "title": "Suspension",
+      "sourcePageStart": 157,
+      "sourcePageEnd": 235,
+      "sections": [
         {
           "id": "cagiva-350-500-t4-350r-350e-500e-8bf68952-service--ch01-sospensioni-e-ruote",
           "title": "Sospensioni E Ruote [",
@@ -288,20 +265,7 @@
             201,
             202,
             203,
-            204
-          ]
-        },
-        {
-          "id": "cagiva-350-500-t4-350r-350e-500e-8bf68952-service--ch01-implanto-elettrico-e",
-          "title": "Implanto Elettrico E |",
-          "sourcePages": [
-            205
-          ]
-        },
-        {
-          "id": "cagiva-350-500-t4-350r-350e-500e-8bf68952-service--ch01-elektrische-anlage-2",
-          "title": "Elektrische Anlage 2 |",
-          "sourcePages": [
+            204,
             205,
             206,
             207,
@@ -335,7 +299,7 @@
         },
         {
           "id": "cagiva-350-500-t4-350r-350e-500e-8bf68952-service--ch01-oem-parts-accessories",
-          "title": "OEM Parts & Accessories",
+          "title": "Oem Parts & Accessories",
           "sourcePages": [
             235
           ]
@@ -343,30 +307,16 @@
       ]
     }
   ],
-  "quickReference": [
-    {
-      "label": "Specifications",
-      "topics": [
-        {
-          "id": "cagiva-350-500-t4-350r-350e-500e-8bf68952-service--ch01-pesi-350-r-350-e-500-e-weights-350-r-350-e-500-e",
-          "title": "Pesi 350-R | 350-E | 500-E Weights 350-R | 350-E | 500-E",
-          "chapter": "Cagiva 350 500 T4 350R 350E 500E Workshop Service Repair Manual",
-          "sourcePages": [
-            16,
-            17
-          ]
-        }
-      ]
-    }
-  ],
+  "quickReference": [],
   "stats": {
-    "chapters": 1,
-    "sections": 15,
+    "chapters": 2,
+    "sections": 8,
     "pages": 235,
     "figures": 176,
     "tables": 0,
     "words": 84523
   },
   "generatedAt": "2026-12-01T09:14:17",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

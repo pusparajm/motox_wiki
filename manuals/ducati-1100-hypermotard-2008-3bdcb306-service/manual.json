@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--front-matter",
+      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
-      "sourcePageEnd": 13,
+      "sourcePageEnd": 575,
       "sections": [
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch00-front-matter",
-          "title": "Front Matter",
+          "title": "Front Matter Overview",
           "sourcePages": [
             4,
             5,
@@ -32,86 +32,92 @@
             11,
             12
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch01",
-      "title": "1 - How to use the manual",
-      "sourcePageStart": 13,
-      "sourcePageEnd": 15,
-      "sections": [
+        },
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch01-overview",
-          "title": "Overview",
+          "title": "How to Use This Manual",
           "sourcePages": [
             13,
             14
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch02",
-      "title": "2 - Symbols - Abbreviations - References",
-      "sourcePageStart": 15,
-      "sourcePageEnd": 18,
-      "sections": [
+        },
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch02-overview",
-          "title": "Overview",
+          "title": "Bols - Abbreviations - References",
           "sourcePages": [
             15,
             16,
             17
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch03",
-      "title": "3 - Dangerous products – Warnings",
-      "sourcePageStart": 18,
-      "sourcePageEnd": 21,
-      "sections": [
+        },
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch03-overview",
-          "title": "Overview",
+          "title": "Dangerous Products - Warnings",
           "sourcePages": [
             18,
             19,
             20
           ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch69-overview",
+          "title": "Protection and Safety Devices",
+          "sourcePages": [
+            573,
+            574,
+            575
+          ]
         }
       ]
     },
     {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch04",
-      "title": "1 - Identification data",
+      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--std-general-information",
+      "title": "General Information",
       "sourcePageStart": 21,
-      "sourcePageEnd": 25,
+      "sourcePageEnd": 346,
       "sections": [
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch04-overview",
-          "title": "Overview",
+          "title": "Identification Data",
           "sourcePages": [
             21,
             22,
             23,
             24
           ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch45-overview",
+          "title": "Fuel Injection-Ignition System Components",
+          "sourcePages": [
+            332,
+            333,
+            334,
+            335,
+            336,
+            337,
+            338,
+            339,
+            340,
+            341,
+            342,
+            343,
+            344,
+            345,
+            346
+          ]
         }
       ]
     },
     {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch05",
-      "title": "1.1 - Technical specifications",
+      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--std-specifications",
+      "title": "Specifications & Torque Data",
       "sourcePageStart": 25,
-      "sourcePageEnd": 32,
+      "sourcePageEnd": 41,
       "sections": [
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch05-overview",
-          "title": "Overview",
+          "title": "Technical Specifications",
           "sourcePages": [
             25,
             26,
@@ -121,49 +127,25 @@
             30,
             31
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch06",
-      "title": "1.2 - Dimensions",
-      "sourcePageStart": 32,
-      "sourcePageEnd": 34,
-      "sections": [
+        },
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch06-overview",
-          "title": "Overview",
+          "title": "Dimensions",
           "sourcePages": [
             32,
             33
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch07",
-      "title": "2 - Fuels and lubricants",
-      "sourcePageStart": 34,
-      "sourcePageEnd": 35,
-      "sections": [
+        },
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch07-overview",
-          "title": "Overview",
+          "title": "Fuels and Lubricants",
           "sourcePages": [
             34
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch08",
-      "title": "3 - Torque settings",
-      "sourcePageStart": 35,
-      "sourcePageEnd": 42,
-      "sections": [
+        },
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch08-overview",
-          "title": "Overview",
+          "title": "Torque Settings",
           "sourcePages": [
             35,
             36,
@@ -177,14 +159,14 @@
       ]
     },
     {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch09",
-      "title": "4 - Service tools",
+      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--std-special-tools",
+      "title": "Special Tools & Consumables",
       "sourcePageStart": 42,
-      "sourcePageEnd": 51,
+      "sourcePageEnd": 50,
       "sections": [
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch09-overview",
-          "title": "Overview",
+          "title": "Service Tools",
           "sourcePages": [
             42,
             43,
@@ -200,62 +182,30 @@
       ]
     },
     {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch10",
-      "title": "1 - Preliminary checks",
+      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
       "sourcePageStart": 51,
-      "sourcePageEnd": 53,
+      "sourcePageEnd": 370,
       "sections": [
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch10-overview",
-          "title": "Overview",
+          "title": "Preliminary Checks",
           "sourcePages": [
             51,
             52
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch11",
-      "title": "2 - Starting – Engine warm-up",
-      "sourcePageStart": 53,
-      "sourcePageEnd": 55,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch11-overview",
-          "title": "Overview",
-          "sourcePages": [
-            53,
-            54
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch12",
-      "title": "3 - Routine maintenance table",
-      "sourcePageStart": 55,
-      "sourcePageEnd": 57,
-      "sections": [
+        },
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch12-overview",
-          "title": "Overview",
+          "title": "Routine Maintenance Table",
           "sourcePages": [
             55,
             56
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch13",
-      "title": "4 - Maintenance operations",
-      "sourcePageStart": 57,
-      "sourcePageEnd": 89,
-      "sections": [
+        },
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch13-overview",
-          "title": "Overview",
+          "title": "Maintenance Operations",
           "sourcePages": [
             57,
             58,
@@ -289,18 +239,10 @@
             86,
             87
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch14",
-      "title": "5 - Test equipment",
-      "sourcePageStart": 89,
-      "sourcePageEnd": 124,
-      "sections": [
+        },
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch14-overview",
-          "title": "Overview",
+          "title": "Test Equipment",
           "sourcePages": [
             89,
             90,
@@ -338,746 +280,20 @@
             122,
             123
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch15",
-      "title": "1 - Headlight fairing - hand guard - rear-view mirrors",
-      "sourcePageStart": 124,
-      "sourcePageEnd": 131,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch15-overview",
-          "title": "Overview",
-          "sourcePages": [
-            124,
-            125,
-            126,
-            127,
-            128,
-            129,
-            130
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch16",
-      "title": "2 - Fairing",
-      "sourcePageStart": 131,
-      "sourcePageEnd": 134,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch16-overview",
-          "title": "Overview",
-          "sourcePages": [
-            131,
-            132,
-            133
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch17",
-      "title": "3 - Seat - side body panels",
-      "sourcePageStart": 134,
-      "sourcePageEnd": 137,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch17-overview",
-          "title": "Overview",
-          "sourcePages": [
-            134,
-            135,
-            136
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch18",
-      "title": "4 - Front mudguard",
-      "sourcePageStart": 137,
-      "sourcePageEnd": 142,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch18-overview",
-          "title": "Overview",
-          "sourcePages": [
-            137,
-            138,
-            139,
-            141
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch19",
-      "title": "1 - Throttle control",
-      "sourcePageStart": 142,
-      "sourcePageEnd": 145,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch19-overview",
-          "title": "Overview",
-          "sourcePages": [
-            142,
-            143,
-            144
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch20",
-      "title": "2 - Clutch hydraulic control",
-      "sourcePageStart": 145,
-      "sourcePageEnd": 152,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch20-overview",
-          "title": "Overview",
-          "sourcePages": [
-            145,
-            146,
-            147,
-            148,
-            149,
-            150,
-            151
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch21",
-      "title": "3 - Front brake control",
-      "sourcePageStart": 152,
-      "sourcePageEnd": 155,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch21-overview",
-          "title": "Overview",
-          "sourcePages": [
-            152,
-            153,
-            154
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch22",
-      "title": "4 - Rear brake control",
-      "sourcePageStart": 155,
-      "sourcePageEnd": 162,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch22-overview",
-          "title": "Overview",
-          "sourcePages": [
-            155,
-            156,
-            157,
-            158,
-            159,
-            160,
-            161
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch23",
-      "title": "5 - Gear change control",
-      "sourcePageStart": 162,
-      "sourcePageEnd": 167,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch23-overview",
-          "title": "Overview",
-          "sourcePages": [
-            162,
-            163,
-            164,
-            165,
-            166
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch24",
-      "title": "1 - Front wheel",
-      "sourcePageStart": 167,
-      "sourcePageEnd": 174,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch24-overview",
-          "title": "Overview",
-          "sourcePages": [
-            167,
-            168,
-            169,
-            170,
-            171,
-            172,
-            173
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch25",
-      "title": "2 - Front fork (1100)",
-      "sourcePageStart": 174,
-      "sourcePageEnd": 186,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch25-overview",
-          "title": "Overview",
-          "sourcePages": [
-            174,
-            175,
-            176,
-            177,
-            178,
-            179,
-            180,
-            181,
-            182,
-            183,
-            184,
-            185
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch26",
-      "title": "2 - Front fork (1100S)",
-      "sourcePageStart": 186,
-      "sourcePageEnd": 198,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch26-overview",
-          "title": "Overview",
-          "sourcePages": [
-            186,
-            187,
-            188,
-            189,
-            190,
-            191,
-            192,
-            193,
-            194,
-            195,
-            196,
-            197
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch27",
-      "title": "3 - Front brake",
-      "sourcePageStart": 198,
-      "sourcePageEnd": 205,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch27-overview",
-          "title": "Overview",
-          "sourcePages": [
-            198,
-            199,
-            200,
-            201,
-            202,
-            203,
-            204
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch28",
-      "title": "4 - Rear wheel",
-      "sourcePageStart": 205,
-      "sourcePageEnd": 209,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch28-overview",
-          "title": "Overview",
-          "sourcePages": [
-            205,
-            206,
-            207
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch29",
-      "title": "5 - Rear swingarm",
-      "sourcePageStart": 209,
-      "sourcePageEnd": 223,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch29-overview",
-          "title": "Overview",
-          "sourcePages": [
-            209,
-            210,
-            211,
-            212,
-            213,
-            214,
-            215,
-            216,
-            217,
-            218,
-            219,
-            220,
-            221,
-            222
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch30",
-      "title": "6 - Rear brake",
-      "sourcePageStart": 223,
-      "sourcePageEnd": 229,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch30-overview",
-          "title": "Overview",
-          "sourcePages": [
-            223,
-            224,
-            225,
-            226,
-            227,
-            228
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch31",
-      "title": "7 - Rear suspension (1100)",
-      "sourcePageStart": 229,
-      "sourcePageEnd": 238,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch31-overview",
-          "title": "Overview",
-          "sourcePages": [
-            229,
-            230,
-            231,
-            232,
-            233,
-            234,
-            235,
-            236,
-            237
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch32",
-      "title": "7 - Rear suspension (1100S)",
-      "sourcePageStart": 238,
-      "sourcePageEnd": 247,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch32-overview",
-          "title": "Overview",
-          "sourcePages": [
-            238,
-            239,
-            240,
-            241,
-            242,
-            243,
-            244,
-            245,
-            246
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch33",
-      "title": "8 - Final drive",
-      "sourcePageStart": 247,
-      "sourcePageEnd": 256,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch33-overview",
-          "title": "Overview",
-          "sourcePages": [
-            247,
-            248,
-            249,
-            250,
-            251,
-            252,
-            253,
-            254,
-            255
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch34",
-      "title": "1 - Handlebar",
-      "sourcePageStart": 256,
-      "sourcePageEnd": 262,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch34-overview",
-          "title": "Overview",
-          "sourcePages": [
-            256,
-            257,
-            258,
-            259,
-            260,
-            261
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch35",
-      "title": "2 - Steering",
-      "sourcePageStart": 262,
-      "sourcePageEnd": 271,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch35-overview",
-          "title": "Overview",
-          "sourcePages": [
-            262,
-            263,
-            264,
-            265,
-            266,
-            267,
-            268,
-            269,
-            270
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch36",
-      "title": "4 - Footpeg supports",
-      "sourcePageStart": 271,
-      "sourcePageEnd": 280,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch36-overview",
-          "title": "Overview",
-          "sourcePages": [
-            271,
-            272,
-            273,
-            274,
-            275,
-            276,
-            277,
-            278,
-            279
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch37",
-      "title": "5 - Stands",
-      "sourcePageStart": 280,
-      "sourcePageEnd": 284,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch37-overview",
-          "title": "Overview",
-          "sourcePages": [
-            280,
-            281,
-            282,
-            283
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch38",
-      "title": "6 - Frame inspection",
-      "sourcePageStart": 284,
-      "sourcePageEnd": 288,
-      "sections": [
+        },
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch38-overview",
-          "title": "Overview",
+          "title": "Frame Inspection",
           "sourcePages": [
             284,
             285,
             286,
             287
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch39",
-      "title": "7 - Tail light and number plate holder",
-      "sourcePageStart": 288,
-      "sourcePageEnd": 294,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch39-overview",
-          "title": "Overview",
-          "sourcePages": [
-            288,
-            289,
-            290,
-            291,
-            292,
-            293
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch40",
-      "title": "2 - Fuel tank",
-      "sourcePageStart": 294,
-      "sourcePageEnd": 305,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch40-overview",
-          "title": "Overview",
-          "sourcePages": [
-            294,
-            295,
-            296,
-            297,
-            298,
-            299,
-            300,
-            301,
-            302,
-            303,
-            304
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch41",
-      "title": "6 - Throttle body",
-      "sourcePageStart": 305,
-      "sourcePageEnd": 312,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch41-overview",
-          "title": "Overview",
-          "sourcePages": [
-            305,
-            306,
-            307,
-            308,
-            309,
-            310,
-            311
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch42",
-      "title": "7 - Airbox",
-      "sourcePageStart": 312,
-      "sourcePageEnd": 319,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch42-overview",
-          "title": "Overview",
-          "sourcePages": [
-            312,
-            313,
-            314,
-            315,
-            316,
-            317,
-            318
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch43",
-      "title": "8 - Exhaust system",
-      "sourcePageStart": 319,
-      "sourcePageEnd": 331,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch43-overview",
-          "title": "Overview",
-          "sourcePages": [
-            319,
-            320,
-            321,
-            322,
-            323,
-            324,
-            325,
-            326,
-            327,
-            328,
-            329,
-            330
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch44",
-      "title": "2 - Injection - ignition system",
-      "sourcePageStart": 331,
-      "sourcePageEnd": 332,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch44-overview",
-          "title": "Overview",
-          "sourcePages": [
-            331
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch45",
-      "title": "3 - Fuel injection-ignition system components",
-      "sourcePageStart": 332,
-      "sourcePageEnd": 347,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch45-overview",
-          "title": "Overview",
-          "sourcePages": [
-            332,
-            333,
-            334,
-            335,
-            336,
-            337,
-            338,
-            339,
-            340,
-            341,
-            342,
-            343,
-            344,
-            345,
-            346
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch46",
-      "title": "1 - Removing - reassembling the complete engine",
-      "sourcePageStart": 347,
-      "sourcePageEnd": 351,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch46-overview",
-          "title": "Overview",
-          "sourcePages": [
-            347,
-            348,
-            349
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch47",
-      "title": "2.1 - Lubrication system: oil pump",
-      "sourcePageStart": 351,
-      "sourcePageEnd": 356,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch47-overview",
-          "title": "Overview",
-          "sourcePages": [
-            351,
-            352,
-            353,
-            354,
-            355
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch48",
-      "title": "2.2 - Lubrication system: oil cooler",
-      "sourcePageStart": 356,
-      "sourcePageEnd": 362,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch48-overview",
-          "title": "Overview",
-          "sourcePages": [
-            356,
-            357,
-            358,
-            359,
-            360,
-            361
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch49",
-      "title": "2.3 - Lubrication system: oil breather",
-      "sourcePageStart": 362,
-      "sourcePageEnd": 365,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch49-overview",
-          "title": "Overview",
-          "sourcePages": [
-            362,
-            363,
-            364
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch50",
-      "title": "4.1 - Head unit: checks and adjustments",
-      "sourcePageStart": 365,
-      "sourcePageEnd": 371,
-      "sections": [
+        },
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch50-overview",
-          "title": "Overview",
+          "title": "Head Unit: Checks and Adjustments",
           "sourcePages": [
             365,
             366,
@@ -1090,14 +306,31 @@
       ]
     },
     {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch51",
-      "title": "4.2 - Cylinder heads: side covers / timing system",
-      "sourcePageStart": 371,
-      "sourcePageEnd": 385,
+      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 53,
+      "sourcePageEnd": 425,
       "sections": [
         {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch11-overview",
+          "title": "Starting - Engine Warm-up",
+          "sourcePages": [
+            53,
+            54
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch46-overview",
+          "title": "Removing - Reassembling the Complete Engine",
+          "sourcePages": [
+            347,
+            348,
+            349
+          ]
+        },
+        {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch51-overview",
-          "title": "Overview",
+          "title": "Cylinder Heads: Side Covers / Timing System",
           "sourcePages": [
             371,
             372,
@@ -1114,18 +347,10 @@
             383,
             384
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch52",
-      "title": "4.3 - Head unit: camshafts",
-      "sourcePageStart": 385,
-      "sourcePageEnd": 396,
-      "sections": [
+        },
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch52-overview",
-          "title": "Overview",
+          "title": "Head Unit: Camshafts",
           "sourcePages": [
             385,
             386,
@@ -1139,18 +364,10 @@
             394,
             395
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch53",
-      "title": "4.4 - Head unit: valves - rocker arms",
-      "sourcePageStart": 396,
-      "sourcePageEnd": 415,
-      "sections": [
+        },
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch53-overview",
-          "title": "Overview",
+          "title": "Head Unit: Valves - Rocker Arms",
           "sourcePages": [
             396,
             397,
@@ -1172,18 +389,10 @@
             413,
             414
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch54",
-      "title": "5 - Cylinder / piston assy",
-      "sourcePageStart": 415,
-      "sourcePageEnd": 426,
-      "sections": [
+        },
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch54-overview",
-          "title": "Overview",
+          "title": "Cylinder / Piston Assy",
           "sourcePages": [
             415,
             416,
@@ -1201,14 +410,162 @@
       ]
     },
     {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch55",
-      "title": "6.1 - Clutch unit: clutch",
-      "sourcePageStart": 426,
-      "sourcePageEnd": 436,
+      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
+      "sourcePageStart": 351,
+      "sourcePageEnd": 364,
       "sections": [
         {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch47-overview",
+          "title": "Lubrication System: Oil Pump",
+          "sourcePages": [
+            351,
+            352,
+            353,
+            354,
+            355
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch48-overview",
+          "title": "Lubrication System: Oil Cooler",
+          "sourcePages": [
+            356,
+            357,
+            358,
+            359,
+            360,
+            361
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch49-overview",
+          "title": "Lubrication System: Oil Breather",
+          "sourcePages": [
+            362,
+            363,
+            364
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
+      "sourcePageStart": 294,
+      "sourcePageEnd": 330,
+      "sections": [
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch40-overview",
+          "title": "Fuel Tank",
+          "sourcePages": [
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303,
+            304
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch41-overview",
+          "title": "Throttle Body",
+          "sourcePages": [
+            305,
+            306,
+            307,
+            308,
+            309,
+            310,
+            311
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch42-overview",
+          "title": "Airbox",
+          "sourcePages": [
+            312,
+            313,
+            314,
+            315,
+            316,
+            317,
+            318
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch43-overview",
+          "title": "Exhaust System",
+          "sourcePages": [
+            319,
+            320,
+            321,
+            322,
+            323,
+            324,
+            325,
+            326,
+            327,
+            328,
+            329,
+            330
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 145,
+      "sourcePageEnd": 465,
+      "sections": [
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch20-overview",
+          "title": "Clutch Hydraulic Control",
+          "sourcePages": [
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch23-overview",
+          "title": "Gear Change Control",
+          "sourcePages": [
+            162,
+            163,
+            164,
+            165,
+            166
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch33-overview",
+          "title": "Final Drive",
+          "sourcePages": [
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255
+          ]
+        },
+        {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch55-overview",
-          "title": "Overview",
+          "title": "Clutch Unit: Clutch",
           "sourcePages": [
             426,
             427,
@@ -1221,18 +578,10 @@
             434,
             435
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch56",
-      "title": "6.2 - Clutch unit: clutch cover",
-      "sourcePageStart": 436,
-      "sourcePageEnd": 442,
-      "sections": [
+        },
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch56-overview",
-          "title": "Overview",
+          "title": "Clutch Unit: Clutch Cover",
           "sourcePages": [
             436,
             437,
@@ -1241,18 +590,10 @@
             440,
             441
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch57",
-      "title": "6.3 - Clutch unit: primary gears",
-      "sourcePageStart": 442,
-      "sourcePageEnd": 447,
-      "sections": [
+        },
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch57-overview",
-          "title": "Overview",
+          "title": "Clutch Unit: Primary Gears",
           "sourcePages": [
             442,
             443,
@@ -1260,18 +601,10 @@
             445,
             446
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch58",
-      "title": "7.1 - Gearbox assembly: gear selector levers",
-      "sourcePageStart": 447,
-      "sourcePageEnd": 453,
-      "sections": [
+        },
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch58-overview",
-          "title": "Overview",
+          "title": "Gearbox Assembly: Gear Selector Levers",
           "sourcePages": [
             447,
             448,
@@ -1279,18 +612,10 @@
             450,
             451
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch59",
-      "title": "7.2 - Gearbox assembly: gearbox shafts",
-      "sourcePageStart": 453,
-      "sourcePageEnd": 466,
-      "sections": [
+        },
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch59-overview",
-          "title": "Overview",
+          "title": "Gearbox Assembly: Gearbox Shafts",
           "sourcePages": [
             453,
             454,
@@ -1310,14 +635,330 @@
       ]
     },
     {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch60",
-      "title": "8 - Flywheel - generator",
-      "sourcePageStart": 466,
-      "sourcePageEnd": 478,
+      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 131,
+      "sourcePageEnd": 293,
       "sections": [
         {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch16-overview",
+          "title": "Fairing",
+          "sourcePages": [
+            131,
+            132,
+            133
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch17-overview",
+          "title": "Seat - Side Body Panels",
+          "sourcePages": [
+            134,
+            135,
+            136
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch18-overview",
+          "title": "Front Mudguard",
+          "sourcePages": [
+            137,
+            138,
+            139,
+            141
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch36-overview",
+          "title": "Footpeg Supports",
+          "sourcePages": [
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch37-overview",
+          "title": "Stands",
+          "sourcePages": [
+            280,
+            281,
+            282,
+            283
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch39-overview",
+          "title": "Tail Light and Number Plate Holder",
+          "sourcePages": [
+            288,
+            289,
+            290,
+            291,
+            292,
+            293
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--std-suspension",
+      "title": "Suspension",
+      "sourcePageStart": 174,
+      "sourcePageEnd": 246,
+      "sections": [
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch25-overview",
+          "title": "Front Fork (1100)",
+          "sourcePages": [
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch26-overview",
+          "title": "Front Fork (1100S)",
+          "sourcePages": [
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch29-overview",
+          "title": "Rear Swingarm",
+          "sourcePages": [
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219,
+            220,
+            221,
+            222
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch31-overview",
+          "title": "Rear Suspension (1100)",
+          "sourcePages": [
+            229,
+            230,
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch32-overview",
+          "title": "Rear Suspension (1100S)",
+          "sourcePages": [
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--std-steering-controls",
+      "title": "Steering & Controls",
+      "sourcePageStart": 142,
+      "sourcePageEnd": 270,
+      "sections": [
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch19-overview",
+          "title": "Throttle Control",
+          "sourcePages": [
+            142,
+            143,
+            144
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch34-overview",
+          "title": "Handlebar",
+          "sourcePages": [
+            256,
+            257,
+            258,
+            259,
+            260,
+            261
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch35-overview",
+          "title": "Steering",
+          "sourcePages": [
+            262,
+            263,
+            264,
+            265,
+            266,
+            267,
+            268,
+            269,
+            270
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--std-wheels-tyres",
+      "title": "Wheels & Tyres",
+      "sourcePageStart": 167,
+      "sourcePageEnd": 207,
+      "sections": [
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch24-overview",
+          "title": "Front Wheel",
+          "sourcePages": [
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch28-overview",
+          "title": "Rear Wheel",
+          "sourcePages": [
+            205,
+            206,
+            207
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--std-brakes",
+      "title": "Brakes",
+      "sourcePageStart": 152,
+      "sourcePageEnd": 228,
+      "sections": [
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch21-overview",
+          "title": "Front Brake Control",
+          "sourcePages": [
+            152,
+            153,
+            154
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch22-overview",
+          "title": "Rear Brake Control",
+          "sourcePages": [
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch27-overview",
+          "title": "Front Brake",
+          "sourcePages": [
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch30-overview",
+          "title": "Rear Brake",
+          "sourcePages": [
+            223,
+            224,
+            225,
+            226,
+            227,
+            228
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 124,
+      "sourcePageEnd": 605,
+      "sections": [
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch15-overview",
+          "title": "Headlight Fairing - Hand Guard - Rear-View Mirrors",
+          "sourcePages": [
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch44-overview",
+          "title": "Injection - Ignition System",
+          "sourcePages": [
+            331
+          ]
+        },
+        {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch60-overview",
-          "title": "Overview",
+          "title": "Flywheel - Generat",
           "sourcePages": [
             466,
             467,
@@ -1332,18 +973,10 @@
             476,
             477
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch61",
-      "title": "9.1 - Casing unit: outer components",
-      "sourcePageStart": 478,
-      "sourcePageEnd": 488,
-      "sections": [
+        },
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch61-overview",
-          "title": "Overview",
+          "title": "Casing Unit: Outer Components",
           "sourcePages": [
             478,
             479,
@@ -1356,18 +989,10 @@
             486,
             487
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch62",
-      "title": "9.2 - Casing unit: crankcases",
-      "sourcePageStart": 488,
-      "sourcePageEnd": 507,
-      "sections": [
+        },
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch62-overview",
-          "title": "Overview",
+          "title": "Casing Unit: Crankcases",
           "sourcePages": [
             488,
             489,
@@ -1389,18 +1014,10 @@
             505,
             506
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch63",
-      "title": "9.3 - Casing unit: connecting rods",
-      "sourcePageStart": 507,
-      "sourcePageEnd": 517,
-      "sections": [
+        },
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch63-overview",
-          "title": "Overview",
+          "title": "Casing Unit: Connecting Rods",
           "sourcePages": [
             507,
             508,
@@ -1413,18 +1030,122 @@
             515,
             516
           ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch65-overview",
+          "title": "Charging System - Battery",
+          "sourcePages": [
+            546,
+            547,
+            548,
+            549,
+            550,
+            551,
+            552,
+            553,
+            554
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch66-overview",
+          "title": "Electric Starting",
+          "sourcePages": [
+            555,
+            556,
+            557,
+            558,
+            559,
+            560
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch67-overview",
+          "title": "Lighting Devices",
+          "sourcePages": [
+            561,
+            562,
+            563,
+            564,
+            565,
+            566
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch68-overview",
+          "title": "Indicators and Lighting System",
+          "sourcePages": [
+            567,
+            568,
+            569,
+            570,
+            571,
+            572
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch70-overview",
+          "title": "Instrument Panel",
+          "sourcePages": [
+            576,
+            577,
+            578,
+            579,
+            580,
+            581,
+            582,
+            583,
+            584,
+            585,
+            586,
+            587,
+            588,
+            589,
+            590,
+            591,
+            592,
+            593,
+            594,
+            595,
+            596,
+            597,
+            598
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch71-overview",
+          "title": "Immobilizer and Transponder",
+          "sourcePages": [
+            599,
+            600,
+            601,
+            602
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch72-overview",
+          "title": "Test Equipment",
+          "sourcePages": [
+            603
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch73-overview",
+          "title": "USB Data Logger",
+          "sourcePages": [
+            605
+          ]
         }
       ]
     },
     {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch64",
-      "title": "1 - Wiring diagram",
+      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--std-wiring-diagrams",
+      "title": "Wiring Diagrams",
       "sourcePageStart": 517,
-      "sourcePageEnd": 546,
+      "sourcePageEnd": 543,
       "sections": [
         {
           "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch64-overview",
-          "title": "Overview",
+          "title": "Wiring Diagram",
           "sourcePages": [
             517,
             518,
@@ -1453,196 +1174,313 @@
           ]
         }
       ]
-    },
+    }
+  ],
+  "quickReference": [
     {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch65",
-      "title": "2 - Charging system – battery",
-      "sourcePageStart": 546,
-      "sourcePageEnd": 555,
-      "sections": [
+      "label": "Specifications",
+      "topics": [
         {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch65-overview",
-          "title": "Overview",
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch05-overview",
+          "title": "Technical Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
-            546,
-            547,
-            548,
-            549,
-            550,
-            551,
-            552,
-            553,
-            554
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch06-overview",
+          "title": "Dimensions",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            32,
+            33
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch07-overview",
+          "title": "Fuels and Lubricants",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            34
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch08-overview",
+          "title": "Torque Settings",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41
           ]
         }
       ]
     },
     {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch66",
-      "title": "3 - Electric starting",
-      "sourcePageStart": 555,
-      "sourcePageEnd": 561,
-      "sections": [
+      "label": "Torque & Tightening",
+      "topics": [
         {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch66-overview",
-          "title": "Overview",
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch08-overview",
+          "title": "Torque Settings",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
-            555,
-            556,
-            557,
-            558,
-            559,
-            560
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41
           ]
         }
       ]
     },
     {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch67",
-      "title": "4 - Lighting devices",
-      "sourcePageStart": 561,
-      "sourcePageEnd": 567,
-      "sections": [
+      "label": "Fluids & Consumables",
+      "topics": [
         {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch67-overview",
-          "title": "Overview",
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch07-overview",
+          "title": "Fuels and Lubricants",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
-            561,
-            562,
-            563,
-            564,
-            565,
-            566
+            34
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch47-overview",
+          "title": "Lubrication System: Oil Pump",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            351,
+            352,
+            353,
+            354,
+            355
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch48-overview",
+          "title": "Lubrication System: Oil Cooler",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            356,
+            357,
+            358,
+            359,
+            360,
+            361
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch49-overview",
+          "title": "Lubrication System: Oil Breather",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            362,
+            363,
+            364
           ]
         }
       ]
     },
     {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch68",
-      "title": "5 - Indicators and lighting system",
-      "sourcePageStart": 567,
-      "sourcePageEnd": 573,
-      "sections": [
+      "label": "Maintenance",
+      "topics": [
         {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch68-overview",
-          "title": "Overview",
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch10-overview",
+          "title": "Preliminary Checks",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            567,
-            568,
-            569,
-            570,
-            571,
-            572
+            51,
+            52
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch12-overview",
+          "title": "Routine Maintenance Table",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            55,
+            56
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch13-overview",
+          "title": "Maintenance Operations",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch14-overview",
+          "title": "Test Equipment",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch38-overview",
+          "title": "Frame Inspection",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            284,
+            285,
+            286,
+            287
+          ]
+        },
+        {
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch50-overview",
+          "title": "Head Unit: Checks and Adjustments",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            365,
+            366,
+            367,
+            368,
+            369,
+            370
           ]
         }
       ]
     },
     {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch69",
-      "title": "6 - Protection and safety devices",
-      "sourcePageStart": 573,
-      "sourcePageEnd": 576,
-      "sections": [
+      "label": "Special Tools",
+      "topics": [
         {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch69-overview",
-          "title": "Overview",
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch09-overview",
+          "title": "Service Tools",
+          "chapter": "Special Tools & Consumables",
           "sourcePages": [
-            573,
-            574,
-            575
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
           ]
         }
       ]
     },
     {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch70",
-      "title": "7 - Instrument panel",
-      "sourcePageStart": 576,
-      "sourcePageEnd": 599,
-      "sections": [
+      "label": "Wiring & Connectors",
+      "topics": [
         {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch70-overview",
-          "title": "Overview",
+          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch64-overview",
+          "title": "Wiring Diagram",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
-            576,
-            577,
-            578,
-            579,
-            580,
-            581,
-            582,
-            583,
-            584,
-            585,
-            586,
-            587,
-            588,
-            589,
-            590,
-            591,
-            592,
-            593,
-            594,
-            595,
-            596,
-            597,
-            598
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch71",
-      "title": "8 - Immobilizer and transponder",
-      "sourcePageStart": 599,
-      "sourcePageEnd": 603,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch71-overview",
-          "title": "Overview",
-          "sourcePages": [
-            599,
-            600,
-            601,
-            602
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch72",
-      "title": "9 - Test equipment",
-      "sourcePageStart": 603,
-      "sourcePageEnd": 605,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch72-overview",
-          "title": "Overview",
-          "sourcePages": [
-            603
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch73",
-      "title": "10 - USB data logger",
-      "sourcePageStart": 605,
-      "sourcePageEnd": 606,
-      "sections": [
-        {
-          "id": "ducati-1100-hypermotard-2008-3bdcb306-service--ch73-overview",
-          "title": "Overview",
-          "sourcePages": [
-            605
+            517,
+            518,
+            519,
+            520,
+            521,
+            522,
+            523,
+            524,
+            526,
+            527,
+            528,
+            529,
+            531,
+            532,
+            533,
+            535,
+            536,
+            537,
+            538,
+            539,
+            540,
+            541,
+            542,
+            543
           ]
         }
       ]
     }
   ],
-  "quickReference": [],
   "stats": {
-    "chapters": 74,
+    "chapters": 16,
     "sections": 74,
     "pages": 605,
     "figures": 1177,
@@ -1650,5 +1488,6 @@
     "words": 64539
   },
   "generatedAt": "2026-12-19T23:31:01",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

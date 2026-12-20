@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--front-matter",
+      "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
-      "sourcePageEnd": 13,
+      "sourcePageEnd": 12,
       "sections": [
         {
           "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch00-front-matter",
-          "title": "Front Matter",
+          "title": "Front Matter Overview",
           "sourcePages": [
             4,
             5,
@@ -36,45 +36,14 @@
       ]
     },
     {
-      "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch01",
-      "title": "Engine Specifications",
-      "sourcePageStart": 13,
-      "sourcePageEnd": 14,
-      "sections": [
-        {
-          "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch01-overview",
-          "title": "Overview",
-          "sourcePages": [
-            13
-          ]
-        }
-      ]
-    },
-    {
-      "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch02",
-      "title": "Tightening Torques",
-      "sourcePageStart": 14,
-      "sourcePageEnd": 16,
-      "sections": [
-        {
-          "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch02-overview",
-          "title": "Overview",
-          "sourcePages": [
-            14,
-            15
-          ]
-        }
-      ]
-    },
-    {
-      "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch03",
-      "title": "Identification Sets",
+      "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--std-general-information",
+      "title": "General Information",
       "sourcePageStart": 16,
-      "sourcePageEnd": 20,
+      "sourcePageEnd": 19,
       "sections": [
         {
           "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch03-overview",
-          "title": "Overview",
+          "title": "Identification Sets",
           "sourcePages": [
             16,
             17,
@@ -85,68 +54,37 @@
       ]
     },
     {
-      "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch04",
-      "title": "Electrical System Specifications",
-      "sourcePageStart": 20,
-      "sourcePageEnd": 22,
+      "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--std-specifications",
+      "title": "Specifications & Torque Data",
+      "sourcePageStart": 13,
+      "sourcePageEnd": 15,
       "sections": [
         {
-          "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch04-overview",
-          "title": "Overview",
+          "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch01-overview",
+          "title": "Engine Specifications",
           "sourcePages": [
-            20
+            13
           ]
         },
         {
-          "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch04-description-of-the-system",
-          "title": "Description of the System",
+          "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch02-overview",
+          "title": "Tightening Torques",
           "sourcePages": [
-            20,
-            21
+            14,
+            15
           ]
         }
       ]
     },
     {
-      "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch05",
-      "title": "Lubrication Circuit",
-      "sourcePageStart": 22,
-      "sourcePageEnd": 24,
-      "sections": [
-        {
-          "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch05-overview",
-          "title": "Overview",
-          "sourcePages": [
-            22,
-            23
-          ]
-        }
-      ]
-    },
-    {
-      "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch06",
-      "title": "Coolant Circuit",
-      "sourcePageStart": 24,
-      "sourcePageEnd": 25,
-      "sections": [
-        {
-          "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch06-overview",
-          "title": "Overview",
-          "sourcePages": [
-            24
-          ]
-        }
-      ]
-    },
-    {
-      "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch07",
-      "title": "Periodical Inspections and Adjustments",
+      "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
       "sourcePageStart": 25,
-      "sourcePageEnd": 34,
+      "sourcePageEnd": 59,
       "sections": [
         {
           "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch07-overview",
-          "title": "Overview",
+          "title": "Periodical Inspections and Adjustments",
           "sourcePages": [
             25,
             26,
@@ -158,47 +96,10 @@
             32,
             33
           ]
-        }
-      ]
-    },
-    {
-      "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch08",
-      "title": "Dismantling the Engine",
-      "sourcePageStart": 34,
-      "sourcePageEnd": 49,
-      "sections": [
-        {
-          "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch08-overview",
-          "title": "Overview",
-          "sourcePages": [
-            34,
-            35,
-            36,
-            37,
-            38,
-            39,
-            40,
-            41,
-            42,
-            43,
-            44,
-            45,
-            46,
-            47,
-            48
-          ]
-        }
-      ]
-    },
-    {
-      "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch09",
-      "title": "Inspection and Repair",
-      "sourcePageStart": 49,
-      "sourcePageEnd": 60,
-      "sections": [
+        },
         {
           "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch09-overview",
-          "title": "Overview",
+          "title": "Inspection and Repair",
           "sourcePages": [
             49,
             50,
@@ -216,14 +117,35 @@
       ]
     },
     {
-      "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch10",
-      "title": "Assembling the Engine and Adjusting",
-      "sourcePageStart": 60,
-      "sourcePageEnd": 92,
+      "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 34,
+      "sourcePageEnd": 91,
       "sections": [
         {
+          "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch08-overview",
+          "title": "Dismantling the Engine",
+          "sourcePages": [
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48
+          ]
+        },
+        {
           "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch10-overview",
-          "title": "Overview",
+          "title": "Assembling the Engine and Adjusting",
           "sourcePages": [
             60,
             61,
@@ -262,14 +184,45 @@
       ]
     },
     {
-      "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch11",
-      "title": "Fuel Supply",
+      "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
+      "sourcePageStart": 22,
+      "sourcePageEnd": 23,
+      "sections": [
+        {
+          "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch05-overview",
+          "title": "Lubrication Circuit",
+          "sourcePages": [
+            22,
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--std-cooling-system",
+      "title": "Cooling System",
+      "sourcePageStart": 24,
+      "sourcePageEnd": 24,
+      "sections": [
+        {
+          "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch06-overview",
+          "title": "Coolant Circuit",
+          "sourcePages": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
       "sourcePageStart": 92,
-      "sourcePageEnd": 106,
+      "sourcePageEnd": 105,
       "sections": [
         {
           "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch11-overview",
-          "title": "Overview",
+          "title": "Fuel Supply",
           "sourcePages": [
             92,
             93,
@@ -288,11 +241,123 @@
           ]
         }
       ]
+    },
+    {
+      "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 20,
+      "sourcePageEnd": 21,
+      "sections": [
+        {
+          "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch04-overview",
+          "title": "Electrical System Overview",
+          "sourcePages": [
+            20
+          ]
+        },
+        {
+          "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch04-description-of-the-system",
+          "title": "Description of the System",
+          "sourcePages": [
+            20,
+            21
+          ]
+        }
+      ]
     }
   ],
-  "quickReference": [],
+  "quickReference": [
+    {
+      "label": "Specifications",
+      "topics": [
+        {
+          "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch01-overview",
+          "title": "Engine Specifications",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            13
+          ]
+        },
+        {
+          "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch02-overview",
+          "title": "Tightening Torques",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            14,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Torque & Tightening",
+      "topics": [
+        {
+          "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch02-overview",
+          "title": "Tightening Torques",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            14,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Fluids & Consumables",
+      "topics": [
+        {
+          "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch06-overview",
+          "title": "Coolant Circuit",
+          "chapter": "Cooling System",
+          "sourcePages": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Maintenance",
+      "topics": [
+        {
+          "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch07-overview",
+          "title": "Periodical Inspections and Adjustments",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33
+          ]
+        },
+        {
+          "id": "derbi-aprilia-125cc-engine-9a93d7c0-service--ch09-overview",
+          "title": "Inspection and Repair",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59
+          ]
+        }
+      ]
+    }
+  ],
   "stats": {
-    "chapters": 12,
+    "chapters": 9,
     "sections": 13,
     "pages": 105,
     "figures": 234,
@@ -300,5 +365,6 @@
     "words": 9641
   },
   "generatedAt": "2026-12-01T09:27:51",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

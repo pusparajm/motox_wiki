@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "malaguti-f-10-866a5acd-service--ch01",
-      "title": "Malaguti_F10 Service_Manual",
+      "id": "malaguti-f-10-866a5acd-service--std-general-information",
+      "title": "General Information",
       "sourcePageStart": 1,
-      "sourcePageEnd": 273,
+      "sourcePageEnd": 272,
       "sections": [
         {
           "id": "malaguti-f-10-866a5acd-service--ch01-overview",
-          "title": "Overview",
+          "title": "General Information Overview",
           "sourcePages": [
             1,
             2,
@@ -315,5 +315,6 @@
     "words": 130040
   },
   "generatedAt": "2026-12-03T00:48:47",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

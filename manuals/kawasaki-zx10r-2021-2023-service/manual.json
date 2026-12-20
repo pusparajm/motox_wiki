@@ -13,10 +13,10 @@
   },
   "chapters": [
     {
-      "id": "kawasaki-zx10r-2021-2023-service--front-matter",
+      "id": "kawasaki-zx10r-2021-2023-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
-      "sourcePageEnd": 11,
+      "sourcePageEnd": 9,
       "sections": [
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch00-list-of-abbreviations",
@@ -63,10 +63,10 @@
       ]
     },
     {
-      "id": "kawasaki-zx10r-2021-2023-service--ch01",
+      "id": "kawasaki-zx10r-2021-2023-service--std-general-information",
       "title": "General Information",
-      "sourcePageStart": 11,
-      "sourcePageEnd": 23,
+      "sourcePageStart": 12,
+      "sourcePageEnd": 22,
       "sections": [
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch01-before-servicing",
@@ -106,10 +106,10 @@
       ]
     },
     {
-      "id": "kawasaki-zx10r-2021-2023-service--ch02",
-      "title": "Periodic Maintenance",
-      "sourcePageStart": 23,
-      "sourcePageEnd": 91,
+      "id": "kawasaki-zx10r-2021-2023-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
+      "sourcePageStart": 25,
+      "sourcePageEnd": 90,
       "sections": [
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch02-periodic-maintenance-chart",
@@ -219,13 +219,6 @@
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch02-electrical-system",
-          "title": "Electrical System",
-          "sourcePages": [
-            84
-          ]
-        },
-        {
           "id": "kawasaki-zx10r-2021-2023-service--ch02-periodic-maintenance-procedures-electrical-syste",
           "title": "Periodic Maintenance Procedures Electrical System",
           "sourcePages": [
@@ -247,10 +240,501 @@
       ]
     },
     {
-      "id": "kawasaki-zx10r-2021-2023-service--ch03",
-      "title": "Fuel System (DFI)",
-      "sourcePageStart": 91,
-      "sourcePageEnd": 173,
+      "id": "kawasaki-zx10r-2021-2023-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 196,
+      "sourcePageEnd": 615,
+      "sections": [
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch05-exploded-view",
+          "title": "Exploded View",
+          "sourcePages": [
+            196,
+            197,
+            198,
+            199,
+            292,
+            293,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch05-exhaust-system-identification",
+          "title": "Exhaust System Identification",
+          "sourcePages": [
+            200,
+            201
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch05-zx1002ln-late-model-nn-late-model",
+          "title": "ZX1002LN Late Model - / NN Late Model",
+          "sourcePages": [
+            200
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch05-specifications",
+          "title": "Specifications",
+          "sourcePages": [
+            202,
+            203,
+            310,
+            311
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch05-special-tools-and-sealant",
+          "title": "Special Tools and Sealant",
+          "sourcePages": [
+            204,
+            205,
+            206
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch05-clean-air-system",
+          "title": "Clean Air System",
+          "sourcePages": [
+            207,
+            208,
+            209
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch05-cylinder-head-cover",
+          "title": "Cylinder Head Cover",
+          "sourcePages": [
+            210,
+            211,
+            212
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch05-camshaft-chain-tensioner",
+          "title": "Camshaft Chain Tensioner",
+          "sourcePages": [
+            213,
+            214,
+            215
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch05-camshaft-camshaft-chain",
+          "title": "Camshaft, Camshaft Chain",
+          "sourcePages": [
+            216,
+            217,
+            218,
+            219,
+            220,
+            221
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch05-rocker-arm-rocker-shaft",
+          "title": "Rocker Arm, Rocker Shaft",
+          "sourcePages": [
+            222,
+            223
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch05-cylinder-head",
+          "title": "Cylinder Head",
+          "sourcePages": [
+            224,
+            225,
+            226,
+            227
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch05-valves",
+          "title": "Valves",
+          "sourcePages": [
+            228,
+            229,
+            230,
+            231,
+            232,
+            233,
+            234,
+            235
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch05-muffler",
+          "title": "Muffler",
+          "sourcePages": [
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch08-special-tool",
+          "title": "Special Tools",
+          "sourcePages": [
+            294
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch08-engine-removal-installation",
+          "title": "Engine Removal / Installation",
+          "sourcePages": [
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch09-connecting-rod-big-end-bearing-insert-selection",
+          "title": "Connecting Rod Big End Bearing Insert Selection",
+          "sourcePages": [
+            312
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch09-crankshaft-main-bearing-insert-selection",
+          "title": "Crankshaft Main Bearing Insert Selection",
+          "sourcePages": [
+            312
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch09-special-tools-and-sealants",
+          "title": "Special Tools and Sealants",
+          "sourcePages": [
+            313
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch09-crankcase",
+          "title": "Crankcase",
+          "sourcePages": [
+            314,
+            315,
+            316,
+            317,
+            318,
+            319,
+            320
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch09-crankshaft-and-connecting-rods",
+          "title": "Crankshaft and Connecting Rods",
+          "sourcePages": [
+            321,
+            322,
+            323,
+            324,
+            325,
+            326,
+            327,
+            328,
+            329,
+            330,
+            331,
+            332,
+            333,
+            334,
+            335
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch09-pistons",
+          "title": "Piston",
+          "sourcePages": [
+            336,
+            337,
+            338,
+            339,
+            340,
+            341,
+            342,
+            343,
+            344
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch09-balancer",
+          "title": "Balancer",
+          "sourcePages": [
+            345,
+            346,
+            347
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch09-torque-limiter",
+          "title": "Torque Limiter",
+          "sourcePages": [
+            348,
+            349
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch09-starter-motor-clutch",
+          "title": "Starter Motor Clutch",
+          "sourcePages": [
+            350,
+            351
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch09-transmission",
+          "title": "Transmission",
+          "sourcePages": [
+            352,
+            353,
+            354,
+            355,
+            356,
+            357,
+            358,
+            359,
+            360
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch09-external-shift-mechanism",
+          "title": "External Shift Mechanism",
+          "sourcePages": [
+            361,
+            362,
+            363,
+            364,
+            365,
+            366
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch16-air-switching-valve",
+          "title": "Air Switching Valve",
+          "sourcePages": [
+            614,
+            615
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kawasaki-zx10r-2021-2023-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
+      "sourcePageStart": 270,
+      "sourcePageEnd": 290,
+      "sections": [
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch07-exploded-view",
+          "title": "Exploded View",
+          "sourcePages": [
+            270,
+            271
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch07-engine-oil-flow-chart",
+          "title": "Engine Oil Flow Chart",
+          "sourcePages": [
+            272
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch07-specifications",
+          "title": "Specifications",
+          "sourcePages": [
+            273
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch07-special-tools-and-sealant",
+          "title": "Special Tools and Sealant",
+          "sourcePages": [
+            274
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch07-engine-oil-and-oil-filter",
+          "title": "Engine Oil and Oil Filter",
+          "sourcePages": [
+            275
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch07-oil-pan",
+          "title": "Oil Pan",
+          "sourcePages": [
+            276,
+            277,
+            278
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch07-oil-pressure-relief-valve",
+          "title": "Oil Pressure Relief Valve",
+          "sourcePages": [
+            279
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch07-oil-pump",
+          "title": "Oil Pump",
+          "sourcePages": [
+            280,
+            281,
+            282
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch07-oil-cooler",
+          "title": "Oil Cooler",
+          "sourcePages": [
+            283,
+            284,
+            285,
+            286,
+            287,
+            288
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch07-oil-pressure-measurement",
+          "title": "Oil Pressure Measurement",
+          "sourcePages": [
+            289
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch07-oil-pressure-switch",
+          "title": "Oil Pressure Switch",
+          "sourcePages": [
+            290
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kawasaki-zx10r-2021-2023-service--std-cooling-system",
+      "title": "Cooling System",
+      "sourcePageStart": 174,
+      "sourcePageEnd": 618,
+      "sections": [
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch04-exploded-view",
+          "title": "Exploded View",
+          "sourcePages": [
+            174,
+            175,
+            176,
+            177
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch04-coolant-flow-chart",
+          "title": "Coolant Flow Chart",
+          "sourcePages": [
+            178,
+            179
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch04-specifications",
+          "title": "Specifications",
+          "sourcePages": [
+            180
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch04-special-tools-and-sealant",
+          "title": "Special Tools and Sealant",
+          "sourcePages": [
+            181
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch04-coolant",
+          "title": "Coolant",
+          "sourcePages": [
+            182,
+            183
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch04-water-pump",
+          "title": "Water Pump",
+          "sourcePages": [
+            184,
+            185
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch04-radiator",
+          "title": "Radiator",
+          "sourcePages": [
+            186,
+            187,
+            188,
+            189,
+            190
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch04-thermostat",
+          "title": "Thermostat",
+          "sourcePages": [
+            191,
+            192
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch04-hoses-and-pipes",
+          "title": "Hoses and Pipes",
+          "sourcePages": [
+            193
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch04-water-temperature-sensor",
+          "title": "Water Temperature Sens",
+          "sourcePages": [
+            194
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch16-radiator-fan-system",
+          "title": "Radiator Fan System",
+          "sourcePages": [
+            618
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kawasaki-zx10r-2021-2023-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
+      "sourcePageStart": 94,
+      "sourcePageEnd": 617,
       "sections": [
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch03-exploded-view",
@@ -330,12 +814,16 @@
           "id": "kawasaki-zx10r-2021-2023-service--ch03-dfi-system-troubleshooting-guide",
           "title": "DFI System Troubleshooting Guide",
           "sourcePages": [
-            126
+            126,
+            127,
+            128,
+            129,
+            130
           ]
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch03-engine-won-t-turn-over",
-          "title": "Engine Won't Turn Over",
+          "title": "Engine Won't Turn over",
           "sourcePages": [
             126
           ]
@@ -345,16 +833,6 @@
           "title": "Poor Running at Low Speed",
           "sourcePages": [
             126
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch03-dfi-system-troubleshooting-guide-2",
-          "title": "DFI System Troubleshooting Guide",
-          "sourcePages": [
-            127,
-            128,
-            129,
-            130
           ]
         },
         {
@@ -472,278 +950,43 @@
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch03-evaporative-emission-control-system-other-than-u",
-          "title": "Evaporative Emission Control System (Other than US and CA Models)",
+          "title": "Evaporative Emission Control System (Other Than US and Ca Models)",
           "sourcePages": [
             172
           ]
-        }
-      ]
-    },
-    {
-      "id": "kawasaki-zx10r-2021-2023-service--ch04",
-      "title": "Cooling System",
-      "sourcePageStart": 173,
-      "sourcePageEnd": 195,
-      "sections": [
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch04-exploded-view",
-          "title": "Exploded View",
-          "sourcePages": [
-            174,
-            175,
-            176,
-            177
-          ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch04-coolant-flow-chart",
-          "title": "Coolant Flow Chart",
+          "id": "kawasaki-zx10r-2021-2023-service--ch16-air-intake-solenoid-valve-us-ca-and-cal-models",
+          "title": "Air Intake Solenoid Valve (US, Ca and CAL Models)",
           "sourcePages": [
-            178,
-            179
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch04-specifications",
-          "title": "Specifications",
-          "sourcePages": [
-            180
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch04-special-tools-and-sealant",
-          "title": "Special Tools and Sealant",
-          "sourcePages": [
-            181
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch04-coolant",
-          "title": "Coolant",
-          "sourcePages": [
-            182,
-            183
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch04-water-pump",
-          "title": "Water Pump",
-          "sourcePages": [
-            184,
-            185
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch04-radiator",
-          "title": "Radiator",
-          "sourcePages": [
-            186,
-            187,
-            188,
-            189,
-            190
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch04-thermostat",
-          "title": "Thermostat",
-          "sourcePages": [
-            191,
-            192
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch04-hoses-and-pipes",
-          "title": "Hoses and Pipes",
-          "sourcePages": [
-            193
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch04-water-temperature-sensor",
-          "title": "Water Temperature Sensor",
-          "sourcePages": [
-            194
+            616,
+            617
           ]
         }
       ]
     },
     {
-      "id": "kawasaki-zx10r-2021-2023-service--ch05",
-      "title": "Engine Top End",
-      "sourcePageStart": 195,
-      "sourcePageEnd": 249,
-      "sections": [
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch05-exploded-view",
-          "title": "Exploded View",
-          "sourcePages": [
-            196,
-            197
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch05-xploded-v-1ew",
-          "title": "xploded v· 1ew",
-          "sourcePages": [
-            198
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch05-exploded-view-2",
-          "title": "Exploded View",
-          "sourcePages": [
-            199
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch05-exhaust-system-identification",
-          "title": "Exhaust System Identification",
-          "sourcePages": [
-            200
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch05-zx1002ln-late-model-nn-late-model",
-          "title": "ZX1002LN Late Model -/NN Late Model",
-          "sourcePages": [
-            200
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch05-exhaust-system-identification-2",
-          "title": "Exhaust System Identification",
-          "sourcePages": [
-            201
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch05-specifications",
-          "title": "Specifications",
-          "sourcePages": [
-            202,
-            203
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch05-special-tools-and-sealant",
-          "title": "Special Tools and Sealant",
-          "sourcePages": [
-            204,
-            205,
-            206
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch05-clean-air-system",
-          "title": "Clean Air System",
-          "sourcePages": [
-            207,
-            208,
-            209
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch05-cylinder-head-cover",
-          "title": "Cylinder Head Cover",
-          "sourcePages": [
-            210,
-            211,
-            212
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch05-camshaft-chain-tensioner",
-          "title": "Camshaft Chain Tensioner",
-          "sourcePages": [
-            213,
-            214,
-            215
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch05-camshaft-camshaft-chain",
-          "title": "Camshaft, Camshaft Chain",
-          "sourcePages": [
-            216,
-            217,
-            218,
-            219,
-            220,
-            221
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch05-rocker-arm-rocker-shaft",
-          "title": "Rocker Arm, Rocker Shaft",
-          "sourcePages": [
-            222,
-            223
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch05-cylinder-head",
-          "title": "Cylinder Head",
-          "sourcePages": [
-            224,
-            225,
-            226,
-            227
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch05-valves",
-          "title": "Valves",
-          "sourcePages": [
-            228,
-            229,
-            230,
-            231,
-            232,
-            233,
-            234,
-            235
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch05-muffler",
-          "title": "Muffler",
-          "sourcePages": [
-            236,
-            237,
-            238,
-            239,
-            240,
-            241,
-            242,
-            243,
-            244,
-            245,
-            246,
-            247
-          ]
-        }
-      ]
-    },
-    {
-      "id": "kawasaki-zx10r-2021-2023-service--ch06",
-      "title": "Clutch",
-      "sourcePageStart": 249,
-      "sourcePageEnd": 269,
+      "id": "kawasaki-zx10r-2021-2023-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 250,
+      "sourcePageEnd": 860,
       "sections": [
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch06-exploded-view",
           "title": "Exploded View",
           "sourcePages": [
             250,
-            251
+            251,
+            390,
+            391
           ]
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch06-specifications",
           "title": "Specifications",
           "sourcePages": [
-            252
+            252,
+            392
           ]
         },
         {
@@ -784,375 +1027,6 @@
             266,
             267
           ]
-        }
-      ]
-    },
-    {
-      "id": "kawasaki-zx10r-2021-2023-service--ch07",
-      "title": "Engine Lubrication System",
-      "sourcePageStart": 269,
-      "sourcePageEnd": 291,
-      "sections": [
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch07-exploded-view",
-          "title": "Exploded View",
-          "sourcePages": [
-            270,
-            271
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch07-engine-oil-flow-chart",
-          "title": "Engine Oil Flow Chart",
-          "sourcePages": [
-            272
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch07-specifications",
-          "title": "Specifications",
-          "sourcePages": [
-            273
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch07-special-tools-and-sealant",
-          "title": "Special Tools and Sealant",
-          "sourcePages": [
-            274
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch07-engine-oil-and-oil-filter",
-          "title": "Engine Oil and Oil Filter",
-          "sourcePages": [
-            275
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch07-oil-pan",
-          "title": "Oil Pan",
-          "sourcePages": [
-            276,
-            277,
-            278
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch07-oil-pressure-relief-valve",
-          "title": "Oil Pressure Relief Valve",
-          "sourcePages": [
-            279
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch07-oil-pump",
-          "title": "Oil Pump",
-          "sourcePages": [
-            280,
-            281,
-            282
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch07-oil-cooler",
-          "title": "Oil Cooler",
-          "sourcePages": [
-            283,
-            284,
-            285,
-            286,
-            287,
-            288
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch07-oil-pressure-measurement",
-          "title": "Oil Pressure Measurement",
-          "sourcePages": [
-            289
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch07-oil-pressure-switch",
-          "title": "Oil Pressure Switch",
-          "sourcePages": [
-            290
-          ]
-        }
-      ]
-    },
-    {
-      "id": "kawasaki-zx10r-2021-2023-service--ch08",
-      "title": "Engine Removal / Installation",
-      "sourcePageStart": 291,
-      "sourcePageEnd": 303,
-      "sections": [
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch08-exploded-view",
-          "title": "Exploded View",
-          "sourcePages": [
-            292,
-            293
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch08-special-tool",
-          "title": "Special Tool",
-          "sourcePages": [
-            294
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch08-engine-removal-installation",
-          "title": "Engine Removal/Installation",
-          "sourcePages": [
-            295,
-            296,
-            297,
-            298,
-            299,
-            300,
-            301,
-            302
-          ]
-        }
-      ]
-    },
-    {
-      "id": "kawasaki-zx10r-2021-2023-service--ch09",
-      "title": "Crankshaft / Transmission",
-      "sourcePageStart": 303,
-      "sourcePageEnd": 367,
-      "sections": [
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch09-exploded-view",
-          "title": "Exploded View",
-          "sourcePages": [
-            304,
-            305,
-            306,
-            307,
-            308,
-            309
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch09-specifications",
-          "title": "Specifications",
-          "sourcePages": [
-            310,
-            311
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch09-connecting-rod-big-end-bearing-insert-selection",
-          "title": "Connecting Rod Big End Bearing Insert Selection",
-          "sourcePages": [
-            312
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch09-crankshaft-main-bearing-insert-selection",
-          "title": "Crankshaft Main Bearing Insert Selection",
-          "sourcePages": [
-            312
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch09-special-tools-and-sealants",
-          "title": "Special Tools and Sealants",
-          "sourcePages": [
-            313
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch09-crankcase",
-          "title": "Crankcase",
-          "sourcePages": [
-            314,
-            315,
-            316,
-            317,
-            318,
-            319,
-            320
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch09-crankshaft-and-connecting-rods",
-          "title": "Crankshaft and Connecting Rods",
-          "sourcePages": [
-            321,
-            322,
-            323,
-            324,
-            325,
-            326,
-            327,
-            328,
-            329,
-            330,
-            331,
-            332,
-            333,
-            334,
-            335
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch09-pistons",
-          "title": "Pistons",
-          "sourcePages": [
-            336,
-            337,
-            338,
-            339,
-            340,
-            341,
-            342,
-            343,
-            344
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch09-balancer",
-          "title": "Balancer",
-          "sourcePages": [
-            345,
-            346,
-            347
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch09-torque-limiter",
-          "title": "Torque Limiter",
-          "sourcePages": [
-            348,
-            349
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch09-starter-motor-clutch",
-          "title": "Starter Motor Clutch",
-          "sourcePages": [
-            350,
-            351
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch09-transmission",
-          "title": "Transmission",
-          "sourcePages": [
-            352,
-            353,
-            354,
-            355,
-            356,
-            357,
-            358,
-            359,
-            360
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch09-external-shift-mechanism",
-          "title": "External Shift Mechanism",
-          "sourcePages": [
-            361,
-            362,
-            363,
-            364,
-            365,
-            366
-          ]
-        }
-      ]
-    },
-    {
-      "id": "kawasaki-zx10r-2021-2023-service--ch10",
-      "title": "Wheels / Tires",
-      "sourcePageStart": 367,
-      "sourcePageEnd": 389,
-      "sections": [
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch10-exploded-view",
-          "title": "Exploded View",
-          "sourcePages": [
-            368,
-            369,
-            370,
-            371
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch10-specifications",
-          "title": "Specifications",
-          "sourcePages": [
-            372,
-            373
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch10-special-tools",
-          "title": "Special Tools",
-          "sourcePages": [
-            374
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch10-wheels-rims",
-          "title": "Wheels (Rims)",
-          "sourcePages": [
-            375,
-            376,
-            377,
-            378,
-            379,
-            380,
-            381,
-            382
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch10-tires",
-          "title": "Tires",
-          "sourcePages": [
-            383,
-            384,
-            385
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch10-hub-bearing",
-          "title": "Hub Bearing",
-          "sourcePages": [
-            386,
-            387
-          ]
-        }
-      ]
-    },
-    {
-      "id": "kawasaki-zx10r-2021-2023-service--ch11",
-      "title": "Final Drive",
-      "sourcePageStart": 389,
-      "sourcePageEnd": 405,
-      "sections": [
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch11-exploded-view",
-          "title": "Exploded View",
-          "sourcePages": [
-            390,
-            391
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch11-specifications",
-          "title": "Specifications",
-          "sourcePages": [
-            392
-          ]
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch11-special-tools",
@@ -1182,337 +1056,138 @@
             402,
             403
           ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch16-electric-starter-system",
+          "title": "Electric Starter System",
+          "sourcePages": [
+            602,
+            603,
+            604,
+            605,
+            606,
+            607
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch18-abnormal-drive-train-noise",
+          "title": "Abnormal Drive Train Noise",
+          "sourcePages": [
+            860
+          ]
         }
       ]
     },
     {
-      "id": "kawasaki-zx10r-2021-2023-service--ch12",
-      "title": "Brakes",
-      "sourcePageStart": 405,
-      "sourcePageEnd": 457,
+      "id": "kawasaki-zx10r-2021-2023-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 516,
+      "sourcePageEnd": 552,
       "sections": [
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-exploded-view",
+          "id": "kawasaki-zx10r-2021-2023-service--ch15-exploded-view",
           "title": "Exploded View",
           "sourcePages": [
-            406,
-            407,
-            408,
-            409,
-            410,
-            411
+            516,
+            517,
+            518,
+            519,
+            520,
+            521
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-specifications",
-          "title": "Specifications",
+          "id": "kawasaki-zx10r-2021-2023-service--ch15-seats",
+          "title": "Seat",
           "sourcePages": [
-            412
+            522,
+            523,
+            524,
+            525,
+            526
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-special-tool",
-          "title": "Special Tool",
+          "id": "kawasaki-zx10r-2021-2023-service--ch15-fairings",
+          "title": "Fairing",
           "sourcePages": [
-            413
+            527,
+            528,
+            529,
+            530,
+            531,
+            532,
+            533,
+            534,
+            535,
+            536,
+            537
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-brake-lever-brake-pedal",
-          "title": "Brake Lever, Brake Pedal",
+          "id": "kawasaki-zx10r-2021-2023-service--ch15-covers",
+          "title": "Covers",
           "sourcePages": [
-            414,
-            415,
-            416,
-            417,
-            418
+            538,
+            539,
+            540
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-calipers",
-          "title": "Calipers",
+          "id": "kawasaki-zx10r-2021-2023-service--ch15-fenders",
+          "title": "Fender",
           "sourcePages": [
-            419,
-            420,
-            421,
-            422,
-            423
+            541,
+            542,
+            543,
+            544,
+            545
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-brake-pads",
-          "title": "Brake Pads",
+          "id": "kawasaki-zx10r-2021-2023-service--ch15-frame",
+          "title": "Frame",
           "sourcePages": [
-            424,
-            425
+            546,
+            547
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-master-cylinder",
-          "title": "Master Cylinder",
+          "id": "kawasaki-zx10r-2021-2023-service--ch15-windshield",
+          "title": "Windshield",
           "sourcePages": [
-            426,
-            427,
-            428
+            548
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-brake-disc",
-          "title": "Brake Disc",
+          "id": "kawasaki-zx10r-2021-2023-service--ch15-guard",
+          "title": "Guard",
           "sourcePages": [
-            429
+            549
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-brake-disc-installation",
-          "title": "Brake Disc Installation",
+          "id": "kawasaki-zx10r-2021-2023-service--ch15-rear-view-mirrors",
+          "title": "Rear View Mirrors",
           "sourcePages": [
-            429,
-            430
+            550
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-brake-disc-wear-inspection",
-          "title": "Brake Disc Wear Inspection",
+          "id": "kawasaki-zx10r-2021-2023-service--ch15-side-stand",
+          "title": "Side St",
           "sourcePages": [
-            430
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-brake-fluid",
-          "title": "Brake Fluid",
-          "sourcePages": [
-            431
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-brake-fluid-level-inspection",
-          "title": "Brake Fluid Level Inspection",
-          "sourcePages": [
-            431
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-brake-fluid-change",
-          "title": "Brake Fluid Change",
-          "sourcePages": [
-            431
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-brake-line-bleeding",
-          "title": "Brake Line Bleeding",
-          "sourcePages": [
-            431
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-brake-fluid-2",
-          "title": "Brake Fluid",
-          "sourcePages": [
-            432,
-            433,
-            434
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-brake-hose",
-          "title": "Brake Hose",
-          "sourcePages": [
-            435
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-brake-hose-inspection",
-          "title": "Brake Hose Inspection",
-          "sourcePages": [
-            435
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-parts-location",
-          "title": "Parts Location",
-          "sourcePages": [
-            436
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-anti-lock-brake-system-equipped-models",
-          "title": "Anti-lock Brake System (Equipped Models)",
-          "sourcePages": [
-            436,
-            437
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-abs-system-circuit",
-          "title": "ABS System Circuit",
-          "sourcePages": [
-            438
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-anti-lock-brake-system-equipped-models-2",
-          "title": "Anti-lock Brake System (Equipped Models)",
-          "sourcePages": [
-            438,
-            439
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-abs-servicing-precautions",
-          "title": "ABS Servicing Precautions",
-          "sourcePages": [
-            440
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-anti-lock-brake-system-equipped-models-3",
-          "title": "Anti-lock Brake System (Equipped Models)",
-          "sourcePages": [
-            440
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-abs-troubleshooting-outline",
-          "title": "ABS Troubleshooting Outline",
-          "sourcePages": [
-            441
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-anti-lock-brake-system-equipped-models-4",
-          "title": "Anti-lock Brake System (Equipped Models)",
-          "sourcePages": [
-            441,
-            442,
-            443
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-inquiries-to-rider",
-          "title": "Inquiries to Rider",
-          "sourcePages": [
-            444
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-en-u",
-          "title": "en u,",
-          "sourcePages": [
-            444,
-            445
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-anti-lock-brake-system-equipped-models-5",
-          "title": "Anti-lock Brake System (Equipped Models)",
-          "sourcePages": [
-            446
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-pre-diagnosis-inspection",
-          "title": "Pre-Diagnosis Inspection",
-          "sourcePages": [
-            447
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-anti-lock-brake-system-equipped-models-6",
-          "title": "Anti-lock Brake System (Equipped Models)",
-          "sourcePages": [
-            447
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-self-diagnosis-outline",
-          "title": "Self-diagnosis Outline",
-          "sourcePages": [
-            448
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-anti-lock-brake-system-equipped-models-7",
-          "title": "Anti-lock Brake System (Equipped Models)",
-          "sourcePages": [
-            448
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-abs-hydraulic-unit-removal",
-          "title": "ABS Hydraulic Unit Removal",
-          "sourcePages": [
-            449
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-anti-lock-brake-system-equipped-models-8",
-          "title": "Anti-lock Brake System (Equipped Models)",
-          "sourcePages": [
-            449,
-            450,
-            451
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-abs-hydraulic-unit-installation",
-          "title": "ABS Hydraulic Unit Installation",
-          "sourcePages": [
-            452
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-anti-lock-brake-system-equipped-models-9",
-          "title": "Anti-lock Brake System (Equipped Models)",
-          "sourcePages": [
-            452
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-abs-hydraulic-unit-inspection",
-          "title": "ABS Hydraulic Unit Inspection",
-          "sourcePages": [
-            452
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-anti-lock-brake-system-equipped-models-10",
-          "title": "Anti-lock Brake System (Equipped Models)",
-          "sourcePages": [
-            453,
-            454,
-            455
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-fuse-installation",
-          "title": "Fuse Installation",
-          "sourcePages": [
-            456
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-anti-lock-brake-system-equipped-models-11",
-          "title": "Anti-lock Brake System (Equipped Models)",
-          "sourcePages": [
-            456
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-fuse-inspection",
-          "title": "Fuse Inspection",
-          "sourcePages": [
-            456
+            551,
+            552
           ]
         }
       ]
     },
     {
-      "id": "kawasaki-zx10r-2021-2023-service--ch13",
+      "id": "kawasaki-zx10r-2021-2023-service--std-suspension",
       "title": "Suspension",
-      "sourcePageStart": 457,
-      "sourcePageEnd": 497,
+      "sourcePageStart": 458,
+      "sourcePageEnd": 496,
       "sections": [
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch13-exploded-view",
@@ -1598,10 +1273,10 @@
       ]
     },
     {
-      "id": "kawasaki-zx10r-2021-2023-service--ch14",
-      "title": "Steering",
-      "sourcePageStart": 497,
-      "sourcePageEnd": 515,
+      "id": "kawasaki-zx10r-2021-2023-service--std-steering-controls",
+      "title": "Steering & Controls",
+      "sourcePageStart": 498,
+      "sourcePageEnd": 514,
       "sections": [
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch14-exploded-view",
@@ -1659,115 +1334,219 @@
       ]
     },
     {
-      "id": "kawasaki-zx10r-2021-2023-service--ch15",
-      "title": "Frame",
-      "sourcePageStart": 515,
-      "sourcePageEnd": 553,
+      "id": "kawasaki-zx10r-2021-2023-service--std-wheels-tyres",
+      "title": "Wheels & Tyres",
+      "sourcePageStart": 368,
+      "sourcePageEnd": 387,
       "sections": [
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch15-exploded-view",
+          "id": "kawasaki-zx10r-2021-2023-service--ch10-exploded-view",
           "title": "Exploded View",
           "sourcePages": [
-            516,
-            517,
-            518,
-            519,
-            520,
-            521
+            368,
+            369,
+            370,
+            371
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch15-seats",
-          "title": "Seats",
+          "id": "kawasaki-zx10r-2021-2023-service--ch10-specifications",
+          "title": "Specifications",
           "sourcePages": [
-            522,
-            523,
-            524,
-            525,
-            526
+            372,
+            373
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch15-fairings",
-          "title": "Fairings",
+          "id": "kawasaki-zx10r-2021-2023-service--ch10-special-tools",
+          "title": "Special Tools",
           "sourcePages": [
-            527,
-            528,
-            529,
-            530,
-            531,
-            532,
-            533,
-            534,
-            535,
-            536,
-            537
+            374
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch15-covers",
-          "title": "Covers",
+          "id": "kawasaki-zx10r-2021-2023-service--ch10-wheels-rims",
+          "title": "Wheels (Rims)",
           "sourcePages": [
-            538,
-            539,
-            540
+            375,
+            376,
+            377,
+            378,
+            379,
+            380,
+            381,
+            382
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch15-fenders",
-          "title": "Fenders",
+          "id": "kawasaki-zx10r-2021-2023-service--ch10-tires",
+          "title": "Tyres",
           "sourcePages": [
-            541,
-            542,
-            543,
-            544,
-            545
+            383,
+            384,
+            385
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch15-frame",
-          "title": "Frame",
+          "id": "kawasaki-zx10r-2021-2023-service--ch10-hub-bearing",
+          "title": "Hub Bearing",
           "sourcePages": [
-            546,
-            547
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch15-windshield",
-          "title": "Windshield",
-          "sourcePages": [
-            548
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch15-guard",
-          "title": "Guard",
-          "sourcePages": [
-            549
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch15-rear-view-mirrors",
-          "title": "Rear View Mirrors",
-          "sourcePages": [
-            550
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch15-side-stand",
-          "title": "Side Stand",
-          "sourcePages": [
-            551,
-            552
+            386,
+            387
           ]
         }
       ]
     },
     {
-      "id": "kawasaki-zx10r-2021-2023-service--ch16",
+      "id": "kawasaki-zx10r-2021-2023-service--std-brakes",
+      "title": "Brakes",
+      "sourcePageStart": 406,
+      "sourcePageEnd": 456,
+      "sections": [
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch12-exploded-view",
+          "title": "Exploded View",
+          "sourcePages": [
+            406,
+            407,
+            408,
+            409,
+            410,
+            411
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch12-specifications",
+          "title": "Specifications",
+          "sourcePages": [
+            412
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch12-special-tool",
+          "title": "Special Tools",
+          "sourcePages": [
+            413
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch12-brake-lever-brake-pedal",
+          "title": "Brake Lever, Brake Pedal",
+          "sourcePages": [
+            414,
+            415,
+            416,
+            417,
+            418
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch12-calipers",
+          "title": "Calipers",
+          "sourcePages": [
+            419,
+            420,
+            421,
+            422,
+            423
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch12-brake-pads",
+          "title": "Brake Pads",
+          "sourcePages": [
+            424,
+            425
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch12-master-cylinder",
+          "title": "Master Cylinder",
+          "sourcePages": [
+            426,
+            427,
+            428
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch12-brake-disc",
+          "title": "Brake Disc",
+          "sourcePages": [
+            429
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch12-brake-disc-installation",
+          "title": "Brake Disc Installation",
+          "sourcePages": [
+            429,
+            430
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch12-brake-fluid",
+          "title": "Brake Fluid",
+          "sourcePages": [
+            431,
+            432,
+            433,
+            434
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch12-brake-hose",
+          "title": "Brake Hose",
+          "sourcePages": [
+            435
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch12-anti-lock-brake-system-equipped-models",
+          "title": "Anti-Lock Brake System (Equipped Models)",
+          "sourcePages": [
+            436,
+            437,
+            438,
+            439,
+            440,
+            441,
+            442,
+            443,
+            446,
+            447,
+            448,
+            449,
+            450,
+            451,
+            452,
+            453,
+            454,
+            455,
+            456
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch12-inquiries-to-rider",
+          "title": "Inquiries to Rider",
+          "sourcePages": [
+            444
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch12-en-u",
+          "title": "EN U",
+          "sourcePages": [
+            444,
+            445
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kawasaki-zx10r-2021-2023-service--std-electrical-system",
       "title": "Electrical System",
-      "sourcePageStart": 553,
-      "sourcePageEnd": 663,
+      "sourcePageStart": 556,
+      "sourcePageEnd": 860,
       "sections": [
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch16-exploded-view",
@@ -1802,46 +1581,8 @@
           "sourcePages": [
             565,
             566,
-            567
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch16-wiring-diagram-zx1002l-n-with-immobilizer",
-          "title": "Wiring Diagram (ZX1002L/N with Immobilizer)",
-          "sourcePages": [
-            568,
-            569,
-            570,
-            571,
-            572,
-            573,
-            574
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch16-wiring-diagram-zx1002m",
-          "title": "Wiring Diagram (ZX1002M)",
-          "sourcePages": [
-            575,
-            576,
-            577,
-            578,
-            579
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch16-precautions",
-          "title": "Precautions",
-          "sourcePages": [
+            567,
             580
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch16-electrical-wiring",
-          "title": "Electrical Wiring",
-          "sourcePages": [
-            581,
-            582
           ]
         },
         {
@@ -1882,18 +1623,6 @@
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch16-electric-starter-system",
-          "title": "Electric Starter System",
-          "sourcePages": [
-            602,
-            603,
-            604,
-            605,
-            606,
-            607
-          ]
-        },
-        {
           "id": "kawasaki-zx10r-2021-2023-service--ch16-lighting-system",
           "title": "Lighting System",
           "sourcePages": [
@@ -1903,29 +1632,6 @@
             611,
             612,
             613
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch16-air-switching-valve",
-          "title": "Air Switching Valve",
-          "sourcePages": [
-            614,
-            615
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch16-air-intake-solenoid-valve-us-ca-and-cal-models",
-          "title": "Air Intake Solenoid Valve (US, CA and CAL Models)",
-          "sourcePages": [
-            616,
-            617
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch16-radiator-fan-system",
-          "title": "Radiator Fan System",
-          "sourcePages": [
-            618
           ]
         },
         {
@@ -1942,30 +1648,9 @@
             626,
             627,
             628,
-            629
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch16-electronic-cruise-control-system",
-          "title": "Electronic Cruise Control System",
-          "sourcePages": [
-            630,
-            631
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch16-1234567",
-          "title": "~1234567",
-          "sourcePages": [
+            629,
             632,
             633
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch16-electronic-cruise-control-system-2",
-          "title": "Electronic Cruise Control System",
-          "sourcePages": [
-            634
           ]
         },
         {
@@ -2013,27 +1698,43 @@
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch16-electrical-accessory-connector",
-          "title": "Electrical Accessory Connector",
+          "title": "Electrical Accessory Connect",
           "sourcePages": [
             660
           ]
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch16-fuse",
-          "title": "Fuse",
+          "title": "Fuses",
           "sourcePages": [
             661,
             662
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch18-warning-indicator-light-oil-pressure-warning-doe",
+          "title": "Warning Indicator Light (Oil Pressure Warning) Doesn't Go off",
+          "sourcePages": [
+            860
           ]
         }
       ]
     },
     {
-      "id": "kawasaki-zx10r-2021-2023-service--ch17",
-      "title": "Self-Diagnosis System",
-      "sourcePageStart": 663,
-      "sourcePageEnd": 791,
+      "id": "kawasaki-zx10r-2021-2023-service--std-diagnostics",
+      "title": "Diagnostics & Fault Codes",
+      "sourcePageStart": 630,
+      "sourcePageEnd": 789,
       "sections": [
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch16-electronic-cruise-control-system",
+          "title": "Electronic Cruise Control System",
+          "sourcePages": [
+            630,
+            631,
+            634
+          ]
+        },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-specifications",
           "title": "Specifications",
@@ -2072,7 +1773,7 @@
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-throttle-position-sensor",
-          "title": "Throttle Position Sensor",
+          "title": "Throttle Position Sens",
           "sourcePages": [
             686,
             687,
@@ -2093,7 +1794,7 @@
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-intake-air-temperature-sensor",
-          "title": "Intake Air Temperature Sensor",
+          "title": "Intake Air Temperature Sens",
           "sourcePages": [
             695,
             696,
@@ -2115,7 +1816,7 @@
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-accelerator-position-sensor",
-          "title": "Accelerator Position Sensor",
+          "title": "Accelerator Position Sens",
           "sourcePages": [
             705,
             706,
@@ -2126,14 +1827,14 @@
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-abs-hydraulic-unit-communication-error",
-          "title": "ABS Hydraulic Unit Communication Error",
+          "title": "ABS Hydraulic Unit Communication Err",
           "sourcePages": [
             710
           ]
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-crankshaft-sensor",
-          "title": "Crankshaft Sensor",
+          "title": "Crankshaft Sens",
           "sourcePages": [
             711
           ]
@@ -2149,7 +1850,7 @@
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-gear-position-sensor",
-          "title": "Gear Position Sensor",
+          "title": "Gear Position Sens",
           "sourcePages": [
             715,
             716,
@@ -2168,7 +1869,7 @@
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-air-intake-solenoid-valve-us-ca-and-cal-models",
-          "title": "Air Intake Solenoid Valve (US, CA and CAL Models)",
+          "title": "Air Intake Solenoid Valve (US, Ca and CAL Models)",
           "sourcePages": [
             722,
             723
@@ -2176,7 +1877,7 @@
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-vehicle-down-sensor",
-          "title": "Vehicle-down Sensor",
+          "title": "Vehicle-down Sens",
           "sourcePages": [
             724,
             725,
@@ -2185,7 +1886,7 @@
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-oxygen-sensor-not-activated",
-          "title": "Oxygen Sensor -not activated",
+          "title": "Oxygen Sensor -Not Activated",
           "sourcePages": [
             727,
             728,
@@ -2195,7 +1896,7 @@
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-exhaust-butterfly-valve-actuator-sensor",
-          "title": "Exhaust Butterfly Valve Actuator Sensor",
+          "title": "Exhaust Butterfly Valve Actuator Sens",
           "sourcePages": [
             731,
             732,
@@ -2218,7 +1919,7 @@
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-ecu-communication-error",
-          "title": "ECU Communication Error",
+          "title": "ECU Communication Err",
           "sourcePages": [
             736,
             737
@@ -2226,7 +1927,7 @@
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-purge-valve-other-than-us-and-ca-models",
-          "title": "Purge Valve (Other than US and CA Models)",
+          "title": "Purge Valve (Other Than US and Ca Models)",
           "sourcePages": [
             738,
             739,
@@ -2235,14 +1936,14 @@
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-esd-ecu-communication-error",
-          "title": "ESD ECU Communication Error",
+          "title": "ESD ECU Communication Err",
           "sourcePages": [
             741
           ]
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-quick-shifter-sensor",
-          "title": "Quick Shifter Sensor",
+          "title": "Quick Shifter Sens",
           "sourcePages": [
             742,
             743
@@ -2303,7 +2004,7 @@
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-etv-actuator",
-          "title": "ETV Actuator",
+          "title": "ETV Actuat",
           "sourcePages": [
             761,
             762
@@ -2311,7 +2012,7 @@
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-exhaust-butterfly-valve-actuator",
-          "title": "Exhaust Butterfly Valve Actuator",
+          "title": "Exhaust Butterfly Valve Actuat",
           "sourcePages": [
             763,
             764
@@ -2358,7 +2059,7 @@
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-esd-actuator",
-          "title": "ESD Actuator",
+          "title": "ESD Actuat",
           "sourcePages": [
             774,
             775
@@ -2366,7 +2067,7 @@
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-esd-ecu",
-          "title": "Esd ECU",
+          "title": "ESD ECU",
           "sourcePages": [
             776,
             777
@@ -2387,78 +2088,16 @@
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-imu-installation",
-          "title": "IMU Installation",
-          "sourcePages": [
-            779
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-imu-power-supply-inspection-service-code-e8e",
-          "title": "IMU Power Supply Inspection (Service Code E8E)",
-          "sourcePages": [
-            779
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-imu-circuit",
-          "title": "IMU Circuit",
-          "sourcePages": [
-            780
-          ]
-        },
-        {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-imu-inertial-measurement-unit-communication-erro",
-          "title": "IMU (Inertial Measurement Unit) Communication Error",
+          "title": "IMU (Inertial Measurement Unit) Communication Err",
           "sourcePages": [
-            780
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-imu-communication-line-inspection-service-code-e",
-          "title": "IMU Communication Line Inspection (Service Code E8F)",
-          "sourcePages": [
-            781
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-imu-inertial-measurement-unit-communication-erro-2",
-          "title": "IMU (Inertial Measurement Unit) Communication Error",
-          "sourcePages": [
-            781
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-imu-communication-line-circuit",
-          "title": "IMU Communication Line Circuit",
-          "sourcePages": [
+            780,
             781
           ]
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-solenoid-valve-inspection-service-code-b13-b14-b",
           "title": "Solenoid Valve Inspection (Service Code B13, B14, B17, B18)",
-          "sourcePages": [
-            782
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-abs-solenoid-valve-relay-inspection-service-code",
-          "title": "ABS Solenoid Valve Relay Inspection (Service Code B19)",
-          "sourcePages": [
-            782
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-front-rear-wheel-rotation-difference-abnormal-in",
-          "title": "Front, Rear Wheel Rotation Difference Abnormal Inspection (Service Code B25)",
-          "sourcePages": [
-            782
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-abs-motor-relay-inspection-service-code-b35",
-          "title": "ABS Motor Relay Inspection (Service Code B35)",
           "sourcePages": [
             782
           ]
@@ -2471,132 +2110,57 @@
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-front-wheel-rotation-sensor-wiring-inspection-se",
-          "title": "Front Wheel Rotation Sensor Wiring Inspection (Service Code B43)",
-          "sourcePages": [
-            784
-          ]
-        },
-        {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-abs-service-codes",
           "title": "ABS Service Codes",
           "sourcePages": [
-            784
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-rear-wheel-rotation-sensor-wiring-inspection-ser",
-          "title": "Rear Wheel Rotation Sensor Wiring Inspection (Service Code B45)",
-          "sourcePages": [
-            785
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-abs-service-codes-2",
-          "title": "ABS Service Codes",
-          "sourcePages": [
-            785
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-power-supply-voltage-inspection-low-voltage-serv",
-          "title": "Power Supply Voltage Inspection (Low-Voltage) (Service Code B52)",
-          "sourcePages": [
-            785
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-power-supply-voltage-inspection-over-voltage-ser",
-          "title": "Power Supply Voltage Inspection (Over-Voltage) (Service Code B53)",
-          "sourcePages": [
-            786
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-abs-service-codes-3",
-          "title": "ABS Service Codes",
-          "sourcePages": [
-            786
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-ecu-inspection-service-code-b55",
-          "title": "ECU Inspection (Service Code B55)",
-          "sourcePages": [
-            786
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-ecu-communication-line-inspection-service-code-b",
-          "title": "ECU Communication Line Inspection (Service Code B62)",
-          "sourcePages": [
-            787
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-abs-service-codes-4",
-          "title": "ABS Service Codes",
-          "sourcePages": [
-            787
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-imu-communication-line-inspection-service-code-b",
-          "title": "IMU Communication Line Inspection (Service Code B63)",
-          "sourcePages": [
-            788
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-abs-service-codes-5",
-          "title": "ABS Service Codes",
-          "sourcePages": [
-            788
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-output-fluid-pressure-sensor-front-brake-wiring",
-          "title": "Output Fluid Pressure Sensor (Front Brake) Wiring Inspection (Service Code B83)",
-          "sourcePages": [
-            788
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-output-fluid-pressure-sensor-front-brake-offset",
-          "title": "Output Fluid Pressure Sensor (Front Brake) Offset Abnormal (Service Code B84)",
-          "sourcePages": [
-            788
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-fluid-pressure-sensor-supply-voltage-inspection",
-          "title": "Fluid Pressure Sensor Supply Voltage Inspection (Service Code B89)",
-          "sourcePages": [
-            789
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-abs-service-codes-6",
-          "title": "ABS Service Codes",
-          "sourcePages": [
-            789
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-imu-inspection-service-code-b94",
-          "title": "IMU Inspection (Service Code B94)",
-          "sourcePages": [
+            784,
+            785,
+            786,
+            787,
+            788,
             789
           ]
         }
       ]
     },
     {
-      "id": "kawasaki-zx10r-2021-2023-service--ch18",
-      "title": "Appendix",
-      "sourcePageStart": 791,
-      "sourcePageEnd": 863,
+      "id": "kawasaki-zx10r-2021-2023-service--std-wiring-diagrams",
+      "title": "Wiring Diagrams",
+      "sourcePageStart": 568,
+      "sourcePageEnd": 856,
       "sections": [
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch16-wiring-diagram-zx1002l-n-with-immobilizer",
+          "title": "Wiring Diagram (ZX1002L / N with Immobilizer)",
+          "sourcePages": [
+            568,
+            569,
+            570,
+            571,
+            572,
+            573,
+            574
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch16-wiring-diagram-zx1002m",
+          "title": "Wiring Diagram (ZX1002M)",
+          "sourcePages": [
+            575,
+            576,
+            577,
+            578,
+            579
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch16-electrical-wiring",
+          "title": "Electrical Wiring",
+          "sourcePages": [
+            581,
+            582
+          ]
+        },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch18-cable-wire-and-hose-routing",
           "title": "Cable, Wire, and Hose Routing",
@@ -2667,12 +2231,24 @@
             855,
             856
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "kawasaki-zx10r-2021-2023-service--std-troubleshooting",
+      "title": "Troubleshooting",
+      "sourcePageStart": 857,
+      "sourcePageEnd": 862,
+      "sections": [
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch18-troubleshooting-guide",
           "title": "Troubleshooting Guide",
           "sourcePages": [
-            857
+            857,
+            858,
+            859,
+            860,
+            861
           ]
         },
         {
@@ -2690,13 +2266,6 @@
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch18-troubleshooting-guide-2",
-          "title": "Troubleshooting Guide",
-          "sourcePages": [
-            858
-          ]
-        },
-        {
           "id": "kawasaki-zx10r-2021-2023-service--ch18-overheating",
           "title": "Overheating",
           "sourcePages": [
@@ -2708,13 +2277,6 @@
           "title": "Poor Running or No Power at High Speed",
           "sourcePages": [
             858
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch18-troubleshooting-guide-3",
-          "title": "Troubleshooting Guide",
-          "sourcePages": [
-            859
           ]
         },
         {
@@ -2739,13 +2301,6 @@
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch18-troubleshooting-guide-4",
-          "title": "Troubleshooting Guide",
-          "sourcePages": [
-            860
-          ]
-        },
-        {
           "id": "kawasaki-zx10r-2021-2023-service--ch18-exhaust-smokes-excessively",
           "title": "Exhaust Smokes Excessively",
           "sourcePages": [
@@ -2753,15 +2308,8 @@
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch18-abnormal-drive-train-noise",
-          "title": "Abnormal Drive Train Noise",
-          "sourcePages": [
-            860
-          ]
-        },
-        {
           "id": "kawasaki-zx10r-2021-2023-service--ch18-handling-and-or-stability-unsatisfactory",
-          "title": "Handling and/or Stability Unsatisfactory",
+          "title": "Handling and / or Stability Unsatisfactory",
           "sourcePages": [
             860
           ]
@@ -2771,20 +2319,6 @@
           "title": "Abnormal Frame Noise",
           "sourcePages": [
             860
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch18-warning-indicator-light-oil-pressure-warning-doe",
-          "title": "Warning Indicator Light (Oil Pressure Warning) Doesn't Go OFF",
-          "sourcePages": [
-            860
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch18-troubleshooting-guide-5",
-          "title": "Troubleshooting Guide",
-          "sourcePages": [
-            861
           ]
         },
         {
@@ -2798,27 +2332,7 @@
           "id": "kawasaki-zx10r-2021-2023-service--ch18-battery-trouble",
           "title": "Battery Trouble",
           "sourcePages": [
-            861
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch18-2023-zx1002lp",
-          "title": "2023 ZX1002LP |",
-          "sourcePages": [
-            862
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch18-2022-zx1002mn-2022-zx1002nn-jkbzxto2lna005001",
-          "title": "2022 ZX1002MN | 2022 ZX1002NN | JKBZXTO2LNA005001",
-          "sourcePages": [
-            862
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch18-2021-zx1002lm-2021-zx1002mm",
-          "title": "2021 ZX1002LM | 2021 ZX1002MM |",
-          "sourcePages": [
+            861,
             862
           ]
         }
@@ -2842,18 +2356,29 @@
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch02-specifications",
           "title": "Specifications",
-          "chapter": "Periodic Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             35,
             36
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch03-specifications",
+          "id": "kawasaki-zx10r-2021-2023-service--ch05-specifications",
           "title": "Specifications",
-          "chapter": "Fuel System (DFI)",
+          "chapter": "Engine Mechanical",
           "sourcePages": [
-            115
+            202,
+            203,
+            310,
+            311
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch07-specifications",
+          "title": "Specifications",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            273
           ]
         },
         {
@@ -2865,54 +2390,37 @@
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch05-specifications",
+          "id": "kawasaki-zx10r-2021-2023-service--ch03-specifications",
           "title": "Specifications",
-          "chapter": "Engine Top End",
+          "chapter": "Fuel, Air & Exhaust",
           "sourcePages": [
-            202,
-            203
+            115
           ]
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch06-specifications",
           "title": "Specifications",
-          "chapter": "Clutch",
+          "chapter": "Transmission, Clutch & Final Drive",
           "sourcePages": [
-            252
+            252,
+            392
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch07-specifications",
+          "id": "kawasaki-zx10r-2021-2023-service--ch13-specifications",
           "title": "Specifications",
-          "chapter": "Engine Lubrication System",
+          "chapter": "Suspension",
           "sourcePages": [
-            273
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch09-specifications",
-          "title": "Specifications",
-          "chapter": "Crankshaft / Transmission",
-          "sourcePages": [
-            310,
-            311
+            462
           ]
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch10-specifications",
           "title": "Specifications",
-          "chapter": "Wheels / Tires",
+          "chapter": "Wheels & Tyres",
           "sourcePages": [
             372,
             373
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch11-specifications",
-          "title": "Specifications",
-          "chapter": "Final Drive",
-          "sourcePages": [
-            392
           ]
         },
         {
@@ -2924,11 +2432,20 @@
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch13-specifications",
+          "id": "kawasaki-zx10r-2021-2023-service--ch16-specifications",
           "title": "Specifications",
-          "chapter": "Suspension",
+          "chapter": "Electrical System",
           "sourcePages": [
-            462
+            562
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch17-specifications",
+          "title": "Specifications",
+          "chapter": "Diagnostics & Fault Codes",
+          "sourcePages": [
+            668,
+            669
           ]
         }
       ]
@@ -2939,7 +2456,7 @@
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch02-torque-and-locking-agent",
           "title": "Torque and Locking Agent",
-          "chapter": "Periodic Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             28,
             29,
@@ -2953,7 +2470,7 @@
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch09-torque-limiter",
           "title": "Torque Limiter",
-          "chapter": "Crankshaft / Transmission",
+          "chapter": "Engine Mechanical",
           "sourcePages": [
             348,
             349
@@ -2965,11 +2482,102 @@
       "label": "Fluids & Consumables",
       "topics": [
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch03-special-tools-and-sealant",
+          "id": "kawasaki-zx10r-2021-2023-service--ch05-special-tools-and-sealant",
           "title": "Special Tools and Sealant",
-          "chapter": "Fuel System (DFI)",
+          "chapter": "Engine Mechanical",
           "sourcePages": [
-            116
+            204,
+            205,
+            206
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch09-special-tools-and-sealants",
+          "title": "Special Tools and Sealants",
+          "chapter": "Engine Mechanical",
+          "sourcePages": [
+            313
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch07-engine-oil-flow-chart",
+          "title": "Engine Oil Flow Chart",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            272
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch07-special-tools-and-sealant",
+          "title": "Special Tools and Sealant",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            274
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch07-engine-oil-and-oil-filter",
+          "title": "Engine Oil and Oil Filter",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            275
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch07-oil-pan",
+          "title": "Oil Pan",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            276,
+            277,
+            278
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch07-oil-pressure-relief-valve",
+          "title": "Oil Pressure Relief Valve",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            279
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch07-oil-pump",
+          "title": "Oil Pump",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            280,
+            281,
+            282
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch07-oil-cooler",
+          "title": "Oil Cooler",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            283,
+            284,
+            285,
+            286,
+            287,
+            288
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch07-oil-pressure-measurement",
+          "title": "Oil Pressure Measurement",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            289
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch07-oil-pressure-switch",
+          "title": "Oil Pressure Switch",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            290
           ]
         },
         {
@@ -2980,93 +2588,6 @@
             178,
             179
           ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch04-special-tools-and-sealant",
-          "title": "Special Tools and Sealant",
-          "chapter": "Cooling System",
-          "sourcePages": [
-            181
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch04-coolant",
-          "title": "Coolant",
-          "chapter": "Cooling System",
-          "sourcePages": [
-            182,
-            183
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch05-special-tools-and-sealant",
-          "title": "Special Tools and Sealant",
-          "chapter": "Engine Top End",
-          "sourcePages": [
-            204,
-            205,
-            206
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch06-special-tool-and-sealant",
-          "title": "Special Tool and Sealant",
-          "chapter": "Clutch",
-          "sourcePages": [
-            253
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch07-engine-oil-flow-chart",
-          "title": "Engine Oil Flow Chart",
-          "chapter": "Engine Lubrication System",
-          "sourcePages": [
-            272
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch07-special-tools-and-sealant",
-          "title": "Special Tools and Sealant",
-          "chapter": "Engine Lubrication System",
-          "sourcePages": [
-            274
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch07-engine-oil-and-oil-filter",
-          "title": "Engine Oil and Oil Filter",
-          "chapter": "Engine Lubrication System",
-          "sourcePages": [
-            275
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch07-oil-pan",
-          "title": "Oil Pan",
-          "chapter": "Engine Lubrication System",
-          "sourcePages": [
-            276,
-            277,
-            278
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch07-oil-pressure-relief-valve",
-          "title": "Oil Pressure Relief Valve",
-          "chapter": "Engine Lubrication System",
-          "sourcePages": [
-            279
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch07-oil-pump",
-          "title": "Oil Pump",
-          "chapter": "Engine Lubrication System",
-          "sourcePages": [
-            280,
-            281,
-            282
-          ]
         }
       ]
     },
@@ -3076,7 +2597,7 @@
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch02-periodic-maintenance-chart",
           "title": "Periodic Maintenance Chart",
-          "chapter": "Periodic Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             25,
             26
@@ -3085,15 +2606,46 @@
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch02-daily-checks",
           "title": "Daily Checks",
-          "chapter": "Periodic Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             27
           ]
         },
         {
+          "id": "kawasaki-zx10r-2021-2023-service--ch02-torque-and-locking-agent",
+          "title": "Torque and Locking Agent",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch02-specifications",
+          "title": "Specifications",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            35,
+            36
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch02-special-tools",
+          "title": "Special Tools",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            37
+          ]
+        },
+        {
           "id": "kawasaki-zx10r-2021-2023-service--ch02-periodic-maintenance-procedures",
           "title": "Periodic Maintenance Procedures",
-          "chapter": "Periodic Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             38,
             39,
@@ -3139,9 +2691,28 @@
           ]
         },
         {
+          "id": "kawasaki-zx10r-2021-2023-service--ch02-suspension",
+          "title": "Suspension",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            79,
+            80
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch02-steering",
+          "title": "Steering",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            81,
+            82,
+            83
+          ]
+        },
+        {
           "id": "kawasaki-zx10r-2021-2023-service--ch02-periodic-maintenance-procedures-electrical-syste",
           "title": "Periodic Maintenance Procedures Electrical System",
-          "chapter": "Periodic Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             84,
             85,
@@ -3150,67 +2721,29 @@
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-brake-disc-wear-inspection",
-          "title": "Brake Disc Wear Inspection",
-          "chapter": "Brakes",
+          "id": "kawasaki-zx10r-2021-2023-service--ch02-others",
+          "title": "Others",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            430
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-brake-fluid-level-inspection",
-          "title": "Brake Fluid Level Inspection",
-          "chapter": "Brakes",
-          "sourcePages": [
-            431
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-brake-hose-inspection",
-          "title": "Brake Hose Inspection",
-          "chapter": "Brakes",
-          "sourcePages": [
-            435
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-pre-diagnosis-inspection",
-          "title": "Pre-Diagnosis Inspection",
-          "chapter": "Brakes",
-          "sourcePages": [
-            447
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-abs-hydraulic-unit-inspection",
-          "title": "ABS Hydraulic Unit Inspection",
-          "chapter": "Brakes",
-          "sourcePages": [
-            452
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-fuse-inspection",
-          "title": "Fuse Inspection",
-          "chapter": "Brakes",
-          "sourcePages": [
-            456
+            88,
+            89,
+            90
           ]
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-esd-calibration-error-inspection-service-code-e3",
           "title": "ESD Calibration Error Inspection (Service Code E3F)",
-          "chapter": "Self-Diagnosis System",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             778
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-imu-power-supply-inspection-service-code-e8e",
-          "title": "IMU Power Supply Inspection (Service Code E8E)",
-          "chapter": "Self-Diagnosis System",
+          "id": "kawasaki-zx10r-2021-2023-service--ch17-solenoid-valve-inspection-service-code-b13-b14-b",
+          "title": "Solenoid Valve Inspection (Service Code B13, B14, B17, B18)",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
-            779
+            782
           ]
         }
       ]
@@ -3221,17 +2754,43 @@
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch02-special-tools",
           "title": "Special Tools",
-          "chapter": "Periodic Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             37
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch03-special-tools-and-sealant",
+          "id": "kawasaki-zx10r-2021-2023-service--ch05-special-tools-and-sealant",
           "title": "Special Tools and Sealant",
-          "chapter": "Fuel System (DFI)",
+          "chapter": "Engine Mechanical",
           "sourcePages": [
-            116
+            204,
+            205,
+            206
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch08-special-tool",
+          "title": "Special Tools",
+          "chapter": "Engine Mechanical",
+          "sourcePages": [
+            294
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch09-special-tools-and-sealants",
+          "title": "Special Tools and Sealants",
+          "chapter": "Engine Mechanical",
+          "sourcePages": [
+            313
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch07-special-tools-and-sealant",
+          "title": "Special Tools and Sealant",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            274
           ]
         },
         {
@@ -3243,69 +2802,27 @@
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch05-special-tools-and-sealant",
+          "id": "kawasaki-zx10r-2021-2023-service--ch03-special-tools-and-sealant",
           "title": "Special Tools and Sealant",
-          "chapter": "Engine Top End",
+          "chapter": "Fuel, Air & Exhaust",
           "sourcePages": [
-            204,
-            205,
-            206
+            116
           ]
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch06-special-tool-and-sealant",
           "title": "Special Tool and Sealant",
-          "chapter": "Clutch",
+          "chapter": "Transmission, Clutch & Final Drive",
           "sourcePages": [
             253
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch07-special-tools-and-sealant",
-          "title": "Special Tools and Sealant",
-          "chapter": "Engine Lubrication System",
-          "sourcePages": [
-            274
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch08-special-tool",
-          "title": "Special Tool",
-          "chapter": "Engine Removal / Installation",
-          "sourcePages": [
-            294
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch09-special-tools-and-sealants",
-          "title": "Special Tools and Sealants",
-          "chapter": "Crankshaft / Transmission",
-          "sourcePages": [
-            313
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch10-special-tools",
-          "title": "Special Tools",
-          "chapter": "Wheels / Tires",
-          "sourcePages": [
-            374
-          ]
-        },
-        {
           "id": "kawasaki-zx10r-2021-2023-service--ch11-special-tools",
           "title": "Special Tools",
-          "chapter": "Final Drive",
+          "chapter": "Transmission, Clutch & Final Drive",
           "sourcePages": [
             393
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-special-tool",
-          "title": "Special Tool",
-          "chapter": "Brakes",
-          "sourcePages": [
-            413
           ]
         },
         {
@@ -3316,51 +2833,59 @@
             463,
             464
           ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch14-special-tools",
+          "title": "Special Tools",
+          "chapter": "Steering & Controls",
+          "sourcePages": [
+            500
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch10-special-tools",
+          "title": "Special Tools",
+          "chapter": "Wheels & Tyres",
+          "sourcePages": [
+            374
+          ]
         }
       ]
     },
     {
-      "label": "DTCs & Diagnostics",
+      "label": "Diagnostics & DTCs",
       "topics": [
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch04-water-temperature-sensor",
-          "title": "Water Temperature Sensor",
-          "chapter": "Cooling System",
+          "id": "kawasaki-zx10r-2021-2023-service--ch16-electronic-cruise-control-system",
+          "title": "Electronic Cruise Control System",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
-            194
+            630,
+            631,
+            634
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-pre-diagnosis-inspection",
-          "title": "Pre-Diagnosis Inspection",
-          "chapter": "Brakes",
+          "id": "kawasaki-zx10r-2021-2023-service--ch17-specifications",
+          "title": "Specifications",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
-            447
+            668,
+            669
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-self-diagnosis-outline",
-          "title": "Self-diagnosis Outline",
-          "chapter": "Brakes",
+          "id": "kawasaki-zx10r-2021-2023-service--ch17-special-tools",
+          "title": "Special Tools",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
-            448
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch16-switches-and-sensors",
-          "title": "Switches and Sensors",
-          "chapter": "Electrical System",
-          "sourcePages": [
-            653,
-            654,
-            655,
-            656
+            670
           ]
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-self-diagnosis",
           "title": "Self-Diagnosis",
-          "chapter": "Self-Diagnosis System",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             671,
             672,
@@ -3381,8 +2906,8 @@
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-throttle-position-sensor",
-          "title": "Throttle Position Sensor",
-          "chapter": "Self-Diagnosis System",
+          "title": "Throttle Position Sens",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             686,
             687,
@@ -3394,7 +2919,7 @@
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-intake-air-pressure-sensor-1",
           "title": "Intake Air Pressure Sensor #1",
-          "chapter": "Self-Diagnosis System",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             691,
             692,
@@ -3404,8 +2929,8 @@
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-intake-air-temperature-sensor",
-          "title": "Intake Air Temperature Sensor",
-          "chapter": "Self-Diagnosis System",
+          "title": "Intake Air Temperature Sens",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             695,
             696,
@@ -3418,7 +2943,7 @@
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-intake-air-pressure-sensor-2",
           "title": "Intake Air Pressure Sensor #2",
-          "chapter": "Self-Diagnosis System",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             701,
             702,
@@ -3428,8 +2953,8 @@
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-accelerator-position-sensor",
-          "title": "Accelerator Position Sensor",
-          "chapter": "Self-Diagnosis System",
+          "title": "Accelerator Position Sens",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             705,
             706,
@@ -3439,9 +2964,17 @@
           ]
         },
         {
+          "id": "kawasaki-zx10r-2021-2023-service--ch17-abs-hydraulic-unit-communication-error",
+          "title": "ABS Hydraulic Unit Communication Err",
+          "chapter": "Diagnostics & Fault Codes",
+          "sourcePages": [
+            710
+          ]
+        },
+        {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-crankshaft-sensor",
-          "title": "Crankshaft Sensor",
-          "chapter": "Self-Diagnosis System",
+          "title": "Crankshaft Sens",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             711
           ]
@@ -3449,7 +2982,7 @@
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch17-rear-wheel-rotation-sensor-signal",
           "title": "Rear Wheel Rotation Sensor Signal",
-          "chapter": "Self-Diagnosis System",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             712,
             713,
@@ -3463,8 +2996,8 @@
       "topics": [
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch16-wiring-diagram-zx1002l-n-with-immobilizer",
-          "title": "Wiring Diagram (ZX1002L/N with Immobilizer)",
-          "chapter": "Electrical System",
+          "title": "Wiring Diagram (ZX1002L / N with Immobilizer)",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
             568,
             569,
@@ -3478,7 +3011,7 @@
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch16-wiring-diagram-zx1002m",
           "title": "Wiring Diagram (ZX1002M)",
-          "chapter": "Electrical System",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
             575,
             576,
@@ -3490,42 +3023,82 @@
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch16-electrical-wiring",
           "title": "Electrical Wiring",
-          "chapter": "Electrical System",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
             581,
             582
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch16-electrical-accessory-connector",
-          "title": "Electrical Accessory Connector",
-          "chapter": "Electrical System",
+          "id": "kawasaki-zx10r-2021-2023-service--ch18-cable-wire-and-hose-routing",
+          "title": "Cable, Wire, and Hose Routing",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
-            660
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-front-wheel-rotation-sensor-wiring-inspection-se",
-          "title": "Front Wheel Rotation Sensor Wiring Inspection (Service Code B43)",
-          "chapter": "Self-Diagnosis System",
-          "sourcePages": [
-            784
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-rear-wheel-rotation-sensor-wiring-inspection-ser",
-          "title": "Rear Wheel Rotation Sensor Wiring Inspection (Service Code B45)",
-          "chapter": "Self-Diagnosis System",
-          "sourcePages": [
-            785
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch17-output-fluid-pressure-sensor-front-brake-wiring",
-          "title": "Output Fluid Pressure Sensor (Front Brake) Wiring Inspection (Service Code B83)",
-          "chapter": "Self-Diagnosis System",
-          "sourcePages": [
-            788
+            792,
+            793,
+            794,
+            795,
+            796,
+            797,
+            798,
+            799,
+            800,
+            801,
+            802,
+            803,
+            804,
+            805,
+            806,
+            807,
+            808,
+            809,
+            810,
+            811,
+            812,
+            813,
+            814,
+            815,
+            816,
+            817,
+            818,
+            819,
+            820,
+            821,
+            822,
+            823,
+            824,
+            825,
+            826,
+            827,
+            828,
+            829,
+            830,
+            831,
+            832,
+            833,
+            834,
+            835,
+            836,
+            837,
+            838,
+            839,
+            840,
+            841,
+            842,
+            843,
+            844,
+            845,
+            846,
+            847,
+            848,
+            849,
+            850,
+            851,
+            852,
+            853,
+            854,
+            855,
+            856
           ]
         }
       ]
@@ -3536,7 +3109,7 @@
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch03-troubleshooting-the-dfi-system",
           "title": "Troubleshooting the DFI System",
-          "chapter": "Fuel System (DFI)",
+          "chapter": "Fuel, Air & Exhaust",
           "sourcePages": [
             119,
             120,
@@ -3550,24 +3123,9 @@
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch03-dfi-system-troubleshooting-guide",
           "title": "DFI System Troubleshooting Guide",
-          "chapter": "Fuel System (DFI)",
+          "chapter": "Fuel, Air & Exhaust",
           "sourcePages": [
-            126
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch03-engine-won-t-turn-over",
-          "title": "Engine Won't Turn Over",
-          "chapter": "Fuel System (DFI)",
-          "sourcePages": [
-            126
-          ]
-        },
-        {
-          "id": "kawasaki-zx10r-2021-2023-service--ch03-dfi-system-troubleshooting-guide-2",
-          "title": "DFI System Troubleshooting Guide",
-          "chapter": "Fuel System (DFI)",
-          "sourcePages": [
+            126,
             127,
             128,
             129,
@@ -3575,41 +3133,53 @@
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch12-abs-troubleshooting-outline",
-          "title": "ABS Troubleshooting Outline",
-          "chapter": "Brakes",
-          "sourcePages": [
-            441
-          ]
-        },
-        {
           "id": "kawasaki-zx10r-2021-2023-service--ch18-troubleshooting-guide",
           "title": "Troubleshooting Guide",
-          "chapter": "Appendix",
+          "chapter": "Troubleshooting",
           "sourcePages": [
-            857
+            857,
+            858,
+            859,
+            860,
+            861
           ]
         },
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch18-engine-doesn-t-start-starting-difficulty",
           "title": "Engine Doesn't Start, Starting Difficulty",
-          "chapter": "Appendix",
+          "chapter": "Troubleshooting",
           "sourcePages": [
             857
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch18-troubleshooting-guide-2",
-          "title": "Troubleshooting Guide",
-          "chapter": "Appendix",
+          "id": "kawasaki-zx10r-2021-2023-service--ch18-poor-running-at-low-speed",
+          "title": "Poor Running at Low Speed",
+          "chapter": "Troubleshooting",
+          "sourcePages": [
+            857
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch18-overheating",
+          "title": "Overheating",
+          "chapter": "Troubleshooting",
           "sourcePages": [
             858
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch18-troubleshooting-guide-3",
-          "title": "Troubleshooting Guide",
-          "chapter": "Appendix",
+          "id": "kawasaki-zx10r-2021-2023-service--ch18-poor-running-or-no-power-at-high-speed",
+          "title": "Poor Running or No Power at High Speed",
+          "chapter": "Troubleshooting",
+          "sourcePages": [
+            858
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch18-over-cooling",
+          "title": "Over Cooling",
+          "chapter": "Troubleshooting",
           "sourcePages": [
             859
           ]
@@ -3617,7 +3187,7 @@
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch18-clutch-operation-faulty",
           "title": "Clutch Operation Faulty",
-          "chapter": "Appendix",
+          "chapter": "Troubleshooting",
           "sourcePages": [
             859
           ]
@@ -3625,15 +3195,23 @@
         {
           "id": "kawasaki-zx10r-2021-2023-service--ch18-gear-shifting-faulty",
           "title": "Gear Shifting Faulty",
-          "chapter": "Appendix",
+          "chapter": "Troubleshooting",
           "sourcePages": [
             859
           ]
         },
         {
-          "id": "kawasaki-zx10r-2021-2023-service--ch18-troubleshooting-guide-4",
-          "title": "Troubleshooting Guide",
-          "chapter": "Appendix",
+          "id": "kawasaki-zx10r-2021-2023-service--ch18-exhaust-smokes-excessively",
+          "title": "Exhaust Smokes Excessively",
+          "chapter": "Troubleshooting",
+          "sourcePages": [
+            860
+          ]
+        },
+        {
+          "id": "kawasaki-zx10r-2021-2023-service--ch18-handling-and-or-stability-unsatisfactory",
+          "title": "Handling and / or Stability Unsatisfactory",
+          "chapter": "Troubleshooting",
           "sourcePages": [
             860
           ]
@@ -3642,13 +3220,14 @@
     }
   ],
   "stats": {
-    "chapters": 19,
-    "sections": 296,
+    "chapters": 17,
+    "sections": 224,
     "pages": 862,
     "figures": 1762,
     "tables": 141,
     "words": 115812
   },
   "generatedAt": "2026-11-30T11:12:29",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

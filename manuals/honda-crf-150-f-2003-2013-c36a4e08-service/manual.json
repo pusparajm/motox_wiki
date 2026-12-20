@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "honda-crf-150-f-2003-2013-c36a4e08-service--front-matter",
+      "id": "honda-crf-150-f-2003-2013-c36a4e08-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
       "sourcePageEnd": 401,
       "sections": [
         {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-1-general-information",
-          "title": "1. General Information",
+          "title": "General Information",
           "sourcePages": [
             4,
             5,
@@ -56,7 +56,7 @@
         },
         {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-2-frame-body-panels-exhaust-system",
-          "title": "2. Frame/Body Panels/Exhaust System",
+          "title": "Frame / Body Panels / Exhaust System",
           "sourcePages": [
             34,
             35,
@@ -70,7 +70,7 @@
         },
         {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-3-maintenance",
-          "title": "3. Maintenance",
+          "title": "Maintenance",
           "sourcePages": [
             42,
             43,
@@ -104,7 +104,7 @@
         },
         {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-4-lubrication-system-03-05-model",
-          "title": "4. LUBRICATION SYSTEM ('03 -'05 model)",
+          "title": "Lubrication System ('03 -'05 Model)",
           "sourcePages": [
             70
           ]
@@ -120,20 +120,7 @@
             75,
             76,
             77,
-            78
-          ]
-        },
-        {
-          "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-5-lubrication-system-after-05-model",
-          "title": "5. LUBRICATION SYSTEM (After '05 model)",
-          "sourcePages": [
-            80
-          ]
-        },
-        {
-          "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-lubrication-system-diagram-2",
-          "title": "Lubrication System Diagram",
-          "sourcePages": [
+            78,
             81,
             82,
             83,
@@ -143,8 +130,15 @@
           ]
         },
         {
+          "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-5-lubrication-system-after-05-model",
+          "title": "Lubrication System (after '05 Model)",
+          "sourcePages": [
+            80
+          ]
+        },
+        {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-6-fuel-system",
-          "title": "6. Fuel System",
+          "title": "Fuel System",
           "sourcePages": [
             88,
             89,
@@ -170,7 +164,7 @@
         },
         {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-7-engine-removal-installation",
-          "title": "7. Engine Removal/Installation",
+          "title": "Engine Removal / Installation",
           "sourcePages": [
             108,
             109,
@@ -187,7 +181,7 @@
         },
         {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-8-cylinder-head-valves-03-05-model",
-          "title": "8. CYLINDER HEAD/VALVES ('03 -'05 model)",
+          "title": "Cylinder Head / Valves ('03 -'05 Model)",
           "sourcePages": [
             120,
             121,
@@ -217,7 +211,7 @@
         },
         {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-9-cylinder-head-valves-after-05-model",
-          "title": "9. CYLINDER HEAD/VALVES (After '05 model)",
+          "title": "Cylinder Head / Valves (after '05 Model)",
           "sourcePages": [
             144,
             145,
@@ -248,7 +242,7 @@
         },
         {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-10-cylinder-piston",
-          "title": "10. Cylinder/Piston",
+          "title": "Cylinder / Piston",
           "sourcePages": [
             170,
             171,
@@ -264,7 +258,7 @@
         },
         {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-11-clutch-gearshift-linkage-03-05-model",
-          "title": "11. CLUTCH/GEARSHIFT LINKAGE ('03 -'05 model)",
+          "title": "Clutch / Gearshift Linkage ('03 -'05 Model)",
           "sourcePages": [
             180,
             181,
@@ -286,7 +280,7 @@
         },
         {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-12-clutch-gearshift-linkage-after-05-model",
-          "title": "12. CLUTCH/GEARSHIFT LINKAGE (After '05 model)",
+          "title": "Clutch / Gearshift Linkage (after '05 Model)",
           "sourcePages": [
             196,
             197,
@@ -309,7 +303,7 @@
         },
         {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-13-alternator-03-05-model",
-          "title": "13. ALTERNATOR ('03 -'05 model)",
+          "title": "Alternator ('03 -'05 Model)",
           "sourcePages": [
             214
           ]
@@ -318,37 +312,33 @@
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-system-components",
           "title": "System Components",
           "sourcePages": [
-            215
-          ]
-        },
-        {
-          "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-service-information",
-          "title": "Service Information",
-          "sourcePages": [
+            215,
             216,
             217,
             218,
             219,
             220,
-            221
-          ]
-        },
-        {
-          "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-14-alternator-starter-clutch-after-05-model",
-          "title": "14. ALTERNATOR/STARTER CLUTCH (After '05 model)",
-          "sourcePages": [
-            222
-          ]
-        },
-        {
-          "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-system-components-2",
-          "title": "System Components",
-          "sourcePages": [
+            221,
             223,
             224,
             225,
             226,
-            227
+            227,
+            261,
+            262,
+            263,
+            264,
+            265,
+            266,
+            267,
+            268
+          ]
+        },
+        {
+          "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-14-alternator-starter-clutch-after-05-model",
+          "title": "Alternator / Starter Clutch (after '05 Model)",
+          "sourcePages": [
+            222
           ]
         },
         {
@@ -366,7 +356,7 @@
         },
         {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-15-crankshaft-transmission-kickstarter-03-05-mod",
-          "title": "15. CRANKSHAFT/TRANSMISSION/KICKSTARTER ('03 -'05 model)",
+          "title": "Crankshaft / Transmission / Kickstarter ('03 -'05 Model)",
           "sourcePages": [
             236,
             237,
@@ -385,7 +375,19 @@
             244,
             245,
             246,
-            247
+            247,
+            269,
+            270,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279,
+            280
           ]
         },
         {
@@ -419,46 +421,14 @@
         },
         {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-16-crankshaft-transmission-after-05-model",
-          "title": "16. CRANKSHAFT/TRANSMISSION (After '05 model)",
+          "title": "Crankshaft / Transmission (after '05 Model)",
           "sourcePages": [
             260
           ]
         },
         {
-          "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-system-components-3",
-          "title": "System Components",
-          "sourcePages": [
-            261,
-            262,
-            263,
-            264,
-            265,
-            266,
-            267,
-            268
-          ]
-        },
-        {
-          "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-transmission-2",
-          "title": "Transmission",
-          "sourcePages": [
-            269,
-            270,
-            271,
-            272,
-            273,
-            274,
-            275,
-            276,
-            277,
-            278,
-            279,
-            280
-          ]
-        },
-        {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-17-front-wheel-suspension-steering",
-          "title": "17. FRONT WHEEl/SUSPENSION/STEERING",
+          "title": "Front Wheel / Suspension / Steering",
           "sourcePages": [
             282,
             283,
@@ -493,7 +463,7 @@
         },
         {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-18-rear-wheel-brake-suspension",
-          "title": "18. REAR WHEEl/BRAKE/SUSPENSION",
+          "title": "Rear Wheel / Brake / Suspension",
           "sourcePages": [
             312,
             313,
@@ -526,7 +496,7 @@
         },
         {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-19-hydraulic-brake",
-          "title": "19. Hydraulic Brake",
+          "title": "Hydraulic Brake",
           "sourcePages": [
             340,
             341,
@@ -548,7 +518,7 @@
         },
         {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-20-electrical-system-03-05-model",
-          "title": "20. ELECTRICAL SYSTEM ('03 -'05 model)",
+          "title": "Electrical System ('03 -'05 Model)",
           "sourcePages": [
             356
           ]
@@ -565,21 +535,15 @@
             362,
             363,
             364,
-            365
+            365,
+            367
           ]
         },
         {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-21-battery-charging-system-after-05-model",
-          "title": "21. BATTERY/CHARGING SYSTEM (After '05 model)",
+          "title": "Battery / Charging System (after '05 Model)",
           "sourcePages": [
             366
-          ]
-        },
-        {
-          "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-component-location-2",
-          "title": "Component Location",
-          "sourcePages": [
-            367
           ]
         },
         {
@@ -597,7 +561,7 @@
         },
         {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-22-ignition-system-after-05-model",
-          "title": "22. IGNITION SYSTEM (After '05 model)",
+          "title": "Ignition System (after '05 Model)",
           "sourcePages": [
             374,
             375,
@@ -613,7 +577,7 @@
         },
         {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-23-electric-starter-after-05-model",
-          "title": "23. ELECTRIC STARTER (After '05 model)",
+          "title": "Electric Starter (after '05 Model)",
           "sourcePages": [
             384,
             385,
@@ -635,37 +599,23 @@
         },
         {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-24-wiring-diagrams",
-          "title": "24. Wiring Diagrams",
+          "title": "Wiring Diagrams",
           "sourcePages": [
-            400
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch01",
-      "title": "2003-2005 models",
-      "sourcePageStart": 401,
-      "sourcePageEnd": 402,
-      "sections": [
-        {
-          "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch01-overview",
-          "title": "Overview",
-          "sourcePages": [
+            400,
             401
           ]
         }
       ]
     },
     {
-      "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch02",
-      "title": "2006+ models",
-      "sourcePageStart": 402,
-      "sourcePageEnd": 414,
+      "id": "honda-crf-150-f-2003-2013-c36a4e08-service--std-troubleshooting",
+      "title": "Troubleshooting",
+      "sourcePageStart": 404,
+      "sourcePageEnd": 409,
       "sections": [
         {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch02-25-troubleshooting",
-          "title": "25. Troubleshooting",
+          "title": "Troubleshooting Overview",
           "sourcePages": [
             404,
             405,
@@ -674,10 +624,18 @@
             408,
             409
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "honda-crf-150-f-2003-2013-c36a4e08-service--std-appendix-index",
+      "title": "Appendix & Index",
+      "sourcePageStart": 410,
+      "sourcePageEnd": 412,
+      "sections": [
         {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch02-26-index",
-          "title": "26. Index",
+          "title": "Index",
           "sourcePages": [
             410,
             411,
@@ -693,7 +651,7 @@
       "topics": [
         {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-3-maintenance",
-          "title": "3. Maintenance",
+          "title": "Maintenance",
           "chapter": "Front Matter",
           "sourcePages": [
             42,
@@ -733,10 +691,11 @@
       "topics": [
         {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch00-24-wiring-diagrams",
-          "title": "24. Wiring Diagrams",
+          "title": "Wiring Diagrams",
           "chapter": "Front Matter",
           "sourcePages": [
-            400
+            400,
+            401
           ]
         }
       ]
@@ -746,8 +705,8 @@
       "topics": [
         {
           "id": "honda-crf-150-f-2003-2013-c36a4e08-service--ch02-25-troubleshooting",
-          "title": "25. Troubleshooting",
-          "chapter": "2006+ models",
+          "title": "Troubleshooting Overview",
+          "chapter": "Troubleshooting",
           "sourcePages": [
             404,
             405,
@@ -762,12 +721,13 @@
   ],
   "stats": {
     "chapters": 3,
-    "sections": 42,
+    "sections": 35,
     "pages": 413,
     "figures": 918,
     "tables": 70,
     "words": 49401
   },
   "generatedAt": "2026-11-30T20:32:21",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

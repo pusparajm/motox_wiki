@@ -13,35 +13,28 @@
   },
   "chapters": [
     {
-      "id": "sachs-504-7c8a9dad-service--ch01",
-      "title": "Sachs-504-repair-manual",
+      "id": "sachs-504-7c8a9dad-service--std-front-matter",
+      "title": "Front Matter",
       "sourcePageStart": 1,
-      "sourcePageEnd": 35,
+      "sourcePageEnd": 4,
       "sections": [
         {
           "id": "sachs-504-7c8a9dad-service--ch01-overview",
-          "title": "Overview",
+          "title": "Front Matter Overview",
           "sourcePages": [
             1
           ]
         },
         {
           "id": "sachs-504-7c8a9dad-service--ch01-ll-tsverzeichnis",
-          "title": "ll TSVERZEICHNIS",
-          "sourcePages": [
-            2
-          ]
-        },
-        {
-          "id": "sachs-504-7c8a9dad-service--ch01-gn1t1on-t1m1ng",
-          "title": "gn1t1on t1m1ng",
+          "title": "Ll Tsverzeichnis",
           "sourcePages": [
             2
           ]
         },
         {
           "id": "sachs-504-7c8a9dad-service--ch01-und-klebemittel",
-          "title": "und Klebemittel",
+          "title": "Und Klebemittel",
           "sourcePages": [
             2
           ]
@@ -53,7 +46,15 @@
             3,
             4
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "sachs-504-7c8a9dad-service--std-specifications",
+      "title": "Specifications & Torque Data",
+      "sourcePageStart": 5,
+      "sourcePageEnd": 8,
+      "sections": [
         {
           "id": "sachs-504-7c8a9dad-service--ch01-technische-daten",
           "title": "Technische Daten",
@@ -72,14 +73,22 @@
         },
         {
           "id": "sachs-504-7c8a9dad-service--ch01-ansauggerauschdampfer-vergaser-und-ansaug-stun-e",
-          "title": "Ansauggerauschdampfer, Vergaser und Ansaug- stun en",
+          "title": "Ansauggerauschdampfer, Vergaser Und Ansaug- Stun EN",
           "sourcePages": [
             8
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "sachs-504-7c8a9dad-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 8,
+      "sourcePageEnd": 34,
+      "sections": [
         {
           "id": "sachs-504-7c8a9dad-service--ch01-motor-anschrauben",
-          "title": "Motor anschrauben",
+          "title": "Motor Anschrauben",
           "sourcePages": [
             8
           ]
@@ -95,20 +104,27 @@
           "id": "sachs-504-7c8a9dad-service--ch01-anmerkung",
           "title": "Anmerkung",
           "sourcePages": [
-            8
+            8,
+            9,
+            14,
+            20,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
           ]
         },
         {
           "id": "sachs-504-7c8a9dad-service--ch01-kolben-und-abdec-kkappe",
-          "title": "Kolben und Abdec:kkappe",
+          "title": "Kolben Und Abdec:Kkappe",
           "sourcePages": [
-            8
-          ]
-        },
-        {
-          "id": "sachs-504-7c8a9dad-service--ch01-nr-3030-8-3-d-e-f",
-          "title": "Nr. 3030.8/3 D-E-F",
-          "sourcePages": [
+            8,
             9
           ]
         },
@@ -116,19 +132,14 @@
           "id": "sachs-504-7c8a9dad-service--ch01-polrad",
           "title": "Polrad",
           "sourcePages": [
-            9
+            9,
+            20,
+            21
           ]
         },
         {
           "id": "sachs-504-7c8a9dad-service--ch01-nocken-und-ankerplatte",
-          "title": "Nocken und Ankerplatte",
-          "sourcePages": [
-            9
-          ]
-        },
-        {
-          "id": "sachs-504-7c8a9dad-service--ch01-anmerkung-2",
-          "title": "Anmerkung",
+          "title": "Nocken Und Ankerplatte",
           "sourcePages": [
             9
           ]
@@ -142,7 +153,7 @@
         },
         {
           "id": "sachs-504-7c8a9dad-service--ch01-start-und-fahrkupplung",
-          "title": "Start-und Fahrkupplung",
+          "title": "Start-Und Fahrkupplung",
           "sourcePages": [
             10,
             11
@@ -150,21 +161,21 @@
         },
         {
           "id": "sachs-504-7c8a9dad-service--ch01-motorblock-trennen",
-          "title": "Motorblock trennen",
+          "title": "Motorblock Trennen",
           "sourcePages": [
             12
           ]
         },
         {
           "id": "sachs-504-7c8a9dad-service--ch01-kurbelwelle-und-hauptwelle",
-          "title": "Kurbelwelle und Hauptwelle",
+          "title": "Kurbelwelle Und Hauptwelle",
           "sourcePages": [
             12
           ]
         },
         {
           "id": "sachs-504-7c8a9dad-service--ch01-nur-sachs-originai-ersatzteile-verwenden",
-          "title": "Nur SACHS-Originai-Ersatzteile verwenden!",
+          "title": "Nur Sachs-Originai-Ersatzteile Verwenden!",
           "sourcePages": [
             12,
             13
@@ -172,14 +183,7 @@
         },
         {
           "id": "sachs-504-7c8a9dad-service--ch01-zsb-hauptwelle-mit-vorgelegerad-zerlegen",
-          "title": "Zsb. Hauptwelle mit Vorgelegerad Zerlegen",
-          "sourcePages": [
-            14
-          ]
-        },
-        {
-          "id": "sachs-504-7c8a9dad-service--ch01-anmerkung-3",
-          "title": "Anmerkung",
+          "title": "Zsb. Hauptwelle Mit Vorgelegerad Zerlegen",
           "sourcePages": [
             14
           ]
@@ -187,13 +191,6 @@
         {
           "id": "sachs-504-7c8a9dad-service--ch01-zusammenbau",
           "title": "Zusammenbau",
-          "sourcePages": [
-            14
-          ]
-        },
-        {
-          "id": "sachs-504-7c8a9dad-service--ch01-anmerkung-4",
-          "title": "Anmerkung",
           "sourcePages": [
             14
           ]
@@ -210,14 +207,14 @@
         },
         {
           "id": "sachs-504-7c8a9dad-service--ch01-materialanderung-und-abdichtung-des-m-otorgehaus",
-          "title": "Materialanderung und Abdichtung des M otorgehauses",
+          "title": "Materialanderung Und Abdichtung Des M Otorgehauses",
           "sourcePages": [
             18
           ]
         },
         {
           "id": "sachs-504-7c8a9dad-service--ch01-unterscheidungsmerkmal-der-gehause",
-          "title": "Unterscheidungsmerkmal der Gehause",
+          "title": "Unterscheidungsmerkmal Der Gehause",
           "sourcePages": [
             18
           ]
@@ -232,60 +229,16 @@
         },
         {
           "id": "sachs-504-7c8a9dad-service--ch01-ankerplatte-und-nocken",
-          "title": "Ankerplatte und Nocken",
+          "title": "Ankerplatte Und Nocken",
           "sourcePages": [
             20
-          ]
-        },
-        {
-          "id": "sachs-504-7c8a9dad-service--ch01-anmerkung-5",
-          "title": "Anmerkung",
-          "sourcePages": [
-            20
-          ]
-        },
-        {
-          "id": "sachs-504-7c8a9dad-service--ch01-polrad-2",
-          "title": "Polrad",
-          "sourcePages": [
-            20,
-            21
-          ]
-        },
-        {
-          "id": "sachs-504-7c8a9dad-service--ch01-anmerkung-6",
-          "title": "Anmerkung",
-          "sourcePages": [
-            22,
-            23,
-            24,
-            25,
-            26,
-            27,
-            28
-          ]
-        },
-        {
-          "id": "sachs-504-7c8a9dad-service--ch01-sachs-504-1-a-504-1-d-nl",
-          "title": "Sachs 504/ 1 A... 504/ 1 D Nl",
-          "sourcePages": [
-            29
           ]
         },
         {
           "id": "sachs-504-7c8a9dad-service--ch01-probefahrt-einstellen-des-vergasers",
-          "title": "Probefahrt Einstellen des Vergasers",
+          "title": "Probefahrt Einstellen Des Vergasers",
           "sourcePages": [
             29
-          ]
-        },
-        {
-          "id": "sachs-504-7c8a9dad-service--ch01-anmerkung-7",
-          "title": "Anmerkung",
-          "sourcePages": [
-            29,
-            30,
-            31
           ]
         },
         {
@@ -299,7 +252,8 @@
           "id": "sachs-504-7c8a9dad-service--ch01-schmier",
           "title": "Schmier",
           "sourcePages": [
-            32
+            32,
+            34
           ]
         },
         {
@@ -309,26 +263,52 @@
             32,
             33
           ]
+        }
+      ]
+    }
+  ],
+  "quickReference": [
+    {
+      "label": "Specifications",
+      "topics": [
+        {
+          "id": "sachs-504-7c8a9dad-service--ch01-technische-daten",
+          "title": "Technische Daten",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            5,
+            6,
+            7
+          ]
         },
         {
-          "id": "sachs-504-7c8a9dad-service--ch01-schmier-2",
-          "title": "Schmier",
+          "id": "sachs-504-7c8a9dad-service--ch01-zerlegen-des-motors",
+          "title": "Zerlegen Des Motors",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
-            34
+            8
+          ]
+        },
+        {
+          "id": "sachs-504-7c8a9dad-service--ch01-ansauggerauschdampfer-vergaser-und-ansaug-stun-e",
+          "title": "Ansauggerauschdampfer, Vergaser Und Ansaug- Stun EN",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            8
           ]
         }
       ]
     }
   ],
-  "quickReference": [],
   "stats": {
-    "chapters": 1,
-    "sections": 40,
+    "chapters": 3,
+    "sections": 29,
     "pages": 34,
     "figures": 73,
     "tables": 5,
     "words": 5799
   },
   "generatedAt": "2026-12-03T03:59:33",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

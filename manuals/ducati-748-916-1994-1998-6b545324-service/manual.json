@@ -13,44 +13,24 @@
   },
   "chapters": [
     {
-      "id": "ducati-748-916-1994-1998-6b545324-service--front-matter",
+      "id": "ducati-748-916-1994-1998-6b545324-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
-      "sourcePageEnd": 10,
+      "sourcePageEnd": 42,
       "sections": [
         {
           "id": "ducati-748-916-1994-1998-6b545324-service--ch00-front-matter",
-          "title": "Front Matter",
+          "title": "Front Matter Overview",
           "sourcePages": [
             4,
             5,
             6,
             7,
             8,
-            9
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-748-916-1994-1998-6b545324-service--ch01",
-      "title": "A Allgemeines",
-      "sourcePageStart": 10,
-      "sourcePageEnd": 43,
-      "sections": [
-        {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch01-overview",
-          "title": "Overview",
-          "sourcePages": [
+            9,
             10,
             11,
-            12
-          ]
-        },
-        {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch01-law-pb-law-1-mm",
-          "title": "Law. Pb | Law. 1. MM",
-          "sourcePages": [
+            12,
             13,
             14,
             15,
@@ -59,13 +39,7 @@
             18,
             19,
             20,
-            21
-          ]
-        },
-        {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch01-showa-showa-ohlins",
-          "title": "Showa | Showa [ohlins",
-          "sourcePages": [
+            21,
             22,
             23,
             24,
@@ -80,13 +54,7 @@
             33,
             34,
             35,
-            36
-          ]
-        },
-        {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch01-748-bip",
-          "title": "748 Bip. |",
-          "sourcePages": [
+            36,
             37,
             38,
             39,
@@ -98,35 +66,21 @@
       ]
     },
     {
-      "id": "ducati-748-916-1994-1998-6b545324-service--ch02",
-      "title": "B Wartung",
+      "id": "ducati-748-916-1994-1998-6b545324-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
       "sourcePageStart": 43,
-      "sourcePageEnd": 49,
+      "sourcePageEnd": 202,
       "sections": [
         {
           "id": "ducati-748-916-1994-1998-6b545324-service--ch02-overview",
-          "title": "Overview",
+          "title": "B Wartung",
           "sourcePages": [
             43,
             44,
             45,
             46,
             47,
-            48
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-748-916-1994-1998-6b545324-service--ch03",
-      "title": "C Elektronik",
-      "sourcePageStart": 49,
-      "sourcePageEnd": 99,
-      "sections": [
-        {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch03-overview",
-          "title": "Overview",
-          "sourcePages": [
+            48,
             49,
             50
           ]
@@ -151,13 +105,7 @@
           "title": "Mom Ere",
           "sourcePages": [
             60,
-            61
-          ]
-        },
-        {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch03-ras-be-nicht",
-          "title": "Ras Be | Nicht",
-          "sourcePages": [
+            61,
             62,
             63
           ]
@@ -183,7 +131,7 @@
         },
         {
           "id": "ducati-748-916-1994-1998-6b545324-service--ch03-systeme-d-injection-allumage",
-          "title": "Systeme D’ Injection-allumage",
+          "title": "Systeme D’ Injection-Allumage",
           "sourcePages": [
             77,
             78,
@@ -208,18 +156,10 @@
             97,
             98
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-748-916-1994-1998-6b545324-service--ch04",
-      "title": "D Einstellungen",
-      "sourcePageStart": 99,
-      "sourcePageEnd": 140,
-      "sections": [
+        },
         {
           "id": "ducati-748-916-1994-1998-6b545324-service--ch04-overview",
-          "title": "Overview",
+          "title": "D Einstellungen",
           "sourcePages": [
             99,
             100,
@@ -263,18 +203,10 @@
             138,
             139
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-748-916-1994-1998-6b545324-service--ch05",
-      "title": "E Allgemeine Arbeiten",
-      "sourcePageStart": 140,
-      "sourcePageEnd": 166,
-      "sections": [
+        },
         {
           "id": "ducati-748-916-1994-1998-6b545324-service--ch05-overview",
-          "title": "Overview",
+          "title": "E Allgemeine Arbeiten",
           "sourcePages": [
             140,
             141,
@@ -303,18 +235,10 @@
             164,
             165
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-748-916-1994-1998-6b545324-service--ch06",
-      "title": "F Motorausbau",
-      "sourcePageStart": 166,
-      "sourcePageEnd": 203,
-      "sections": [
+        },
         {
           "id": "ducati-748-916-1994-1998-6b545324-service--ch06-overview",
-          "title": "Overview",
+          "title": "F Motorausbau",
           "sourcePages": [
             166,
             167,
@@ -358,14 +282,14 @@
       ]
     },
     {
-      "id": "ducati-748-916-1994-1998-6b545324-service--ch07",
-      "title": "G Motor Revision",
+      "id": "ducati-748-916-1994-1998-6b545324-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
       "sourcePageStart": 203,
-      "sourcePageEnd": 262,
+      "sourcePageEnd": 310,
       "sections": [
         {
           "id": "ducati-748-916-1994-1998-6b545324-service--ch07-overview",
-          "title": "Overview",
+          "title": "Engine Mechanical Overview",
           "sourcePages": [
             203,
             204,
@@ -431,21 +355,7 @@
             258,
             259,
             260,
-            261
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-748-916-1994-1998-6b545324-service--ch08",
-      "title": "H Zusammenbau Motor",
-      "sourcePageStart": 262,
-      "sourcePageEnd": 311,
-      "sections": [
-        {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch08-overview",
-          "title": "Overview",
-          "sourcePages": [
+            261,
             262,
             263,
             264,
@@ -506,25 +416,125 @@
       ]
     },
     {
-      "id": "ducati-748-916-1994-1998-6b545324-service--ch09",
-      "title": "I Aufhängung&Räder",
+      "id": "ducati-748-916-1994-1998-6b545324-service--std-cooling-system",
+      "title": "Cooling System",
+      "sourcePageStart": 450,
+      "sourcePageEnd": 455,
+      "sections": [
+        {
+          "id": "ducati-748-916-1994-1998-6b545324-service--ch13-overview",
+          "title": "Cooling System Overview",
+          "sourcePages": [
+            450,
+            451,
+            452,
+            453,
+            454,
+            455
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-748-916-1994-1998-6b545324-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 445,
+      "sourcePageEnd": 449,
+      "sections": [
+        {
+          "id": "ducati-748-916-1994-1998-6b545324-service--ch12-overview",
+          "title": "N Ausbau Der Kupplung",
+          "sourcePages": [
+            445,
+            446,
+            447,
+            448,
+            449
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-748-916-1994-1998-6b545324-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 456,
+      "sourcePageEnd": 484,
+      "sections": [
+        {
+          "id": "ducati-748-916-1994-1998-6b545324-service--ch14-overview",
+          "title": "Frame & Bodywork Overview",
+          "sourcePages": [
+            456
+          ]
+        },
+        {
+          "id": "ducati-748-916-1994-1998-6b545324-service--ch14-sh-rahmen",
+          "title": "Sh Rahmen",
+          "sourcePages": [
+            457,
+            458,
+            459,
+            460,
+            461
+          ]
+        },
+        {
+          "id": "ducati-748-916-1994-1998-6b545324-service--ch14-cadre-id",
+          "title": "Cadre Id",
+          "sourcePages": [
+            462,
+            463
+          ]
+        },
+        {
+          "id": "ducati-748-916-1994-1998-6b545324-service--ch15-overview",
+          "title": "W Spezifische Ausrüstung",
+          "sourcePages": [
+            464,
+            465,
+            466,
+            467,
+            468
+          ]
+        },
+        {
+          "id": "ducati-748-916-1994-1998-6b545324-service--ch16-overview",
+          "title": "X Anzugsdrehmomente",
+          "sourcePages": [
+            469,
+            470,
+            471,
+            472,
+            473,
+            474,
+            475,
+            476,
+            477,
+            478,
+            479,
+            480,
+            481,
+            482,
+            483,
+            484
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-748-916-1994-1998-6b545324-service--std-suspension",
+      "title": "Suspension",
       "sourcePageStart": 311,
-      "sourcePageEnd": 380,
+      "sourcePageEnd": 379,
       "sections": [
         {
           "id": "ducati-748-916-1994-1998-6b545324-service--ch09-overview",
-          "title": "Overview",
+          "title": "Suspension Overview",
           "sourcePages": [
             311,
             312,
             313,
-            314
-          ]
-        },
-        {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch09-typo-dragon-mtr-od",
-          "title": "Typo Dragon Mtr Od |",
-          "sourcePages": [
+            314,
             315,
             316
           ]
@@ -539,7 +549,7 @@
         },
         {
           "id": "ducati-748-916-1994-1998-6b545324-service--ch09-aufhangungen-und-rader-rs",
-          "title": "Aufhangungen Und Rader Rs",
+          "title": "Aufhangungen Und Rader RS",
           "sourcePages": [
             319,
             320,
@@ -559,7 +569,15 @@
             334,
             335,
             336,
-            337
+            337,
+            341,
+            342,
+            343,
+            344,
+            345,
+            346,
+            347,
+            348
           ]
         },
         {
@@ -572,22 +590,8 @@
           ]
         },
         {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch09-aufhangungen-und-rader-rs-2",
-          "title": "Aufhangungen Und Rader Rs",
-          "sourcePages": [
-            341,
-            342,
-            343,
-            344,
-            345,
-            346,
-            347,
-            348
-          ]
-        },
-        {
           "id": "ducati-748-916-1994-1998-6b545324-service--ch09-suspensiones-y-ruedas-rs",
-          "title": "Suspensiones Y Ruedas Rs",
+          "title": "Suspensiones Y Ruedas RS",
           "sourcePages": [
             349,
             350,
@@ -612,7 +616,7 @@
         },
         {
           "id": "ducati-748-916-1994-1998-6b545324-service--ch09-rs-aufhangungen-und-rader",
-          "title": "Rs Aufhangungen Und Rader",
+          "title": "RS Aufhangungen Und Rader",
           "sourcePages": [
             356,
             357,
@@ -643,14 +647,14 @@
       ]
     },
     {
-      "id": "ducati-748-916-1994-1998-6b545324-service--ch10",
-      "title": "L Bremsen",
+      "id": "ducati-748-916-1994-1998-6b545324-service--std-brakes",
+      "title": "Brakes",
       "sourcePageStart": 380,
-      "sourcePageEnd": 390,
+      "sourcePageEnd": 389,
       "sections": [
         {
           "id": "ducati-748-916-1994-1998-6b545324-service--ch10-overview",
-          "title": "Overview",
+          "title": "Brakes Overview",
           "sourcePages": [
             380,
             381
@@ -673,14 +677,14 @@
       ]
     },
     {
-      "id": "ducati-748-916-1994-1998-6b545324-service--ch11",
-      "title": "M Elektrische Anlage",
+      "id": "ducati-748-916-1994-1998-6b545324-service--std-electrical-system",
+      "title": "Electrical System",
       "sourcePageStart": 390,
-      "sourcePageEnd": 445,
+      "sourcePageEnd": 443,
       "sections": [
         {
           "id": "ducati-748-916-1994-1998-6b545324-service--ch11-overview",
-          "title": "Overview",
+          "title": "Electrical System Overview",
           "sourcePages": [
             390,
             391,
@@ -711,13 +715,7 @@
           "id": "ducati-748-916-1994-1998-6b545324-service--ch11-s25-elektrische-anlage",
           "title": "S25 Elektrische Anlage",
           "sourcePages": [
-            401
-          ]
-        },
-        {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch11-elektrische-anlage-2",
-          "title": "Elektrische Anlage |",
-          "sourcePages": [
+            401,
             402
           ]
         },
@@ -755,52 +753,14 @@
           "sourcePages": [
             419,
             420,
-            421
-          ]
-        },
-        {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch11-gen-fuel",
-          "title": "Gen @ | Fuel © |",
-          "sourcePages": [
-            422
-          ]
-        },
-        {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch11-neutral",
-          "title": "Neutral © |",
-          "sourcePages": [
-            423
-          ]
-        },
-        {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch11-gen",
-          "title": "Gen @ |",
-          "sourcePages": [
-            423
-          ]
-        },
-        {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch11-fuel",
-          "title": "Fuel © |",
-          "sourcePages": [
+            421,
+            422,
             423,
             424,
-            425
-          ]
-        },
-        {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch11-tav-a-916-95",
-          "title": "= Tav.a —— 916 '95",
-          "sourcePages": [
+            425,
             426,
             427,
-            428
-          ]
-        },
-        {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch11-916-str",
-          "title": "= 916 Str. /",
-          "sourcePages": [
+            428,
             429,
             430,
             431,
@@ -813,13 +773,7 @@
           "title": "Tav. C 916 § / Bip. - 748",
           "sourcePages": [
             434,
-            435
-          ]
-        },
-        {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch11-9165-bip-748",
-          "title": "| 9165 / Bip. - 748 =",
-          "sourcePages": [
+            435,
             436,
             437,
             438,
@@ -828,154 +782,242 @@
             441,
             443
           ]
-        },
-        {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch11-tav-h-california",
-          "title": "Tav. H California. = [=",
-          "sourcePages": [
-            444
-          ]
         }
       ]
-    },
+    }
+  ],
+  "quickReference": [
     {
-      "id": "ducati-748-916-1994-1998-6b545324-service--ch12",
-      "title": "N Ausbau der Kupplung",
-      "sourcePageStart": 445,
-      "sourcePageEnd": 450,
-      "sections": [
+      "label": "Maintenance",
+      "topics": [
         {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch12-overview",
-          "title": "Overview",
+          "id": "ducati-748-916-1994-1998-6b545324-service--ch02-overview",
+          "title": "B Wartung",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            445,
-            446,
-            447,
-            448,
-            449
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-748-916-1994-1998-6b545324-service--ch13",
-      "title": "P Kühlung",
-      "sourcePageStart": 450,
-      "sourcePageEnd": 456,
-      "sections": [
-        {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch13-overview",
-          "title": "Overview",
-          "sourcePages": [
-            450,
-            451,
-            452,
-            453
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
           ]
         },
         {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch13-kuhlung",
-          "title": "Kuhlung |",
+          "id": "ducati-748-916-1994-1998-6b545324-service--ch03-elektronische-einspritz-und-zundanlage",
+          "title": "Elektronische Einspritz- Und Zundanlage",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            454,
-            455
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-748-916-1994-1998-6b545324-service--ch14",
-      "title": "Q Rahmen",
-      "sourcePageStart": 456,
-      "sourcePageEnd": 464,
-      "sections": [
-        {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch14-overview",
-          "title": "Overview",
-          "sourcePages": [
-            456
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59
           ]
         },
         {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch14-sh-rahmen",
-          "title": "Sh Rahmen",
+          "id": "ducati-748-916-1994-1998-6b545324-service--ch03-mom-ere",
+          "title": "Mom Ere",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            457,
-            458,
-            459,
-            460,
-            461
+            60,
+            61,
+            62,
+            63
           ]
         },
         {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch14-cadre-id",
-          "title": "Cadre Id",
+          "id": "ducati-748-916-1994-1998-6b545324-service--ch03-rimucwere-acn",
+          "title": "Rimucwere Acn",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            462,
-            463
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-748-916-1994-1998-6b545324-service--ch15",
-      "title": "W Spezifische Ausrüstung",
-      "sourcePageStart": 464,
-      "sourcePageEnd": 469,
-      "sections": [
+        },
         {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch15-overview",
-          "title": "Overview",
+          "id": "ducati-748-916-1994-1998-6b545324-service--ch03-systeme-d-injection-allumage",
+          "title": "Systeme D’ Injection-Allumage",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            464,
-            465,
-            466,
-            467,
-            468
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-748-916-1994-1998-6b545324-service--ch16",
-      "title": "X Anzugsdrehmomente",
-      "sourcePageStart": 469,
-      "sourcePageEnd": 485,
-      "sections": [
+        },
         {
-          "id": "ducati-748-916-1994-1998-6b545324-service--ch16-overview",
-          "title": "Overview",
+          "id": "ducati-748-916-1994-1998-6b545324-service--ch04-overview",
+          "title": "D Einstellungen",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            469,
-            470,
-            471,
-            472,
-            473,
-            474,
-            475,
-            476,
-            477,
-            478,
-            479,
-            480,
-            481,
-            482,
-            483,
-            484
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139
+          ]
+        },
+        {
+          "id": "ducati-748-916-1994-1998-6b545324-service--ch05-overview",
+          "title": "E Allgemeine Arbeiten",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165
+          ]
+        },
+        {
+          "id": "ducati-748-916-1994-1998-6b545324-service--ch06-overview",
+          "title": "F Motorausbau",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202
           ]
         }
       ]
     }
   ],
-  "quickReference": [],
   "stats": {
-    "chapters": 17,
-    "sections": 56,
+    "chapters": 9,
+    "sections": 37,
     "pages": 484,
     "figures": 682,
     "tables": 0,
     "words": 269819
   },
   "generatedAt": "2026-12-19T09:08:03",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

@@ -13,35 +13,21 @@
   },
   "chapters": [
     {
-      "id": "derbi-50cc-d152c311-service--ch01",
-      "title": "derbi 50cc manual",
+      "id": "derbi-50cc-d152c311-service--std-front-matter",
+      "title": "Front Matter",
       "sourcePageStart": 1,
-      "sourcePageEnd": 72,
+      "sourcePageEnd": 5,
       "sections": [
         {
           "id": "derbi-50cc-d152c311-service--ch01-manual-de-taller",
-          "title": "Manual de Taller",
-          "sourcePages": [
-            1
-          ]
-        },
-        {
-          "id": "derbi-50cc-d152c311-service--ch01-workshop-manual",
-          "title": "Workshop Manual",
-          "sourcePages": [
-            1
-          ]
-        },
-        {
-          "id": "derbi-50cc-d152c311-service--ch01-50-c-c-engine",
-          "title": "50 c.c. ENGINE",
+          "title": "Manual De Taller",
           "sourcePages": [
             1
           ]
         },
         {
           "id": "derbi-50cc-d152c311-service--ch01-6-speed",
-          "title": "6 Speed",
+          "title": "Speed",
           "sourcePages": [
             1,
             3
@@ -49,7 +35,7 @@
         },
         {
           "id": "derbi-50cc-d152c311-service--ch01-1-servicing-rules",
-          "title": "1. Servicing Rules",
+          "title": "Servicing Rules",
           "sourcePages": [
             4
           ]
@@ -60,7 +46,15 @@
           "sourcePages": [
             5
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "derbi-50cc-d152c311-service--std-specifications",
+      "title": "Specifications & Torque Data",
+      "sourcePageStart": 6,
+      "sourcePageEnd": 15,
+      "sections": [
         {
           "id": "derbi-50cc-d152c311-service--ch01-general-technical-specifications",
           "title": "General Technical Specifications",
@@ -76,47 +70,56 @@
             14,
             15
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "derbi-50cc-d152c311-service--std-special-tools",
+      "title": "Special Tools & Consumables",
+      "sourcePageStart": 16,
+      "sourcePageEnd": 16,
+      "sections": [
         {
           "id": "derbi-50cc-d152c311-service--ch01-special-tools",
           "title": "Special Tools",
           "sourcePages": [
             16
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "derbi-50cc-d152c311-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
+      "sourcePageStart": 43,
+      "sourcePageEnd": 47,
+      "sections": [
         {
-          "id": "derbi-50cc-d152c311-service--ch01-stripping-down-the-front-suspension",
-          "title": "Stripping Down the Front Suspension",
+          "id": "derbi-50cc-d152c311-service--ch01-checking-the-cylinder-and-the-piston",
+          "title": "Checking the Cylinder and the Piston",
           "sourcePages": [
-            17,
-            18,
-            19,
-            20,
-            21
+            43,
+            44
           ]
         },
         {
-          "id": "derbi-50cc-d152c311-service--ch01-stripping-down-the-carburettor",
-          "title": "Stripping Down the Carburettor",
+          "id": "derbi-50cc-d152c311-service--ch01-checking-the-clutch-assembly",
+          "title": "Checking the Clutch Assembly",
           "sourcePages": [
-            22,
-            23
+            47
           ]
-        },
-        {
-          "id": "derbi-50cc-d152c311-service--ch01-assembling-the-carburettor",
-          "title": "Assembling the Carburettor",
-          "sourcePages": [
-            24,
-            25,
-            26,
-            27,
-            28
-          ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "derbi-50cc-d152c311-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 29,
+      "sourcePageEnd": 55,
+      "sections": [
         {
           "id": "derbi-50cc-d152c311-service--ch01-stripping-down-the-reed-valve",
-          "title": "Stripping Down the Reed Valve",
+          "title": "Stripping down the Reed Valve",
           "sourcePages": [
             29
           ]
@@ -129,38 +132,8 @@
           ]
         },
         {
-          "id": "derbi-50cc-d152c311-service--ch01-cooling-system",
-          "title": "Cooling System",
-          "sourcePages": [
-            30
-          ]
-        },
-        {
-          "id": "derbi-50cc-d152c311-service--ch01-assembly",
-          "title": "Assembly",
-          "sourcePages": [
-            31,
-            32,
-            33
-          ]
-        },
-        {
-          "id": "derbi-50cc-d152c311-service--ch01-stripping-down-the-oil-pump",
-          "title": "Stripping Down the Oil Pump",
-          "sourcePages": [
-            34
-          ]
-        },
-        {
-          "id": "derbi-50cc-d152c311-service--ch01-assembling-the-oil-pump",
-          "title": "Assembling the Oil Pump",
-          "sourcePages": [
-            35
-          ]
-        },
-        {
           "id": "derbi-50cc-d152c311-service--ch01-pulling-the-engine-from-the-frame",
-          "title": "Pulling the Engine From the Frame",
+          "title": "Pulling the Engine from the Frame",
           "sourcePages": [
             36,
             37,
@@ -170,14 +143,14 @@
         },
         {
           "id": "derbi-50cc-d152c311-service--ch01-fitting-the-engine-into-the-frame",
-          "title": "Fitting the Engine Into the Frame",
+          "title": "Fitting the Engine into the Frame",
           "sourcePages": [
             40
           ]
         },
         {
           "id": "derbi-50cc-d152c311-service--ch01-stripping-down-the-cylinder-head",
-          "title": "Stripping Down the Cylinder Head",
+          "title": "Stripping down the Cylinder Head",
           "sourcePages": [
             41
           ]
@@ -191,45 +164,14 @@
         },
         {
           "id": "derbi-50cc-d152c311-service--ch01-stripping-down-the-cylinder-and-the-piston",
-          "title": "Stripping Down the Cylinder and the Piston",
+          "title": "Stripping down the Cylinder and the Piston",
           "sourcePages": [
             42
           ]
         },
         {
-          "id": "derbi-50cc-d152c311-service--ch01-checking-the-cylinder-and-the-piston",
-          "title": "Checking the Cylinder and the Piston",
-          "sourcePages": [
-            43,
-            44
-          ]
-        },
-        {
-          "id": "derbi-50cc-d152c311-service--ch01-stripping-down-the-clutch-assembly",
-          "title": "Stripping Down the Clutch Assembly",
-          "sourcePages": [
-            45,
-            46
-          ]
-        },
-        {
-          "id": "derbi-50cc-d152c311-service--ch01-checking-the-clutch-assembly",
-          "title": "Checking the Clutch Assembly",
-          "sourcePages": [
-            47
-          ]
-        },
-        {
-          "id": "derbi-50cc-d152c311-service--ch01-assembling-the-clutch",
-          "title": "Assembling the Clutch",
-          "sourcePages": [
-            48,
-            49
-          ]
-        },
-        {
           "id": "derbi-50cc-d152c311-service--ch01-stripping-down-the-crankshaft-and-the-gearbox",
-          "title": "Stripping Down the Crankshaft and the Gearbox",
+          "title": "Stripping down the Crankshaft and the Gearbox",
           "sourcePages": [
             50,
             51,
@@ -244,7 +186,117 @@
             54,
             55
           ]
+        }
+      ]
+    },
+    {
+      "id": "derbi-50cc-d152c311-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
+      "sourcePageStart": 34,
+      "sourcePageEnd": 35,
+      "sections": [
+        {
+          "id": "derbi-50cc-d152c311-service--ch01-stripping-down-the-oil-pump",
+          "title": "Stripping down the Oil Pump",
+          "sourcePages": [
+            34
+          ]
         },
+        {
+          "id": "derbi-50cc-d152c311-service--ch01-assembling-the-oil-pump",
+          "title": "Assembling the Oil Pump",
+          "sourcePages": [
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "id": "derbi-50cc-d152c311-service--std-cooling-system",
+      "title": "Cooling System",
+      "sourcePageStart": 30,
+      "sourcePageEnd": 33,
+      "sections": [
+        {
+          "id": "derbi-50cc-d152c311-service--ch01-cooling-system",
+          "title": "Cooling System Overview",
+          "sourcePages": [
+            30,
+            31,
+            32,
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "id": "derbi-50cc-d152c311-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 45,
+      "sourcePageEnd": 49,
+      "sections": [
+        {
+          "id": "derbi-50cc-d152c311-service--ch01-stripping-down-the-clutch-assembly",
+          "title": "Stripping down the Clutch Assembly",
+          "sourcePages": [
+            45,
+            46
+          ]
+        },
+        {
+          "id": "derbi-50cc-d152c311-service--ch01-assembling-the-clutch",
+          "title": "Assembling the Clutch",
+          "sourcePages": [
+            48,
+            49
+          ]
+        }
+      ]
+    },
+    {
+      "id": "derbi-50cc-d152c311-service--std-suspension",
+      "title": "Suspension",
+      "sourcePageStart": 17,
+      "sourcePageEnd": 28,
+      "sections": [
+        {
+          "id": "derbi-50cc-d152c311-service--ch01-stripping-down-the-front-suspension",
+          "title": "Stripping down the Front Suspension",
+          "sourcePages": [
+            17,
+            18,
+            19,
+            20,
+            21
+          ]
+        },
+        {
+          "id": "derbi-50cc-d152c311-service--ch01-stripping-down-the-carburettor",
+          "title": "Stripping down the Carburett",
+          "sourcePages": [
+            22,
+            23
+          ]
+        },
+        {
+          "id": "derbi-50cc-d152c311-service--ch01-assembling-the-carburettor",
+          "title": "Assembling the Carburett",
+          "sourcePages": [
+            24,
+            25,
+            26,
+            27,
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "id": "derbi-50cc-d152c311-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 56,
+      "sourcePageEnd": 64,
+      "sections": [
         {
           "id": "derbi-50cc-d152c311-service--ch01-battery-maintenance",
           "title": "Battery Maintenance",
@@ -256,7 +308,7 @@
         },
         {
           "id": "derbi-50cc-d152c311-service--ch01-starter-motor",
-          "title": "Starter Motor",
+          "title": "Starter Mot",
           "sourcePages": [
             59
           ]
@@ -270,14 +322,22 @@
         },
         {
           "id": "derbi-50cc-d152c311-service--ch01-stripping-down-the-magneto-alternator",
-          "title": "Stripping Down the Magneto Alternator",
+          "title": "Stripping down the Magneto Alternat",
           "sourcePages": [
             61,
             62,
             63,
             64
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "derbi-50cc-d152c311-service--std-wiring-diagrams",
+      "title": "Wiring Diagrams",
+      "sourcePageStart": 65,
+      "sourcePageEnd": 71,
+      "sections": [
         {
           "id": "derbi-50cc-d152c311-service--ch01-electrical-wiring-diagram-gpr-50-racing",
           "title": "Electrical Wiring Diagram Gpr 50 Racing",
@@ -294,7 +354,7 @@
         },
         {
           "id": "derbi-50cc-d152c311-service--ch01-electrical-wiring-diagram-senda-r-x-treme-usa",
-          "title": "Electrical Wiring Diagram Senda R X-treme USA",
+          "title": "Electrical Wiring Diagram Senda R X-Treme USA",
           "sourcePages": [
             67,
             68
@@ -302,14 +362,14 @@
         },
         {
           "id": "derbi-50cc-d152c311-service--ch01-electrical-wiring-diagram-senda-sm-drd",
-          "title": "Electrical Wiring Diagram Senda Sm Drd",
+          "title": "Electrical Wiring Diagram Senda SM Drd",
           "sourcePages": [
             69
           ]
         },
         {
           "id": "derbi-50cc-d152c311-service--ch01-electrical-wiring-diagram-senda-sm-x-treme-usa",
-          "title": "Electrical Wiring Diagram Senda Sm X-treme USA",
+          "title": "Electrical Wiring Diagram Senda SM X-Treme USA",
           "sourcePages": [
             70,
             71
@@ -325,7 +385,7 @@
         {
           "id": "derbi-50cc-d152c311-service--ch01-general-technical-specifications",
           "title": "General Technical Specifications",
-          "chapter": "derbi 50cc manual",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             6,
             7,
@@ -346,8 +406,8 @@
       "topics": [
         {
           "id": "derbi-50cc-d152c311-service--ch01-stripping-down-the-oil-pump",
-          "title": "Stripping Down the Oil Pump",
-          "chapter": "derbi 50cc manual",
+          "title": "Stripping down the Oil Pump",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             34
           ]
@@ -355,7 +415,7 @@
         {
           "id": "derbi-50cc-d152c311-service--ch01-assembling-the-oil-pump",
           "title": "Assembling the Oil Pump",
-          "chapter": "derbi 50cc manual",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             35
           ]
@@ -363,7 +423,7 @@
         {
           "id": "derbi-50cc-d152c311-service--ch01-checking-the-oil-level-and-fuel-level-pilot-ligh",
           "title": "Checking the Oil Level and Fuel Level Pilot Lights",
-          "chapter": "derbi 50cc manual",
+          "chapter": "Electrical System",
           "sourcePages": [
             60
           ]
@@ -374,9 +434,26 @@
       "label": "Maintenance",
       "topics": [
         {
+          "id": "derbi-50cc-d152c311-service--ch01-checking-the-cylinder-and-the-piston",
+          "title": "Checking the Cylinder and the Piston",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            43,
+            44
+          ]
+        },
+        {
+          "id": "derbi-50cc-d152c311-service--ch01-checking-the-clutch-assembly",
+          "title": "Checking the Clutch Assembly",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            47
+          ]
+        },
+        {
           "id": "derbi-50cc-d152c311-service--ch01-battery-maintenance",
           "title": "Battery Maintenance",
-          "chapter": "derbi 50cc manual",
+          "chapter": "Electrical System",
           "sourcePages": [
             56,
             57,
@@ -391,7 +468,7 @@
         {
           "id": "derbi-50cc-d152c311-service--ch01-special-tools",
           "title": "Special Tools",
-          "chapter": "derbi 50cc manual",
+          "chapter": "Special Tools & Consumables",
           "sourcePages": [
             16
           ]
@@ -404,7 +481,7 @@
         {
           "id": "derbi-50cc-d152c311-service--ch01-electrical-wiring-diagram-gpr-50-racing",
           "title": "Electrical Wiring Diagram Gpr 50 Racing",
-          "chapter": "derbi 50cc manual",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
             65
           ]
@@ -412,15 +489,15 @@
         {
           "id": "derbi-50cc-d152c311-service--ch01-electrical-wiring-diagram-senda-r-drd",
           "title": "Electrical Wiring Diagram Senda R Drd",
-          "chapter": "derbi 50cc manual",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
             66
           ]
         },
         {
           "id": "derbi-50cc-d152c311-service--ch01-electrical-wiring-diagram-senda-r-x-treme-usa",
-          "title": "Electrical Wiring Diagram Senda R X-treme USA",
-          "chapter": "derbi 50cc manual",
+          "title": "Electrical Wiring Diagram Senda R X-Treme USA",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
             67,
             68
@@ -428,16 +505,16 @@
         },
         {
           "id": "derbi-50cc-d152c311-service--ch01-electrical-wiring-diagram-senda-sm-drd",
-          "title": "Electrical Wiring Diagram Senda Sm Drd",
-          "chapter": "derbi 50cc manual",
+          "title": "Electrical Wiring Diagram Senda SM Drd",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
             69
           ]
         },
         {
           "id": "derbi-50cc-d152c311-service--ch01-electrical-wiring-diagram-senda-sm-x-treme-usa",
-          "title": "Electrical Wiring Diagram Senda Sm X-treme USA",
-          "chapter": "derbi 50cc manual",
+          "title": "Electrical Wiring Diagram Senda SM X-Treme USA",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
             70,
             71
@@ -447,13 +524,14 @@
     }
   ],
   "stats": {
-    "chapters": 1,
-    "sections": 37,
+    "chapters": 11,
+    "sections": 34,
     "pages": 71,
     "figures": 159,
     "tables": 23,
     "words": 9344
   },
   "generatedAt": "2026-12-01T09:26:16",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

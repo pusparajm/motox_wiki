@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "ducati-1000-sport-2006-6544be9d-service--front-matter",
+      "id": "ducati-1000-sport-2006-6544be9d-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
-      "sourcePageEnd": 13,
+      "sourcePageEnd": 26,
       "sections": [
         {
           "id": "ducati-1000-sport-2006-6544be9d-service--ch00-front-matter",
-          "title": "Front Matter",
+          "title": "Front Matter Overview",
           "sourcePages": [
             4,
             5,
@@ -30,34 +30,18 @@
             9,
             12
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch01",
-      "title": "1 - How to use this manual",
-      "sourcePageStart": 13,
-      "sourcePageEnd": 15,
-      "sections": [
+        },
         {
           "id": "ducati-1000-sport-2006-6544be9d-service--ch01-overview",
-          "title": "Overview",
+          "title": "How to Use This Manual",
           "sourcePages": [
             13,
             14
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch02",
-      "title": "2 - Symbols - Abbreviations - References",
-      "sourcePageStart": 15,
-      "sourcePageEnd": 20,
-      "sections": [
+        },
         {
           "id": "ducati-1000-sport-2006-6544be9d-service--ch02-overview",
-          "title": "Overview",
+          "title": "Bols - Abbreviations - References",
           "sourcePages": [
             15,
             16,
@@ -65,18 +49,10 @@
             18,
             19
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch03",
-      "title": "3 - Hazardous products - Warnings",
-      "sourcePageStart": 20,
-      "sourcePageEnd": 27,
-      "sections": [
+        },
         {
           "id": "ducati-1000-sport-2006-6544be9d-service--ch03-overview",
-          "title": "Overview",
+          "title": "Hazardous Products - Warnings",
           "sourcePages": [
             20,
             21,
@@ -89,14 +65,14 @@
       ]
     },
     {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch04",
-      "title": "1 - Identification data",
+      "id": "ducati-1000-sport-2006-6544be9d-service--std-general-information",
+      "title": "General Information",
       "sourcePageStart": 27,
-      "sourcePageEnd": 37,
+      "sourcePageEnd": 283,
       "sections": [
         {
           "id": "ducati-1000-sport-2006-6544be9d-service--ch04-overview",
-          "title": "Overview",
+          "title": "Identification Data",
           "sourcePages": [
             27,
             28,
@@ -109,18 +85,41 @@
             35,
             36
           ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch46-overview",
+          "title": "System Components",
+          "sourcePages": [
+            267,
+            268,
+            269,
+            270,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279,
+            280,
+            281,
+            282,
+            283
+          ]
         }
       ]
     },
     {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch05",
-      "title": "1.1 - Technical data",
+      "id": "ducati-1000-sport-2006-6544be9d-service--std-specifications",
+      "title": "Specifications & Torque Data",
       "sourcePageStart": 37,
-      "sourcePageEnd": 43,
+      "sourcePageEnd": 58,
       "sections": [
         {
           "id": "ducati-1000-sport-2006-6544be9d-service--ch05-overview",
-          "title": "Overview",
+          "title": "Technical Data",
           "sourcePages": [
             37,
             38,
@@ -129,55 +128,17 @@
             41,
             42
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch06",
-      "title": "1.2 - Dimensions",
-      "sourcePageStart": 43,
-      "sourcePageEnd": 44,
-      "sections": [
+        },
         {
           "id": "ducati-1000-sport-2006-6544be9d-service--ch06-overview",
-          "title": "Overview",
+          "title": "Dimensions",
           "sourcePages": [
             43
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch07",
-      "title": "2 - Fuel, lubricants and other fluids",
-      "sourcePageStart": 44,
-      "sourcePageEnd": 52,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch07-overview",
-          "title": "Overview",
-          "sourcePages": [
-            44,
-            45,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch08",
-      "title": "3 - Torque settings",
-      "sourcePageStart": 52,
-      "sourcePageEnd": 59,
-      "sections": [
+        },
         {
           "id": "ducati-1000-sport-2006-6544be9d-service--ch08-overview",
-          "title": "Overview",
+          "title": "Torque Settings",
           "sourcePages": [
             52,
             53,
@@ -191,14 +152,14 @@
       ]
     },
     {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch09",
-      "title": "4 - Service tools",
+      "id": "ducati-1000-sport-2006-6544be9d-service--std-special-tools",
+      "title": "Special Tools & Consumables",
       "sourcePageStart": 59,
-      "sourcePageEnd": 67,
+      "sourcePageEnd": 66,
       "sections": [
         {
           "id": "ducati-1000-sport-2006-6544be9d-service--ch09-overview",
-          "title": "Overview",
+          "title": "Service Tools",
           "sourcePages": [
             59,
             60,
@@ -213,62 +174,38 @@
       ]
     },
     {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch10",
-      "title": "1 - Preliminary checks",
+      "id": "ducati-1000-sport-2006-6544be9d-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
       "sourcePageStart": 67,
-      "sourcePageEnd": 70,
+      "sourcePageEnd": 325,
       "sections": [
         {
           "id": "ducati-1000-sport-2006-6544be9d-service--ch10-overview",
-          "title": "Overview",
+          "title": "Preliminary Checks",
           "sourcePages": [
             67,
             68,
             69
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch11",
-      "title": "2 - Starting - Engine warmup",
-      "sourcePageStart": 70,
-      "sourcePageEnd": 72,
-      "sections": [
+        },
         {
           "id": "ducati-1000-sport-2006-6544be9d-service--ch11-overview",
-          "title": "Overview",
+          "title": "Starting - Engine Warmup",
           "sourcePages": [
             70,
             71
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch12",
-      "title": "3 - Routine maintenance table",
-      "sourcePageStart": 72,
-      "sourcePageEnd": 73,
-      "sections": [
+        },
         {
           "id": "ducati-1000-sport-2006-6544be9d-service--ch12-overview",
-          "title": "Overview",
+          "title": "Routine Maintenance Table",
           "sourcePages": [
             72
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch13",
-      "title": "4 - Maintenance operations",
-      "sourcePageStart": 73,
-      "sourcePageEnd": 96,
-      "sections": [
+        },
         {
           "id": "ducati-1000-sport-2006-6544be9d-service--ch13-overview",
-          "title": "Overview",
+          "title": "Maintenance Operations",
           "sourcePages": [
             73,
             74,
@@ -294,18 +231,591 @@
             94,
             95
           ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch35-overview",
+          "title": "Checking the Frame",
+          "sourcePages": [
+            214,
+            215,
+            216,
+            217,
+            218
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch50-overview",
+          "title": "Head Assembly: Checks and Adjustments",
+          "sourcePages": [
+            299,
+            300,
+            301,
+            302,
+            303,
+            304,
+            305
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch51-overview",
+          "title": "Head Assembly: Side Covers / Timing System",
+          "sourcePages": [
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312,
+            313,
+            314,
+            315,
+            316
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch52-overview",
+          "title": "Head Assembly: Camshafts",
+          "sourcePages": [
+            317,
+            318,
+            319,
+            320,
+            321,
+            322,
+            323,
+            324,
+            325
+          ]
         }
       ]
     },
     {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch14",
-      "title": "5 - Diagnostic instruments",
+      "id": "ducati-1000-sport-2006-6544be9d-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 284,
+      "sourcePageEnd": 351,
+      "sections": [
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch47-overview",
+          "title": "Removing - Reassembling the Complete Engine",
+          "sourcePages": [
+            284,
+            285,
+            286,
+            287,
+            288
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch53-overview",
+          "title": "Head Assembly: Valves - Rocker Arms",
+          "sourcePages": [
+            326,
+            327,
+            328,
+            329,
+            330,
+            331,
+            332,
+            333,
+            334,
+            335,
+            336,
+            337,
+            338,
+            339,
+            340,
+            341,
+            342
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch54-overview",
+          "title": "Cylinders / Pistons Assy",
+          "sourcePages": [
+            343,
+            344,
+            345,
+            346,
+            347,
+            348,
+            349,
+            350,
+            351
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-1000-sport-2006-6544be9d-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
+      "sourcePageStart": 289,
+      "sourcePageEnd": 298,
+      "sections": [
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch48-overview",
+          "title": "Lubrication System: Oil Pump",
+          "sourcePages": [
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch49-overview",
+          "title": "Lubrication System: Oil Cooler",
+          "sourcePages": [
+            296,
+            297,
+            298
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-1000-sport-2006-6544be9d-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
+      "sourcePageStart": 44,
+      "sourcePageEnd": 258,
+      "sections": [
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch07-overview",
+          "title": "Fuel, Lubricants and Other Fluids",
+          "sourcePages": [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch38-overview",
+          "title": "Description of Fuel System",
+          "sourcePages": [
+            225,
+            226
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch39-overview",
+          "title": "Fuel Tank",
+          "sourcePages": [
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch40-overview",
+          "title": "Throttle Body",
+          "sourcePages": [
+            234,
+            235,
+            236,
+            237,
+            238
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch41-overview",
+          "title": "Air Intake",
+          "sourcePages": [
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch42-overview",
+          "title": "Exhaust System",
+          "sourcePages": [
+            246,
+            247,
+            248,
+            249,
+            250
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch43-overview",
+          "title": "Evaporative Emissions Canister",
+          "sourcePages": [
+            251,
+            252,
+            253,
+            254,
+            255,
+            257,
+            258
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-1000-sport-2006-6544be9d-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 138,
+      "sourcePageEnd": 389,
+      "sections": [
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch18-overview",
+          "title": "Clutch Hydraulic Control",
+          "sourcePages": [
+            138,
+            139,
+            140,
+            141,
+            142,
+            143
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch30-overview",
+          "title": "Final Drive",
+          "sourcePages": [
+            193,
+            194,
+            195,
+            196,
+            197,
+            199,
+            200
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch55-overview",
+          "title": "Clutch Assembly: Clutch",
+          "sourcePages": [
+            352,
+            353,
+            354,
+            355,
+            356,
+            357,
+            358,
+            359,
+            360,
+            361,
+            362
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch56-overview",
+          "title": "Clutch Assembly: Clutch Cover",
+          "sourcePages": [
+            363,
+            364,
+            365,
+            366,
+            367
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch57-overview",
+          "title": "Clutch Assembly: Primary Drive Gears",
+          "sourcePages": [
+            368,
+            369,
+            370,
+            371,
+            372
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch58-overview",
+          "title": "Gearbox: Levers",
+          "sourcePages": [
+            373,
+            374,
+            375,
+            376
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch59-overview",
+          "title": "Gearbox: Gearbox Shafts",
+          "sourcePages": [
+            377,
+            378,
+            379,
+            380,
+            381,
+            382,
+            383,
+            384,
+            385,
+            386,
+            387,
+            388,
+            389
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-1000-sport-2006-6544be9d-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 127,
+      "sourcePageEnd": 224,
+      "sections": [
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch15-overview",
+          "title": "Seat",
+          "sourcePages": [
+            127,
+            128,
+            129
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch16-overview",
+          "title": "Front and Rear Mudguards",
+          "sourcePages": [
+            130,
+            131,
+            132,
+            133,
+            134
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch22-overview",
+          "title": "Seat Release Mechanism",
+          "sourcePages": [
+            152,
+            153,
+            155,
+            156
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch33-overview",
+          "title": "Footrest Brackets",
+          "sourcePages": [
+            209,
+            210,
+            211
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch34-overview",
+          "title": "Stands",
+          "sourcePages": [
+            212,
+            213
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch36-overview",
+          "title": "Tail Light and Number Plate Holder",
+          "sourcePages": [
+            219,
+            220
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch37-overview",
+          "title": "Front Subframe",
+          "sourcePages": [
+            221,
+            222,
+            223,
+            224
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-1000-sport-2006-6544be9d-service--std-suspension",
+      "title": "Suspension",
+      "sourcePageStart": 164,
+      "sourcePageEnd": 192,
+      "sections": [
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch24-overview",
+          "title": "Front Forks",
+          "sourcePages": [
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch27-overview",
+          "title": "Swingarm",
+          "sourcePages": [
+            182,
+            183,
+            184,
+            185
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch29-overview",
+          "title": "Rear Suspension",
+          "sourcePages": [
+            190,
+            191,
+            192
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-1000-sport-2006-6544be9d-service--std-steering-controls",
+      "title": "Steering & Controls",
+      "sourcePageStart": 135,
+      "sourcePageEnd": 208,
+      "sections": [
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch17-overview",
+          "title": "Throttle Twistgrip",
+          "sourcePages": [
+            135,
+            136,
+            137
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch31-overview",
+          "title": "Handlebar",
+          "sourcePages": [
+            201,
+            202,
+            203
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch32-overview",
+          "title": "Steering",
+          "sourcePages": [
+            204,
+            205,
+            206,
+            207,
+            208
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-1000-sport-2006-6544be9d-service--std-wheels-tyres",
+      "title": "Wheels & Tyres",
+      "sourcePageStart": 157,
+      "sourcePageEnd": 181,
+      "sections": [
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch23-overview",
+          "title": "Front Wheel",
+          "sourcePages": [
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch26-overview",
+          "title": "Rear Wheel",
+          "sourcePages": [
+            178,
+            179,
+            180,
+            181
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-1000-sport-2006-6544be9d-service--std-brakes",
+      "title": "Brakes",
+      "sourcePageStart": 144,
+      "sourcePageEnd": 189,
+      "sections": [
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch19-overview",
+          "title": "Front Brake Control",
+          "sourcePages": [
+            144,
+            145
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch20-overview",
+          "title": "Rear Brake Control",
+          "sourcePages": [
+            146,
+            147,
+            148,
+            149
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch21-overview",
+          "title": "Gearchange Control",
+          "sourcePages": [
+            150,
+            151
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch25-overview",
+          "title": "Hydraulic Front Brake",
+          "sourcePages": [
+            173,
+            174,
+            175,
+            176,
+            177
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch28-overview",
+          "title": "Rear Hydraulic Brake",
+          "sourcePages": [
+            186,
+            187,
+            188,
+            189
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-1000-sport-2006-6544be9d-service--std-electrical-system",
+      "title": "Electrical System",
       "sourcePageStart": 96,
-      "sourcePageEnd": 127,
+      "sourcePageEnd": 509,
       "sections": [
         {
           "id": "ducati-1000-sport-2006-6544be9d-service--ch14-overview",
-          "title": "Overview",
+          "title": "Diagnostic Instruments",
           "sourcePages": [
             96,
             97,
@@ -337,555 +847,24 @@
             123,
             124,
             125,
-            126
+            126,
+            497,
+            498,
+            499,
+            501,
+            502,
+            503,
+            504,
+            505,
+            506,
+            507,
+            508,
+            509
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch15",
-      "title": "3 - Seat",
-      "sourcePageStart": 127,
-      "sourcePageEnd": 130,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch15-overview",
-          "title": "Overview",
-          "sourcePages": [
-            127,
-            128,
-            129
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch16",
-      "title": "4 - Front and rear mudguards",
-      "sourcePageStart": 130,
-      "sourcePageEnd": 135,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch16-overview",
-          "title": "Overview",
-          "sourcePages": [
-            130,
-            131,
-            132,
-            133,
-            134
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch17",
-      "title": "1 - Throttle twistgrip",
-      "sourcePageStart": 135,
-      "sourcePageEnd": 138,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch17-overview",
-          "title": "Overview",
-          "sourcePages": [
-            135,
-            136,
-            137
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch18",
-      "title": "2 - Clutch hydraulic control",
-      "sourcePageStart": 138,
-      "sourcePageEnd": 144,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch18-overview",
-          "title": "Overview",
-          "sourcePages": [
-            138,
-            139,
-            140,
-            141,
-            142,
-            143
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch19",
-      "title": "3 - Front brake control",
-      "sourcePageStart": 144,
-      "sourcePageEnd": 146,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch19-overview",
-          "title": "Overview",
-          "sourcePages": [
-            144,
-            145
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch20",
-      "title": "4 - Rear brake control",
-      "sourcePageStart": 146,
-      "sourcePageEnd": 150,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch20-overview",
-          "title": "Overview",
-          "sourcePages": [
-            146,
-            147,
-            148,
-            149
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch21",
-      "title": "5 - Gearchange control",
-      "sourcePageStart": 150,
-      "sourcePageEnd": 152,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch21-overview",
-          "title": "Overview",
-          "sourcePages": [
-            150,
-            151
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch22",
-      "title": "6 - Seat release mechanism",
-      "sourcePageStart": 152,
-      "sourcePageEnd": 157,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch22-overview",
-          "title": "Overview",
-          "sourcePages": [
-            152,
-            153,
-            155,
-            156
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch23",
-      "title": "1 - Front wheel",
-      "sourcePageStart": 157,
-      "sourcePageEnd": 164,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch23-overview",
-          "title": "Overview",
-          "sourcePages": [
-            157,
-            158,
-            159,
-            160,
-            161,
-            162,
-            163
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch24",
-      "title": "2 - Front forks",
-      "sourcePageStart": 164,
-      "sourcePageEnd": 173,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch24-overview",
-          "title": "Overview",
-          "sourcePages": [
-            164,
-            165,
-            166,
-            167,
-            168,
-            169,
-            170,
-            171,
-            172
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch25",
-      "title": "3 - Hydraulic front brake",
-      "sourcePageStart": 173,
-      "sourcePageEnd": 178,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch25-overview",
-          "title": "Overview",
-          "sourcePages": [
-            173,
-            174,
-            175,
-            176,
-            177
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch26",
-      "title": "4 - Rear wheel",
-      "sourcePageStart": 178,
-      "sourcePageEnd": 182,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch26-overview",
-          "title": "Overview",
-          "sourcePages": [
-            178,
-            179,
-            180,
-            181
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch27",
-      "title": "5 - Swingarm",
-      "sourcePageStart": 182,
-      "sourcePageEnd": 186,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch27-overview",
-          "title": "Overview",
-          "sourcePages": [
-            182,
-            183,
-            184,
-            185
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch28",
-      "title": "6 - Rear hydraulic brake",
-      "sourcePageStart": 186,
-      "sourcePageEnd": 190,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch28-overview",
-          "title": "Overview",
-          "sourcePages": [
-            186,
-            187,
-            188,
-            189
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch29",
-      "title": "7 - Rear suspension",
-      "sourcePageStart": 190,
-      "sourcePageEnd": 193,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch29-overview",
-          "title": "Overview",
-          "sourcePages": [
-            190,
-            191,
-            192
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch30",
-      "title": "8 - Final drive",
-      "sourcePageStart": 193,
-      "sourcePageEnd": 201,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch30-overview",
-          "title": "Overview",
-          "sourcePages": [
-            193,
-            194,
-            195,
-            196,
-            197,
-            199,
-            200
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch31",
-      "title": "1 - Handlebars",
-      "sourcePageStart": 201,
-      "sourcePageEnd": 204,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch31-overview",
-          "title": "Overview",
-          "sourcePages": [
-            201,
-            202,
-            203
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch32",
-      "title": "2 - Steering",
-      "sourcePageStart": 204,
-      "sourcePageEnd": 209,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch32-overview",
-          "title": "Overview",
-          "sourcePages": [
-            204,
-            205,
-            206,
-            207,
-            208
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch33",
-      "title": "4 - Footrest brackets",
-      "sourcePageStart": 209,
-      "sourcePageEnd": 212,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch33-overview",
-          "title": "Overview",
-          "sourcePages": [
-            209,
-            210,
-            211
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch34",
-      "title": "5 - Stands",
-      "sourcePageStart": 212,
-      "sourcePageEnd": 214,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch34-overview",
-          "title": "Overview",
-          "sourcePages": [
-            212,
-            213
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch35",
-      "title": "6 - Checking the frame",
-      "sourcePageStart": 214,
-      "sourcePageEnd": 219,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch35-overview",
-          "title": "Overview",
-          "sourcePages": [
-            214,
-            215,
-            216,
-            217,
-            218
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch36",
-      "title": "7 - Tail light and number plate holder",
-      "sourcePageStart": 219,
-      "sourcePageEnd": 221,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch36-overview",
-          "title": "Overview",
-          "sourcePages": [
-            219,
-            220
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch37",
-      "title": "8 - Front subframe",
-      "sourcePageStart": 221,
-      "sourcePageEnd": 225,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch37-overview",
-          "title": "Overview",
-          "sourcePages": [
-            221,
-            222,
-            223,
-            224
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch38",
-      "title": "1 - Description of fuel system",
-      "sourcePageStart": 225,
-      "sourcePageEnd": 227,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch38-overview",
-          "title": "Overview",
-          "sourcePages": [
-            225,
-            226
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch39",
-      "title": "2 - Fuel tank",
-      "sourcePageStart": 227,
-      "sourcePageEnd": 234,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch39-overview",
-          "title": "Overview",
-          "sourcePages": [
-            227,
-            228,
-            229,
-            230,
-            231,
-            232,
-            233
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch40",
-      "title": "6 - Throttle body",
-      "sourcePageStart": 234,
-      "sourcePageEnd": 239,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch40-overview",
-          "title": "Overview",
-          "sourcePages": [
-            234,
-            235,
-            236,
-            237,
-            238
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch41",
-      "title": "7 - Air intake",
-      "sourcePageStart": 239,
-      "sourcePageEnd": 246,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch41-overview",
-          "title": "Overview",
-          "sourcePages": [
-            239,
-            240,
-            241,
-            242,
-            243,
-            244,
-            245
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch42",
-      "title": "8 - Exhaust system",
-      "sourcePageStart": 246,
-      "sourcePageEnd": 251,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch42-overview",
-          "title": "Overview",
-          "sourcePages": [
-            246,
-            247,
-            248,
-            249,
-            250
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch43",
-      "title": "10 - Evaporative emissions Canister",
-      "sourcePageStart": 251,
-      "sourcePageEnd": 259,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch43-overview",
-          "title": "Overview",
-          "sourcePages": [
-            251,
-            252,
-            253,
-            254,
-            255,
-            257,
-            258
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch44",
-      "title": "1 - DEscription Of The Fuel Injection- ignition System",
-      "sourcePageStart": 259,
-      "sourcePageEnd": 266,
-      "sections": [
+        },
         {
           "id": "ducati-1000-sport-2006-6544be9d-service--ch44-overview",
-          "title": "Overview",
+          "title": "Description of the Fuel Injection- Ignition System",
           "sourcePages": [
             259,
             260,
@@ -895,352 +874,17 @@
             264,
             265
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch45",
-      "title": "2 - Injection-ignition system",
-      "sourcePageStart": 266,
-      "sourcePageEnd": 267,
-      "sections": [
+        },
         {
           "id": "ducati-1000-sport-2006-6544be9d-service--ch45-overview",
-          "title": "Overview",
+          "title": "Injection-Ignition System",
           "sourcePages": [
             266
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch46",
-      "title": "3 - System components",
-      "sourcePageStart": 267,
-      "sourcePageEnd": 284,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch46-overview",
-          "title": "Overview",
-          "sourcePages": [
-            267,
-            268,
-            269,
-            270,
-            271,
-            272,
-            273,
-            274,
-            275,
-            276,
-            277,
-            278,
-            279,
-            280,
-            281,
-            282,
-            283
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch47",
-      "title": "1 - Removing - Reassembling the complete engine",
-      "sourcePageStart": 284,
-      "sourcePageEnd": 289,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch47-overview",
-          "title": "Overview",
-          "sourcePages": [
-            284,
-            285,
-            286,
-            287,
-            288
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch48",
-      "title": "2.1 - Lubrication system: oil pump",
-      "sourcePageStart": 289,
-      "sourcePageEnd": 296,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch48-overview",
-          "title": "Overview",
-          "sourcePages": [
-            289,
-            290,
-            291,
-            292,
-            293,
-            294,
-            295
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch49",
-      "title": "2.2 - Lubrication system: oil cooler",
-      "sourcePageStart": 296,
-      "sourcePageEnd": 299,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch49-overview",
-          "title": "Overview",
-          "sourcePages": [
-            296,
-            297,
-            298
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch50",
-      "title": "4.1 - Head assembly: checks and adjustments",
-      "sourcePageStart": 299,
-      "sourcePageEnd": 306,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch50-overview",
-          "title": "Overview",
-          "sourcePages": [
-            299,
-            300,
-            301,
-            302,
-            303,
-            304,
-            305
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch51",
-      "title": "4.2 - Head assembly: side covers / timing system",
-      "sourcePageStart": 306,
-      "sourcePageEnd": 317,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch51-overview",
-          "title": "Overview",
-          "sourcePages": [
-            306,
-            307,
-            308,
-            309,
-            310,
-            311,
-            312,
-            313,
-            314,
-            315,
-            316
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch52",
-      "title": "4.3 - Head assembly: camshafts",
-      "sourcePageStart": 317,
-      "sourcePageEnd": 326,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch52-overview",
-          "title": "Overview",
-          "sourcePages": [
-            317,
-            318,
-            319,
-            320,
-            321,
-            322,
-            323,
-            324,
-            325
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch53",
-      "title": "4.4 - Head assembly: valves - rocker arms",
-      "sourcePageStart": 326,
-      "sourcePageEnd": 343,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch53-overview",
-          "title": "Overview",
-          "sourcePages": [
-            326,
-            327,
-            328,
-            329,
-            330,
-            331,
-            332,
-            333,
-            334,
-            335,
-            336,
-            337,
-            338,
-            339,
-            340,
-            341,
-            342
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch54",
-      "title": "5 - Cylinders / pistons assy",
-      "sourcePageStart": 343,
-      "sourcePageEnd": 352,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch54-overview",
-          "title": "Overview",
-          "sourcePages": [
-            343,
-            344,
-            345,
-            346,
-            347,
-            348,
-            349,
-            350,
-            351
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch55",
-      "title": "6.1 - Clutch assembly: clutch",
-      "sourcePageStart": 352,
-      "sourcePageEnd": 363,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch55-overview",
-          "title": "Overview",
-          "sourcePages": [
-            352,
-            353,
-            354,
-            355,
-            356,
-            357,
-            358,
-            359,
-            360,
-            361,
-            362
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch56",
-      "title": "6.2 - Clutch assembly: clutch cover",
-      "sourcePageStart": 363,
-      "sourcePageEnd": 368,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch56-overview",
-          "title": "Overview",
-          "sourcePages": [
-            363,
-            364,
-            365,
-            366,
-            367
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch57",
-      "title": "6.3 - Clutch assembly: primary drive gears",
-      "sourcePageStart": 368,
-      "sourcePageEnd": 373,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch57-overview",
-          "title": "Overview",
-          "sourcePages": [
-            368,
-            369,
-            370,
-            371,
-            372
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch58",
-      "title": "7.1 - Gearbox: levers",
-      "sourcePageStart": 373,
-      "sourcePageEnd": 377,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch58-overview",
-          "title": "Overview",
-          "sourcePages": [
-            373,
-            374,
-            375,
-            376
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch59",
-      "title": "7.2 - Gearbox: gearbox shafts",
-      "sourcePageStart": 377,
-      "sourcePageEnd": 390,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch59-overview",
-          "title": "Overview",
-          "sourcePages": [
-            377,
-            378,
-            379,
-            380,
-            381,
-            382,
-            383,
-            384,
-            385,
-            386,
-            387,
-            388,
-            389
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch60",
-      "title": "8 - Flywheel - generator",
-      "sourcePageStart": 390,
-      "sourcePageEnd": 400,
-      "sections": [
+        },
         {
           "id": "ducati-1000-sport-2006-6544be9d-service--ch60-overview",
-          "title": "Overview",
+          "title": "Flywheel - Generat",
           "sourcePages": [
             390,
             391,
@@ -1253,18 +897,10 @@
             398,
             399
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch61",
-      "title": "9.1 - Casing unit: external components",
-      "sourcePageStart": 400,
-      "sourcePageEnd": 407,
-      "sections": [
+        },
         {
           "id": "ducati-1000-sport-2006-6544be9d-service--ch61-overview",
-          "title": "Overview",
+          "title": "Casing Unit: External Components",
           "sourcePages": [
             400,
             401,
@@ -1274,18 +910,10 @@
             405,
             406
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch62",
-      "title": "9.2 - Casing unit: casings",
-      "sourcePageStart": 407,
-      "sourcePageEnd": 425,
-      "sections": [
+        },
         {
           "id": "ducati-1000-sport-2006-6544be9d-service--ch62-overview",
-          "title": "Overview",
+          "title": "Casing Unit: Casings",
           "sourcePages": [
             407,
             408,
@@ -1306,18 +934,10 @@
             423,
             424
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch63",
-      "title": "9.3 - Casing unit: connecting rods",
-      "sourcePageStart": 425,
-      "sourcePageEnd": 435,
-      "sections": [
+        },
         {
           "id": "ducati-1000-sport-2006-6544be9d-service--ch63-overview",
-          "title": "Overview",
+          "title": "Casing Unit: Connecting Rods",
           "sourcePages": [
             425,
             426,
@@ -1330,18 +950,102 @@
             433,
             434
           ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch65-overview",
+          "title": "Charging System - Battery",
+          "sourcePages": [
+            455,
+            456,
+            457,
+            458,
+            459,
+            460,
+            461,
+            462,
+            463,
+            464
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch66-overview",
+          "title": "Electric Starting System",
+          "sourcePages": [
+            465,
+            466,
+            467,
+            468,
+            469
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch67-overview",
+          "title": "Lights",
+          "sourcePages": [
+            470,
+            471,
+            472
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch68-overview",
+          "title": "Signalling Devices",
+          "sourcePages": [
+            473,
+            474,
+            475,
+            476,
+            477,
+            478,
+            479,
+            480
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch69-overview",
+          "title": "Safety and Protection Devices",
+          "sourcePages": [
+            481,
+            482,
+            483
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch70-overview",
+          "title": "Instrumentation",
+          "sourcePages": [
+            484,
+            485,
+            486
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch71-overview",
+          "title": "Immobilizer and Transponder",
+          "sourcePages": [
+            487,
+            488,
+            489,
+            490,
+            491,
+            492,
+            493,
+            494,
+            495,
+            496
+          ]
         }
       ]
     },
     {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch64",
-      "title": "1 - Wiring diagram",
+      "id": "ducati-1000-sport-2006-6544be9d-service--std-wiring-diagrams",
+      "title": "Wiring Diagrams",
       "sourcePageStart": 435,
-      "sourcePageEnd": 455,
+      "sourcePageEnd": 454,
       "sections": [
         {
           "id": "ducati-1000-sport-2006-6544be9d-service--ch64-overview",
-          "title": "Overview",
+          "title": "Wiring Diagram",
           "sourcePages": [
             435,
             436,
@@ -1366,157 +1070,293 @@
           ]
         }
       ]
-    },
+    }
+  ],
+  "quickReference": [
     {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch65",
-      "title": "2 - Charging system - battery",
-      "sourcePageStart": 455,
-      "sourcePageEnd": 465,
-      "sections": [
+      "label": "Specifications",
+      "topics": [
         {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch65-overview",
-          "title": "Overview",
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch05-overview",
+          "title": "Technical Data",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
-            455,
-            456,
-            457,
-            458,
-            459,
-            460,
-            461,
-            462,
-            463,
-            464
+            37,
+            38,
+            39,
+            40,
+            41,
+            42
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch06-overview",
+          "title": "Dimensions",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            43
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch08-overview",
+          "title": "Torque Settings",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
           ]
         }
       ]
     },
     {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch66",
-      "title": "3 - Electric starting system",
-      "sourcePageStart": 465,
-      "sourcePageEnd": 470,
-      "sections": [
+      "label": "Torque & Tightening",
+      "topics": [
         {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch66-overview",
-          "title": "Overview",
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch08-overview",
+          "title": "Torque Settings",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
-            465,
-            466,
-            467,
-            468,
-            469
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
           ]
         }
       ]
     },
     {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch67",
-      "title": "4 - Lights",
-      "sourcePageStart": 470,
-      "sourcePageEnd": 473,
-      "sections": [
+      "label": "Fluids & Consumables",
+      "topics": [
         {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch67-overview",
-          "title": "Overview",
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch48-overview",
+          "title": "Lubrication System: Oil Pump",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
-            470,
-            471,
-            472
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch49-overview",
+          "title": "Lubrication System: Oil Cooler",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            296,
+            297,
+            298
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch07-overview",
+          "title": "Fuel, Lubricants and Other Fluids",
+          "chapter": "Fuel, Air & Exhaust",
+          "sourcePages": [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
           ]
         }
       ]
     },
     {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch68",
-      "title": "5 - Signalling devices",
-      "sourcePageStart": 473,
-      "sourcePageEnd": 481,
-      "sections": [
+      "label": "Maintenance",
+      "topics": [
         {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch68-overview",
-          "title": "Overview",
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch10-overview",
+          "title": "Preliminary Checks",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            473,
-            474,
-            475,
-            476,
-            477,
-            478,
-            479,
-            480
+            67,
+            68,
+            69
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch11-overview",
+          "title": "Starting - Engine Warmup",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            70,
+            71
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch12-overview",
+          "title": "Routine Maintenance Table",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            72
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch13-overview",
+          "title": "Maintenance Operations",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch35-overview",
+          "title": "Checking the Frame",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            214,
+            215,
+            216,
+            217,
+            218
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch50-overview",
+          "title": "Head Assembly: Checks and Adjustments",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            299,
+            300,
+            301,
+            302,
+            303,
+            304,
+            305
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch51-overview",
+          "title": "Head Assembly: Side Covers / Timing System",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312,
+            313,
+            314,
+            315,
+            316
+          ]
+        },
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch52-overview",
+          "title": "Head Assembly: Camshafts",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            317,
+            318,
+            319,
+            320,
+            321,
+            322,
+            323,
+            324,
+            325
           ]
         }
       ]
     },
     {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch69",
-      "title": "6 - Safety and protection devices",
-      "sourcePageStart": 481,
-      "sourcePageEnd": 484,
-      "sections": [
+      "label": "Special Tools",
+      "topics": [
         {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch69-overview",
-          "title": "Overview",
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch09-overview",
+          "title": "Service Tools",
+          "chapter": "Special Tools & Consumables",
           "sourcePages": [
-            481,
-            482,
-            483
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66
           ]
         }
       ]
     },
     {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch70",
-      "title": "7 - Instrumentation",
-      "sourcePageStart": 484,
-      "sourcePageEnd": 487,
-      "sections": [
+      "label": "Diagnostics & DTCs",
+      "topics": [
         {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch70-overview",
-          "title": "Overview",
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch14-overview",
+          "title": "Diagnostic Instruments",
+          "chapter": "Electrical System",
           "sourcePages": [
-            484,
-            485,
-            486
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch71",
-      "title": "8 - Immobilizer and Transponder",
-      "sourcePageStart": 487,
-      "sourcePageEnd": 497,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch71-overview",
-          "title": "Overview",
-          "sourcePages": [
-            487,
-            488,
-            489,
-            490,
-            491,
-            492,
-            493,
-            494,
-            495,
-            496
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-1000-sport-2006-6544be9d-service--ch72",
-      "title": "9 - Diagnostic instruments",
-      "sourcePageStart": 497,
-      "sourcePageEnd": 511,
-      "sections": [
-        {
-          "id": "ducati-1000-sport-2006-6544be9d-service--ch72-overview",
-          "title": "Overview",
-          "sourcePages": [
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
             497,
             498,
             499,
@@ -1532,17 +1372,49 @@
           ]
         }
       ]
+    },
+    {
+      "label": "Wiring & Connectors",
+      "topics": [
+        {
+          "id": "ducati-1000-sport-2006-6544be9d-service--ch64-overview",
+          "title": "Wiring Diagram",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            435,
+            436,
+            437,
+            438,
+            439,
+            440,
+            441,
+            442,
+            443,
+            444,
+            445,
+            446,
+            447,
+            448,
+            449,
+            450,
+            451,
+            452,
+            453,
+            454
+          ]
+        }
+      ]
     }
   ],
-  "quickReference": [],
   "stats": {
-    "chapters": 73,
-    "sections": 73,
+    "chapters": 16,
+    "sections": 72,
     "pages": 510,
     "figures": 327,
     "tables": 176,
     "words": 119685
   },
   "generatedAt": "2026-12-19T08:45:19",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

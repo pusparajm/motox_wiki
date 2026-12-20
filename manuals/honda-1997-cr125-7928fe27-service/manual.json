@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "honda-1997-cr125-7928fe27-service--front-matter",
+      "id": "honda-1997-cr125-7928fe27-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
-      "sourcePageEnd": 27,
+      "sourcePageEnd": 26,
       "sections": [
         {
           "id": "honda-1997-cr125-7928fe27-service--ch00-front-matter",
-          "title": "Front Matter",
+          "title": "Front Matter Overview",
           "sourcePages": [
             4,
             5,
@@ -50,33 +50,14 @@
       ]
     },
     {
-      "id": "honda-1997-cr125-7928fe27-service--ch01",
-      "title": "2 - Frame / Body Panels / Exhaust System",
-      "sourcePageStart": 27,
-      "sourcePageEnd": 33,
-      "sections": [
-        {
-          "id": "honda-1997-cr125-7928fe27-service--ch01-overview",
-          "title": "Overview",
-          "sourcePages": [
-            27,
-            28,
-            29,
-            30,
-            31
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-1997-cr125-7928fe27-service--ch02",
-      "title": "3 - Maintenance",
+      "id": "honda-1997-cr125-7928fe27-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
       "sourcePageStart": 33,
-      "sourcePageEnd": 52,
+      "sourcePageEnd": 50,
       "sections": [
         {
           "id": "honda-1997-cr125-7928fe27-service--ch02-overview",
-          "title": "Overview",
+          "title": "Maintenance",
           "sourcePages": [
             33,
             34,
@@ -101,14 +82,111 @@
       ]
     },
     {
-      "id": "honda-1997-cr125-7928fe27-service--ch03",
-      "title": "4 - Fuel System",
+      "id": "honda-1997-cr125-7928fe27-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 74,
+      "sourcePageEnd": 130,
+      "sections": [
+        {
+          "id": "honda-1997-cr125-7928fe27-service--ch05-overview",
+          "title": "Engine Removal / Installation",
+          "sourcePages": [
+            74,
+            75,
+            76,
+            77
+          ]
+        },
+        {
+          "id": "honda-1997-cr125-7928fe27-service--ch06-overview",
+          "title": "Cylinder Head / Cylinder / Piston",
+          "sourcePages": [
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90
+          ]
+        },
+        {
+          "id": "honda-1997-cr125-7928fe27-service--ch07-overview",
+          "title": "H.P.P. (Honda Power Port)",
+          "sourcePages": [
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103
+          ]
+        },
+        {
+          "id": "honda-1997-cr125-7928fe27-service--ch09-overview",
+          "title": "Crankcase / Crankshaft / Transmission",
+          "sourcePages": [
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-1997-cr125-7928fe27-service--std-cooling-system",
+      "title": "Cooling System",
+      "sourcePageStart": 64,
+      "sourcePageEnd": 72,
+      "sections": [
+        {
+          "id": "honda-1997-cr125-7928fe27-service--ch04-overview",
+          "title": "Cooling System Overview",
+          "sourcePages": [
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-1997-cr125-7928fe27-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
       "sourcePageStart": 52,
-      "sourcePageEnd": 64,
+      "sourcePageEnd": 63,
       "sections": [
         {
           "id": "honda-1997-cr125-7928fe27-service--ch03-overview",
-          "title": "Overview",
+          "title": "Fuel System",
           "sourcePages": [
             52,
             53,
@@ -127,108 +205,14 @@
       ]
     },
     {
-      "id": "honda-1997-cr125-7928fe27-service--ch04",
-      "title": "5 - Cooling System",
-      "sourcePageStart": 64,
-      "sourcePageEnd": 74,
-      "sections": [
-        {
-          "id": "honda-1997-cr125-7928fe27-service--ch04-overview",
-          "title": "Overview",
-          "sourcePages": [
-            64,
-            65,
-            66,
-            67,
-            68,
-            69,
-            70,
-            71,
-            72
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-1997-cr125-7928fe27-service--ch05",
-      "title": "6 - Engine Removal / Installation",
-      "sourcePageStart": 74,
-      "sourcePageEnd": 78,
-      "sections": [
-        {
-          "id": "honda-1997-cr125-7928fe27-service--ch05-overview",
-          "title": "Overview",
-          "sourcePages": [
-            74,
-            75,
-            76,
-            77
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-1997-cr125-7928fe27-service--ch06",
-      "title": "7 - Cylinder Head / Cylinder / Piston",
-      "sourcePageStart": 78,
-      "sourcePageEnd": 92,
-      "sections": [
-        {
-          "id": "honda-1997-cr125-7928fe27-service--ch06-overview",
-          "title": "Overview",
-          "sourcePages": [
-            78,
-            79,
-            80,
-            81,
-            82,
-            83,
-            84,
-            85,
-            86,
-            87,
-            88,
-            89,
-            90
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-1997-cr125-7928fe27-service--ch07",
-      "title": "8 - H.P.P. (Honda Power Port)",
-      "sourcePageStart": 92,
-      "sourcePageEnd": 104,
-      "sections": [
-        {
-          "id": "honda-1997-cr125-7928fe27-service--ch07-overview",
-          "title": "Overview",
-          "sourcePages": [
-            92,
-            93,
-            94,
-            95,
-            96,
-            97,
-            98,
-            99,
-            100,
-            101,
-            102,
-            103
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-1997-cr125-7928fe27-service--ch08",
-      "title": "9 - Clutch / Kickstarter / Gearshift Linkage",
+      "id": "honda-1997-cr125-7928fe27-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
       "sourcePageStart": 104,
-      "sourcePageEnd": 118,
+      "sourcePageEnd": 117,
       "sections": [
         {
           "id": "honda-1997-cr125-7928fe27-service--ch08-overview",
-          "title": "Overview",
+          "title": "Clutch / Kickstarter / Gearshift Linkage",
           "sourcePages": [
             104,
             105,
@@ -249,48 +233,33 @@
       ]
     },
     {
-      "id": "honda-1997-cr125-7928fe27-service--ch09",
-      "title": "10 - Crankcase / Crankshaft / Transmission",
-      "sourcePageStart": 118,
-      "sourcePageEnd": 132,
+      "id": "honda-1997-cr125-7928fe27-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 27,
+      "sourcePageEnd": 31,
       "sections": [
         {
-          "id": "honda-1997-cr125-7928fe27-service--ch09-overview",
-          "title": "Overview",
+          "id": "honda-1997-cr125-7928fe27-service--ch01-overview",
+          "title": "Frame / Body Panels / Exhaust System",
           "sourcePages": [
-            118,
-            119,
-            120,
-            121,
-            122,
-            123,
-            124,
-            125,
-            126,
-            127,
-            128,
-            129,
-            130
+            27,
+            28,
+            29,
+            30,
+            31
           ]
         }
       ]
     },
     {
-      "id": "honda-1997-cr125-7928fe27-service--ch10",
-      "title": "11 - Front Wheel / Suspension / Steering",
+      "id": "honda-1997-cr125-7928fe27-service--std-wheels-tyres",
+      "title": "Wheels & Tyres",
       "sourcePageStart": 132,
-      "sourcePageEnd": 158,
+      "sourcePageEnd": 187,
       "sections": [
         {
           "id": "honda-1997-cr125-7928fe27-service--ch10-overview",
-          "title": "Overview",
-          "sourcePages": [
-            132
-          ]
-        },
-        {
-          "id": "honda-1997-cr125-7928fe27-service--ch10-11-0",
-          "title": "11- 0",
+          "title": "Wheels & Tyres Overview",
           "sourcePages": [
             132,
             133,
@@ -319,18 +288,10 @@
             156,
             157
           ]
-        }
-      ]
-    },
-    {
-      "id": "honda-1997-cr125-7928fe27-service--ch11",
-      "title": "12 - Rear Wheel / Suspension",
-      "sourcePageStart": 158,
-      "sourcePageEnd": 188,
-      "sections": [
+        },
         {
           "id": "honda-1997-cr125-7928fe27-service--ch11-overview",
-          "title": "Overview",
+          "title": "Rear Wheel / Suspension",
           "sourcePages": [
             158,
             159,
@@ -367,14 +328,14 @@
       ]
     },
     {
-      "id": "honda-1997-cr125-7928fe27-service--ch12",
-      "title": "13 - Brake System",
+      "id": "honda-1997-cr125-7928fe27-service--std-brakes",
+      "title": "Brakes",
       "sourcePageStart": 188,
-      "sourcePageEnd": 204,
+      "sourcePageEnd": 202,
       "sections": [
         {
           "id": "honda-1997-cr125-7928fe27-service--ch12-overview",
-          "title": "Overview",
+          "title": "Brake System",
           "sourcePages": [
             188,
             189,
@@ -396,14 +357,14 @@
       ]
     },
     {
-      "id": "honda-1997-cr125-7928fe27-service--ch13",
-      "title": "14 - Ignition System / Alternator",
+      "id": "honda-1997-cr125-7928fe27-service--std-electrical-system",
+      "title": "Electrical System",
       "sourcePageStart": 204,
-      "sourcePageEnd": 215,
+      "sourcePageEnd": 218,
       "sections": [
         {
           "id": "honda-1997-cr125-7928fe27-service--ch13-overview",
-          "title": "Overview",
+          "title": "Ignition System / Alternat",
           "sourcePages": [
             204,
             205,
@@ -416,25 +377,10 @@
             212,
             213
           ]
-        }
-      ]
-    },
-    {
-      "id": "honda-1997-cr125-7928fe27-service--ch14",
-      "title": "15 - Wiring Diagram",
-      "sourcePageStart": 215,
-      "sourcePageEnd": 217,
-      "sections": []
-    },
-    {
-      "id": "honda-1997-cr125-7928fe27-service--ch15",
-      "title": "16 - Technical Feature",
-      "sourcePageStart": 217,
-      "sourcePageEnd": 219,
-      "sections": [
+        },
         {
           "id": "honda-1997-cr125-7928fe27-service--ch15-overview",
-          "title": "Overview",
+          "title": "Technical Feature",
           "sourcePages": [
             217,
             218
@@ -443,14 +389,14 @@
       ]
     },
     {
-      "id": "honda-1997-cr125-7928fe27-service--ch16",
-      "title": "17 - Troubleshooting",
+      "id": "honda-1997-cr125-7928fe27-service--std-troubleshooting",
+      "title": "Troubleshooting",
       "sourcePageStart": 219,
-      "sourcePageEnd": 225,
+      "sourcePageEnd": 223,
       "sections": [
         {
           "id": "honda-1997-cr125-7928fe27-service--ch16-17-troubleshooting",
-          "title": "17. Troubleshooting",
+          "title": "Troubleshooting Overview",
           "sourcePages": [
             219,
             220,
@@ -460,23 +406,46 @@
           ]
         }
       ]
-    },
-    {
-      "id": "honda-1997-cr125-7928fe27-service--ch17",
-      "title": "18 - Index",
-      "sourcePageStart": 225,
-      "sourcePageEnd": 227,
-      "sections": []
     }
   ],
   "quickReference": [
+    {
+      "label": "Maintenance",
+      "topics": [
+        {
+          "id": "honda-1997-cr125-7928fe27-service--ch02-overview",
+          "title": "Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ]
+        }
+      ]
+    },
     {
       "label": "Troubleshooting",
       "topics": [
         {
           "id": "honda-1997-cr125-7928fe27-service--ch16-17-troubleshooting",
-          "title": "17. Troubleshooting",
-          "chapter": "17 - Troubleshooting",
+          "title": "Troubleshooting Overview",
+          "chapter": "Troubleshooting",
           "sourcePages": [
             219,
             220,
@@ -489,13 +458,14 @@
     }
   ],
   "stats": {
-    "chapters": 18,
-    "sections": 17,
+    "chapters": 11,
+    "sections": 16,
     "pages": 226,
     "figures": 506,
     "tables": 55,
     "words": 32213
   },
   "generatedAt": "2026-12-01T22:15:26",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

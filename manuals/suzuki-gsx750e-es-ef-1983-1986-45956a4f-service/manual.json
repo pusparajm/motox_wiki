@@ -13,18 +13,11 @@
   },
   "chapters": [
     {
-      "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01",
-      "title": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
-      "sourcePageStart": 1,
-      "sourcePageEnd": 371,
+      "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--std-front-matter",
+      "title": "Front Matter",
+      "sourcePageStart": 2,
+      "sourcePageEnd": 4,
       "sections": [
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-service-manual",
-          "title": "Service Manual",
-          "sourcePages": [
-            1
-          ]
-        },
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-foreword",
           "title": "Foreword",
@@ -33,10 +26,18 @@
             3,
             4
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--std-general-information",
+      "title": "General Information",
+      "sourcePageStart": 5,
+      "sourcePageEnd": 166,
+      "sections": [
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-general-information",
-          "title": "General Information",
+          "title": "General Information Overview",
           "sourcePages": [
             5
           ]
@@ -44,13 +45,6 @@
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-serial-number-locations",
           "title": "Serial Number Locations",
-          "sourcePages": [
-            6
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fuel-and-oil-recommendations-fuel",
-          "title": "Fuel and Oil Recommendations Fuel",
           "sourcePages": [
             6
           ]
@@ -71,75 +65,12 @@
         },
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-special-features-tscc-twin-swirl-combustion-cham",
-          "title": "Special Features Tscc (twin Swirl Combustion Chamber)",
+          "title": "Special Features Tscc (Twin Swirl Combustion Chamber)",
           "sourcePages": [
             8,
             9,
             10,
             11
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-camshaft-drive-chain-tensioner",
-          "title": "Camshaft Drive Chain Tensioner",
-          "sourcePages": [
-            12
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-transistorized-ignition-system-with-electronic-a",
-          "title": "Transistorized Ignition System with Electronic Advance",
-          "sourcePages": [
-            13
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-anti-dive-front-fork",
-          "title": "Anti-dive Front Fork",
-          "sourcePages": [
-            14
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-anti-dive-device",
-          "title": "Anti-dive Device",
-          "sourcePages": [
-            15
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-anti-dive-system",
-          "title": "Anti-dive System",
-          "sourcePages": [
-            16
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-the-anti-dive-system-is-inactive-while-the-front",
-          "title": "The Anti-dive System Is Inactive, While the Front Brake Is Inactive",
-          "sourcePages": [
-            17
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-when-the-anti-dive-system-is-activated",
-          "title": "When the Anti-dive System Is Activated",
-          "sourcePages": [
-            17
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-what-happens-when-the-motorcycle-receives-a-jolt",
-          "title": "What Happens When the Motorcycle Receives A,jolt From the Road, While the Anti-dive Device Is Active?",
-          "sourcePages": [
-            18
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-full-floating-suspension-system",
-          "title": "Full-floating Suspension System",
-          "sourcePages": [
-            19
           ]
         },
         {
@@ -165,31 +96,42 @@
           ]
         },
         {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-ignition-system-description",
+          "title": "Ignition System Description",
+          "sourcePages": [
+            160,
+            161,
+            162
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-starter-system-description",
+          "title": "Starter System Description",
+          "sourcePages": [
+            166
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--std-specifications",
+      "title": "Specifications & Torque Data",
+      "sourcePageStart": 6,
+      "sourcePageEnd": 361,
+      "sections": [
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fuel-and-oil-recommendations-fuel",
+          "title": "Fuel and Oil Recommendations Fuel",
+          "sourcePages": [
+            6
+          ]
+        },
+        {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-specifications-dimensions-and-dry-mass",
           "title": "Specifications Dimensions and Dry Mass",
           "sourcePages": [
-            23
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-transmission",
-          "title": "Transmission",
-          "sourcePages": [
-            23
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-chassis",
-          "title": "Chassis",
-          "sourcePages": [
-            24
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-electrical",
-          "title": "Electrical",
-          "sourcePages": [
-            24
+            23,
+            305
           ]
         },
         {
@@ -197,9 +139,124 @@
           "title": "Capacities",
           "sourcePages": [
             24,
-            25
+            25,
+            305
           ]
         },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-specifications",
+          "title": "Specifications",
+          "sourcePages": [
+            133,
+            281
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-battery-specification",
+          "title": "Battery Specification",
+          "sourcePages": [
+            163
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tightening-torque-engine",
+          "title": "Tightening Torque Engine",
+          "sourcePages": [
+            261
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tightening-torque-chart",
+          "title": "Tightening Torque Chart",
+          "sourcePages": [
+            263
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-service-data-valve-guide",
+          "title": "Service Data Valve+ Guide",
+          "sourcePages": [
+            271,
+            282
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tightening-torque",
+          "title": "Tightening Torque",
+          "sourcePages": [
+            301,
+            302,
+            349,
+            350,
+            351,
+            352
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-gsx750se-b4-model",
+          "title": "GSX750SE('B4-Model)",
+          "sourcePages": [
+            303
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-view-of-gsx750se",
+          "title": "View of GSX750SE",
+          "sourcePages": [
+            304
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-servi-cl-ngin-formation-service-data-valve-guide",
+          "title": "Servi Cl Ngin Formation Service Data Valve+ Guide",
+          "sourcePages": [
+            336
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-gsx750ef-iesf-ieff-85-model",
+          "title": "GSX750EF Iesf Ieff('85-Model",
+          "sourcePages": [
+            353
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-service-data-val-ve-guide",
+          "title": "Service Data Val Ve + Guide",
+          "sourcePages": [
+            354,
+            361
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--std-special-tools",
+      "title": "Special Tools & Consumables",
+      "sourcePageStart": 264,
+      "sourcePageEnd": 270,
+      "sections": [
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-special-tools",
+          "title": "Special Tools",
+          "sourcePages": [
+            264,
+            265,
+            266,
+            267,
+            268,
+            269,
+            270
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
+      "sourcePageStart": 26,
+      "sourcePageEnd": 306,
+      "sections": [
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-periodic-maintenance-schedule",
           "title": "Periodic Maintenance Schedule",
@@ -219,69 +276,38 @@
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-maintenance-and-tune-up-procedures",
           "title": "Maintenance and Tune-up Procedures",
           "sourcePages": [
-            28
+            28,
+            306
           ]
         },
         {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-battery",
-          "title": "Battery",
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-caliper-and-disc-inspection",
+          "title": "Caliper and Disc Inspection",
           "sourcePages": [
-            28
+            208
           ]
         },
         {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-air-cleaner",
-          "title": "Air Cleaner",
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-periodic-maintenance-and-tune-up-procedubes",
+          "title": "Periodic Maintenance and Tune-up Procedubes",
           "sourcePages": [
-            29
+            306
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 30,
+      "sourcePageEnd": 362,
+      "sections": [
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-valve-clearance",
           "title": "Valve Clearance",
           "sourcePages": [
             30,
             31
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-spark-plug",
-          "title": "Spark Plug",
-          "sourcePages": [
-            32
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-carburetor",
-          "title": "Carburetor",
-          "sourcePages": [
-            33
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fuel-line",
-          "title": "Fuel Line",
-          "sourcePages": [
-            33
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-engine-oil-and-oil-filter",
-          "title": "Engine Oil and Oil Filter",
-          "sourcePages": [
-            33,
-            34
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-drive-chain",
-          "title": "Drive Chain",
-          "sourcePages": [
-            35,
-            36,
-            37,
-            38,
-            39
           ]
         },
         {
@@ -293,33 +319,11 @@
           ]
         },
         {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-steering-stem",
-          "title": "Steering Stem",
-          "sourcePages": [
-            42
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-front-fork",
-          "title": "Front Fork",
-          "sourcePages": [
-            42,
-            43
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-chassis-bolts-and-nuts",
-          "title": "Chassis Bolts and Nuts",
-          "sourcePages": [
-            44,
-            45
-          ]
-        },
-        {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-servicing-engine",
           "title": "Servicing Engine",
           "sourcePages": [
-            46
+            46,
+            308
           ]
         },
         {
@@ -346,7 +350,7 @@
         },
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-engi-ne-reinstallation",
-          "title": "ENGi NE REINSTALLATION",
+          "title": "Engine Installation",
           "sourcePages": [
             57,
             58,
@@ -394,31 +398,10 @@
           ]
         },
         {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-valve-stem-runout",
-          "title": "Valve Stem Runout",
-          "sourcePages": [
-            75
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-valve-head-radial-runout",
-          "title": "Valve Head Radial Runout",
-          "sourcePages": [
-            75
-          ]
-        },
-        {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-valve-guide-valve-stem-clearance",
-          "title": "Valve Guide-valve Stem Clearance",
+          "title": "Valve Guide-Valve Stem Clearance",
           "sourcePages": [
             75
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-valve-stem-wear",
-          "title": "Valve Stem Wear",
-          "sourcePages": [
-            76
           ]
         },
         {
@@ -449,13 +432,7 @@
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-valve-springs",
           "title": "Valve Springs",
           "sourcePages": [
-            81
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-reassembly",
-          "title": "Reassembly",
-          "sourcePages": [
+            81,
             82
           ]
         },
@@ -463,7 +440,8 @@
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-camshaft",
           "title": "Camshaft",
           "sourcePages": [
-            83
+            83,
+            308
           ]
         },
         {
@@ -489,13 +467,6 @@
           ]
         },
         {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-cam-sprocket-reassembly",
-          "title": "Cam Sprocket Reassembly",
-          "sourcePages": [
-            85
-          ]
-        },
-        {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-cam-chain-tensioner-disassembly",
           "title": "Cam Chain Tensioner Disassembly",
           "sourcePages": [
@@ -506,7 +477,7 @@
         },
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-cam-chain-20-pitch-length",
-          "title": "Cam Chain 20-PITCH Length",
+          "title": "Cam Chain 20-Pitch Length",
           "sourcePages": [
             88
           ]
@@ -541,14 +512,14 @@
         },
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-piston-cylinder-clearance",
-          "title": "Piston-cylinder Clearance",
+          "title": "Piston-Cylinder Clearance",
           "sourcePages": [
             90
           ]
         },
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-piston-ring-groove-clearance",
-          "title": "Piston Ring-groove Clearance",
+          "title": "Piston Ring-Groove Clearance",
           "sourcePages": [
             90
           ]
@@ -569,7 +540,7 @@
         },
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-connecting-rod-small-end-bore-i-d",
-          "title": "Connecting Rod Small End Bore I.d",
+          "title": "Connecting Rod Small End Bore I.D",
           "sourcePages": [
             93
           ]
@@ -583,7 +554,7 @@
         },
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-connecting-rod-crankpin-bearing-selection",
-          "title": "Connecting Rod-crankpin Bearing Selection",
+          "title": "Connecting Rod-Crankpin Bearing Selection",
           "sourcePages": [
             93,
             94,
@@ -593,7 +564,7 @@
         },
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-crankcase-crankshaft-bearing-selection",
-          "title": "Crankcase-crankshaft Bearing Selection",
+          "title": "Crankcase-Crankshaft Bearing Selection",
           "sourcePages": [
             97,
             98
@@ -611,97 +582,6 @@
           "title": "Crankshaft Runout",
           "sourcePages": [
             100
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-clutch-drive-plates-and-driven-plates",
-          "title": "Clutch Drive Plates and Driven Plates",
-          "sourcePages": [
-            100
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-clutch-spring-free-length",
-          "title": "Clutch Spring Free Length",
-          "sourcePages": [
-            101
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-clutch-bearings",
-          "title": "Clutch Bearings",
-          "sourcePages": [
-            101
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-sleeve-hub-wave-washer",
-          "title": "Sleeve Hub Wave Washer",
-          "sourcePages": [
-            101
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-starter-clutch-removal",
-          "title": "Starter Clutch Removal",
-          "sourcePages": [
-            102
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-assembly",
-          "title": "Assembly",
-          "sourcePages": [
-            102
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-trans-mission",
-          "title": "Trans Mission",
-          "sourcePages": [
-            103
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-oil-pump",
-          "title": "Oil Pump",
-          "sourcePages": [
-            104
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-mounting-2nd-drive-gear",
-          "title": "Mounting 2ND Drive Gear",
-          "sourcePages": [
-            104
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-shift-fork-groove-clearance",
-          "title": "Shift Fork-groove Clearance",
-          "sourcePages": [
-            104
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-driven-gear-reassembly",
-          "title": "Driven Gear Reassembly",
-          "sourcePages": [
-            105
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-top-driven-gear",
-          "title": "Top Driven Gear",
-          "sourcePages": [
-            106
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-3rd-driven-gear",
-          "title": "3RD Driven Gear",
-          "sourcePages": [
-            106
           ]
         },
         {
@@ -733,41 +613,6 @@
           ]
         },
         {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fuel-and-lubrication-system",
-          "title": "Fuel and Lubrication System",
-          "sourcePages": [
-            129
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fuel-system",
-          "title": "Fuel System",
-          "sourcePages": [
-            130
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fuel-cock",
-          "title": "Fuel Cock",
-          "sourcePages": [
-            131
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-carburetor-2",
-          "title": "Carburetor",
-          "sourcePages": [
-            132
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-specifications",
-          "title": "Specifications",
-          "sourcePages": [
-            133
-          ]
-        },
-        {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-diaphragm-and-piston-operation",
           "title": "Diaphragm and Piston Operation",
           "sourcePages": [
@@ -786,6 +631,894 @@
           "title": "Main System",
           "sourcePages": [
             136
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-engine-stop-switch",
+          "title": "Engine Stop Switch",
+          "sourcePages": [
+            177
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-camshaft-cylinder-head",
+          "title": "Camshaft+ Cylinder Head",
+          "sourcePages": [
+            271,
+            282,
+            336,
+            354,
+            361
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-cylinder-piston-piston-ring",
+          "title": "Cylinder+ Piston+ Piston Ring",
+          "sourcePages": [
+            272,
+            282,
+            336,
+            354,
+            361
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-con-rod-crankshaft",
+          "title": "Con Rod+ Crankshaft",
+          "sourcePages": [
+            273
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-conrod-crankshaft",
+          "title": "Conrod+ Crankshaft",
+          "sourcePages": [
+            283,
+            337,
+            355,
+            362
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-valve-spring",
+          "title": "Valve Spring",
+          "sourcePages": [
+            308,
+            309
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-crankshaft-bearing-selection",
+          "title": "Crankshaft Bearing Selection",
+          "sourcePages": [
+            310
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
+      "sourcePageStart": 33,
+      "sourcePageEnd": 362,
+      "sections": [
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-engine-oil-and-oil-filter",
+          "title": "Engine Oil and Oil Filter",
+          "sourcePages": [
+            33,
+            34
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-oil-pump",
+          "title": "Oil Pump",
+          "sourcePages": [
+            104,
+            273,
+            283,
+            337,
+            355,
+            362
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fuel-and-lubrication-system",
+          "title": "Fuel and Lubrication System",
+          "sourcePages": [
+            129
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-lubrication-system-oil-pressure",
+          "title": "Lubrication System Oil Pressure",
+          "sourcePages": [
+            151,
+            152
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-oil-jet",
+          "title": "Oil Jet",
+          "sourcePages": [
+            153
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-oil-cooler",
+          "title": "Oil Cooler",
+          "sourcePages": [
+            154
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
+      "sourcePageStart": 29,
+      "sourcePageEnd": 363,
+      "sections": [
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-air-cleaner",
+          "title": "Air Cleaner",
+          "sourcePages": [
+            29
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-carburetor",
+          "title": "Carburett",
+          "sourcePages": [
+            33,
+            132,
+            245,
+            275,
+            284,
+            338,
+            356,
+            357,
+            363
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fuel-line",
+          "title": "Fuel Line",
+          "sourcePages": [
+            33
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fuel-system",
+          "title": "Fuel System",
+          "sourcePages": [
+            130
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fuel-cock",
+          "title": "Fuel Cock",
+          "sourcePages": [
+            131
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-balancing-carburetors",
+          "title": "Balancing Carburettors",
+          "sourcePages": [
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-wattage-4",
+          "title": "*Wattage",
+          "sourcePages": [
+            358
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 12,
+      "sourcePageEnd": 363,
+      "sections": [
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-camshaft-drive-chain-tensioner",
+          "title": "Camshaft Drive Chain Tensioner",
+          "sourcePages": [
+            12
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-transmission",
+          "title": "Transmission",
+          "sourcePages": [
+            23,
+            103,
+            305
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-drive-chain",
+          "title": "Drive Chain",
+          "sourcePages": [
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-cam-sprocket-reassembly",
+          "title": "Cam Sprocket Reassembly",
+          "sourcePages": [
+            85
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-clutch-drive-plates-and-driven-plates",
+          "title": "Clutch Drive Plates and Driven Plates",
+          "sourcePages": [
+            100
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-clutch-spring-free-length",
+          "title": "Clutch Spring Free Length",
+          "sourcePages": [
+            101
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-clutch-bearings",
+          "title": "Clutch Bearings",
+          "sourcePages": [
+            101
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-starter-clutch-removal",
+          "title": "Starter Clutch Removal",
+          "sourcePages": [
+            102
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-mounting-2nd-drive-gear",
+          "title": "Mounting 2ND Drive Gear",
+          "sourcePages": [
+            104
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-shift-fork-groove-clearance",
+          "title": "Shift Fork-Groove Clearance",
+          "sourcePages": [
+            104
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-driven-gear-reassembly",
+          "title": "Driven Gear Reassembly",
+          "sourcePages": [
+            105
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-top-driven-gear",
+          "title": "Top Driven Gear",
+          "sourcePages": [
+            106
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-3rd-driven-gear",
+          "title": "3RD Driven Gear",
+          "sourcePages": [
+            106
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-transmission-drive-chain",
+          "title": "Transmission+ Drive Chain",
+          "sourcePages": [
+            274,
+            284,
+            338,
+            356,
+            363
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 24,
+      "sourcePageEnd": 321,
+      "sections": [
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-chassis",
+          "title": "Chassis",
+          "sourcePages": [
+            24,
+            181,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            262,
+            320
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-chassis-bolts-and-nuts",
+          "title": "Chassis Bolts and Nuts",
+          "sourcePages": [
+            44,
+            45
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-side-stand-check-light-switch",
+          "title": "Side Stand Check Light Switch",
+          "sourcePages": [
+            180
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fairing-gsx750es",
+          "title": "Fairing (GSX750ES)",
+          "sourcePages": [
+            182,
+            183
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fairing",
+          "title": "Fairing",
+          "sourcePages": [
+            320,
+            321
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--std-suspension",
+      "title": "Suspension",
+      "sourcePageStart": 14,
+      "sourcePageEnd": 366,
+      "sections": [
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-anti-dive-front-fork",
+          "title": "Anti-Dive Front Fork",
+          "sourcePages": [
+            14
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-anti-dive-device",
+          "title": "Anti-Dive Device",
+          "sourcePages": [
+            15
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-anti-dive-system",
+          "title": "Anti-Dive System",
+          "sourcePages": [
+            16
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-full-floating-suspension-system",
+          "title": "Full-Floating Suspension System",
+          "sourcePages": [
+            19
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-front-fork",
+          "title": "Front Fork",
+          "sourcePages": [
+            42,
+            43,
+            307
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-front-fork-removal",
+          "title": "Front Fork Removal",
+          "sourcePages": [
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-remount",
+          "title": "Remount",
+          "sourcePages": [
+            198,
+            199
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-rear-swing-arm-removal",
+          "title": "Rear Swing Arm Removal",
+          "sourcePages": [
+            229,
+            230,
+            231,
+            232
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-full-floating-suspension-removal",
+          "title": "Full Floating Suspension Removal",
+          "sourcePages": [
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-balancing-front-and-rear-suspension",
+          "title": "Balancing Front and Rear Suspension",
+          "sourcePages": [
+            240,
+            241,
+            242
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-suspension",
+          "title": "Suspension Overview",
+          "sourcePages": [
+            278,
+            287,
+            341,
+            359,
+            366
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fuel-oil",
+          "title": "Fuel+ Oil",
+          "sourcePages": [
+            278
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-new-type-front-fork",
+          "title": "New Type Front Fork",
+          "sourcePages": [
+            322,
+            323,
+            324,
+            325,
+            326,
+            327,
+            328,
+            329,
+            330
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-absorber",
+          "title": "Absorber",
+          "sourcePages": [
+            331
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--std-steering-controls",
+      "title": "Steering & Controls",
+      "sourcePageStart": 42,
+      "sourcePageEnd": 260,
+      "sections": [
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-steering-stem",
+          "title": "Steering Stem",
+          "sourcePages": [
+            42
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-ignition-switch",
+          "title": "Ignition Switch",
+          "sourcePages": [
+            177
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-steering-stem-removal-and-disassembly",
+          "title": "Steering Stem Removal and Disassembly",
+          "sourcePages": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-cable-routing",
+          "title": "Cable Routing",
+          "sourcePages": [
+            257
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-hose-and-pipe-routing",
+          "title": "Hose and Pipe Routing",
+          "sourcePages": [
+            258,
+            259,
+            260
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--std-wheels-tyres",
+      "title": "Wheels & Tyres",
+      "sourcePageStart": 75,
+      "sourcePageEnd": 367,
+      "sections": [
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-valve-stem-runout",
+          "title": "Valve Stem Runout",
+          "sourcePages": [
+            75
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-valve-head-radial-runout",
+          "title": "Valve Head Radial Runout",
+          "sourcePages": [
+            75
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-valve-stem-wear",
+          "title": "Valve Stem Wear",
+          "sourcePages": [
+            76
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-sleeve-hub-wave-washer",
+          "title": "Sleeve Hub Wave Washer",
+          "sourcePages": [
+            101
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-front-wheel-removal",
+          "title": "Front Wheel Removal",
+          "sourcePages": [
+            184,
+            185,
+            186,
+            187,
+            188
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-rear-wheel-removal",
+          "title": "Rear Wheel Removal",
+          "sourcePages": [
+            213,
+            214,
+            215,
+            216,
+            217
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-reassembly-and-remounting",
+          "title": "Reassembly and Remounting",
+          "sourcePages": [
+            218,
+            219,
+            220
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-brake-wheel",
+          "title": "Brake+ Wheel",
+          "sourcePages": [
+            277,
+            286,
+            340,
+            358,
+            365
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tire-pressure",
+          "title": "Tyre Pressure",
+          "sourcePages": [
+            279,
+            287,
+            341
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-wattage",
+          "title": "Wattage",
+          "sourcePages": [
+            279
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-gsx750eeieseiefe-b4-iviodel",
+          "title": "GSX750EEIESEIEFE('B4-Iviodel)",
+          "sourcePages": [
+            280
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fuel-oil-2",
+          "title": "Fuel+ Oil",
+          "sourcePages": [
+            287,
+            288,
+            289,
+            290,
+            341,
+            359,
+            366,
+            367
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-es-ef-model",
+          "title": "Es,Ef Model",
+          "sourcePages": [
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tire-pressure-e-06-24",
+          "title": "*Tyre Pressure (E-06,24)",
+          "sourcePages": [
+            359
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tire-pressure-the-others",
+          "title": "*Tyre Pressure (the Others)",
+          "sourcePages": [
+            359,
+            366
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-gsx750esg-86-model",
+          "title": "GSX750ESG('86-Model)",
+          "sourcePages": [
+            360
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tire-pressure-e-o6-24",
+          "title": "Tyre Pressure (E-O6, 24)",
+          "sourcePages": [
+            366
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--std-brakes",
+      "title": "Brakes",
+      "sourcePageStart": 17,
+      "sourcePageEnd": 335,
+      "sections": [
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-the-anti-dive-system-is-inactive-while-the-front",
+          "title": "The Anti-Dive System Is Inactive, While the Front Brake Is Inactive",
+          "sourcePages": [
+            17
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-when-the-anti-dive-system-is-activated",
+          "title": "When the Anti-Dive System Is Activated",
+          "sourcePages": [
+            17
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-what-happens-when-the-motorcycle-receives-a-jolt",
+          "title": "What Happens When the Motorcycle Receives a,Jolt from the Road, While the Anti-Dive Device Is Active?",
+          "sourcePages": [
+            18
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tail-brake-light",
+          "title": "Tail / Brake Light",
+          "sourcePages": [
+            176
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-turn-si-gnal-light",
+          "title": "Turn Si Gnal Light",
+          "sourcePages": [
+            176
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-front-brake-light-switch",
+          "title": "Front Brake Light Switch",
+          "sourcePages": [
+            179
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-rear-brake-light-switch",
+          "title": "Rear Brake Light Switch",
+          "sourcePages": [
+            179
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-brake-pad-replacement",
+          "title": "Brake Pad Replacement",
+          "sourcePages": [
+            206,
+            221
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-caliper-removal-and-disassembly",
+          "title": "Caliper Removal and Disassembly",
+          "sourcePages": [
+            207,
+            222,
+            223,
+            224,
+            225
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-caliper-reassembly",
+          "title": "Caliper Reassembly",
+          "sourcePages": [
+            209
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-master-cylinder-removal-and-disassembly",
+          "title": "Master Cylinder Removal and Disassembly",
+          "sourcePages": [
+            210
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-master-cylinder-inspection",
+          "title": "Master Cylinder Inspection",
+          "sourcePages": [
+            211
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-master-cylinder-reassembly",
+          "title": "Master Cylinder Reassembly",
+          "sourcePages": [
+            212
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-master-cylinder-removal",
+          "title": "Master Cylinder Removal",
+          "sourcePages": [
+            225,
+            226,
+            227,
+            228
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-clutch-master-cylinder",
+          "title": "Clutch Master Cylinder",
+          "sourcePages": [
+            332,
+            333,
+            334,
+            335
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 13,
+      "sourcePageEnd": 370,
+      "sections": [
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-transistorized-ignition-system-with-electronic-a",
+          "title": "Transistorized Ignition System with Electronic Advance",
+          "sourcePages": [
+            13
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-electrical",
+          "title": "Electrical",
+          "sourcePages": [
+            24,
+            246,
+            276,
+            285,
+            305,
+            311,
+            339,
+            364
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-battery",
+          "title": "Battery",
+          "sourcePages": [
+            28,
+            247
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-spark-plug",
+          "title": "Spark Plug",
+          "sourcePages": [
+            32,
+            306
           ]
         },
         {
@@ -810,73 +1543,8 @@
           ]
         },
         {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-balancing-carburetors",
-          "title": "Balancing Carburetors",
-          "sourcePages": [
-            138,
-            139,
-            140
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-removal",
-          "title": "Removal",
-          "sourcePages": [
-            141,
-            142
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-disassembly",
-          "title": "Disassembly",
-          "sourcePages": [
-            143,
-            144,
-            145
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-inspection",
-          "title": "Inspection",
-          "sourcePages": [
-            146
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-reassembly-2",
-          "title": "Reassembly",
-          "sourcePages": [
-            147,
-            148,
-            149,
-            150
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-lubrication-system-oil-pressure",
-          "title": "Lubrication System Oil Pressure",
-          "sourcePages": [
-            151,
-            152
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-oil-jet",
-          "title": "Oil Jet",
-          "sourcePages": [
-            153
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-oil-cooler",
-          "title": "Oil Cooler",
-          "sourcePages": [
-            154
-          ]
-        },
-        {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-electrical-system",
-          "title": "Electrical System",
+          "title": "Electrical System Overview",
           "sourcePages": [
             155
           ]
@@ -886,38 +1554,9 @@
           "title": "Charging System Discription",
           "sourcePages": [
             156,
-            157
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-inspection-2",
-          "title": "Inspection",
-          "sourcePages": [
+            157,
             158,
             159
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-ignition-system-description",
-          "title": "Ignition System Description",
-          "sourcePages": [
-            160
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-inspection-3",
-          "title": "Inspection",
-          "sourcePages": [
-            160,
-            161,
-            162
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-battery-specification",
-          "title": "Battery Specification",
-          "sourcePages": [
-            163
           ]
         },
         {
@@ -936,7 +1575,7 @@
         },
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-based-on-s-g-reading-recharging-operation",
-          "title": "Based on S.g. Reading Recharging Operation",
+          "title": "Based on S.G. Reading Recharging Operation",
           "sourcePages": [
             164
           ]
@@ -946,13 +1585,6 @@
           "title": "Service Life",
           "sourcePages": [
             165
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-starter-system-description",
-          "title": "Starter System Description",
-          "sourcePages": [
-            166
           ]
         },
         {
@@ -987,27 +1619,8 @@
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-combination-meter-and-gauges-removal",
           "title": "Combination Meter and Gauges Removal",
           "sourcePages": [
-            170
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-disassembly-2",
-          "title": "Disassembly",
-          "sourcePages": [
-            171
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-inspection-4",
-          "title": "Inspection",
-          "sourcePages": [
-            172
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-y-8-f-ff-o-b-8-w",
-          "title": "Y/8 f{ ff O B~ 8/W",
-          "sourcePages": [
+            170,
+            171,
             172
           ]
         },
@@ -1034,36 +1647,8 @@
           ]
         },
         {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tail-brake-light",
-          "title": "Tail/Brake Light",
-          "sourcePages": [
-            176
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-turn-si-gnal-light",
-          "title": "Turn Si Gnal Light",
-          "sourcePages": [
-            176
-          ]
-        },
-        {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-switches",
           "title": "Switches",
-          "sourcePages": [
-            177
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-ignition-switch",
-          "title": "Ignition Switch",
-          "sourcePages": [
-            177
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-engine-stop-switch",
-          "title": "Engine Stop Switch",
           "sourcePages": [
             177
           ]
@@ -1091,7 +1676,7 @@
         },
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-horn-passing-light-switch",
-          "title": "Horn/Passing Light Switch",
+          "title": "Horn / Passing Light Switch",
           "sourcePages": [
             178
           ]
@@ -1101,20 +1686,6 @@
           "title": "Turn Signal Light Switch",
           "sourcePages": [
             178
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-front-brake-light-switch",
-          "title": "Front Brake Light Switch",
-          "sourcePages": [
-            179
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-rear-brake-light-switch",
-          "title": "Rear Brake Light Switch",
-          "sourcePages": [
-            179
           ]
         },
         {
@@ -1132,743 +1703,12 @@
           ]
         },
         {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-side-stand-check-light-switch",
-          "title": "Side Stand Check Light Switch",
-          "sourcePages": [
-            180
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-chassis-2",
-          "title": "Chassis",
-          "sourcePages": [
-            181
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fairing-gsx750es",
-          "title": "Fairing (GSX750ES)",
-          "sourcePages": [
-            182
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-removal-2",
-          "title": "Removal",
-          "sourcePages": [
-            182,
-            183
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-front-wheel-removal",
-          "title": "Front Wheel Removal",
-          "sourcePages": [
-            184
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-disassembly-3",
-          "title": "Disassembly",
-          "sourcePages": [
-            185
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-inspection-5",
-          "title": "Inspection",
-          "sourcePages": [
-            186
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-reassembly-3",
-          "title": "Reassembly",
-          "sourcePages": [
-            187,
-            188
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-front-fork-removal",
-          "title": "Front Fork Removal",
-          "sourcePages": [
-            189,
-            190
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-disassembly-4",
-          "title": "Disassembly",
-          "sourcePages": [
-            191,
-            192,
-            193
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-inspection-6",
-          "title": "Inspection",
-          "sourcePages": [
-            194,
-            195
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-reassembly-4",
-          "title": "Reassembly",
-          "sourcePages": [
-            196,
-            197
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-remount",
-          "title": "Remount",
-          "sourcePages": [
-            198,
-            199
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-steering-stem-removal-and-disassembly",
-          "title": "Steering Stem Removal and Disassembly",
-          "sourcePages": [
-            200,
-            201,
-            202
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-reassembly-5",
-          "title": "Reassembly",
-          "sourcePages": [
-            203,
-            204,
-            205
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-brake-pad-replacement",
-          "title": "Brake Pad Replacement",
-          "sourcePages": [
-            206
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-caliper-removal-and-disassembly",
-          "title": "Caliper Removal and Disassembly",
-          "sourcePages": [
-            207
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-caliper-and-disc-inspection",
-          "title": "Caliper and Disc Inspection",
-          "sourcePages": [
-            208
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-caliper-reassembly",
-          "title": "Caliper Reassembly",
-          "sourcePages": [
-            209
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-master-cylinder-removal-and-disassembly",
-          "title": "Master Cylinder Removal and Disassembly",
-          "sourcePages": [
-            210
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-master-cylinder-inspection",
-          "title": "Master Cylinder Inspection",
-          "sourcePages": [
-            211
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-master-cylinder-reassembly",
-          "title": "Master Cylinder Reassembly",
-          "sourcePages": [
-            212
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-rear-wheel-removal",
-          "title": "Rear Wheel Removal",
-          "sourcePages": [
-            213
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-disassembly-5",
-          "title": "Disassembly",
-          "sourcePages": [
-            214,
-            215,
-            216
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-inspection-7",
-          "title": "Inspection",
-          "sourcePages": [
-            217
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-reassembly-and-remounting",
-          "title": "Reassembly and Remounting",
-          "sourcePages": [
-            218,
-            219,
-            220
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-brake-pad-replacement-2",
-          "title": "Brake Pad Replacement",
-          "sourcePages": [
-            221
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-caliper-removal-and-disassembly-2",
-          "title": "Caliper Removal and Disassembly",
-          "sourcePages": [
-            222
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-inspection-8",
-          "title": "Inspection",
-          "sourcePages": [
-            223,
-            224
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-reassembly-6",
-          "title": "Reassembly",
-          "sourcePages": [
-            225
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-master-cylinder-removal",
-          "title": "Master Cylinder Removal",
-          "sourcePages": [
-            225,
-            226
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-inspection-9",
-          "title": "Inspection",
-          "sourcePages": [
-            227
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-reassembly-7",
-          "title": "Reassembly",
-          "sourcePages": [
-            228
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-rear-swing-arm-removal",
-          "title": "Rear Swing Arm Removal",
-          "sourcePages": [
-            229,
-            230
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-inspection-10",
-          "title": "Inspection",
-          "sourcePages": [
-            231
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-reassembly-8",
-          "title": "Reassembly",
-          "sourcePages": [
-            232
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-full-floating-suspension-removal",
-          "title": "Full Floating Suspension Removal",
-          "sourcePages": [
-            233
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-disassembly-6",
-          "title": "Disassembly",
-          "sourcePages": [
-            234,
-            235
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-inspection-11",
-          "title": "Inspection",
-          "sourcePages": [
-            236
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-reassembly-9",
-          "title": "Reassembly",
-          "sourcePages": [
-            237,
-            238,
-            239
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-balancing-front-and-rear-suspension",
-          "title": "Balancing Front and Rear Suspension",
-          "sourcePages": [
-            240,
-            241
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-servicing-information",
-          "title": "Servicing Information",
-          "sourcePages": [
-            242
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-troubleshooting",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            243,
-            244
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-carburetor-3",
-          "title": "Carburetor",
-          "sourcePages": [
-            245
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-electrical-2",
-          "title": "Electrical",
-          "sourcePages": [
-            246
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-battery-2",
-          "title": "Battery",
-          "sourcePages": [
-            247
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-chassis-3",
-          "title": "Chassis",
-          "sourcePages": [
-            248,
-            249,
-            250,
-            251,
-            252,
-            253,
-            254,
-            255,
-            256
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-cable-routing",
-          "title": "Cable Routing",
-          "sourcePages": [
-            257
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-hose-and-pipe-routing",
-          "title": "Hose and Pipe Routing",
-          "sourcePages": [
-            258,
-            259,
-            260
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tightening-torque-engine",
-          "title": "Tightening Torque Engine",
-          "sourcePages": [
-            261
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-chassis-4",
-          "title": "Chassis",
-          "sourcePages": [
-            262
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tightening-torque-chart",
-          "title": "Tightening Torque Chart",
-          "sourcePages": [
-            263
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-special-tools",
-          "title": "Special Tools",
-          "sourcePages": [
-            264,
-            265,
-            266,
-            267,
-            268,
-            269,
-            270
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-service-data-valve-guide",
-          "title": "Service Data Valve+ Guide",
-          "sourcePages": [
-            271
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-camshaft-cylinder-head",
-          "title": "Camshaft+ Cylinder Head",
-          "sourcePages": [
-            271
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-cylinder-piston-piston-ring",
-          "title": "Cylinder+ Piston+ Piston Ring",
-          "sourcePages": [
-            272
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-con-rod-crankshaft",
-          "title": "Con Rod+ Crankshaft",
-          "sourcePages": [
-            273
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-oil-pump-2",
-          "title": "Oil Pump",
-          "sourcePages": [
-            273
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-transmission-drive-chain",
-          "title": "Transmission+ Drive Chain",
-          "sourcePages": [
-            274
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-carburetor-4",
-          "title": "Carburetor",
-          "sourcePages": [
-            275
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-electrical-3",
-          "title": "Electrical",
-          "sourcePages": [
-            276
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-brake-wheel",
-          "title": "Brake+ Wheel",
-          "sourcePages": [
-            277
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-suspension",
-          "title": "Suspension",
-          "sourcePages": [
-            278
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fuel-oil",
-          "title": "Fuel+ Oil",
-          "sourcePages": [
-            278
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tire-pressure",
-          "title": "Tire Pressure",
-          "sourcePages": [
-            279
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-wattage",
-          "title": "Wattage",
-          "sourcePages": [
-            279
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-gsx750eeieseiefe-b4-iviodel",
-          "title": "GSX750EEIESEIEFE('B4-IVIODEL)",
-          "sourcePages": [
-            280
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-specifications-2",
-          "title": "Specifications",
-          "sourcePages": [
-            281
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-service-data-valve-guide-2",
-          "title": "Service Data Valve + Guide",
-          "sourcePages": [
-            282
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-camshaft-cylinder-head-2",
-          "title": "Camshaft + Cylinder Head",
-          "sourcePages": [
-            282
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-cylinder-piston-piston-ring-2",
-          "title": "Cylinder + Piston + Piston Ring",
-          "sourcePages": [
-            282
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-conrod-crankshaft",
-          "title": "Conrod+ Crankshaft",
-          "sourcePages": [
-            283
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-oil-pump-3",
-          "title": "Oil Pump",
-          "sourcePages": [
-            283
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-transmission-drive-chain-2",
-          "title": "Transmission + Drive Chain",
-          "sourcePages": [
-            284
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-carburetor-5",
-          "title": "Carburetor",
-          "sourcePages": [
-            284
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-electrical-4",
-          "title": "Electrical",
-          "sourcePages": [
-            285
-          ]
-        },
-        {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-wattage-2",
           "title": "Wattage",
           "sourcePages": [
-            285
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-brake-wheel-2",
-          "title": "Brake + Wheel",
-          "sourcePages": [
-            286
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-suspension-2",
-          "title": "Suspension",
-          "sourcePages": [
-            287
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tire-pressure-2",
-          "title": "Tire Pressure",
-          "sourcePages": [
-            287
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fuel-oil-2",
-          "title": "Fuel+ Oil",
-          "sourcePages": [
-            287,
-            288,
-            289,
-            290
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-es-ef-model",
-          "title": "ES,EF model",
-          "sourcePages": [
-            291,
-            292,
-            293,
-            294,
-            295,
-            296,
-            297,
-            298,
-            299,
-            300
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tightening-torque",
-          "title": "Tightening Torque",
-          "sourcePages": [
-            301,
-            302
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-gsx750se-b4-model",
-          "title": "GSX750SE('B4-MODEL)",
-          "sourcePages": [
-            303
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-view-of-gsx750se",
-          "title": "View of GSX750SE",
-          "sourcePages": [
-            304
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-specifications-dimensions-and-dry-mass-2",
-          "title": "Specifications Dimensions and Dry Mass",
-          "sourcePages": [
-            305
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-electrical-5",
-          "title": "Electrical",
-          "sourcePages": [
-            305
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-transmission-2",
-          "title": "Transmission",
-          "sourcePages": [
-            305
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-capacities-2",
-          "title": "Capacities",
-          "sourcePages": [
-            305
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-periodic-maintenance-and-tune-up-procedubes",
-          "title": "Periodic Maintenance and Tune-up Procedubes",
-          "sourcePages": [
-            306
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-maintenance-and-tune-up-procedures-2",
-          "title": "Maintenance and Tune-up Procedures",
-          "sourcePages": [
-            306
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-spark-plug-2",
-          "title": "Spark Plug",
-          "sourcePages": [
-            306
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-front-fork-2",
-          "title": "Front Fork",
-          "sourcePages": [
-            307
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-servicing-engine-2",
-          "title": "Servicing Engine",
-          "sourcePages": [
-            308
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-camshaft-2",
-          "title": "Camshaft",
-          "sourcePages": [
-            308
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-valve-spring",
-          "title": "Valve Spring",
-          "sourcePages": [
-            308,
-            309
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-crankshaft-bearing-selection",
-          "title": "Crankshaft Bearing Selection",
-          "sourcePages": [
-            310
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-electrical-6",
-          "title": "Electrical",
-          "sourcePages": [
-            311
+            285,
+            340,
+            365
           ]
         },
         {
@@ -1887,143 +1727,22 @@
           ]
         },
         {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-chassis-5",
-          "title": "Chassis",
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-ignition-coil-inspection-method",
+          "title": "Ignition Coil Inspection Method",
           "sourcePages": [
-            320
+            368,
+            369,
+            370
           ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fairing",
-          "title": "Fairing",
-          "sourcePages": [
-            320,
-            321
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-new-type-front-fork",
-          "title": "New Type Front Fork",
-          "sourcePages": [
-            322,
-            323,
-            324,
-            325,
-            326,
-            327,
-            328,
-            329,
-            330
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-absorber",
-          "title": "Absorber",
-          "sourcePages": [
-            331
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-clutch-master-cylinder",
-          "title": "Clutch Master Cylinder",
-          "sourcePages": [
-            332,
-            333,
-            334,
-            335
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-servi-cl-ngin-formation-service-data-valve-guide",
-          "title": "SERVI Cl NGIN FORMATION SERVICE DATA VALVE+ GUIDE",
-          "sourcePages": [
-            336
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-camshaft-cylinder-head-3",
-          "title": "Camshaft + Cylinder Head",
-          "sourcePages": [
-            336
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-cylinder-piston-piston-ring-3",
-          "title": "Cylinder + Piston + Piston Ring",
-          "sourcePages": [
-            336
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-conrod-crankshaft-2",
-          "title": "Conrod + Crankshaft",
-          "sourcePages": [
-            337
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-oil-pump-4",
-          "title": "Oil Pump",
-          "sourcePages": [
-            337
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-transmission-drive-chain-3",
-          "title": "Transmission + Drive Chain",
-          "sourcePages": [
-            338
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-carburetor-6",
-          "title": "Carburetor",
-          "sourcePages": [
-            338
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-electrical-7",
-          "title": "Electrical",
-          "sourcePages": [
-            339
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-wattage-3",
-          "title": "Wattage",
-          "sourcePages": [
-            340
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-brake-wheel-3",
-          "title": "Brake + Wheel",
-          "sourcePages": [
-            340
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-suspension-3",
-          "title": "Suspension",
-          "sourcePages": [
-            341
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tire-pressure-3",
-          "title": "Tire Pressure",
-          "sourcePages": [
-            341
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fuel-oil-3",
-          "title": "Fuel + Oil",
-          "sourcePages": [
-            341
-          ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--std-wiring-diagrams",
+      "title": "Wiring Diagrams",
+      "sourcePageStart": 342,
+      "sourcePageEnd": 348,
+      "sections": [
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-cable-harness-and-hose-routing",
           "title": "Cable, Harness and Hose Routing",
@@ -2036,229 +1755,21 @@
             347,
             348
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--std-troubleshooting",
+      "title": "Troubleshooting",
+      "sourcePageStart": 243,
+      "sourcePageEnd": 244,
+      "sections": [
         {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tightening-torque-2",
-          "title": "Tightening Torque",
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-troubleshooting",
+          "title": "Troubleshooting Overview",
           "sourcePages": [
-            349,
-            350,
-            351,
-            352
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-gsx750ef-iesf-ieff-85-model",
-          "title": "GSX750EF Iesf IEFF('85-MODEL",
-          "sourcePages": [
-            353
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-service-data-val-ve-guide",
-          "title": "Service Data Val Ve + Guide",
-          "sourcePages": [
-            354
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-camshaft-cylinder-head-4",
-          "title": "Camshaft+ Cylinder Head",
-          "sourcePages": [
-            354
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-cylinder-piston-piston-ring-4",
-          "title": "Cylinder + Piston + Piston Ring",
-          "sourcePages": [
-            354
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-conrod-crankshaft-3",
-          "title": "Conrod + Crankshaft",
-          "sourcePages": [
-            355
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-oil-pump-5",
-          "title": "Oil Pump",
-          "sourcePages": [
-            355
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-transmission-drive-chain-4",
-          "title": "Transmission + Drive Chain",
-          "sourcePages": [
-            356
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-carburetor-7",
-          "title": "Carburetor",
-          "sourcePages": [
-            356,
-            357
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-wattage-4",
-          "title": "*wattage",
-          "sourcePages": [
-            358
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-brake-wheel-4",
-          "title": "Brake + Wheel",
-          "sourcePages": [
-            358
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-suspension-4",
-          "title": "Suspension",
-          "sourcePages": [
-            359
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tire-pressure-e-06-24",
-          "title": "*tire Pressure (E-06,24)",
-          "sourcePages": [
-            359
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tire-pressure-the-others",
-          "title": "*TIRE PRESSURE (The others)",
-          "sourcePages": [
-            359
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fuel-oil-4",
-          "title": "Fuel + Oil",
-          "sourcePages": [
-            359
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-gsx750esg-86-model",
-          "title": "GSX750ESG('86-MODEL)",
-          "sourcePages": [
-            360
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-service-data-val-ve-guide-2",
-          "title": "Service Data Val Ve + Guide",
-          "sourcePages": [
-            361
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-camshaft-cylinder-head-5",
-          "title": "Camshaft + Cylinder Head",
-          "sourcePages": [
-            361
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-cylinder-piston-piston-ring-5",
-          "title": "Cylinder + Piston + Piston Ring",
-          "sourcePages": [
-            361
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-conrod-crankshaft-4",
-          "title": "Conrod + Crankshaft",
-          "sourcePages": [
-            362
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-oil-pump-6",
-          "title": "Oil Pump",
-          "sourcePages": [
-            362
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-transmission-drive-chain-5",
-          "title": "Transmission + Drive Chain",
-          "sourcePages": [
-            363
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-carburetor-8",
-          "title": "Carburetor",
-          "sourcePages": [
-            363
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-electrical-8",
-          "title": "Electrical",
-          "sourcePages": [
-            364
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-wattage-5",
-          "title": "Wattage",
-          "sourcePages": [
-            365
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-brake-wheel-5",
-          "title": "Brake + Wheel",
-          "sourcePages": [
-            365
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-suspension-5",
-          "title": "Suspension",
-          "sourcePages": [
-            366
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tire-pressure-e-o6-24",
-          "title": "Tire Pressure (E-O6, 24)",
-          "sourcePages": [
-            366
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tire-pressure-the-others-2",
-          "title": "TIRE PRESSURE (The others}",
-          "sourcePages": [
-            366
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fuel-oil-5",
-          "title": "Fuel + Oil",
-          "sourcePages": [
-            366,
-            367
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-ignition-coil-inspection-method",
-          "title": "Ignition Coil Inspection Method",
-          "sourcePages": [
-            368,
-            369,
-            370
+            243,
+            244
           ]
         }
       ]
@@ -2269,43 +1780,109 @@
       "label": "Specifications",
       "topics": [
         {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fuel-and-oil-recommendations-fuel",
+          "title": "Fuel and Oil Recommendations Fuel",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            6
+          ]
+        },
+        {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-specifications-dimensions-and-dry-mass",
           "title": "Specifications Dimensions and Dry Mass",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
-            23
+            23,
+            305
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-capacities",
+          "title": "Capacities",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            24,
+            25,
+            305
           ]
         },
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-specifications",
           "title": "Specifications",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
-            133
+            133,
+            281
           ]
         },
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-battery-specification",
           "title": "Battery Specification",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             163
           ]
         },
         {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-specifications-2",
-          "title": "Specifications",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tightening-torque-engine",
+          "title": "Tightening Torque Engine",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
-            281
+            261
           ]
         },
         {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-specifications-dimensions-and-dry-mass-2",
-          "title": "Specifications Dimensions and Dry Mass",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tightening-torque-chart",
+          "title": "Tightening Torque Chart",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
-            305
+            263
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-service-data-valve-guide",
+          "title": "Service Data Valve+ Guide",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            271,
+            282
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tightening-torque",
+          "title": "Tightening Torque",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            301,
+            302,
+            349,
+            350,
+            351,
+            352
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-gsx750se-b4-model",
+          "title": "GSX750SE('B4-Model)",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            303
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-view-of-gsx750se",
+          "title": "View of GSX750SE",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            304
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-servi-cl-ngin-formation-service-data-valve-guide",
+          "title": "Servi Cl Ngin Formation Service Data Valve+ Guide",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            336
           ]
         }
       ]
@@ -2316,7 +1893,7 @@
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tightening-torque-engine",
           "title": "Tightening Torque Engine",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             261
           ]
@@ -2324,7 +1901,7 @@
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tightening-torque-chart",
           "title": "Tightening Torque Chart",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             263
           ]
@@ -2332,17 +1909,10 @@
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tightening-torque",
           "title": "Tightening Torque",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             301,
-            302
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-tightening-torque-2",
-          "title": "Tightening Torque",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
-          "sourcePages": [
+            302,
             349,
             350,
             351,
@@ -2357,7 +1927,7 @@
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fuel-and-oil-recommendations-fuel",
           "title": "Fuel and Oil Recommendations Fuel",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             6
           ]
@@ -2365,7 +1935,7 @@
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-engine-oil-and-oil-filter",
           "title": "Engine Oil and Oil Filter",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             33,
             34
@@ -2374,15 +1944,20 @@
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-oil-pump",
           "title": "Oil Pump",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
-            104
+            104,
+            273,
+            283,
+            337,
+            355,
+            362
           ]
         },
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-lubrication-system-oil-pressure",
           "title": "Lubrication System Oil Pressure",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             151,
             152
@@ -2391,7 +1966,7 @@
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-oil-jet",
           "title": "Oil Jet",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             153
           ]
@@ -2399,15 +1974,38 @@
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-oil-cooler",
           "title": "Oil Cooler",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             154
           ]
         },
         {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fuel-oil",
+          "title": "Fuel+ Oil",
+          "chapter": "Suspension",
+          "sourcePages": [
+            278
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fuel-oil-2",
+          "title": "Fuel+ Oil",
+          "chapter": "Wheels & Tyres",
+          "sourcePages": [
+            287,
+            288,
+            289,
+            290,
+            341,
+            359,
+            366,
+            367
+          ]
+        },
+        {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-oil-temp-gauge-sending-unit",
           "title": "Oil Temp. Gauge Sending Unit",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "chapter": "Electrical System",
           "sourcePages": [
             174
           ]
@@ -2415,44 +2013,19 @@
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-oil-pressure-switch",
           "title": "Oil Pressure Switch",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "chapter": "Electrical System",
           "sourcePages": [
             179
           ]
         },
         {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-oil-pump-2",
-          "title": "Oil Pump",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-ignition-coil-inspection-method",
+          "title": "Ignition Coil Inspection Method",
+          "chapter": "Electrical System",
           "sourcePages": [
-            273
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fuel-oil",
-          "title": "Fuel+ Oil",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
-          "sourcePages": [
-            278
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-oil-pump-3",
-          "title": "Oil Pump",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
-          "sourcePages": [
-            283
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fuel-oil-2",
-          "title": "Fuel+ Oil",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
-          "sourcePages": [
-            287,
-            288,
-            289,
-            290
+            368,
+            369,
+            370
           ]
         }
       ]
@@ -2463,7 +2036,7 @@
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-periodic-maintenance-schedule",
           "title": "Periodic Maintenance Schedule",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             26
           ]
@@ -2471,7 +2044,7 @@
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-periodic-maintenance-chart",
           "title": "Periodic Maintenance Chart",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             26,
             27
@@ -2480,58 +2053,56 @@
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-maintenance-and-tune-up-procedures",
           "title": "Maintenance and Tune-up Procedures",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            28
+            28,
+            306
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-caliper-and-disc-inspection",
+          "title": "Caliper and Disc Inspection",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            208
+          ]
+        },
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-periodic-maintenance-and-tune-up-procedubes",
+          "title": "Periodic Maintenance and Tune-up Procedubes",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            306
           ]
         },
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-engine-components-inspection-and-servicing-cylin",
           "title": "Engine Components Inspection and Servicing Cylinder Head",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "chapter": "Engine Mechanical",
           "sourcePages": [
             73
           ]
         },
         {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-master-cylinder-inspection",
+          "title": "Master Cylinder Inspection",
+          "chapter": "Brakes",
+          "sourcePages": [
+            211
+          ]
+        },
+        {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-fuel-level-inspection",
           "title": "Fuel Level Inspection",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "chapter": "Electrical System",
           "sourcePages": [
             138
           ]
         },
         {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-inspection",
-          "title": "Inspection",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
-          "sourcePages": [
-            146
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-inspection-2",
-          "title": "Inspection",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
-          "sourcePages": [
-            158,
-            159
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-inspection-3",
-          "title": "Inspection",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
-          "sourcePages": [
-            160,
-            161,
-            162
-          ]
-        },
-        {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-starter-motor-inspection",
           "title": "Starter Motor Inspection",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "chapter": "Electrical System",
           "sourcePages": [
             167
           ]
@@ -2539,25 +2110,19 @@
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-starter-relay-inspection",
           "title": "Starter Relay Inspection",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "chapter": "Electrical System",
           "sourcePages": [
             169
           ]
         },
         {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-inspection-4",
-          "title": "Inspection",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-ignition-coil-inspection-method",
+          "title": "Ignition Coil Inspection Method",
+          "chapter": "Electrical System",
           "sourcePages": [
-            172
-          ]
-        },
-        {
-          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-inspection-5",
-          "title": "Inspection",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
-          "sourcePages": [
-            186
+            368,
+            369,
+            370
           ]
         }
       ]
@@ -2568,7 +2133,7 @@
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-special-tools",
           "title": "Special Tools",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "chapter": "Special Tools & Consumables",
           "sourcePages": [
             264,
             265,
@@ -2582,12 +2147,31 @@
       ]
     },
     {
+      "label": "Wiring & Connectors",
+      "topics": [
+        {
+          "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-cable-harness-and-hose-routing",
+          "title": "Cable, Harness and Hose Routing",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            342,
+            343,
+            344,
+            345,
+            346,
+            347,
+            348
+          ]
+        }
+      ]
+    },
+    {
       "label": "Troubleshooting",
       "topics": [
         {
           "id": "suzuki-gsx750e-es-ef-1983-1986-45956a4f-service--ch01-troubleshooting",
-          "title": "Troubleshooting",
-          "chapter": "Suzuki -gsx750e - es - ef 1983-1986 service manual",
+          "title": "Troubleshooting Overview",
+          "chapter": "Troubleshooting",
           "sourcePages": [
             243,
             244
@@ -2597,13 +2181,14 @@
     }
   ],
   "stats": {
-    "chapters": 1,
-    "sections": 296,
+    "chapters": 17,
+    "sections": 194,
     "pages": 370,
     "figures": 882,
     "tables": 183,
     "words": 31785
   },
   "generatedAt": "2026-12-03T05:17:29",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

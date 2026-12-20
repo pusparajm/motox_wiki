@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--front-matter",
+      "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 5,
-      "sourcePageEnd": 31,
+      "sourcePageEnd": 30,
       "sections": [
         {
           "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--ch00-front-matter",
-          "title": "Front Matter",
+          "title": "Front Matter Overview",
           "sourcePages": [
             5
           ]
@@ -59,14 +59,14 @@
       ]
     },
     {
-      "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--ch01",
-      "title": "Maintenance",
-      "sourcePageStart": 31,
-      "sourcePageEnd": 79,
+      "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
+      "sourcePageStart": 33,
+      "sourcePageEnd": 78,
       "sections": [
         {
           "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--ch01-overview",
-          "title": "Overview",
+          "title": "Maintenance",
           "sourcePages": [
             33,
             34,
@@ -119,14 +119,14 @@
       ]
     },
     {
-      "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--ch02",
-      "title": "Engine / Cooling / Exhaust",
-      "sourcePageStart": 79,
-      "sourcePageEnd": 175,
+      "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--std-cooling-system",
+      "title": "Cooling System",
+      "sourcePageStart": 82,
+      "sourcePageEnd": 174,
       "sections": [
         {
           "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--ch02-overview",
-          "title": "Overview",
+          "title": "Engine / Cooling / Exhaust",
           "sourcePages": [
             82,
             83,
@@ -226,14 +226,14 @@
       ]
     },
     {
-      "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--ch03",
-      "title": "Fuel Delivery / EFI",
-      "sourcePageStart": 175,
-      "sourcePageEnd": 227,
+      "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
+      "sourcePageStart": 177,
+      "sourcePageEnd": 226,
       "sections": [
         {
           "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--ch03-overview",
-          "title": "Overview",
+          "title": "Fuel Delivery / EFI",
           "sourcePages": [
             177,
             178,
@@ -290,14 +290,14 @@
       ]
     },
     {
-      "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--ch04",
-      "title": "Clutch / Primary / Shift",
-      "sourcePageStart": 227,
-      "sourcePageEnd": 253,
+      "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 228,
+      "sourcePageEnd": 296,
       "sections": [
         {
           "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--ch04-overview",
-          "title": "Overview",
+          "title": "Clutch / Primary / Shift",
           "sourcePages": [
             228,
             229,
@@ -325,18 +325,10 @@
             251,
             252
           ]
-        }
-      ]
-    },
-    {
-      "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--ch05",
-      "title": "Transmission / Crankshaft",
-      "sourcePageStart": 253,
-      "sourcePageEnd": 297,
-      "sections": [
+        },
         {
           "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--ch05-overview",
-          "title": "Overview",
+          "title": "Transmission / Crankshaft",
           "sourcePages": [
             255,
             256,
@@ -385,14 +377,14 @@
       ]
     },
     {
-      "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--ch06",
-      "title": "Frame / Body",
-      "sourcePageStart": 297,
-      "sourcePageEnd": 313,
+      "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 298,
+      "sourcePageEnd": 312,
       "sections": [
         {
           "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--ch06-overview",
-          "title": "Overview",
+          "title": "Frame / Body",
           "sourcePages": [
             298,
             299,
@@ -414,14 +406,14 @@
       ]
     },
     {
-      "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--ch07",
-      "title": "Steering / Suspension",
-      "sourcePageStart": 313,
-      "sourcePageEnd": 385,
+      "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--std-suspension",
+      "title": "Suspension",
+      "sourcePageStart": 315,
+      "sourcePageEnd": 384,
       "sections": [
         {
           "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--ch07-overview",
-          "title": "Overview",
+          "title": "Steering / Suspension",
           "sourcePages": [
             315,
             316,
@@ -498,14 +490,14 @@
       ]
     },
     {
-      "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--ch08",
+      "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--std-brakes",
       "title": "Brakes",
-      "sourcePageStart": 385,
-      "sourcePageEnd": 425,
+      "sourcePageStart": 387,
+      "sourcePageEnd": 424,
       "sections": [
         {
           "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--ch08-overview",
-          "title": "Overview",
+          "title": "Brakes Overview",
           "sourcePages": [
             387,
             388,
@@ -550,14 +542,14 @@
       ]
     },
     {
-      "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--ch09",
-      "title": "Electrical",
-      "sourcePageStart": 425,
-      "sourcePageEnd": 486,
+      "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 428,
+      "sourcePageEnd": 485,
       "sections": [
         {
           "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--ch09-overview",
-          "title": "Overview",
+          "title": "Electrical System Overview",
           "sourcePages": [
             428,
             429,
@@ -628,14 +620,14 @@
       ]
     },
     {
-      "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--ch10",
+      "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--std-wiring-diagrams",
       "title": "Wiring Diagrams",
-      "sourcePageStart": 486,
-      "sourcePageEnd": 509,
+      "sourcePageStart": 488,
+      "sourcePageEnd": 507,
       "sections": [
         {
           "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--ch10-overview",
-          "title": "Overview",
+          "title": "Wiring Diagrams Overview",
           "sourcePages": [
             488
           ]
@@ -664,9 +656,103 @@
       ]
     }
   ],
-  "quickReference": [],
+  "quickReference": [
+    {
+      "label": "Maintenance",
+      "topics": [
+        {
+          "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--ch01-overview",
+          "title": "Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Wiring & Connectors",
+      "topics": [
+        {
+          "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--ch10-overview",
+          "title": "Wiring Diagrams Overview",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            488
+          ]
+        },
+        {
+          "id": "indian-motorcycle-2015-2017-scout-scout-sixty-59343e34-service--ch10-engine-throttle-control",
+          "title": "Engine Throttle Control·",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            488,
+            489,
+            491,
+            493,
+            495,
+            497,
+            499,
+            500,
+            501,
+            502,
+            503,
+            504,
+            505,
+            506,
+            507
+          ]
+        }
+      ]
+    }
+  ],
   "stats": {
-    "chapters": 11,
+    "chapters": 10,
     "sections": 14,
     "pages": 508,
     "figures": 972,
@@ -674,5 +760,6 @@
     "words": 63837
   },
   "generatedAt": "2026-12-02T23:22:13",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

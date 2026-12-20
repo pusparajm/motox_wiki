@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--front-matter",
+      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
-      "sourcePageEnd": 629,
+      "sourcePageEnd": 628,
       "sections": [
         {
           "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch00-front-matter",
-          "title": "Front Matter",
+          "title": "Front Matter Overview",
           "sourcePages": [
             4,
             5,
@@ -52,7 +52,9 @@
             31,
             32,
             33,
-            34
+            34,
+            627,
+            628
           ]
         },
         {
@@ -85,13 +87,6 @@
             59,
             60,
             61
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch00-lubrication-maintenance",
-          "title": "Lubrication, Maintenance",
-          "sourcePages": [
-            62
           ]
         },
         {
@@ -265,7 +260,18 @@
             225,
             226,
             227,
-            228
+            228,
+            556,
+            557,
+            558,
+            559,
+            560,
+            561,
+            562,
+            563,
+            564,
+            565,
+            566
           ]
         },
         {
@@ -304,14 +310,8 @@
             260,
             261,
             262,
-            263
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch00-fuel-exhaust-and",
-          "title": "Fuel, Exhaust and",
-          "sourcePages": [
-            264
+            263,
+            567
           ]
         },
         {
@@ -429,12 +429,21 @@
             377,
             378,
             379,
-            380
+            380,
+            577,
+            578,
+            579,
+            581,
+            582,
+            583,
+            584,
+            585,
+            586
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch00-wheels-hubs-and-tires",
-          "title": "Wheels, Hubs and Tires",
+          "title": "Wheels, Hubs and Tyres",
           "sourcePages": [
             381,
             382,
@@ -463,20 +472,7 @@
             407,
             408,
             409,
-            410
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch00-front-suspension-and-steering",
-          "title": "Front Suspension and Steering",
-          "sourcePages": [
-            411
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch00-telescopic-fork",
-          "title": "(telescopic Fork)",
-          "sourcePages": [
+            410,
             411,
             412,
             413,
@@ -498,20 +494,7 @@
             430,
             431,
             432,
-            433
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch00-front-suspension-and-steering-2",
-          "title": "Front Suspension and Steering",
-          "sourcePages": [
-            434
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch00-springer-fork",
-          "title": "(springer Fork)",
-          "sourcePages": [
+            433,
             434,
             435,
             436,
@@ -610,21 +593,20 @@
             528,
             529,
             531,
-            532
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch00-supplement",
-          "title": "Supplement",
-          "sourcePages": [
-            533
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch00-2004-2005-model-service-information",
-          "title": "2004-2005 Model Service Information",
-          "sourcePages": [
-            533
+            532,
+            533,
+            597,
+            598,
+            599,
+            600,
+            601,
+            602,
+            603,
+            604,
+            605,
+            606,
+            607,
+            608
           ]
         },
         {
@@ -662,30 +644,6 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch00-clutch-and-primary-drive-2",
-          "title": "Clutch and Primary Drive",
-          "sourcePages": [
-            556,
-            557,
-            558,
-            559,
-            560,
-            561,
-            562,
-            563,
-            564,
-            565,
-            566
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch00-transmission-2",
-          "title": "Transmission",
-          "sourcePages": [
-            567
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch00-fuel-exhaust-and-emission-control-systems",
           "title": "Fuel, Exhaust and Emission Control Systems",
           "sourcePages": [
@@ -699,75 +657,16 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch00-electrical-system-2",
-          "title": "Electrical System",
-          "sourcePages": [
-            577,
-            578,
-            579,
-            581,
-            582,
-            583,
-            584,
-            585,
-            586
-          ]
-        },
-        {
           "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch00-wheel-hubs-and-tires",
-          "title": "Wheel, Hubs and Tires",
+          "title": "Wheel, Hubs and Tyres",
           "sourcePages": [
             587,
             588,
             589,
             592,
-            593
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch00-front-suspension-and-steering-3",
-          "title": "Front Suspension and Steering",
-          "sourcePages": [
-            594
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch00-telescopic-fork-2",
-          "title": "(telescopic Fork)",
-          "sourcePages": [
-            594
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch00-front-suspension-and-steering-4",
-          "title": "Front Suspension and Steering",
-          "sourcePages": [
+            593,
+            594,
             596
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch00-springer-fork-2",
-          "title": "(springer Fork)",
-          "sourcePages": [
-            596
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch00-rear-suspension-2",
-          "title": "Rear Suspension",
-          "sourcePages": [
-            597,
-            598,
-            599,
-            600,
-            601,
-            602,
-            603,
-            604,
-            605,
-            606,
-            607,
-            608
           ]
         },
         {
@@ -793,81 +692,35 @@
             625,
             626
           ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch00-service-manual",
-          "title": "Service Manual",
-          "sourcePages": [
-            627,
-            628
-          ]
         }
       ]
     },
     {
-      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch01",
-      "title": "IX. Quick Reference Data",
-      "sourcePageStart": 629,
-      "sourcePageEnd": 35,
-      "sections": []
-    },
-    {
-      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch02",
-      "title": "02. Troubleshooting",
-      "sourcePageStart": 35,
-      "sourcePageEnd": 62,
+      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--std-general-information",
+      "title": "General Information",
+      "sourcePageStart": 533,
+      "sourcePageEnd": 535,
       "sections": [
         {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch02-overview",
-          "title": "Overview",
+          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch15-2004-2005-model-service-information",
+          "title": "General Information Overview",
           "sourcePages": [
-            35
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch02-troubleshooting",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            35,
-            36,
-            37,
-            38,
-            39,
-            40,
-            41,
-            42,
-            43,
-            44,
-            45,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            53,
-            54,
-            55,
-            56,
-            57,
-            58,
-            59,
-            60,
-            61
+            533,
+            534,
+            535
           ]
         }
       ]
     },
     {
-      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch03",
-      "title": "03. Lubrication, Maintenance & Tune-up",
+      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
       "sourcePageStart": 62,
-      "sourcePageEnd": 94,
+      "sourcePageEnd": 555,
       "sections": [
         {
           "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch03-overview",
-          "title": "Overview",
+          "title": "Maintenance & Periodic Checks Overview",
           "sourcePages": [
             62
           ]
@@ -909,18 +762,44 @@
             92,
             93
           ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch15-lubrication-maintenance-and-tune-up",
+          "title": "Lubrication, Maintenance and Tune-up",
+          "sourcePages": [
+            536,
+            537,
+            538,
+            539,
+            540,
+            541,
+            542,
+            543,
+            544,
+            545,
+            546,
+            547,
+            548,
+            549,
+            550,
+            551,
+            552,
+            553,
+            554,
+            555
+          ]
         }
       ]
     },
     {
-      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch04",
-      "title": "04. Engine",
+      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
       "sourcePageStart": 94,
-      "sourcePageEnd": 203,
+      "sourcePageEnd": 202,
       "sections": [
         {
           "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch04-overview",
-          "title": "Overview",
+          "title": "Engine",
           "sourcePages": [
             94,
             95,
@@ -1036,124 +915,21 @@
       ]
     },
     {
-      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch05",
-      "title": "05. Clutch & Primary Drive",
-      "sourcePageStart": 203,
-      "sourcePageEnd": 229,
-      "sections": [
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch05-overview",
-          "title": "Overview",
-          "sourcePages": [
-            203
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch05-clutch-and-primary-drive",
-          "title": "Clutch and Primary Drive",
-          "sourcePages": [
-            203,
-            204,
-            205,
-            206,
-            207,
-            208,
-            209,
-            210,
-            211,
-            212,
-            213,
-            214,
-            215,
-            216,
-            217,
-            218,
-            219,
-            220,
-            221,
-            222,
-            223,
-            224,
-            225,
-            226,
-            227,
-            228
-          ]
-        }
-      ]
-    },
-    {
-      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch06",
-      "title": "06. Transmission",
-      "sourcePageStart": 229,
-      "sourcePageEnd": 264,
-      "sections": [
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch06-overview",
-          "title": "Overview",
-          "sourcePages": [
-            229
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch06-transmission",
-          "title": "Transmission",
-          "sourcePages": [
-            229,
-            230,
-            231,
-            232,
-            233,
-            234,
-            235,
-            236,
-            237,
-            238,
-            239,
-            240,
-            241,
-            242,
-            243,
-            244,
-            245,
-            246,
-            247,
-            248,
-            249,
-            250,
-            251,
-            252,
-            253,
-            254,
-            255,
-            256,
-            257,
-            258,
-            259,
-            260,
-            261,
-            262,
-            263
-          ]
-        }
-      ]
-    },
-    {
-      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch07",
-      "title": "07. Fuel, Exhaust & Emission Control Systems",
+      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
       "sourcePageStart": 264,
-      "sourcePageEnd": 318,
+      "sourcePageEnd": 576,
       "sections": [
         {
           "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch07-overview",
-          "title": "Overview",
+          "title": "Fuel, Air & Exhaust Overview",
           "sourcePages": [
             264
           ]
         },
         {
           "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch07-fuel-exhaust-and",
-          "title": "Fuel, Exhaust and",
+          "title": "Fuel, Exhaust",
           "sourcePages": [
             264,
             265,
@@ -1210,25 +986,386 @@
             316,
             317
           ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch15-fuel-exhaust-and-emission-control-systems",
+          "title": "Fuel, Exhaust and Emission Control Systems",
+          "sourcePages": [
+            569,
+            570,
+            571,
+            572,
+            573,
+            574,
+            575,
+            576
+          ]
         }
       ]
     },
     {
-      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch08",
-      "title": "08. Electrical System",
-      "sourcePageStart": 318,
-      "sourcePageEnd": 381,
+      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 203,
+      "sourcePageEnd": 568,
       "sections": [
         {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch08-overview",
-          "title": "Overview",
+          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch05-overview",
+          "title": "Transmission, Clutch & Final Drive Overview",
           "sourcePages": [
-            318
+            203
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch08-electrical-system",
-          "title": "Electrical System",
+          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch05-clutch-and-primary-drive",
+          "title": "Clutch and Primary Drive",
+          "sourcePages": [
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219,
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            556,
+            557,
+            558,
+            559,
+            560,
+            561,
+            562,
+            563,
+            564,
+            565,
+            566
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch06-transmission",
+          "title": "Transmission",
+          "sourcePages": [
+            229,
+            230,
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            567,
+            568
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 522,
+      "sourcePageEnd": 532,
+      "sections": [
+        {
+          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch14-overview",
+          "title": "Body",
+          "sourcePages": [
+            522,
+            523,
+            524,
+            525,
+            526,
+            527,
+            528,
+            529,
+            530,
+            531,
+            532
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--std-suspension",
+      "title": "Suspension",
+      "sourcePageStart": 411,
+      "sourcePageEnd": 603,
+      "sections": [
+        {
+          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch10-overview",
+          "title": "Suspension Overview",
+          "sourcePages": [
+            411
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch10-front-suspension-and-steering",
+          "title": "Front Suspension and Steering",
+          "sourcePages": [
+            411,
+            412,
+            413,
+            414,
+            415,
+            416,
+            417,
+            418,
+            419,
+            420,
+            421,
+            422,
+            423,
+            424,
+            425,
+            426,
+            427,
+            428,
+            429,
+            430,
+            431,
+            432,
+            433,
+            434,
+            435,
+            436,
+            437,
+            438,
+            439,
+            440,
+            441,
+            442,
+            443,
+            444,
+            445,
+            446,
+            447,
+            448,
+            449,
+            450,
+            451,
+            452,
+            453,
+            454,
+            455,
+            456,
+            457,
+            458,
+            459,
+            460,
+            461,
+            462,
+            463,
+            464,
+            465,
+            466,
+            467,
+            468,
+            594,
+            595,
+            596
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch12-rear-suspension",
+          "title": "Rear Suspension",
+          "sourcePages": [
+            468,
+            469,
+            470,
+            471,
+            472,
+            473,
+            474,
+            475,
+            597,
+            598,
+            599,
+            600,
+            601,
+            602,
+            603
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--std-wheels-tyres",
+      "title": "Wheels & Tyres",
+      "sourcePageStart": 381,
+      "sourcePageEnd": 593,
+      "sections": [
+        {
+          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch09-overview",
+          "title": "Wheels & Tyres Overview",
+          "sourcePages": [
+            381
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch09-wheels-hubs-and-tires",
+          "title": "Wheels, Hubs and Tyres",
+          "sourcePages": [
+            381,
+            382,
+            383,
+            384,
+            385,
+            386,
+            387,
+            388,
+            389,
+            390,
+            391,
+            392,
+            393,
+            394,
+            395,
+            396,
+            397,
+            398,
+            399,
+            400,
+            401,
+            402,
+            403,
+            404,
+            405,
+            406,
+            407,
+            408,
+            409,
+            410
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch15-wheel-hubs-and-tires",
+          "title": "Wheel, Hubs and Tyres",
+          "sourcePages": [
+            587,
+            588,
+            589,
+            590,
+            591,
+            592,
+            593
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--std-brakes",
+      "title": "Brakes",
+      "sourcePageStart": 476,
+      "sourcePageEnd": 521,
+      "sections": [
+        {
+          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch13-overview",
+          "title": "Brakes Overview",
+          "sourcePages": [
+            476,
+            477,
+            478,
+            479,
+            480,
+            481,
+            482,
+            483,
+            484,
+            485,
+            486,
+            487,
+            488,
+            489,
+            490,
+            491,
+            492,
+            493,
+            494,
+            495,
+            496,
+            497,
+            498,
+            499,
+            500,
+            501,
+            502,
+            503,
+            504,
+            505,
+            506,
+            507,
+            508,
+            509,
+            510,
+            511,
+            512,
+            513,
+            514,
+            515,
+            516,
+            517,
+            518,
+            519,
+            520,
+            521
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 318,
+      "sourcePageEnd": 586,
+      "sections": [
+        {
+          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch08-overview",
+          "title": "Electrical System Overview",
           "sourcePages": [
             318,
             319,
@@ -1292,372 +1429,7 @@
             377,
             378,
             379,
-            380
-          ]
-        }
-      ]
-    },
-    {
-      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch09",
-      "title": "09. Wheels, Hubs & Tires",
-      "sourcePageStart": 381,
-      "sourcePageEnd": 411,
-      "sections": [
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch09-overview",
-          "title": "Overview",
-          "sourcePages": [
-            381
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch09-wheels-hubs-and-tires",
-          "title": "Wheels, Hubs and Tires",
-          "sourcePages": [
-            381,
-            382,
-            383,
-            384,
-            385,
-            386,
-            387,
-            388,
-            389,
-            390,
-            391,
-            392,
-            393,
-            394,
-            395,
-            396,
-            397,
-            398,
-            399,
-            400,
-            401,
-            402,
-            403,
-            404,
-            405,
-            406,
-            407,
-            408,
-            409,
-            410
-          ]
-        }
-      ]
-    },
-    {
-      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch10",
-      "title": "10. Front Suspension & Steering (Telescopic Fork)",
-      "sourcePageStart": 411,
-      "sourcePageEnd": 434,
-      "sections": [
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch10-overview",
-          "title": "Overview",
-          "sourcePages": [
-            411
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch10-front-suspension-and-steering",
-          "title": "Front Suspension and Steering",
-          "sourcePages": [
-            411,
-            412,
-            413,
-            414,
-            415,
-            416,
-            417,
-            418,
-            419,
-            420,
-            421,
-            422,
-            423,
-            424,
-            425,
-            426,
-            427,
-            428,
-            429,
-            430,
-            431,
-            432,
-            433
-          ]
-        }
-      ]
-    },
-    {
-      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch11",
-      "title": "11. Front Suspension & Steering (Springer Fork)",
-      "sourcePageStart": 434,
-      "sourcePageEnd": 468,
-      "sections": [
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch11-overview",
-          "title": "Overview",
-          "sourcePages": [
-            434
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch11-front-suspension-and-steering",
-          "title": "Front Suspension and Steering",
-          "sourcePages": [
-            434,
-            435,
-            436,
-            437,
-            438,
-            439,
-            440,
-            441,
-            442,
-            443,
-            444,
-            445,
-            446,
-            447,
-            448,
-            449,
-            450,
-            451,
-            452,
-            453,
-            454,
-            455,
-            456,
-            457,
-            458,
-            459,
-            460,
-            461,
-            462,
-            463,
-            464,
-            465,
-            466,
-            467
-          ]
-        }
-      ]
-    },
-    {
-      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch12",
-      "title": "12. Rear Suspension",
-      "sourcePageStart": 468,
-      "sourcePageEnd": 476,
-      "sections": [
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch12-overview",
-          "title": "Overview",
-          "sourcePages": [
-            468
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch12-rear-suspension",
-          "title": "Rear Suspension",
-          "sourcePages": [
-            468,
-            469,
-            470,
-            471,
-            472,
-            473,
-            474,
-            475
-          ]
-        }
-      ]
-    },
-    {
-      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch13",
-      "title": "13. Brakes",
-      "sourcePageStart": 476,
-      "sourcePageEnd": 522,
-      "sections": [
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch13-overview",
-          "title": "Overview",
-          "sourcePages": [
-            476,
-            477,
-            478,
-            479,
-            480,
-            481,
-            482,
-            483,
-            484,
-            485,
-            486,
-            487,
-            488,
-            489,
-            490,
-            491,
-            492,
-            493,
-            494,
-            495,
-            496,
-            497,
-            498,
-            499,
-            500,
-            501,
-            502,
-            503,
-            504,
-            505,
-            506,
-            507,
-            508,
-            509,
-            510,
-            511,
-            512,
-            513,
-            514,
-            515,
-            516,
-            517,
-            518,
-            519,
-            520,
-            521
-          ]
-        }
-      ]
-    },
-    {
-      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch14",
-      "title": "14. Body",
-      "sourcePageStart": 522,
-      "sourcePageEnd": 533,
-      "sections": [
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch14-overview",
-          "title": "Overview",
-          "sourcePages": [
-            522,
-            523,
-            524,
-            525,
-            526,
-            527,
-            528,
-            529,
-            530,
-            531,
-            532
-          ]
-        }
-      ]
-    },
-    {
-      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch15",
-      "title": "15. Supplement",
-      "sourcePageStart": 533,
-      "sourcePageEnd": 604,
-      "sections": [
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch15-supplement",
-          "title": "Supplement",
-          "sourcePages": [
-            533
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch15-2004-2005-model-service-information",
-          "title": "2004-2005 Model Service Information",
-          "sourcePages": [
-            533
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch15-general-information",
-          "title": "General Information",
-          "sourcePages": [
-            534,
-            535
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch15-lubrication-maintenance-and-tune-up",
-          "title": "Lubrication, Maintenance and Tune-up",
-          "sourcePages": [
-            536,
-            537,
-            538,
-            539,
-            540,
-            541,
-            542,
-            543,
-            544,
-            545,
-            546,
-            547,
-            548,
-            549,
-            550,
-            551,
-            552,
-            553,
-            554,
-            555
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch15-clutch-and-primary-drive",
-          "title": "Clutch and Primary Drive",
-          "sourcePages": [
-            556,
-            557,
-            558,
-            559,
-            560,
-            561,
-            562,
-            563,
-            564,
-            565,
-            566
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch15-transmission",
-          "title": "Transmission",
-          "sourcePages": [
-            567,
-            568
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch15-fuel-exhaust-and-emission-control-systems",
-          "title": "Fuel, Exhaust and Emission Control Systems",
-          "sourcePages": [
-            569,
-            570,
-            571,
-            572,
-            573,
-            574,
-            575,
-            576
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch15-electrical-system",
-          "title": "Electrical System",
-          "sourcePages": [
+            380,
             577,
             578,
             579,
@@ -1669,85 +1441,18 @@
             585,
             586
           ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch15-wheel-hubs-and-tires",
-          "title": "Wheel, Hubs and Tires",
-          "sourcePages": [
-            587,
-            588,
-            589,
-            590,
-            591,
-            592,
-            593
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch15-front-suspension-and-steering",
-          "title": "Front Suspension and Steering",
-          "sourcePages": [
-            594,
-            595
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch15-springer-fork",
-          "title": "(springer Fork)",
-          "sourcePages": [
-            596
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch15-rear-suspension",
-          "title": "Rear Suspension",
-          "sourcePages": [
-            597,
-            598,
-            599,
-            600,
-            601,
-            602,
-            603
-          ]
         }
       ]
     },
     {
-      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch16",
-      "title": "16. Index",
-      "sourcePageStart": 604,
-      "sourcePageEnd": 609,
-      "sections": [
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch16-overview",
-          "title": "Overview",
-          "sourcePages": [
-            604,
-            605,
-            606,
-            607,
-            608
-          ]
-        }
-      ]
-    },
-    {
-      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch17",
-      "title": "17. Wiring Diagrams",
+      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--std-wiring-diagrams",
+      "title": "Wiring Diagrams",
       "sourcePageStart": 609,
-      "sourcePageEnd": 632,
+      "sourcePageEnd": 631,
       "sections": [
         {
           "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch17-overview",
-          "title": "Overview",
-          "sourcePages": [
-            609
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch17-wiring-diagrams",
-          "title": "Wiring Diagrams",
+          "title": "Wiring Diagrams Overview",
           "sourcePages": [
             609,
             610,
@@ -1766,13 +1471,7 @@
             623,
             624,
             625,
-            626
-          ]
-        },
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch17-service-manual",
-          "title": "Service Manual",
-          "sourcePages": [
+            626,
             627,
             628
           ]
@@ -1787,20 +1486,72 @@
           ]
         }
       ]
+    },
+    {
+      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--std-troubleshooting",
+      "title": "Troubleshooting",
+      "sourcePageStart": 35,
+      "sourcePageEnd": 61,
+      "sections": [
+        {
+          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch02-overview",
+          "title": "Troubleshooting Overview",
+          "sourcePages": [
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--std-appendix-index",
+      "title": "Appendix & Index",
+      "sourcePageStart": 604,
+      "sourcePageEnd": 608,
+      "sections": [
+        {
+          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch16-overview",
+          "title": "Index",
+          "sourcePages": [
+            604,
+            605,
+            606,
+            607,
+            608
+          ]
+        }
+      ]
     }
   ],
   "quickReference": [
     {
       "label": "Maintenance",
       "topics": [
-        {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch00-lubrication-maintenance",
-          "title": "Lubrication, Maintenance",
-          "chapter": "Front Matter",
-          "sourcePages": [
-            62
-          ]
-        },
         {
           "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch00-lubrication-maintenance-and-tune-up",
           "title": "Lubrication, Maintenance and Tune-up",
@@ -1829,9 +1580,17 @@
           ]
         },
         {
+          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch03-overview",
+          "title": "Maintenance & Periodic Checks Overview",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            62
+          ]
+        },
+        {
           "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch03-lubrication-maintenance",
           "title": "Lubrication, Maintenance",
-          "chapter": "03. Lubrication, Maintenance & Tune-up",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             62,
             63,
@@ -1870,7 +1629,7 @@
         {
           "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch15-lubrication-maintenance-and-tune-up",
           "title": "Lubrication, Maintenance and Tune-up",
-          "chapter": "15. Supplement",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             536,
             537,
@@ -1925,9 +1684,9 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch17-wiring-diagrams",
-          "title": "Wiring Diagrams",
-          "chapter": "17. Wiring Diagrams",
+          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch17-overview",
+          "title": "Wiring Diagrams Overview",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
             609,
             610,
@@ -1946,7 +1705,19 @@
             623,
             624,
             625,
-            626
+            626,
+            627,
+            628
+          ]
+        },
+        {
+          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch17-quick-reference-data",
+          "title": "Quick Reference Data",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            629,
+            630,
+            631
           ]
         }
       ]
@@ -1988,9 +1759,9 @@
           ]
         },
         {
-          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch02-troubleshooting",
-          "title": "Troubleshooting",
-          "chapter": "02. Troubleshooting",
+          "id": "harley-davidson-harley-davidson-softail-00-05-8da1fbc7-service--ch02-overview",
+          "title": "Troubleshooting Overview",
+          "chapter": "Troubleshooting",
           "sourcePages": [
             35,
             36,
@@ -2025,13 +1796,14 @@
     }
   ],
   "stats": {
-    "chapters": 18,
-    "sections": 71,
+    "chapters": 14,
+    "sections": 38,
     "pages": 631,
     "figures": 1642,
     "tables": 84,
     "words": 173258
   },
   "generatedAt": "2026-12-02T06:22:29",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

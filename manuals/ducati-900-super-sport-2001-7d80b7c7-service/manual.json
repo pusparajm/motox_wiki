@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "ducati-900-super-sport-2001-7d80b7c7-service--ch01",
-      "title": "Ducati_900_SS_2001_Service_Manual",
+      "id": "ducati-900-super-sport-2001-7d80b7c7-service--std-front-matter",
+      "title": "Front Matter",
       "sourcePageStart": 1,
-      "sourcePageEnd": 259,
+      "sourcePageEnd": 258,
       "sections": [
         {
           "id": "ducati-900-super-sport-2001-7d80b7c7-service--ch01-ducatisupersport",
-          "title": "Ducatisupersport",
+          "title": "Front Matter Overview",
           "sourcePages": [
             1,
             2,
@@ -53,21 +53,21 @@
         },
         {
           "id": "ducati-900-super-sport-2001-7d80b7c7-service--ch01-4-lock-1",
-          "title": "4. Lock 1",
+          "title": "Lock 1",
           "sourcePages": [
             28
           ]
         },
         {
           "id": "ducati-900-super-sport-2001-7d80b7c7-service--ch01-2-lock-2",
-          "title": "2 Lock 2",
+          "title": "Lock 2",
           "sourcePages": [
             28
           ]
         },
         {
           "id": "ducati-900-super-sport-2001-7d80b7c7-service--ch01-8-lock-3",
-          "title": "8. Lock 3",
+          "title": "Lock 3",
           "sourcePages": [
             28,
             29,
@@ -173,13 +173,7 @@
             129,
             130,
             131,
-            132
-          ]
-        },
-        {
-          "id": "ducati-900-super-sport-2001-7d80b7c7-service--ch01-engine",
-          "title": "| Engine |",
-          "sourcePages": [
+            132,
             133,
             134,
             135,
@@ -268,13 +262,7 @@
             218,
             219,
             220,
-            221
-          ]
-        },
-        {
-          "id": "ducati-900-super-sport-2001-7d80b7c7-service--ch01-o0g0000000-o00000000",
-          "title": "O0G0000000 O00000000",
-          "sourcePages": [
+            221,
             222,
             223,
             224,
@@ -319,12 +307,13 @@
   "quickReference": [],
   "stats": {
     "chapters": 1,
-    "sections": 6,
+    "sections": 4,
     "pages": 258,
     "figures": 407,
     "tables": 0,
     "words": 91301
   },
   "generatedAt": "2026-12-19T10:01:15",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

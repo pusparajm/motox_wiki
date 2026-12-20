@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "honda-honda-125-185-200-engine-spec-d7f203eb-service--front-matter",
+      "id": "honda-honda-125-185-200-engine-spec-d7f203eb-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
-      "sourcePageEnd": 11,
+      "sourcePageEnd": 14,
       "sections": [
         {
           "id": "honda-honda-125-185-200-engine-spec-d7f203eb-service--ch00-front-matter",
-          "title": "Front Matter",
+          "title": "Front Matter Overview",
           "sourcePages": [
             4
           ]
@@ -34,7 +34,7 @@
         },
         {
           "id": "honda-honda-125-185-200-engine-spec-d7f203eb-service--ch00-generator",
-          "title": "Generator",
+          "title": "Generat",
           "sourcePages": [
             5,
             6
@@ -56,7 +56,7 @@
         },
         {
           "id": "honda-honda-125-185-200-engine-spec-d7f203eb-service--ch00-pistons-cylinders",
-          "title": "Pistons/Cylinders",
+          "title": "Pistons / Cylinders",
           "sourcePages": [
             8,
             9
@@ -66,27 +66,13 @@
           "id": "honda-honda-125-185-200-engine-spec-d7f203eb-service--ch00-exhausts",
           "title": "Exhausts",
           "sourcePages": [
-            10
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-honda-125-185-200-engine-spec-d7f203eb-service--ch01",
-      "title": "honda 125 185 200 engine spec 2.pdf",
-      "sourcePageStart": 11,
-      "sourcePageEnd": 15,
-      "sections": [
-        {
-          "id": "honda-honda-125-185-200-engine-spec-d7f203eb-service--ch01-overview",
-          "title": "Overview",
-          "sourcePages": [
+            10,
             11
           ]
         },
         {
           "id": "honda-honda-125-185-200-engine-spec-d7f203eb-service--ch01-further-developments",
-          "title": "Further developments",
+          "title": "Further Developments",
           "sourcePages": [
             11
           ]
@@ -95,13 +81,7 @@
           "id": "honda-honda-125-185-200-engine-spec-d7f203eb-service--ch01-further-investigation",
           "title": "Further Investigation",
           "sourcePages": [
-            12
-          ]
-        },
-        {
-          "id": "honda-honda-125-185-200-engine-spec-d7f203eb-service--ch01-cbr125r",
-          "title": "CBR125R",
-          "sourcePages": [
+            12,
             13,
             14
           ]
@@ -111,13 +91,14 @@
   ],
   "quickReference": [],
   "stats": {
-    "chapters": 2,
-    "sections": 11,
+    "chapters": 1,
+    "sections": 9,
     "pages": 14,
     "figures": 5,
     "tables": 8,
     "words": 7543
   },
   "generatedAt": "2026-12-02T06:29:23",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

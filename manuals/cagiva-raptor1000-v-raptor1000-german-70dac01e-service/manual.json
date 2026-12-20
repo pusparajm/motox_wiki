@@ -13,21 +13,14 @@
   },
   "chapters": [
     {
-      "id": "cagiva-raptor1000-v-raptor1000-german-70dac01e-service--ch01",
-      "title": "Cagiva_Raptor1000(V-Raptor1000)_Service_Manual_(German)",
+      "id": "cagiva-raptor1000-v-raptor1000-german-70dac01e-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
       "sourcePageStart": 1,
-      "sourcePageEnd": 419,
+      "sourcePageEnd": 274,
       "sections": [
         {
-          "id": "cagiva-raptor1000-v-raptor1000-german-70dac01e-service--ch01-werkstatthandbuch",
-          "title": "Werkstatthandbuch",
-          "sourcePages": [
-            1
-          ]
-        },
-        {
           "id": "cagiva-raptor1000-v-raptor1000-german-70dac01e-service--ch01-raptor-1000-v-raptor-1000",
-          "title": "Raptor 1000 V-raptor 1000",
+          "title": "Engine Mechanical Overview",
           "sourcePages": [
             1,
             3,
@@ -237,13 +230,7 @@
             202,
             203,
             204,
-            205
-          ]
-        },
-        {
-          "id": "cagiva-raptor1000-v-raptor1000-german-70dac01e-service--ch01-motor",
-          "title": ">< Motor",
-          "sourcePages": [
+            205,
             206,
             207,
             208,
@@ -254,13 +241,6 @@
         {
           "id": "cagiva-raptor1000-v-raptor1000-german-70dac01e-service--ch01-motor-2",
           "title": "Motor >= «",
-          "sourcePages": [
-            211
-          ]
-        },
-        {
-          "id": "cagiva-raptor1000-v-raptor1000-german-70dac01e-service--ch01-d-5-5-ay",
-          "title": "D 5 5 Ay",
           "sourcePages": [
             211,
             212,
@@ -279,13 +259,7 @@
             225,
             226,
             227,
-            228
-          ]
-        },
-        {
-          "id": "cagiva-raptor1000-v-raptor1000-german-70dac01e-service--ch01-motor-3",
-          "title": "Motor > «",
-          "sourcePages": [
+            228,
             229,
             230,
             231,
@@ -333,7 +307,15 @@
             273,
             274
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "cagiva-raptor1000-v-raptor1000-german-70dac01e-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 275,
+      "sourcePageEnd": 416,
+      "sections": [
         {
           "id": "cagiva-raptor1000-v-raptor1000-german-70dac01e-service--ch01-motorgehause-getriebe-kurbelwelle-pleuel",
           "title": "Motorgehause, Getriebe, Kurbelwelle, Pleuel",
@@ -365,13 +347,7 @@
             299,
             300,
             301,
-            302
-          ]
-        },
-        {
-          "id": "cagiva-raptor1000-v-raptor1000-german-70dac01e-service--ch01-motor-4",
-          "title": "Motor |",
-          "sourcePages": [
+            302,
             303,
             305,
             306,
@@ -488,13 +464,14 @@
   ],
   "quickReference": [],
   "stats": {
-    "chapters": 1,
-    "sections": 9,
+    "chapters": 2,
+    "sections": 4,
     "pages": 418,
     "figures": 1455,
     "tables": 36,
     "words": 29441
   },
   "generatedAt": "2026-12-01T08:59:01",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

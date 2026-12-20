@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "ducati-999-r-2006-55f72f69-service--front-matter",
+      "id": "ducati-999-r-2006-55f72f69-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
-      "sourcePageEnd": 13,
+      "sourcePageEnd": 26,
       "sections": [
         {
           "id": "ducati-999-r-2006-55f72f69-service--ch00-front-matter",
-          "title": "Front Matter",
+          "title": "Front Matter Overview",
           "sourcePages": [
             4,
             5,
@@ -31,34 +31,18 @@
             10,
             12
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch01",
-      "title": "1 - How to use this manual",
-      "sourcePageStart": 13,
-      "sourcePageEnd": 15,
-      "sections": [
+        },
         {
           "id": "ducati-999-r-2006-55f72f69-service--ch01-overview",
-          "title": "Overview",
+          "title": "How to Use This Manual",
           "sourcePages": [
             13,
             14
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch02",
-      "title": "2 - Symbols - Abbreviations - References",
-      "sourcePageStart": 15,
-      "sourcePageEnd": 20,
-      "sections": [
+        },
         {
           "id": "ducati-999-r-2006-55f72f69-service--ch02-overview",
-          "title": "Overview",
+          "title": "Bols - Abbreviations - References",
           "sourcePages": [
             15,
             16,
@@ -66,18 +50,10 @@
             18,
             19
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch03",
-      "title": "3 - Hazardous Products - Warnings",
-      "sourcePageStart": 20,
-      "sourcePageEnd": 27,
-      "sections": [
+        },
         {
           "id": "ducati-999-r-2006-55f72f69-service--ch03-overview",
-          "title": "Overview",
+          "title": "Hazardous Products - Warnings",
           "sourcePages": [
             20,
             21,
@@ -91,14 +67,14 @@
       ]
     },
     {
-      "id": "ducati-999-r-2006-55f72f69-service--ch04",
-      "title": "1 - Identification data",
+      "id": "ducati-999-r-2006-55f72f69-service--std-general-information",
+      "title": "General Information",
       "sourcePageStart": 27,
-      "sourcePageEnd": 37,
+      "sourcePageEnd": 328,
       "sections": [
         {
           "id": "ducati-999-r-2006-55f72f69-service--ch04-overview",
-          "title": "Overview",
+          "title": "Identification Data",
           "sourcePages": [
             27,
             28,
@@ -111,18 +87,39 @@
             35,
             36
           ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch46-overview",
+          "title": "System Components",
+          "sourcePages": [
+            314,
+            315,
+            316,
+            317,
+            318,
+            319,
+            320,
+            321,
+            322,
+            323,
+            324,
+            325,
+            326,
+            327,
+            328
+          ]
         }
       ]
     },
     {
-      "id": "ducati-999-r-2006-55f72f69-service--ch05",
-      "title": "1.1 - Technical data",
+      "id": "ducati-999-r-2006-55f72f69-service--std-specifications",
+      "title": "Specifications & Torque Data",
       "sourcePageStart": 37,
-      "sourcePageEnd": 43,
+      "sourcePageEnd": 64,
       "sections": [
         {
           "id": "ducati-999-r-2006-55f72f69-service--ch05-overview",
-          "title": "Overview",
+          "title": "Technical Data",
           "sourcePages": [
             37,
             38,
@@ -131,58 +128,17 @@
             41,
             42
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch06",
-      "title": "1.2 - Dimensions",
-      "sourcePageStart": 43,
-      "sourcePageEnd": 44,
-      "sections": [
+        },
         {
           "id": "ducati-999-r-2006-55f72f69-service--ch06-overview",
-          "title": "Overview",
+          "title": "Dimensions",
           "sourcePages": [
             43
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch07",
-      "title": "2 - Fuel, lubricants and other fluids",
-      "sourcePageStart": 44,
-      "sourcePageEnd": 55,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch07-overview",
-          "title": "Overview",
-          "sourcePages": [
-            44,
-            45,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            53,
-            54
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch08",
-      "title": "3 - Torque settings",
-      "sourcePageStart": 55,
-      "sourcePageEnd": 65,
-      "sections": [
+        },
         {
           "id": "ducati-999-r-2006-55f72f69-service--ch08-overview",
-          "title": "Overview",
+          "title": "Torque Settings",
           "sourcePages": [
             61,
             62,
@@ -193,14 +149,14 @@
       ]
     },
     {
-      "id": "ducati-999-r-2006-55f72f69-service--ch09",
-      "title": "4 - Service tools",
+      "id": "ducati-999-r-2006-55f72f69-service--std-special-tools",
+      "title": "Special Tools & Consumables",
       "sourcePageStart": 65,
-      "sourcePageEnd": 75,
+      "sourcePageEnd": 74,
       "sections": [
         {
           "id": "ducati-999-r-2006-55f72f69-service--ch09-overview",
-          "title": "Overview",
+          "title": "Service Tools",
           "sourcePages": [
             65,
             66,
@@ -217,65 +173,41 @@
       ]
     },
     {
-      "id": "ducati-999-r-2006-55f72f69-service--ch10",
-      "title": "1 - Preliminary checks",
+      "id": "ducati-999-r-2006-55f72f69-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
       "sourcePageStart": 75,
-      "sourcePageEnd": 78,
+      "sourcePageEnd": 395,
       "sections": [
         {
           "id": "ducati-999-r-2006-55f72f69-service--ch10-overview",
-          "title": "Overview",
+          "title": "Preliminary Checks",
           "sourcePages": [
             75,
             76,
             77
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch11",
-      "title": "2 - Starting - Engine warmup",
-      "sourcePageStart": 78,
-      "sourcePageEnd": 82,
-      "sections": [
+        },
         {
           "id": "ducati-999-r-2006-55f72f69-service--ch11-overview",
-          "title": "Overview",
+          "title": "Starting - Engine Warmup",
           "sourcePages": [
             78,
             79,
             80,
             81
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch12",
-      "title": "3 - Routine maintenance table",
-      "sourcePageStart": 82,
-      "sourcePageEnd": 84,
-      "sections": [
+        },
         {
           "id": "ducati-999-r-2006-55f72f69-service--ch12-overview",
-          "title": "Overview",
+          "title": "Routine Maintenance Table",
           "sourcePages": [
             82,
             83
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch13",
-      "title": "4 - Maintenance operations",
-      "sourcePageStart": 84,
-      "sourcePageEnd": 113,
-      "sections": [
+        },
         {
           "id": "ducati-999-r-2006-55f72f69-service--ch13-overview",
-          "title": "Overview",
+          "title": "Maintenance Operations",
           "sourcePages": [
             84,
             85,
@@ -307,18 +239,1242 @@
             111,
             112
           ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch37-overview",
+          "title": "Checking the Frame",
+          "sourcePages": [
+            265,
+            266,
+            267,
+            268,
+            269
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch55-overview",
+          "title": "Head Unit: Checks and Adjustments",
+          "sourcePages": [
+            378,
+            379,
+            380,
+            381,
+            382,
+            383
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch56-overview",
+          "title": "Head Assembly: Timing System",
+          "sourcePages": [
+            384,
+            385,
+            386,
+            387,
+            388,
+            389,
+            390,
+            391,
+            392,
+            393,
+            394,
+            395
+          ]
         }
       ]
     },
     {
-      "id": "ducati-999-r-2006-55f72f69-service--ch14",
-      "title": "5 - Diagnostic instruments",
+      "id": "ducati-999-r-2006-55f72f69-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 335,
+      "sourcePageEnd": 432,
+      "sections": [
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch48-overview",
+          "title": "Removing - Installing the Complete Engine",
+          "sourcePages": [
+            335,
+            336,
+            337,
+            338
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch57-overview",
+          "title": "Head Unit: Side Timing Belt Outer Covers",
+          "sourcePages": [
+            396,
+            397,
+            398,
+            399
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch58-overview",
+          "title": "Head Assembly: Camshafts",
+          "sourcePages": [
+            400,
+            401,
+            402,
+            403,
+            404,
+            405,
+            406,
+            407,
+            408
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch59-overview",
+          "title": "Head Unit: Valves - Rocker Arms",
+          "sourcePages": [
+            409,
+            410,
+            411,
+            412,
+            413,
+            414,
+            415,
+            416,
+            417,
+            418,
+            419,
+            420,
+            421,
+            422
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch60-overview",
+          "title": "Cylinders / Pistons Assy",
+          "sourcePages": [
+            423,
+            424,
+            425,
+            426,
+            427,
+            428,
+            429,
+            430,
+            431,
+            432
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-999-r-2006-55f72f69-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
+      "sourcePageStart": 339,
+      "sourcePageEnd": 352,
+      "sections": [
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch49-overview",
+          "title": "Lubrication System: Oil Pump",
+          "sourcePages": [
+            339,
+            340,
+            341,
+            342,
+            343,
+            344,
+            345
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch50-overview",
+          "title": "Lubrication System: Oil Cooler",
+          "sourcePages": [
+            346,
+            347,
+            348,
+            349
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch51-overview",
+          "title": "Lubrication System: Oil Breather Tank",
+          "sourcePages": [
+            350,
+            351,
+            352
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-999-r-2006-55f72f69-service--std-cooling-system",
+      "title": "Cooling System",
+      "sourcePageStart": 353,
+      "sourcePageEnd": 377,
+      "sections": [
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch52-overview",
+          "title": "Cooling System: Tank",
+          "sourcePages": [
+            353,
+            354,
+            355,
+            356
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch53-overview",
+          "title": "Cooling System: Water Radiat",
+          "sourcePages": [
+            357,
+            358,
+            359,
+            360,
+            361,
+            362,
+            363,
+            364,
+            365,
+            366,
+            367,
+            368,
+            369,
+            370,
+            371
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch54-overview",
+          "title": "Cooling System: Coolant Pump",
+          "sourcePages": [
+            372,
+            373,
+            374,
+            375,
+            376,
+            377
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-999-r-2006-55f72f69-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
+      "sourcePageStart": 44,
+      "sourcePageEnd": 306,
+      "sections": [
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch07-overview",
+          "title": "Fuel, Lubricants and Other Fluids",
+          "sourcePages": [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch17-overview",
+          "title": "Fuel Tank - Seat - Rear Fairing Assembly",
+          "sourcePages": [
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch39-overview",
+          "title": "Fuel System",
+          "sourcePages": [
+            275,
+            276,
+            277
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch40-overview",
+          "title": "Fuel Tank",
+          "sourcePages": [
+            278,
+            279,
+            280
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch41-overview",
+          "title": "Airbox - Throttle Body",
+          "sourcePages": [
+            281,
+            282,
+            283,
+            284,
+            285,
+            286,
+            287,
+            288,
+            289,
+            290
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch42-overview",
+          "title": "Air Filter",
+          "sourcePages": [
+            291,
+            292,
+            293
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch43-overview",
+          "title": "Exhaust System",
+          "sourcePages": [
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303,
+            304,
+            305,
+            306
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-999-r-2006-55f72f69-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 182,
+      "sourcePageEnd": 469,
+      "sections": [
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch20-overview",
+          "title": "Clutch Hydraulic Control",
+          "sourcePages": [
+            182,
+            183,
+            184,
+            185,
+            186,
+            187
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch23-overview",
+          "title": "Gear Change Control",
+          "sourcePages": [
+            197,
+            198,
+            199,
+            200
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch31-overview",
+          "title": "Final Drive",
+          "sourcePages": [
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            247,
+            248
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch61-overview",
+          "title": "Clutch Assembly: Clutch",
+          "sourcePages": [
+            433,
+            434,
+            435,
+            436,
+            437,
+            438,
+            439,
+            440,
+            441,
+            442,
+            443
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch62-overview",
+          "title": "Clutch Assembly: Clutch Cover",
+          "sourcePages": [
+            444,
+            445,
+            446,
+            447
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch63-overview",
+          "title": "Clutch Assembly: Primary Drive Gears",
+          "sourcePages": [
+            448,
+            449,
+            450,
+            451,
+            452
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch64-overview",
+          "title": "Gearbox: Levers",
+          "sourcePages": [
+            453,
+            454,
+            455,
+            456
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch65-overview",
+          "title": "Gearbox: Gearbox Shafts",
+          "sourcePages": [
+            457,
+            458,
+            459,
+            460,
+            461,
+            462,
+            463,
+            464,
+            465,
+            466,
+            467,
+            468,
+            469
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-999-r-2006-55f72f69-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 158,
+      "sourcePageEnd": 274,
+      "sections": [
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch16-overview",
+          "title": "Fairing",
+          "sourcePages": [
+            158,
+            159,
+            160,
+            161
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch18-overview",
+          "title": "Front Mudguard",
+          "sourcePages": [
+            170,
+            171,
+            173,
+            174
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch35-overview",
+          "title": "Footrest Brackets",
+          "sourcePages": [
+            260,
+            261
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch36-overview",
+          "title": "Stands",
+          "sourcePages": [
+            262,
+            263,
+            264
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch38-overview",
+          "title": "Tail Light - Number Plate Holder",
+          "sourcePages": [
+            270,
+            271,
+            273,
+            274
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-999-r-2006-55f72f69-service--std-suspension",
+      "title": "Suspension",
+      "sourcePageStart": 206,
+      "sourcePageEnd": 237,
+      "sections": [
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch25-overview",
+          "title": "Front Forks",
+          "sourcePages": [
+            206,
+            207,
+            208
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch28-overview",
+          "title": "Rear Swingarm",
+          "sourcePages": [
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch30-overview",
+          "title": "Rear Suspension",
+          "sourcePages": [
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-999-r-2006-55f72f69-service--std-steering-controls",
+      "title": "Steering & Controls",
+      "sourcePageStart": 175,
+      "sourcePageEnd": 259,
+      "sections": [
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch19-overview",
+          "title": "Throttle - Starter Control",
+          "sourcePages": [
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch32-overview",
+          "title": "Handlebar",
+          "sourcePages": [
+            249,
+            250,
+            251
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch33-overview",
+          "title": "Steering",
+          "sourcePages": [
+            252,
+            253,
+            254,
+            255,
+            256
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch34-overview",
+          "title": "Steering Damper",
+          "sourcePages": [
+            257,
+            258,
+            259
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-999-r-2006-55f72f69-service--std-wheels-tyres",
+      "title": "Wheels & Tyres",
+      "sourcePageStart": 201,
+      "sourcePageEnd": 219,
+      "sections": [
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch24-overview",
+          "title": "Front Wheel",
+          "sourcePages": [
+            201,
+            202,
+            203,
+            204,
+            205
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch27-overview",
+          "title": "Rear Wheel",
+          "sourcePages": [
+            215,
+            216,
+            217,
+            218,
+            219
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-999-r-2006-55f72f69-service--std-brakes",
+      "title": "Brakes",
+      "sourcePageStart": 188,
+      "sourcePageEnd": 230,
+      "sections": [
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch21-overview",
+          "title": "Front Brake Control",
+          "sourcePages": [
+            188,
+            189,
+            190,
+            191
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch22-overview",
+          "title": "Rear Brake Control",
+          "sourcePages": [
+            192,
+            193,
+            194,
+            195,
+            196
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch26-overview",
+          "title": "Hydraulic Front Brake",
+          "sourcePages": [
+            209,
+            210,
+            211,
+            212,
+            213,
+            214
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch29-overview",
+          "title": "Rear Hydraulic Brake",
+          "sourcePages": [
+            227,
+            228,
+            229,
+            230
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-999-r-2006-55f72f69-service--std-electrical-system",
+      "title": "Electrical System",
       "sourcePageStart": 113,
-      "sourcePageEnd": 153,
+      "sourcePageEnd": 606,
       "sections": [
         {
           "id": "ducati-999-r-2006-55f72f69-service--ch14-overview",
-          "title": "Overview",
+          "title": "Diagnostic Instruments",
+          "sourcePages": [
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            151,
+            152
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch15-overview",
+          "title": "Headlight Fairing - Rear-View Mirrors",
+          "sourcePages": [
+            153,
+            154,
+            155,
+            156,
+            157
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch44-overview",
+          "title": "Description of the Fuel Injection- Ignition System",
+          "sourcePages": [
+            307,
+            308,
+            309,
+            310,
+            311,
+            312
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch45-overview",
+          "title": "Injection-Ignition System",
+          "sourcePages": [
+            313
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch47-overview",
+          "title": "Instrumentation",
+          "sourcePages": [
+            329,
+            331,
+            332,
+            333,
+            334,
+            571,
+            572,
+            573,
+            574,
+            575,
+            576,
+            577,
+            578,
+            579,
+            580,
+            581,
+            582,
+            583
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch66-overview",
+          "title": "Flywheel - Generat",
+          "sourcePages": [
+            470,
+            471,
+            472,
+            473,
+            474,
+            475,
+            476,
+            477,
+            478,
+            479,
+            480
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch67-overview",
+          "title": "Casing Unit: External Components",
+          "sourcePages": [
+            481,
+            482,
+            483,
+            484,
+            485,
+            486,
+            487
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch68-overview",
+          "title": "Casing Unit: Casings",
+          "sourcePages": [
+            488,
+            489,
+            490,
+            491,
+            492,
+            493,
+            494,
+            495,
+            496,
+            497,
+            498,
+            499,
+            500,
+            501
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch69-overview",
+          "title": "Casing Unit: Connecting Rods",
+          "sourcePages": [
+            502,
+            503,
+            504,
+            505,
+            506,
+            507,
+            508,
+            509,
+            511,
+            512,
+            513
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch71-overview",
+          "title": "Charging System - Battery",
+          "sourcePages": [
+            534,
+            535,
+            536,
+            537,
+            538,
+            539,
+            540,
+            541,
+            542,
+            543,
+            544
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch72-overview",
+          "title": "Electric Starting System",
+          "sourcePages": [
+            545,
+            546,
+            547,
+            548,
+            549,
+            550
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch73-overview",
+          "title": "Lights",
+          "sourcePages": [
+            551,
+            552,
+            553,
+            554,
+            555,
+            556,
+            557,
+            558,
+            559
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch74-overview",
+          "title": "Signalling Devices",
+          "sourcePages": [
+            560,
+            561,
+            562,
+            563,
+            564,
+            565,
+            566,
+            567
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch75-overview",
+          "title": "Safety and Protective Devices",
+          "sourcePages": [
+            568,
+            569,
+            570
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch77-overview",
+          "title": "Immobilizer and Transponder",
+          "sourcePages": [
+            584,
+            585,
+            586,
+            587,
+            588,
+            589,
+            590,
+            591,
+            592
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch78-overview",
+          "title": "Tester",
+          "sourcePages": [
+            593,
+            594,
+            595,
+            597,
+            598,
+            599,
+            600,
+            601,
+            602,
+            603,
+            604,
+            605,
+            606
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-999-r-2006-55f72f69-service--std-wiring-diagrams",
+      "title": "Wiring Diagrams",
+      "sourcePageStart": 514,
+      "sourcePageEnd": 533,
+      "sections": [
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch70-overview",
+          "title": "Wiring Diagram",
+          "sourcePages": [
+            514,
+            515,
+            516,
+            517,
+            518,
+            519,
+            520,
+            521,
+            522,
+            523,
+            524,
+            525,
+            526,
+            527,
+            528,
+            529,
+            530,
+            531,
+            532,
+            533
+          ]
+        }
+      ]
+    }
+  ],
+  "quickReference": [
+    {
+      "label": "Specifications",
+      "topics": [
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch05-overview",
+          "title": "Technical Data",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            37,
+            38,
+            39,
+            40,
+            41,
+            42
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch06-overview",
+          "title": "Dimensions",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            43
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch08-overview",
+          "title": "Torque Settings",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            61,
+            62,
+            63,
+            64
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Torque & Tightening",
+      "topics": [
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch08-overview",
+          "title": "Torque Settings",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            61,
+            62,
+            63,
+            64
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Fluids & Consumables",
+      "topics": [
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch49-overview",
+          "title": "Lubrication System: Oil Pump",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            339,
+            340,
+            341,
+            342,
+            343,
+            344,
+            345
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch50-overview",
+          "title": "Lubrication System: Oil Cooler",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            346,
+            347,
+            348,
+            349
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch51-overview",
+          "title": "Lubrication System: Oil Breather Tank",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            350,
+            351,
+            352
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch54-overview",
+          "title": "Cooling System: Coolant Pump",
+          "chapter": "Cooling System",
+          "sourcePages": [
+            372,
+            373,
+            374,
+            375,
+            376,
+            377
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch07-overview",
+          "title": "Fuel, Lubricants and Other Fluids",
+          "chapter": "Fuel, Air & Exhaust",
+          "sourcePages": [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Maintenance",
+      "topics": [
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch10-overview",
+          "title": "Preliminary Checks",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            75,
+            76,
+            77
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch11-overview",
+          "title": "Starting - Engine Warmup",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            78,
+            79,
+            80,
+            81
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch12-overview",
+          "title": "Routine Maintenance Table",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            82,
+            83
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch13-overview",
+          "title": "Maintenance Operations",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch37-overview",
+          "title": "Checking the Frame",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            265,
+            266,
+            267,
+            268,
+            269
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch55-overview",
+          "title": "Head Unit: Checks and Adjustments",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            378,
+            379,
+            380,
+            381,
+            382,
+            383
+          ]
+        },
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch56-overview",
+          "title": "Head Assembly: Timing System",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            384,
+            385,
+            386,
+            387,
+            388,
+            389,
+            390,
+            391,
+            392,
+            393,
+            394,
+            395
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Special Tools",
+      "topics": [
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch09-overview",
+          "title": "Service Tools",
+          "chapter": "Special Tools & Consumables",
+          "sourcePages": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Diagnostics & DTCs",
+      "topics": [
+        {
+          "id": "ducati-999-r-2006-55f72f69-service--ch14-overview",
+          "title": "Diagnostic Instruments",
+          "chapter": "Electrical System",
           "sourcePages": [
             113,
             114,
@@ -364,1140 +1520,12 @@
       ]
     },
     {
-      "id": "ducati-999-r-2006-55f72f69-service--ch15",
-      "title": "1 - Headlight fairing - rear-view mirrors",
-      "sourcePageStart": 153,
-      "sourcePageEnd": 158,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch15-overview",
-          "title": "Overview",
-          "sourcePages": [
-            153,
-            154,
-            155,
-            156,
-            157
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch16",
-      "title": "2 - Fairings",
-      "sourcePageStart": 158,
-      "sourcePageEnd": 162,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch16-overview",
-          "title": "Overview",
-          "sourcePages": [
-            158,
-            159,
-            160,
-            161
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch17",
-      "title": "3 - Fuel tank - Seat - Rear fairing assembly",
-      "sourcePageStart": 162,
-      "sourcePageEnd": 170,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch17-overview",
-          "title": "Overview",
-          "sourcePages": [
-            162,
-            163,
-            164,
-            165,
-            166,
-            167,
-            168,
-            169
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch18",
-      "title": "4 - Front mudguard",
-      "sourcePageStart": 170,
-      "sourcePageEnd": 175,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch18-overview",
-          "title": "Overview",
-          "sourcePages": [
-            170,
-            171,
-            173,
-            174
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch19",
-      "title": "1 - Throttle - Starter control",
-      "sourcePageStart": 175,
-      "sourcePageEnd": 182,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch19-overview",
-          "title": "Overview",
-          "sourcePages": [
-            175,
-            176,
-            177,
-            178,
-            179,
-            180,
-            181
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch20",
-      "title": "2 - Clutch hydraulic control",
-      "sourcePageStart": 182,
-      "sourcePageEnd": 188,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch20-overview",
-          "title": "Overview",
-          "sourcePages": [
-            182,
-            183,
-            184,
-            185,
-            186,
-            187
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch21",
-      "title": "3 - Front brake control",
-      "sourcePageStart": 188,
-      "sourcePageEnd": 192,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch21-overview",
-          "title": "Overview",
-          "sourcePages": [
-            188,
-            189,
-            190,
-            191
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch22",
-      "title": "4 - Rear brake control",
-      "sourcePageStart": 192,
-      "sourcePageEnd": 197,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch22-overview",
-          "title": "Overview",
-          "sourcePages": [
-            192,
-            193,
-            194,
-            195,
-            196
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch23",
-      "title": "5 - Gear change control",
-      "sourcePageStart": 197,
-      "sourcePageEnd": 201,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch23-overview",
-          "title": "Overview",
-          "sourcePages": [
-            197,
-            198,
-            199,
-            200
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch24",
-      "title": "1 - Front wheel",
-      "sourcePageStart": 201,
-      "sourcePageEnd": 206,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch24-overview",
-          "title": "Overview",
-          "sourcePages": [
-            201,
-            202,
-            203,
-            204,
-            205
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch25",
-      "title": "2 - Front forks",
-      "sourcePageStart": 206,
-      "sourcePageEnd": 209,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch25-overview",
-          "title": "Overview",
-          "sourcePages": [
-            206,
-            207,
-            208
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch26",
-      "title": "3 - Hydraulic front brake",
-      "sourcePageStart": 209,
-      "sourcePageEnd": 215,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch26-overview",
-          "title": "Overview",
-          "sourcePages": [
-            209,
-            210,
-            211,
-            212,
-            213,
-            214
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch27",
-      "title": "4 - Rear wheel",
-      "sourcePageStart": 215,
-      "sourcePageEnd": 220,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch27-overview",
-          "title": "Overview",
-          "sourcePages": [
-            215,
-            216,
-            217,
-            218,
-            219
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch28",
-      "title": "5 - Rear swingarm",
-      "sourcePageStart": 220,
-      "sourcePageEnd": 227,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch28-overview",
-          "title": "Overview",
-          "sourcePages": [
-            220,
-            221,
-            222,
-            223,
-            224,
-            225,
-            226
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch29",
-      "title": "6 - Rear hydraulic brake",
-      "sourcePageStart": 227,
-      "sourcePageEnd": 231,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch29-overview",
-          "title": "Overview",
-          "sourcePages": [
-            227,
-            228,
-            229,
-            230
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch30",
-      "title": "7 - Rear suspension",
-      "sourcePageStart": 231,
-      "sourcePageEnd": 238,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch30-overview",
-          "title": "Overview",
-          "sourcePages": [
-            231,
-            232,
-            233,
-            234,
-            235,
-            236,
-            237
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch31",
-      "title": "8 - Final drive",
-      "sourcePageStart": 238,
-      "sourcePageEnd": 249,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch31-overview",
-          "title": "Overview",
-          "sourcePages": [
-            238,
-            239,
-            240,
-            241,
-            242,
-            243,
-            244,
-            245,
-            247,
-            248
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch32",
-      "title": "1 - Handlebars",
-      "sourcePageStart": 249,
-      "sourcePageEnd": 252,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch32-overview",
-          "title": "Overview",
-          "sourcePages": [
-            249,
-            250,
-            251
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch33",
-      "title": "2 - Steering",
-      "sourcePageStart": 252,
-      "sourcePageEnd": 257,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch33-overview",
-          "title": "Overview",
-          "sourcePages": [
-            252,
-            253,
-            254,
-            255,
-            256
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch34",
-      "title": "3 - Steering damper",
-      "sourcePageStart": 257,
-      "sourcePageEnd": 260,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch34-overview",
-          "title": "Overview",
-          "sourcePages": [
-            257,
-            258,
-            259
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch35",
-      "title": "4 - Footrest brackets",
-      "sourcePageStart": 260,
-      "sourcePageEnd": 262,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch35-overview",
-          "title": "Overview",
-          "sourcePages": [
-            260,
-            261
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch36",
-      "title": "5 - Stands",
-      "sourcePageStart": 262,
-      "sourcePageEnd": 265,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch36-overview",
-          "title": "Overview",
-          "sourcePages": [
-            262,
-            263,
-            264
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch37",
-      "title": "6 - Checking the frame",
-      "sourcePageStart": 265,
-      "sourcePageEnd": 270,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch37-overview",
-          "title": "Overview",
-          "sourcePages": [
-            265,
-            266,
-            267,
-            268,
-            269
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch38",
-      "title": "7 - Tail light - number plate holder",
-      "sourcePageStart": 270,
-      "sourcePageEnd": 275,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch38-overview",
-          "title": "Overview",
-          "sourcePages": [
-            270,
-            271,
-            273,
-            274
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch39",
-      "title": "1 - Fuel system",
-      "sourcePageStart": 275,
-      "sourcePageEnd": 278,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch39-overview",
-          "title": "Overview",
-          "sourcePages": [
-            275,
-            276,
-            277
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch40",
-      "title": "2 - Fuel tank",
-      "sourcePageStart": 278,
-      "sourcePageEnd": 281,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch40-overview",
-          "title": "Overview",
-          "sourcePages": [
-            278,
-            279,
-            280
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch41",
-      "title": "6 - Airbox - throttle body",
-      "sourcePageStart": 281,
-      "sourcePageEnd": 291,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch41-overview",
-          "title": "Overview",
-          "sourcePages": [
-            281,
-            282,
-            283,
-            284,
-            285,
-            286,
-            287,
-            288,
-            289,
-            290
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch42",
-      "title": "7 - Air filter",
-      "sourcePageStart": 291,
-      "sourcePageEnd": 294,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch42-overview",
-          "title": "Overview",
-          "sourcePages": [
-            291,
-            292,
-            293
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch43",
-      "title": "8 - Exhaust system",
-      "sourcePageStart": 294,
-      "sourcePageEnd": 307,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch43-overview",
-          "title": "Overview",
-          "sourcePages": [
-            294,
-            295,
-            296,
-            297,
-            298,
-            299,
-            300,
-            301,
-            302,
-            303,
-            304,
-            305,
-            306
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch44",
-      "title": "1 - Description of the fuel injection- ignition system",
-      "sourcePageStart": 307,
-      "sourcePageEnd": 313,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch44-overview",
-          "title": "Overview",
-          "sourcePages": [
-            307,
-            308,
-            309,
-            310,
-            311,
-            312
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch45",
-      "title": "2 - Injection-ignition system",
-      "sourcePageStart": 313,
-      "sourcePageEnd": 314,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch45-overview",
-          "title": "Overview",
-          "sourcePages": [
-            313
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch46",
-      "title": "3 - System components",
-      "sourcePageStart": 314,
-      "sourcePageEnd": 329,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch46-overview",
-          "title": "Overview",
-          "sourcePages": [
-            314,
-            315,
-            316,
-            317,
-            318,
-            319,
-            320,
-            321,
-            322,
-            323,
-            324,
-            325,
-            326,
-            327,
-            328
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch47",
-      "title": "4 - Instrumentation",
-      "sourcePageStart": 329,
-      "sourcePageEnd": 335,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch47-overview",
-          "title": "Overview",
-          "sourcePages": [
-            329,
-            331,
-            332,
-            333,
-            334
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch48",
-      "title": "1 - Removing - installing the complete engine",
-      "sourcePageStart": 335,
-      "sourcePageEnd": 339,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch48-overview",
-          "title": "Overview",
-          "sourcePages": [
-            335,
-            336,
-            337,
-            338
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch49",
-      "title": "2.1 - Lubrication system: Oil pump",
-      "sourcePageStart": 339,
-      "sourcePageEnd": 346,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch49-overview",
-          "title": "Overview",
-          "sourcePages": [
-            339,
-            340,
-            341,
-            342,
-            343,
-            344,
-            345
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch50",
-      "title": "2.2 - Lubrication system: oil cooler",
-      "sourcePageStart": 346,
-      "sourcePageEnd": 350,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch50-overview",
-          "title": "Overview",
-          "sourcePages": [
-            346,
-            347,
-            348,
-            349
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch51",
-      "title": "2.3 - Lubrication system: oil breather tank",
-      "sourcePageStart": 350,
-      "sourcePageEnd": 353,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch51-overview",
-          "title": "Overview",
-          "sourcePages": [
-            350,
-            351,
-            352
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch52",
-      "title": "3.1 - Cooling system: tank",
-      "sourcePageStart": 353,
-      "sourcePageEnd": 357,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch52-overview",
-          "title": "Overview",
-          "sourcePages": [
-            353,
-            354,
-            355,
-            356
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch53",
-      "title": "3.2 - Cooling system: Water radiator",
-      "sourcePageStart": 357,
-      "sourcePageEnd": 372,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch53-overview",
-          "title": "Overview",
-          "sourcePages": [
-            357,
-            358,
-            359,
-            360,
-            361,
-            362,
-            363,
-            364,
-            365,
-            366,
-            367,
-            368,
-            369,
-            370,
-            371
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch54",
-      "title": "3.3 - Cooling system: coolant pump",
-      "sourcePageStart": 372,
-      "sourcePageEnd": 378,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch54-overview",
-          "title": "Overview",
-          "sourcePages": [
-            372,
-            373,
-            374,
-            375,
-            376,
-            377
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch55",
-      "title": "4.1 - Head unit: checks and adjustments",
-      "sourcePageStart": 378,
-      "sourcePageEnd": 384,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch55-overview",
-          "title": "Overview",
-          "sourcePages": [
-            378,
-            379,
-            380,
-            381,
-            382,
-            383
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch56",
-      "title": "4.2 - Head assembly: Timing system",
-      "sourcePageStart": 384,
-      "sourcePageEnd": 396,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch56-overview",
-          "title": "Overview",
-          "sourcePages": [
-            384,
-            385,
-            386,
-            387,
-            388,
-            389,
-            390,
-            391,
-            392,
-            393,
-            394,
-            395
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch57",
-      "title": "4.3 - Head unit: side timing belt outer covers",
-      "sourcePageStart": 396,
-      "sourcePageEnd": 400,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch57-overview",
-          "title": "Overview",
-          "sourcePages": [
-            396,
-            397,
-            398,
-            399
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch58",
-      "title": "4.4 - Head assembly: Camshafts",
-      "sourcePageStart": 400,
-      "sourcePageEnd": 409,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch58-overview",
-          "title": "Overview",
-          "sourcePages": [
-            400,
-            401,
-            402,
-            403,
-            404,
-            405,
-            406,
-            407,
-            408
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch59",
-      "title": "4.5 - Head unit: valves - rocker arms",
-      "sourcePageStart": 409,
-      "sourcePageEnd": 423,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch59-overview",
-          "title": "Overview",
-          "sourcePages": [
-            409,
-            410,
-            411,
-            412,
-            413,
-            414,
-            415,
-            416,
-            417,
-            418,
-            419,
-            420,
-            421,
-            422
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch60",
-      "title": "5 - Cylinders / Pistons assy",
-      "sourcePageStart": 423,
-      "sourcePageEnd": 433,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch60-overview",
-          "title": "Overview",
-          "sourcePages": [
-            423,
-            424,
-            425,
-            426,
-            427,
-            428,
-            429,
-            430,
-            431,
-            432
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch61",
-      "title": "6.1 - Clutch assembly: clutch",
-      "sourcePageStart": 433,
-      "sourcePageEnd": 444,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch61-overview",
-          "title": "Overview",
-          "sourcePages": [
-            433,
-            434,
-            435,
-            436,
-            437,
-            438,
-            439,
-            440,
-            441,
-            442,
-            443
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch62",
-      "title": "6.2 - Clutch assembly: Clutch cover",
-      "sourcePageStart": 444,
-      "sourcePageEnd": 448,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch62-overview",
-          "title": "Overview",
-          "sourcePages": [
-            444,
-            445,
-            446,
-            447
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch63",
-      "title": "6.3 - Clutch assembly: Primary drive gears",
-      "sourcePageStart": 448,
-      "sourcePageEnd": 453,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch63-overview",
-          "title": "Overview",
-          "sourcePages": [
-            448,
-            449,
-            450,
-            451,
-            452
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch64",
-      "title": "7.1 - Gearbox: levers",
-      "sourcePageStart": 453,
-      "sourcePageEnd": 457,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch64-overview",
-          "title": "Overview",
-          "sourcePages": [
-            453,
-            454,
-            455,
-            456
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch65",
-      "title": "7.2 - Gearbox: gearbox shafts",
-      "sourcePageStart": 457,
-      "sourcePageEnd": 470,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch65-overview",
-          "title": "Overview",
-          "sourcePages": [
-            457,
-            458,
-            459,
-            460,
-            461,
-            462,
-            463,
-            464,
-            465,
-            466,
-            467,
-            468,
-            469
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch66",
-      "title": "8 - Flywheel - generator",
-      "sourcePageStart": 470,
-      "sourcePageEnd": 481,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch66-overview",
-          "title": "Overview",
-          "sourcePages": [
-            470,
-            471,
-            472,
-            473,
-            474,
-            475,
-            476,
-            477,
-            478,
-            479,
-            480
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch67",
-      "title": "9.1 - Casing unit: external components",
-      "sourcePageStart": 481,
-      "sourcePageEnd": 488,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch67-overview",
-          "title": "Overview",
-          "sourcePages": [
-            481,
-            482,
-            483,
-            484,
-            485,
-            486,
-            487
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch68",
-      "title": "9.2 - Casing unit: casings",
-      "sourcePageStart": 488,
-      "sourcePageEnd": 502,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch68-overview",
-          "title": "Overview",
-          "sourcePages": [
-            488,
-            489,
-            490,
-            491,
-            492,
-            493,
-            494,
-            495,
-            496,
-            497,
-            498,
-            499,
-            500,
-            501
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch69",
-      "title": "9.3 - Casing unit: connecting rods",
-      "sourcePageStart": 502,
-      "sourcePageEnd": 514,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch69-overview",
-          "title": "Overview",
-          "sourcePages": [
-            502,
-            503,
-            504,
-            505,
-            506,
-            507,
-            508,
-            509,
-            511,
-            512,
-            513
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch70",
-      "title": "1 - Wiring diagram",
-      "sourcePageStart": 514,
-      "sourcePageEnd": 534,
-      "sections": [
+      "label": "Wiring & Connectors",
+      "topics": [
         {
           "id": "ducati-999-r-2006-55f72f69-service--ch70-overview",
-          "title": "Overview",
+          "title": "Wiring Diagram",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
             514,
             515,
@@ -1522,201 +1550,17 @@
           ]
         }
       ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch71",
-      "title": "2 - Charging system - Battery",
-      "sourcePageStart": 534,
-      "sourcePageEnd": 545,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch71-overview",
-          "title": "Overview",
-          "sourcePages": [
-            534,
-            535,
-            536,
-            537,
-            538,
-            539,
-            540,
-            541,
-            542,
-            543,
-            544
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch72",
-      "title": "3 - Electric starting system",
-      "sourcePageStart": 545,
-      "sourcePageEnd": 551,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch72-overview",
-          "title": "Overview",
-          "sourcePages": [
-            545,
-            546,
-            547,
-            548,
-            549,
-            550
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch73",
-      "title": "4 - Lights",
-      "sourcePageStart": 551,
-      "sourcePageEnd": 560,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch73-overview",
-          "title": "Overview",
-          "sourcePages": [
-            551,
-            552,
-            553,
-            554,
-            555,
-            556,
-            557,
-            558,
-            559
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch74",
-      "title": "5 - Signalling deviceS",
-      "sourcePageStart": 560,
-      "sourcePageEnd": 568,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch74-overview",
-          "title": "Overview",
-          "sourcePages": [
-            560,
-            561,
-            562,
-            563,
-            564,
-            565,
-            566,
-            567
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch75",
-      "title": "6 - Safety and protective devices",
-      "sourcePageStart": 568,
-      "sourcePageEnd": 571,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch75-overview",
-          "title": "Overview",
-          "sourcePages": [
-            568,
-            569,
-            570
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch76",
-      "title": "7 - Instrumentation",
-      "sourcePageStart": 571,
-      "sourcePageEnd": 584,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch76-overview",
-          "title": "Overview",
-          "sourcePages": [
-            571,
-            572,
-            573,
-            574,
-            575,
-            576,
-            577,
-            578,
-            579,
-            580,
-            581,
-            582,
-            583
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch77",
-      "title": "8 - Immobilizer and transponder",
-      "sourcePageStart": 584,
-      "sourcePageEnd": 593,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch77-overview",
-          "title": "Overview",
-          "sourcePages": [
-            584,
-            585,
-            586,
-            587,
-            588,
-            589,
-            590,
-            591,
-            592
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-999-r-2006-55f72f69-service--ch78",
-      "title": "9 - Tester",
-      "sourcePageStart": 593,
-      "sourcePageEnd": 607,
-      "sections": [
-        {
-          "id": "ducati-999-r-2006-55f72f69-service--ch78-overview",
-          "title": "Overview",
-          "sourcePages": [
-            593,
-            594,
-            595,
-            597,
-            598,
-            599,
-            600,
-            601,
-            602,
-            603,
-            604,
-            605,
-            606
-          ]
-        }
-      ]
     }
   ],
-  "quickReference": [],
   "stats": {
-    "chapters": 79,
-    "sections": 79,
+    "chapters": 17,
+    "sections": 78,
     "pages": 606,
     "figures": 355,
     "tables": 251,
     "words": 125041
   },
   "generatedAt": "2026-12-19T09:49:59",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

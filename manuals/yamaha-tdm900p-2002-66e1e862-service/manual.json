@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "yamaha-tdm900p-2002-66e1e862-service--front-matter",
+      "id": "yamaha-tdm900p-2002-66e1e862-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
-      "sourcePageEnd": 10,
+      "sourcePageEnd": 6,
       "sections": [
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch00-front-matter",
-          "title": "Front Matter",
+          "title": "Front Matter Overview",
           "sourcePages": [
             4
           ]
@@ -28,13 +28,6 @@
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch00-important-manual-information",
           "title": "Important Manual Information",
-          "sourcePages": [
-            4
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch00-caution",
-          "title": "Caution",
           "sourcePages": [
             4
           ]
@@ -48,114 +41,25 @@
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch00-symbols",
-          "title": "Symbols",
+          "title": "Bolts",
           "sourcePages": [
             6
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch00-eas00012table-of-contents",
-          "title": "EAS00012TABLE of Contents",
-          "sourcePages": [
-            7
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch00-general-information",
-          "title": "General Information",
-          "sourcePages": [
-            7
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch00-info1-gen-spec2",
-          "title": "INFO1 Gen SPEC2",
-          "sourcePages": [
-            7
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch00-specifications-periodic-checks-and-adjustments-c",
-          "title": "Specifications Periodic Checks and Adjustments Chassis",
-          "sourcePages": [
-            7
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch00-chk-adj",
-          "title": "Chk Adj",
-          "sourcePages": [
-            7
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch00-cooling-system",
-          "title": "Cooling System",
-          "sourcePages": [
-            7
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch00-fuel-injection-system",
-          "title": "Fuel Injection System",
-          "sourcePages": [
-            7
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch00-electrical-system",
-          "title": "Electrical System",
-          "sourcePages": [
-            7
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch00-elec8-shtg9-trbl",
-          "title": "ELEC8 SHTG9 Trbl",
-          "sourcePages": [
-            7
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch00-troubleshooting",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            7
           ]
         }
       ]
     },
     {
-      "id": "yamaha-tdm900p-2002-66e1e862-service--ch01",
+      "id": "yamaha-tdm900p-2002-66e1e862-service--std-general-information",
       "title": "General Information",
       "sourcePageStart": 10,
-      "sourcePageEnd": 41,
+      "sourcePageEnd": 39,
       "sections": [
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch01-gen-info",
-          "title": "Gen Info",
+          "title": "General Information Overview",
           "sourcePages": [
-            10
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch01-motorcycle-identification",
-          "title": "Motorcycle Identification",
-          "sourcePages": [
-            12
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch01-general-information",
-          "title": "General Information",
-          "sourcePages": [
-            12
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch01-features",
-          "title": "Features",
-          "sourcePages": [
+            10,
+            12,
             13,
             14,
             15,
@@ -177,6 +81,13 @@
             31,
             32,
             33
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch01-motorcycle-identification",
+          "title": "Motorcycle Identification",
+          "sourcePages": [
+            12
           ]
         },
         {
@@ -206,21 +117,14 @@
       ]
     },
     {
-      "id": "yamaha-tdm900p-2002-66e1e862-service--ch02",
-      "title": "Specifications",
+      "id": "yamaha-tdm900p-2002-66e1e862-service--std-specifications",
+      "title": "Specifications & Torque Data",
       "sourcePageStart": 41,
-      "sourcePageEnd": 88,
+      "sourcePageEnd": 86,
       "sections": [
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch02-overview",
-          "title": "Overview",
-          "sourcePages": [
-            41
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch02-chapter-2",
-          "title": "Chapter 2",
+          "title": "Specifications & Torque Data Overview",
           "sourcePages": [
             41,
             42
@@ -268,28 +172,7 @@
           ]
         },
         {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch02-conversion-table",
-          "title": "Conversion Table/",
-          "sourcePages": [
-            60
-          ]
-        },
-        {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch02-general-tightening-torque-specifications",
-          "title": "General Tightening Torque Specifications",
-          "sourcePages": [
-            60
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch02-conversion-table-2",
-          "title": "Conversion Table",
-          "sourcePages": [
-            60
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch02-general-tightening-torque-specifications-2",
           "title": "General Tightening Torque Specifications",
           "sourcePages": [
             60
@@ -354,44 +237,33 @@
       ]
     },
     {
-      "id": "yamaha-tdm900p-2002-66e1e862-service--ch03",
-      "title": "Periodic Checks and Adjustments",
+      "id": "yamaha-tdm900p-2002-66e1e862-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
       "sourcePageStart": 88,
-      "sourcePageEnd": 163,
+      "sourcePageEnd": 160,
       "sections": [
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-chk-adj",
-          "title": "Chk Adj",
-          "sourcePages": [
-            88
-          ]
-        },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-periodic-checks-and-adjustments",
           "title": "Periodic Checks and Adjustments",
           "sourcePages": [
-            88
+            88,
+            90
           ]
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-chk-adj-2",
-          "title": "Chk Adj",
+          "title": "Checks and Adjustments",
           "sourcePages": [
             89
           ]
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-introduction-periodic-maintenance-and",
-          "title": "Introduction/Periodic Maintenance and",
+          "title": "Introduction / Periodic Maintenance",
           "sourcePages": [
-            90
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-periodic-checks-and-adjustments-2",
-          "title": "Periodic Checks and Adjustments",
-          "sourcePages": [
-            90
+            90,
+            91,
+            92
           ]
         },
         {
@@ -399,14 +271,6 @@
           "title": "Periodic Maintenance and Lubrication Intervals",
           "sourcePages": [
             90
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-introduction-periodic-maintenance-and-2",
-          "title": "Introduction/Periodic Maintenance and",
-          "sourcePages": [
-            91,
-            92
           ]
         },
         {
@@ -425,28 +289,14 @@
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-removing-the-fuel-tank",
-          "title": "Removing the Fuel Tank/",
-          "sourcePages": [
-            95
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-caution",
-          "title": "Caution",
+          "title": "Removing the Fuel Tank",
           "sourcePages": [
             95
           ]
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-installing-the-fuel-pump",
-          "title": "Installing the Fuel Pump/",
-          "sourcePages": [
-            96
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-caution-2",
-          "title": "Caution",
+          "title": "Installing the Fuel Pump",
           "sourcePages": [
             96
           ]
@@ -487,7 +337,7 @@
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-checking-and-adjusting-the-exhaust-gas-at-idle",
-          "title": "Checking and Adjusting the Exhaust Gas At Idle",
+          "title": "Checking and Adjusting the Exhaust Gas at Idle",
           "sourcePages": [
             108
           ]
@@ -502,7 +352,7 @@
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-checking-the-exhaust-gas-at-idle",
-          "title": "Checking the Exhaust Gas At Idle",
+          "title": "Checking the Exhaust Gas at Idle",
           "sourcePages": [
             111,
             112
@@ -531,13 +381,6 @@
           ]
         },
         {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-caution-3",
-          "title": "Caution",
-          "sourcePages": [
-            116
-          ]
-        },
-        {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-checking-the-ignition-timing",
           "title": "Checking the Ignition Timing",
           "sourcePages": [
@@ -548,20 +391,7 @@
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-measuring-the-compression-pressure",
           "title": "Measuring the Compression Pressure",
           "sourcePages": [
-            118
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-caution-4",
-          "title": "Caution",
-          "sourcePages": [
-            118
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-measuring-the-compression-pressure-2",
-          "title": "Measuring the Compression Pressure/",
-          "sourcePages": [
+            118,
             119
           ]
         },
@@ -573,23 +403,10 @@
           ]
         },
         {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-caution-5",
-          "title": "Caution",
-          "sourcePages": [
-            120
-          ]
-        },
-        {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-changing-the-engine-oil",
           "title": "Changing the Engine Oil",
           "sourcePages": [
-            121
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-caution-6",
-          "title": "Caution",
-          "sourcePages": [
+            121,
             122
           ]
         },
@@ -608,29 +425,8 @@
           ]
         },
         {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-caution-7",
-          "title": "Caution",
-          "sourcePages": [
-            124
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-checking-the-fuel-and-vacuum-hoses",
-          "title": "Checking the Fuel and Vacuum Hoses/",
-          "sourcePages": [
-            125
-          ]
-        },
-        {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-checking-the-crankcase-breather-hose",
           "title": "Checking the Crankcase Breather Hose",
-          "sourcePages": [
-            125
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-caution-8",
-          "title": "Caution",
           "sourcePages": [
             125
           ]
@@ -645,13 +441,6 @@
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-checking-the-coolant-level",
           "title": "Checking the Coolant Level",
-          "sourcePages": [
-            127
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-caution-9",
-          "title": "Caution",
           "sourcePages": [
             127
           ]
@@ -687,31 +476,10 @@
           ]
         },
         {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-caution-10",
-          "title": "Caution",
-          "sourcePages": [
-            132
-          ]
-        },
-        {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-adjusting-the-rear-brake",
           "title": "Adjusting the Rear Brake",
           "sourcePages": [
             133
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-caution-11",
-          "title": "Caution",
-          "sourcePages": [
-            133
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-adjusting-the-rear-brake-2",
-          "title": "Adjusting the Rear Brake/",
-          "sourcePages": [
-            134
           ]
         },
         {
@@ -722,31 +490,10 @@
           ]
         },
         {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-caution-12",
-          "title": "Caution",
-          "sourcePages": [
-            134
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-checking-the-brake-fluid-level-2",
-          "title": "Checking the Brake Fluid Level/",
-          "sourcePages": [
-            135
-          ]
-        },
-        {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-checking-the-front-and-rear-brake-pads",
           "title": "Checking the Front and Rear Brake Pads",
           "sourcePages": [
             135
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-adjusting-the-rear-brake-light-switch",
-          "title": "Adjusting the Rear Brake Light Switch/",
-          "sourcePages": [
-            136
           ]
         },
         {
@@ -774,20 +521,7 @@
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-adjusting-the-drive-chain-slack",
           "title": "Adjusting the Drive Chain Slack",
           "sourcePages": [
-            139
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-caution-13",
-          "title": "Caution",
-          "sourcePages": [
-            139
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-adjusting-the-drive-chain-slack-2",
-          "title": "Adjusting the Drive Chain Slack/",
-          "sourcePages": [
+            139,
             140
           ]
         },
@@ -802,14 +536,7 @@
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-checking-the-front-fork",
-          "title": "Checking the Front Fork/",
-          "sourcePages": [
-            144
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-caution-14",
-          "title": "Caution",
+          "title": "Checking the Front Fork",
           "sourcePages": [
             144
           ]
@@ -822,43 +549,16 @@
           ]
         },
         {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-caution-15",
-          "title": "Caution",
-          "sourcePages": [
-            145
-          ]
-        },
-        {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-adjusting-the-rear-shock-absorber-assembly",
           "title": "Adjusting the Rear Shock Absorber Assembly",
           "sourcePages": [
-            146
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-caution-16",
-          "title": "Caution",
-          "sourcePages": [
-            146
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-adjusting-the-rear-shock-absorber-assembly-2",
-          "title": "Adjusting the Rear Shock Absorber Assembly",
-          "sourcePages": [
-            147
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-caution-17",
-          "title": "Caution",
-          "sourcePages": [
+            146,
             147
           ]
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-checking-the-tires",
-          "title": "Checking the Tires",
+          "title": "Checking the Tyres",
           "sourcePages": [
             148,
             149
@@ -876,7 +576,11 @@
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-checking-and-charging-the-battery",
           "title": "Checking and Charging the Battery",
           "sourcePages": [
-            152
+            152,
+            153,
+            154,
+            155,
+            156
           ]
         },
         {
@@ -887,79 +591,16 @@
           ]
         },
         {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-caution-18",
-          "title": "Caution",
-          "sourcePages": [
-            152
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-checking-and-charging-the-battery-2",
-          "title": "Checking and Charging the Battery",
-          "sourcePages": [
-            153
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-caution-19",
-          "title": "Caution",
-          "sourcePages": [
-            153
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-checking-and-charging-the-battery-3",
-          "title": "Checking and Charging the Battery",
-          "sourcePages": [
-            154
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-caution-20",
-          "title": "Caution",
-          "sourcePages": [
-            154
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-checking-and-charging-the-battery-4",
-          "title": "Checking and Charging the Battery",
-          "sourcePages": [
-            155,
-            156
-          ]
-        },
-        {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-checking-the-fuses",
           "title": "Checking the Fuses",
           "sourcePages": [
-            157
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-caution-21",
-          "title": "Caution",
-          "sourcePages": [
-            157
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-checking-the-fuses-2",
-          "title": "Checking the Fuses",
-          "sourcePages": [
+            157,
             158
           ]
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-replacing-the-headlight-bulbs",
           "title": "Replacing the Headlight Bulbs",
-          "sourcePages": [
-            159
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-caution-22",
-          "title": "Caution",
           "sourcePages": [
             159
           ]
@@ -974,358 +615,14 @@
       ]
     },
     {
-      "id": "yamaha-tdm900p-2002-66e1e862-service--ch04",
-      "title": "Chassis",
-      "sourcePageStart": 163,
-      "sourcePageEnd": 246,
-      "sections": [
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-overview",
-          "title": "Overview",
-          "sourcePages": [
-            163
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-chapter-4-chassis",
-          "title": "Chapter 4 Chassis",
-          "sourcePages": [
-            163,
-            164
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-front-wheel-and-brake-discs",
-          "title": "Front Wheel and Brake Discs",
-          "sourcePages": [
-            165
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-chassis",
-          "title": "Chassis",
-          "sourcePages": [
-            165
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-front-wheel-and-brake-discs-2",
-          "title": "Front Wheel and Brake Discs",
-          "sourcePages": [
-            166,
-            167,
-            168,
-            169,
-            170,
-            171
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-caution",
-          "title": "Caution",
-          "sourcePages": [
-            172
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-rear-wheel-brake-disc",
-          "title": "Rear Wheel, Brake Disc",
-          "sourcePages": [
-            173
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-and-rear-wheel-sprocket",
-          "title": "And Rear Wheel Sprocket",
-          "sourcePages": [
-            174
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-rear-wheel-brake-disc-2",
-          "title": "Rear Wheel, Brake Disc",
-          "sourcePages": [
-            175,
-            176
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-and-rear-wheel-sprocket-2",
-          "title": "And Rear Wheel Sprocket",
-          "sourcePages": [
-            177,
-            178,
-            179
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-front-and-rear-brakes",
-          "title": "Front and Rear Brakes",
-          "sourcePages": [
-            180,
-            181
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-caution-2",
-          "title": "Caution",
-          "sourcePages": [
-            182
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-front-and-rear-brakes-2",
-          "title": "Front and Rear Brakes",
-          "sourcePages": [
-            183,
-            184,
-            185,
-            186,
-            187,
-            188,
-            189,
-            190,
-            191,
-            192
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-caution-3",
-          "title": "Caution",
-          "sourcePages": [
-            193
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-front-and-rear-brakes-3",
-          "title": "Front and Rear Brakes",
-          "sourcePages": [
-            194
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-caution-4",
-          "title": "Caution",
-          "sourcePages": [
-            194,
-            195
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-front-and-rear-brakes-4",
-          "title": "Front and Rear Brakes",
-          "sourcePages": [
-            196,
-            197,
-            198,
-            199,
-            200,
-            201,
-            202,
-            203
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-caution-5",
-          "title": "Caution",
-          "sourcePages": [
-            204,
-            205,
-            206
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-front-and-rear-brakes-5",
-          "title": "Front and Rear Brakes",
-          "sourcePages": [
-            207
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-caution-6",
-          "title": "Caution",
-          "sourcePages": [
-            207
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-front-fork",
-          "title": "Front Fork",
-          "sourcePages": [
-            208,
-            209,
-            210,
-            211
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-caution-7",
-          "title": "Caution",
-          "sourcePages": [
-            212,
-            213,
-            214
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-front-fork-2",
-          "title": "Front Fork",
-          "sourcePages": [
-            215
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-caution-8",
-          "title": "Caution",
-          "sourcePages": [
-            215
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-front-fork-3",
-          "title": "Front Fork",
-          "sourcePages": [
-            216
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-caution-9",
-          "title": "Caution",
-          "sourcePages": [
-            216
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-front-fork-4",
-          "title": "Front Fork",
-          "sourcePages": [
-            217,
-            218
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-handlebar",
-          "title": "Handlebar",
-          "sourcePages": [
-            219,
-            220,
-            221,
-            222
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-caution-10",
-          "title": "Caution",
-          "sourcePages": [
-            223
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-handlebar-2",
-          "title": "Handlebar",
-          "sourcePages": [
-            224
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-steering-head",
-          "title": "Steering Head",
-          "sourcePages": [
-            225,
-            226,
-            227
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-caution-11",
-          "title": "Caution",
-          "sourcePages": [
-            228,
-            229
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-rear-shock-absorber-assembly",
-          "title": "Rear Shock Absorber Assembly",
-          "sourcePages": [
-            230,
-            231,
-            232
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-caution-12",
-          "title": "Caution",
-          "sourcePages": [
-            233,
-            234
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-rear-shock-absorber-assembly-2",
-          "title": "Rear Shock Absorber Assembly",
-          "sourcePages": [
-            235
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-caution-13",
-          "title": "Caution",
-          "sourcePages": [
-            235
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-swingarm-and-drive-chain",
-          "title": "Swingarm and Drive Chain",
-          "sourcePages": [
-            236,
-            237,
-            238,
-            239,
-            240
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-caution-14",
-          "title": "Caution",
-          "sourcePages": [
-            241
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-swingarm-and-drive-chain-2",
-          "title": "Swingarm and Drive Chain",
-          "sourcePages": [
-            242,
-            243
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-caution-15",
-          "title": "Caution",
-          "sourcePages": [
-            244
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-tdm900p-2002-66e1e862-service--ch05",
-      "title": "Engine",
+      "id": "yamaha-tdm900p-2002-66e1e862-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
       "sourcePageStart": 246,
-      "sourcePageEnd": 347,
+      "sourcePageEnd": 465,
       "sections": [
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch05-overview",
-          "title": "Overview",
-          "sourcePages": [
-            246
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch05-chapter-5",
-          "title": "Chapter 5",
+          "title": "Engine Mechanical Overview",
           "sourcePages": [
             246,
             247,
@@ -1345,33 +642,15 @@
           "sourcePages": [
             256,
             257,
-            258
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch05-caution",
-          "title": "Caution",
-          "sourcePages": [
+            258,
             259,
             260,
             261,
             262,
             263,
             264,
-            265
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch05-camshaft-2",
-          "title": "Camshaft",
-          "sourcePages": [
-            266
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch05-caution-2",
-          "title": "Caution",
-          "sourcePages": [
+            265,
+            266,
             267
           ]
         },
@@ -1380,13 +659,7 @@
           "title": "Cylinder Head",
           "sourcePages": [
             268,
-            269
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch05-caution-3",
-          "title": "Caution",
-          "sourcePages": [
+            269,
             270
           ]
         },
@@ -1398,23 +671,11 @@
             272,
             273,
             274,
-            275
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch05-caution-4",
-          "title": "Caution",
-          "sourcePages": [
+            275,
             276,
             277,
             278,
-            279
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch05-valves-and-valve-springs-2",
-          "title": "Valves and Valve Springs",
-          "sourcePages": [
+            279,
             280
           ]
         },
@@ -1422,21 +683,9 @@
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch05-cylinder-and-pistons",
           "title": "Cylinder and Pistons",
           "sourcePages": [
-            281
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch05-caution-5",
-          "title": "Caution",
-          "sourcePages": [
+            281,
             282,
-            283
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch05-cylinder-and-pistons-2",
-          "title": "Cylinder and Pistons",
-          "sourcePages": [
+            283,
             284,
             285,
             286,
@@ -1466,16 +715,10 @@
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch05-starter-clutch-and-generator",
-          "title": "Starter Clutch and Generator",
+          "title": "Starter Clutch and Generat",
           "sourcePages": [
             303,
-            304
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch05-caution-6",
-          "title": "Caution",
-          "sourcePages": [
+            304,
             305,
             306,
             307,
@@ -1498,13 +741,7 @@
           "sourcePages": [
             313,
             314,
-            315
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch05-caution-7",
-          "title": "Caution",
-          "sourcePages": [
+            315,
             316,
             317
           ]
@@ -1516,13 +753,7 @@
             318,
             319,
             320,
-            321
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch05-caution-8",
-          "title": "Caution",
-          "sourcePages": [
+            321,
             322,
             323,
             324,
@@ -1530,36 +761,10 @@
             326,
             327,
             328,
-            329
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch05-crankshaft-2",
-          "title": "Crankshaft",
-          "sourcePages": [
-            330
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch05-caution-9",
-          "title": "Caution",
-          "sourcePages": [
+            329,
             330,
             331,
-            332
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch05-crankshaft-3",
-          "title": "Crankshaft",
-          "sourcePages": [
-            333
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch05-caution-10",
-          "title": "Caution",
-          "sourcePages": [
+            332,
             333,
             334,
             335
@@ -1580,48 +785,40 @@
             344,
             346
           ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-incorrect-engine-idling-speed",
+          "title": "Incorrect Engine Idling Speed",
+          "sourcePages": [
+            465
+          ]
         }
       ]
     },
     {
-      "id": "yamaha-tdm900p-2002-66e1e862-service--ch06",
+      "id": "yamaha-tdm900p-2002-66e1e862-service--std-cooling-system",
       "title": "Cooling System",
       "sourcePageStart": 347,
-      "sourcePageEnd": 362,
+      "sourcePageEnd": 448,
       "sections": [
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch06-overview",
-          "title": "Overview",
-          "sourcePages": [
-            347
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch06-chapter-6",
-          "title": "Chapter 6",
+          "title": "Cooling System Overview",
           "sourcePages": [
             347,
-            348
+            348,
+            349,
+            445,
+            446,
+            447,
+            448
           ]
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch06-radiator",
           "title": "Radiator",
           "sourcePages": [
-            349
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch06-cooling-system",
-          "title": "Cooling System",
-          "sourcePages": [
-            349
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch06-radiator-2",
-          "title": "Radiator",
-          "sourcePages": [
+            349,
             350,
             351
           ]
@@ -1632,13 +829,7 @@
           "sourcePages": [
             352,
             353,
-            354
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch06-caution",
-          "title": "Caution",
-          "sourcePages": [
+            354,
             355
           ]
         },
@@ -1648,48 +839,22 @@
           "sourcePages": [
             356,
             357,
-            358
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch06-caution-2",
-          "title": "Caution",
-          "sourcePages": [
-            359
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch06-water-pump-2",
-          "title": "Water Pump",
-          "sourcePages": [
-            360
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch06-caution-3",
-          "title": "Caution",
-          "sourcePages": [
+            358,
+            359,
             360
           ]
         }
       ]
     },
     {
-      "id": "yamaha-tdm900p-2002-66e1e862-service--ch07",
-      "title": "Fuel Injection System",
+      "id": "yamaha-tdm900p-2002-66e1e862-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
       "sourcePageStart": 362,
-      "sourcePageEnd": 399,
+      "sourcePageEnd": 461,
       "sections": [
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch07-overview",
-          "title": "Overview",
-          "sourcePages": [
-            362
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch07-chapter-7",
-          "title": "Chapter 7",
+          "title": "Fuel, Air & Exhaust Overview",
           "sourcePages": [
             362,
             363
@@ -1725,16 +890,22 @@
             387,
             388,
             389,
-            390
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch07-caution",
-          "title": "Caution",
-          "sourcePages": [
+            390,
             391,
             392,
-            393
+            393,
+            449,
+            450,
+            451,
+            452,
+            453,
+            454,
+            455,
+            456,
+            457,
+            458,
+            459,
+            461
           ]
         },
         {
@@ -1751,57 +922,255 @@
       ]
     },
     {
-      "id": "yamaha-tdm900p-2002-66e1e862-service--ch08",
-      "title": "Electrical",
+      "id": "yamaha-tdm900p-2002-66e1e862-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 466,
+      "sourcePageEnd": 467,
+      "sections": [
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-faulty-gear-shifting",
+          "title": "Faulty Gear Shifting",
+          "sourcePages": [
+            466
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-faulty-clutch",
+          "title": "Faulty Clutch",
+          "sourcePages": [
+            467
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-tdm900p-2002-66e1e862-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 163,
+      "sourcePageEnd": 244,
+      "sections": [
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-overview",
+          "title": "Frame & Bodywork Overview",
+          "sourcePages": [
+            163
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-chapter-4-chassis",
+          "title": "Chassis",
+          "sourcePages": [
+            163,
+            164,
+            165
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-front-wheel-and-brake-discs",
+          "title": "Front Wheel and Brake Discs",
+          "sourcePages": [
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-rear-wheel-brake-disc",
+          "title": "Rear Wheel, Brake Disc",
+          "sourcePages": [
+            173,
+            175,
+            176
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-and-rear-wheel-sprocket",
+          "title": "And Rear Wheel Sprocket",
+          "sourcePages": [
+            174,
+            177,
+            178,
+            179
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-front-and-rear-brakes",
+          "title": "Front and Rear Brakes",
+          "sourcePages": [
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-front-fork",
+          "title": "Front Fork",
+          "sourcePages": [
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217,
+            218
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-handlebar",
+          "title": "Handlebar",
+          "sourcePages": [
+            219,
+            220,
+            221,
+            222,
+            223,
+            224
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-steering-head",
+          "title": "Steering Head",
+          "sourcePages": [
+            225,
+            226,
+            227,
+            228,
+            229
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-rear-shock-absorber-assembly",
+          "title": "Rear Shock Absorber Assembly",
+          "sourcePages": [
+            230,
+            231,
+            232,
+            233,
+            234,
+            235
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch04-swingarm-and-drive-chain",
+          "title": "Swingarm and Drive Chain",
+          "sourcePages": [
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-tdm900p-2002-66e1e862-service--std-suspension",
+      "title": "Suspension",
+      "sourcePageStart": 468,
+      "sourcePageEnd": 468,
+      "sections": [
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-faulty-front-fork-legs",
+          "title": "Faulty Front Fork Legs",
+          "sourcePages": [
+            468
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-tdm900p-2002-66e1e862-service--std-brakes",
+      "title": "Brakes",
+      "sourcePageStart": 468,
+      "sourcePageEnd": 468,
+      "sections": [
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-overcooling-poor-braking-performance",
+          "title": "Overcooling / Poor Braking Performance",
+          "sourcePages": [
+            468
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-poor-braking-performance",
+          "title": "Poor Braking Performance",
+          "sourcePages": [
+            468
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-tdm900p-2002-66e1e862-service--std-electrical-system",
+      "title": "Electrical System",
       "sourcePageStart": 399,
-      "sourcePageEnd": 462,
+      "sourcePageEnd": 444,
       "sections": [
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch08-overview",
-          "title": "Overview",
+          "title": "Electrical System Overview",
           "sourcePages": [
             399
           ]
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch08-chapter-8-electrical",
-          "title": "Chapter 8 Electrical",
+          "title": "Electrical",
           "sourcePages": [
             399,
-            400
+            400,
+            401
           ]
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch08-electrical-components",
           "title": "Electrical Components",
           "sourcePages": [
-            401
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch08-electrical",
-          "title": "Electrical",
-          "sourcePages": [
-            401
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch08-electrical-components-2",
-          "title": "Electrical Components",
-          "sourcePages": [
+            401,
             402
           ]
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch08-checking-switch-continuity",
           "title": "Checking Switch Continuity",
-          "sourcePages": [
-            403
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch08-caution",
-          "title": "Caution",
           "sourcePages": [
             403
           ]
@@ -1817,20 +1186,8 @@
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch08-checking-the-bulbs-and-bulb-sockets",
           "title": "Checking the Bulbs and Bulb Sockets",
           "sourcePages": [
-            405
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch08-caution-2",
-          "title": "Caution",
-          "sourcePages": [
-            406
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch08-checking-the-bulbs-and-bulb-sockets-2",
-          "title": "Checking the Bulbs and Bulb Sockets",
-          "sourcePages": [
+            405,
+            406,
             407,
             408
           ]
@@ -1860,7 +1217,7 @@
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch08-starter-motor",
-          "title": "Starter Motor",
+          "title": "Starter Mot",
           "sourcePages": [
             420,
             421,
@@ -1912,42 +1269,45 @@
             443,
             444
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "yamaha-tdm900p-2002-66e1e862-service--std-wiring-diagrams",
+      "title": "Wiring Diagrams",
+      "sourcePageStart": 470,
+      "sourcePageEnd": 475,
+      "sections": [
         {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch08-cooling-system",
-          "title": "Cooling System",
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-wiring-diagram-eur",
+          "title": "Wiring Diagram (Eur)",
           "sourcePages": [
-            445,
-            446,
-            447,
-            448
+            470,
+            471,
+            473
           ]
         },
         {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch08-fuel-injection-system",
-          "title": "Fuel Injection System",
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch10-tdm900-2002-wiring-diagram-eur",
+          "title": "TDM900 2002 Wiring Diagram (Eur)",
           "sourcePages": [
-            449,
-            450,
-            451,
-            452,
-            453,
-            454,
-            455,
-            456,
-            457,
-            458,
-            459,
-            461
+            474
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch11-overview",
+          "title": "Wiring Diagram (Oce)",
+          "sourcePages": [
+            475
           ]
         }
       ]
     },
     {
-      "id": "yamaha-tdm900p-2002-66e1e862-service--ch09",
+      "id": "yamaha-tdm900p-2002-66e1e862-service--std-troubleshooting",
       "title": "Troubleshooting",
       "sourcePageStart": 462,
-      "sourcePageEnd": 474,
+      "sourcePageEnd": 469,
       "sections": [
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-trbl-shtg",
@@ -1966,56 +1326,28 @@
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-troubleshooting",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            464
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-starting-failures-2",
-          "title": "Starting Failures",
+          "title": "Troubleshooting Overview",
           "sourcePages": [
             464
           ]
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-starting-problems",
-          "title": "Starting Problems/",
-          "sourcePages": [
-            465
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-incorrect-engine-idling-speed",
-          "title": "Incorrect Engine Idling Speed",
+          "title": "Starting Problems",
           "sourcePages": [
             465
           ]
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-poor-medium-and-high-speed-performance",
-          "title": "Poor Medium-and-high-speed Performance/",
-          "sourcePages": [
-            466
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-faulty-gear-shifting",
-          "title": "Faulty Gear Shifting",
+          "title": "Poor Medium-and-High-Speed Performance",
           "sourcePages": [
             466
           ]
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-faulty-clutch-overheating",
-          "title": "Faulty Clutch/Overheating",
-          "sourcePages": [
-            467
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-faulty-clutch",
-          "title": "Faulty Clutch",
+          "title": "Faulty Clutch / Overheating",
           "sourcePages": [
             467
           ]
@@ -2028,38 +1360,10 @@
           ]
         },
         {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-overcooling-poor-braking-performance",
-          "title": "Overcooling/Poor Braking Performance/",
-          "sourcePages": [
-            468
-          ]
-        },
-        {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-overcooling",
           "title": "Overcooling",
           "sourcePages": [
             468
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-poor-braking-performance",
-          "title": "Poor Braking Performance",
-          "sourcePages": [
-            468
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-faulty-front-fork-legs",
-          "title": "Faulty Front Fork Legs",
-          "sourcePages": [
-            468
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-unstable-handling",
-          "title": "Unstable Handling/",
-          "sourcePages": [
-            469
           ]
         },
         {
@@ -2075,52 +1379,6 @@
           "sourcePages": [
             469
           ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-faulty-lighting-or-signaling-system-2",
-          "title": "Faulty Lighting or Signaling System",
-          "sourcePages": [
-            469
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-wiring-diagram-eur",
-          "title": "Wiring Diagram (eur)",
-          "sourcePages": [
-            470,
-            471,
-            473
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-tdm900p-2002-66e1e862-service--ch10",
-      "title": "Wiring Diagram (eur)",
-      "sourcePageStart": 474,
-      "sourcePageEnd": 475,
-      "sections": [
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch10-tdm900-2002-wiring-diagram-eur",
-          "title": "TDM900 2002 Wiring Diagram (eur)",
-          "sourcePages": [
-            474
-          ]
-        }
-      ]
-    },
-    {
-      "id": "yamaha-tdm900p-2002-66e1e862-service--ch11",
-      "title": "Wiring Diagram (oce)",
-      "sourcePageStart": 475,
-      "sourcePageEnd": 476,
-      "sections": [
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch11-overview",
-          "title": "Overview",
-          "sourcePages": [
-            475
-          ]
         }
       ]
     }
@@ -2130,17 +1388,18 @@
       "label": "Specifications",
       "topics": [
         {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch00-specifications-periodic-checks-and-adjustments-c",
-          "title": "Specifications Periodic Checks and Adjustments Chassis",
-          "chapter": "Front Matter",
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch02-overview",
+          "title": "Specifications & Torque Data Overview",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
-            7
+            41,
+            42
           ]
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch02-general-specifications",
           "title": "General Specifications",
-          "chapter": "Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             43
           ]
@@ -2148,7 +1407,7 @@
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch02-engine-specifications",
           "title": "Engine Specifications",
-          "chapter": "Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             44,
             45,
@@ -2164,7 +1423,7 @@
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch02-chassis-specifications",
           "title": "Chassis Specifications",
-          "chapter": "Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             53,
             54,
@@ -2175,7 +1434,7 @@
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch02-electrical-specifications",
           "title": "Electrical Specifications",
-          "chapter": "Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             57,
             58,
@@ -2185,17 +1444,70 @@
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch02-general-tightening-torque-specifications",
           "title": "General Tightening Torque Specifications",
-          "chapter": "Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             60
           ]
         },
         {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch02-general-tightening-torque-specifications-2",
-          "title": "General Tightening Torque Specifications",
-          "chapter": "Specifications",
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch02-tightening-torques",
+          "title": "Tightening Torques",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
-            60
+            61,
+            62,
+            63,
+            64,
+            65
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch02-lubrication-points-and-lubricant-types",
+          "title": "Lubrication Points and Lubricant Types",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            66,
+            67
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch02-oil-flow-diagrams",
+          "title": "Oil Flow Diagrams",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            68,
+            69,
+            70,
+            71,
+            72
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch02-cooling-system-diagrams",
+          "title": "Cooling System Diagrams",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            73,
+            74,
+            75
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch02-cable-routing",
+          "title": "Cable Routing",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86
           ]
         }
       ]
@@ -2204,17 +1516,18 @@
       "label": "Torque & Tightening",
       "topics": [
         {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch02-general-tightening-torque-specifications",
-          "title": "General Tightening Torque Specifications",
-          "chapter": "Specifications",
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch02-overview",
+          "title": "Specifications & Torque Data Overview",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
-            60
+            41,
+            42
           ]
         },
         {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch02-general-tightening-torque-specifications-2",
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch02-general-tightening-torque-specifications",
           "title": "General Tightening Torque Specifications",
-          "chapter": "Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             60
           ]
@@ -2222,7 +1535,7 @@
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch02-tightening-torques",
           "title": "Tightening Torques",
-          "chapter": "Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             61,
             62,
@@ -2237,9 +1550,18 @@
       "label": "Fluids & Consumables",
       "topics": [
         {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch02-lubrication-points-and-lubricant-types",
+          "title": "Lubrication Points and Lubricant Types",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            66,
+            67
+          ]
+        },
+        {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch02-oil-flow-diagrams",
           "title": "Oil Flow Diagrams",
-          "chapter": "Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             68,
             69,
@@ -2251,7 +1573,7 @@
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-checking-the-engine-oil-level",
           "title": "Checking the Engine Oil Level",
-          "chapter": "Periodic Checks and Adjustments",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             120
           ]
@@ -2259,15 +1581,16 @@
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-changing-the-engine-oil",
           "title": "Changing the Engine Oil",
-          "chapter": "Periodic Checks and Adjustments",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            121
+            121,
+            122
           ]
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-checking-the-coolant-level",
           "title": "Checking the Coolant Level",
-          "chapter": "Periodic Checks and Adjustments",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             127
           ]
@@ -2275,7 +1598,7 @@
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-changing-the-coolant",
           "title": "Changing the Coolant",
-          "chapter": "Periodic Checks and Adjustments",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             129,
             130,
@@ -2285,23 +1608,15 @@
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-checking-the-brake-fluid-level",
           "title": "Checking the Brake Fluid Level",
-          "chapter": "Periodic Checks and Adjustments",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             134
           ]
         },
         {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-checking-the-brake-fluid-level-2",
-          "title": "Checking the Brake Fluid Level/",
-          "chapter": "Periodic Checks and Adjustments",
-          "sourcePages": [
-            135
-          ]
-        },
-        {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch05-oil-pan-and-oil-pump",
           "title": "Oil Pan and Oil Pump",
-          "chapter": "Engine",
+          "chapter": "Engine Mechanical",
           "sourcePages": [
             309,
             310,
@@ -2312,11 +1627,13 @@
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch05-oil-pan",
           "title": "Oil Pan",
-          "chapter": "Engine",
+          "chapter": "Engine Mechanical",
           "sourcePages": [
             313,
             314,
-            315
+            315,
+            316,
+            317
           ]
         }
       ]
@@ -2325,52 +1642,108 @@
       "label": "Maintenance",
       "topics": [
         {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch00-specifications-periodic-checks-and-adjustments-c",
-          "title": "Specifications Periodic Checks and Adjustments Chassis",
-          "chapter": "Front Matter",
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-periodic-checks-and-adjustments",
+          "title": "Periodic Checks and Adjustments",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            7
+            88,
+            90
           ]
         },
         {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-periodic-checks-and-adjustments",
-          "title": "Periodic Checks and Adjustments",
-          "chapter": "Periodic Checks and Adjustments",
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-chk-adj-2",
+          "title": "Checks and Adjustments",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            88
+            89
           ]
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-introduction-periodic-maintenance-and",
-          "title": "Introduction/Periodic Maintenance and",
-          "chapter": "Periodic Checks and Adjustments",
+          "title": "Introduction / Periodic Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            90
-          ]
-        },
-        {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-periodic-checks-and-adjustments-2",
-          "title": "Periodic Checks and Adjustments",
-          "chapter": "Periodic Checks and Adjustments",
-          "sourcePages": [
-            90
+            90,
+            91,
+            92
           ]
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-periodic-maintenance-and-lubrication-intervals",
           "title": "Periodic Maintenance and Lubrication Intervals",
-          "chapter": "Periodic Checks and Adjustments",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             90
           ]
         },
         {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-introduction-periodic-maintenance-and-2",
-          "title": "Introduction/Periodic Maintenance and",
-          "chapter": "Periodic Checks and Adjustments",
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-front-cowlings",
+          "title": "Front Cowlings",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            91,
-            92
+            93
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-fuel-tank",
+          "title": "Fuel Tank",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            94
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-removing-the-fuel-tank",
+          "title": "Removing the Fuel Tank",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            95
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-installing-the-fuel-pump",
+          "title": "Installing the Fuel Pump",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            96
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-rear-cowling",
+          "title": "Rear Cowling",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            97
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-air-filter-case",
+          "title": "Air Filter Case",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            98
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-adjusting-the-valve-clearance",
+          "title": "Adjusting the Valve Clearance",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            99,
+            100,
+            101,
+            102,
+            103
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch03-synchronizing-the-throttle-bodies",
+          "title": "Synchronizing the Throttle Bodies",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            104,
+            105,
+            106
           ]
         }
       ]
@@ -2395,8 +1768,8 @@
       "topics": [
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-wiring-diagram-eur",
-          "title": "Wiring Diagram (eur)",
-          "chapter": "Troubleshooting",
+          "title": "Wiring Diagram (Eur)",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
             470,
             471,
@@ -2405,10 +1778,18 @@
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch10-tdm900-2002-wiring-diagram-eur",
-          "title": "TDM900 2002 Wiring Diagram (eur)",
-          "chapter": "Wiring Diagram (eur)",
+          "title": "TDM900 2002 Wiring Diagram (Eur)",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
             474
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch11-overview",
+          "title": "Wiring Diagram (Oce)",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            475
           ]
         }
       ]
@@ -2417,24 +1798,41 @@
       "label": "Troubleshooting",
       "topics": [
         {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch00-troubleshooting",
-          "title": "Troubleshooting",
-          "chapter": "Front Matter",
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-trbl-shtg",
+          "title": "Trbl Shtg",
+          "chapter": "Troubleshooting",
           "sourcePages": [
-            7
+            462,
+            463
           ]
         },
         {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-troubleshooting",
-          "title": "Troubleshooting",
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-starting-failures",
+          "title": "Starting Failures",
           "chapter": "Troubleshooting",
           "sourcePages": [
             464
           ]
         },
         {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-faulty-gear-shifting",
-          "title": "Faulty Gear Shifting",
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-troubleshooting",
+          "title": "Troubleshooting Overview",
+          "chapter": "Troubleshooting",
+          "sourcePages": [
+            464
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-starting-problems",
+          "title": "Starting Problems",
+          "chapter": "Troubleshooting",
+          "sourcePages": [
+            465
+          ]
+        },
+        {
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-poor-medium-and-high-speed-performance",
+          "title": "Poor Medium-and-High-Speed Performance",
           "chapter": "Troubleshooting",
           "sourcePages": [
             466
@@ -2442,23 +1840,23 @@
         },
         {
           "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-faulty-clutch-overheating",
-          "title": "Faulty Clutch/Overheating",
+          "title": "Faulty Clutch / Overheating",
           "chapter": "Troubleshooting",
           "sourcePages": [
             467
           ]
         },
         {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-faulty-clutch",
-          "title": "Faulty Clutch",
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-overheating",
+          "title": "Overheating",
           "chapter": "Troubleshooting",
           "sourcePages": [
             467
           ]
         },
         {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-faulty-front-fork-legs",
-          "title": "Faulty Front Fork Legs",
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-overcooling",
+          "title": "Overcooling",
           "chapter": "Troubleshooting",
           "sourcePages": [
             468
@@ -2473,8 +1871,8 @@
           ]
         },
         {
-          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-faulty-lighting-or-signaling-system-2",
-          "title": "Faulty Lighting or Signaling System",
+          "id": "yamaha-tdm900p-2002-66e1e862-service--ch09-unstable-handling-2",
+          "title": "Unstable Handling",
           "chapter": "Troubleshooting",
           "sourcePages": [
             469
@@ -2484,13 +1882,14 @@
     }
   ],
   "stats": {
-    "chapters": 12,
-    "sections": 247,
+    "chapters": 14,
+    "sections": 130,
     "pages": 475,
     "figures": 913,
     "tables": 169,
     "words": 45901
   },
   "generatedAt": "2026-12-19T20:55:47",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

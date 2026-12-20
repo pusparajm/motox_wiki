@@ -13,29 +13,16 @@
   },
   "chapters": [
     {
-      "id": "malaguti-ciak-50-e1-e2-ea23964f-service--ch01",
-      "title": "Malaguti_Ciak_50_E1-E2_Service_Manual",
+      "id": "malaguti-ciak-50-e1-e2-ea23964f-service--std-general-information",
+      "title": "General Information",
       "sourcePageStart": 1,
-      "sourcePageEnd": 218,
+      "sourcePageEnd": 217,
       "sections": [
-        {
-          "id": "malaguti-ciak-50-e1-e2-ea23964f-service--ch01-malaguti-ciak-50",
-          "title": "Malaguti Ciak 50",
-          "sourcePages": [
-            1
-          ]
-        },
         {
           "id": "malaguti-ciak-50-e1-e2-ea23964f-service--ch01-euro-1-euro-2",
           "title": "Euro 1 - Euro 2",
           "sourcePages": [
-            1
-          ]
-        },
-        {
-          "id": "malaguti-ciak-50-e1-e2-ea23964f-service--ch01-ciak-50",
-          "title": "Ciak 50",
-          "sourcePages": [
+            1,
             2,
             3,
             4,
@@ -84,13 +71,7 @@
           "id": "malaguti-ciak-50-e1-e2-ea23964f-service--ch01-note-hinweis-notes-notes-notas",
           "title": "Note Hinweis Notes Notes Notas",
           "sourcePages": [
-            44
-          ]
-        },
-        {
-          "id": "malaguti-ciak-50-e1-e2-ea23964f-service--ch01-ciak-50-2",
-          "title": "Ciak 50",
-          "sourcePages": [
+            44,
             45,
             46,
             47,
@@ -272,12 +253,13 @@
   "quickReference": [],
   "stats": {
     "chapters": 1,
-    "sections": 5,
+    "sections": 2,
     "pages": 217,
     "figures": 291,
     "tables": 40,
     "words": 72499
   },
   "generatedAt": "2026-12-03T00:42:53",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

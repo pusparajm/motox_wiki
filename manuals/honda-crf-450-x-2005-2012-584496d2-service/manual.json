@@ -13,21 +13,21 @@
   },
   "chapters": [
     {
-      "id": "honda-crf-450-x-2005-2012-584496d2-service--front-matter",
+      "id": "honda-crf-450-x-2005-2012-584496d2-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
-      "sourcePageEnd": 47,
+      "sourcePageEnd": 52,
       "sections": [
         {
           "id": "honda-crf-450-x-2005-2012-584496d2-service--ch00-front-matter",
-          "title": "Front Matter",
+          "title": "Front Matter Overview",
           "sourcePages": [
             4
           ]
         },
         {
           "id": "honda-crf-450-x-2005-2012-584496d2-service--ch00-1-general-information",
-          "title": "1. General Information",
+          "title": "General Information",
           "sourcePages": [
             5,
             6,
@@ -71,18 +71,10 @@
             45,
             46
           ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf-450-x-2005-2012-584496d2-service--ch01",
-      "title": "2 - Technical Feature",
-      "sourcePageStart": 47,
-      "sourcePageEnd": 53,
-      "sections": [
+        },
         {
           "id": "honda-crf-450-x-2005-2012-584496d2-service--ch01-overview",
-          "title": "Overview",
+          "title": "Technical Feature",
           "sourcePages": [
             48,
             49,
@@ -94,42 +86,14 @@
       ]
     },
     {
-      "id": "honda-crf-450-x-2005-2012-584496d2-service--ch02",
-      "title": "3 - Frame / Body Panels / Exhaust System",
-      "sourcePageStart": 53,
-      "sourcePageEnd": 69,
-      "sections": [
-        {
-          "id": "honda-crf-450-x-2005-2012-584496d2-service--ch02-overview",
-          "title": "Overview",
-          "sourcePages": [
-            54,
-            55,
-            56,
-            57,
-            58,
-            59,
-            60,
-            61,
-            62,
-            63,
-            64,
-            65,
-            66,
-            67
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf-450-x-2005-2012-584496d2-service--ch03",
-      "title": "4 - Maintenance",
-      "sourcePageStart": 69,
-      "sourcePageEnd": 107,
+      "id": "honda-crf-450-x-2005-2012-584496d2-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
+      "sourcePageStart": 70,
+      "sourcePageEnd": 106,
       "sections": [
         {
           "id": "honda-crf-450-x-2005-2012-584496d2-service--ch03-overview",
-          "title": "Overview",
+          "title": "Maintenance & Periodic Checks Overview",
           "sourcePages": [
             70,
             71
@@ -179,107 +143,14 @@
       ]
     },
     {
-      "id": "honda-crf-450-x-2005-2012-584496d2-service--ch04",
-      "title": "5 - Lubrication System",
-      "sourcePageStart": 107,
-      "sourcePageEnd": 115,
-      "sections": [
-        {
-          "id": "honda-crf-450-x-2005-2012-584496d2-service--ch04-overview",
-          "title": "Overview",
-          "sourcePages": [
-            108,
-            109,
-            110,
-            111,
-            112,
-            113,
-            114
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf-450-x-2005-2012-584496d2-service--ch05",
-      "title": "6 - Fuel System",
-      "sourcePageStart": 115,
-      "sourcePageEnd": 147,
-      "sections": [
-        {
-          "id": "honda-crf-450-x-2005-2012-584496d2-service--ch05-overview",
-          "title": "Overview",
-          "sourcePages": [
-            116,
-            117,
-            118,
-            119,
-            120,
-            121,
-            122,
-            123,
-            124,
-            125,
-            126,
-            127,
-            128,
-            129,
-            130,
-            131,
-            132,
-            133,
-            134,
-            135,
-            136,
-            137,
-            138,
-            139,
-            140,
-            141,
-            142,
-            143,
-            144,
-            145
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf-450-x-2005-2012-584496d2-service--ch06",
-      "title": "7 - Cooling System",
-      "sourcePageStart": 147,
-      "sourcePageEnd": 163,
-      "sections": [
-        {
-          "id": "honda-crf-450-x-2005-2012-584496d2-service--ch06-overview",
-          "title": "Overview",
-          "sourcePages": [
-            148,
-            149,
-            150,
-            151,
-            152,
-            153,
-            154,
-            155,
-            156,
-            157,
-            158,
-            159,
-            160,
-            161
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf-450-x-2005-2012-584496d2-service--ch07",
-      "title": "8 - Engine Removal / Installation",
-      "sourcePageStart": 163,
-      "sourcePageEnd": 173,
+      "id": "honda-crf-450-x-2005-2012-584496d2-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 164,
+      "sourcePageEnd": 290,
       "sections": [
         {
           "id": "honda-crf-450-x-2005-2012-584496d2-service--ch07-overview",
-          "title": "Overview",
+          "title": "Engine Removal / Installation",
           "sourcePages": [
             164,
             165,
@@ -290,18 +161,10 @@
             170,
             171
           ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf-450-x-2005-2012-584496d2-service--ch08",
-      "title": "9 - Cylinder Head / Valves",
-      "sourcePageStart": 173,
-      "sourcePageEnd": 217,
-      "sections": [
+        },
         {
           "id": "honda-crf-450-x-2005-2012-584496d2-service--ch08-overview",
-          "title": "Overview",
+          "title": "Cylinder Head / Valves",
           "sourcePages": [
             174,
             175,
@@ -346,18 +209,10 @@
             214,
             215
           ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf-450-x-2005-2012-584496d2-service--ch09",
-      "title": "10 - Cylinder / Piston",
-      "sourcePageStart": 217,
-      "sourcePageEnd": 229,
-      "sections": [
+        },
         {
           "id": "honda-crf-450-x-2005-2012-584496d2-service--ch09-overview",
-          "title": "Overview",
+          "title": "Cylinder / Piston",
           "sourcePages": [
             218,
             219,
@@ -370,78 +225,10 @@
             226,
             227
           ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf-450-x-2005-2012-584496d2-service--ch10",
-      "title": "11 - Clutch / Starter Clutch / Kickstarter / Gearshift Linkage",
-      "sourcePageStart": 229,
-      "sourcePageEnd": 257,
-      "sections": [
-        {
-          "id": "honda-crf-450-x-2005-2012-584496d2-service--ch10-overview",
-          "title": "Overview",
-          "sourcePages": [
-            230,
-            231,
-            232,
-            233,
-            234,
-            235,
-            236,
-            237,
-            238,
-            239,
-            240,
-            241,
-            242,
-            243,
-            244,
-            245,
-            246,
-            247,
-            248,
-            249,
-            250,
-            251,
-            252,
-            253,
-            254,
-            255
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf-450-x-2005-2012-584496d2-service--ch11",
-      "title": "12 - Alternator",
-      "sourcePageStart": 257,
-      "sourcePageEnd": 265,
-      "sections": [
-        {
-          "id": "honda-crf-450-x-2005-2012-584496d2-service--ch11-overview",
-          "title": "Overview",
-          "sourcePages": [
-            258,
-            259,
-            260,
-            261,
-            262,
-            263
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf-450-x-2005-2012-584496d2-service--ch12",
-      "title": "13 - Crankcase / Crankshaft / Transmission / Balancer",
-      "sourcePageStart": 265,
-      "sourcePageEnd": 291,
-      "sections": [
+        },
         {
           "id": "honda-crf-450-x-2005-2012-584496d2-service--ch12-overview",
-          "title": "Overview",
+          "title": "Crankcase / Crankshaft / Transmission / Balancer",
           "sourcePages": [
             266,
             267,
@@ -473,14 +260,194 @@
       ]
     },
     {
-      "id": "honda-crf-450-x-2005-2012-584496d2-service--ch13",
-      "title": "14 - Front Wheel / Suspension / Steering",
-      "sourcePageStart": 291,
-      "sourcePageEnd": 343,
+      "id": "honda-crf-450-x-2005-2012-584496d2-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
+      "sourcePageStart": 108,
+      "sourcePageEnd": 114,
+      "sections": [
+        {
+          "id": "honda-crf-450-x-2005-2012-584496d2-service--ch04-overview",
+          "title": "Lubrication System",
+          "sourcePages": [
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-crf-450-x-2005-2012-584496d2-service--std-cooling-system",
+      "title": "Cooling System",
+      "sourcePageStart": 148,
+      "sourcePageEnd": 161,
+      "sections": [
+        {
+          "id": "honda-crf-450-x-2005-2012-584496d2-service--ch06-overview",
+          "title": "Cooling System Overview",
+          "sourcePages": [
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-crf-450-x-2005-2012-584496d2-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
+      "sourcePageStart": 116,
+      "sourcePageEnd": 145,
+      "sections": [
+        {
+          "id": "honda-crf-450-x-2005-2012-584496d2-service--ch05-overview",
+          "title": "Fuel System",
+          "sourcePages": [
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-crf-450-x-2005-2012-584496d2-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 230,
+      "sourcePageEnd": 442,
+      "sections": [
+        {
+          "id": "honda-crf-450-x-2005-2012-584496d2-service--ch10-overview",
+          "title": "Clutch / Starter Clutch / Kickstarter / Gearshift Linkage",
+          "sourcePages": [
+            230,
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255
+          ]
+        },
+        {
+          "id": "honda-crf-450-x-2005-2012-584496d2-service--ch18-overview",
+          "title": "Electric Starter",
+          "sourcePages": [
+            430,
+            431,
+            432,
+            433,
+            434,
+            435,
+            436,
+            437,
+            438,
+            439,
+            440,
+            441,
+            442
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-crf-450-x-2005-2012-584496d2-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 54,
+      "sourcePageEnd": 67,
+      "sections": [
+        {
+          "id": "honda-crf-450-x-2005-2012-584496d2-service--ch02-overview",
+          "title": "Frame / Body Panels / Exhaust System",
+          "sourcePages": [
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-crf-450-x-2005-2012-584496d2-service--std-wheels-tyres",
+      "title": "Wheels & Tyres",
+      "sourcePageStart": 292,
+      "sourcePageEnd": 384,
       "sections": [
         {
           "id": "honda-crf-450-x-2005-2012-584496d2-service--ch13-overview",
-          "title": "Overview",
+          "title": "Front Wheel / Suspension / Steering",
           "sourcePages": [
             292,
             293,
@@ -534,18 +501,10 @@
             341,
             342
           ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf-450-x-2005-2012-584496d2-service--ch14",
-      "title": "15 - Rear Wheel / Suspension",
-      "sourcePageStart": 343,
-      "sourcePageEnd": 385,
-      "sections": [
+        },
         {
           "id": "honda-crf-450-x-2005-2012-584496d2-service--ch14-overview",
-          "title": "Overview",
+          "title": "Rear Wheel / Suspension",
           "sourcePages": [
             344,
             345,
@@ -593,14 +552,14 @@
       ]
     },
     {
-      "id": "honda-crf-450-x-2005-2012-584496d2-service--ch15",
-      "title": "16 - Hydraulic Brake",
-      "sourcePageStart": 385,
-      "sourcePageEnd": 411,
+      "id": "honda-crf-450-x-2005-2012-584496d2-service--std-brakes",
+      "title": "Brakes",
+      "sourcePageStart": 386,
+      "sourcePageEnd": 409,
       "sections": [
         {
           "id": "honda-crf-450-x-2005-2012-584496d2-service--ch15-overview",
-          "title": "Overview",
+          "title": "Hydraulic Brake",
           "sourcePages": [
             386,
             387,
@@ -631,14 +590,26 @@
       ]
     },
     {
-      "id": "honda-crf-450-x-2005-2012-584496d2-service--ch16",
-      "title": "17 - Battery / Charging System",
-      "sourcePageStart": 411,
-      "sourcePageEnd": 419,
+      "id": "honda-crf-450-x-2005-2012-584496d2-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 258,
+      "sourcePageEnd": 452,
       "sections": [
         {
+          "id": "honda-crf-450-x-2005-2012-584496d2-service--ch11-overview",
+          "title": "Alternat",
+          "sourcePages": [
+            258,
+            259,
+            260,
+            261,
+            262,
+            263
+          ]
+        },
+        {
           "id": "honda-crf-450-x-2005-2012-584496d2-service--ch16-overview",
-          "title": "Overview",
+          "title": "Battery / Charging System",
           "sourcePages": [
             412,
             413,
@@ -648,18 +619,10 @@
             417,
             418
           ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf-450-x-2005-2012-584496d2-service--ch17",
-      "title": "18 - Ignition System",
-      "sourcePageStart": 419,
-      "sourcePageEnd": 429,
-      "sections": [
+        },
         {
           "id": "honda-crf-450-x-2005-2012-584496d2-service--ch17-overview",
-          "title": "Overview",
+          "title": "Ignition System",
           "sourcePages": [
             421,
             422,
@@ -667,48 +630,7 @@
             424,
             425,
             426,
-            427
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf-450-x-2005-2012-584496d2-service--ch18",
-      "title": "19 - Electric Starter",
-      "sourcePageStart": 429,
-      "sourcePageEnd": 443,
-      "sections": [
-        {
-          "id": "honda-crf-450-x-2005-2012-584496d2-service--ch18-overview",
-          "title": "Overview",
-          "sourcePages": [
-            430,
-            431,
-            432,
-            433,
-            434,
-            435,
-            436,
-            437,
-            438,
-            439,
-            440,
-            441,
-            442
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf-450-x-2005-2012-584496d2-service--ch19",
-      "title": "20 - Lights / Meter / Switches",
-      "sourcePageStart": 443,
-      "sourcePageEnd": 454,
-      "sections": [
-        {
-          "id": "honda-crf-450-x-2005-2012-584496d2-service--ch19-overview",
-          "title": "Overview",
-          "sourcePages": [
+            427,
             444,
             445,
             446,
@@ -719,10 +641,18 @@
             451,
             452
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "honda-crf-450-x-2005-2012-584496d2-service--std-wiring-diagrams",
+      "title": "Wiring Diagrams",
+      "sourcePageStart": 453,
+      "sourcePageEnd": 453,
+      "sections": [
         {
           "id": "honda-crf-450-x-2005-2012-584496d2-service--ch19-21-wiring-diagram",
-          "title": "21. Wiring Diagram",
+          "title": "Wiring Diagram",
           "sourcePages": [
             453
           ]
@@ -730,21 +660,14 @@
       ]
     },
     {
-      "id": "honda-crf-450-x-2005-2012-584496d2-service--ch20",
-      "title": "21 - Wiring Diagram",
-      "sourcePageStart": 454,
-      "sourcePageEnd": 455,
-      "sections": []
-    },
-    {
-      "id": "honda-crf-450-x-2005-2012-584496d2-service--ch21",
-      "title": "22 - Troubleshooting",
-      "sourcePageStart": 455,
-      "sourcePageEnd": 463,
+      "id": "honda-crf-450-x-2005-2012-584496d2-service--std-troubleshooting",
+      "title": "Troubleshooting",
+      "sourcePageStart": 456,
+      "sourcePageEnd": 461,
       "sections": [
         {
           "id": "honda-crf-450-x-2005-2012-584496d2-service--ch21-overview",
-          "title": "Overview",
+          "title": "Troubleshooting Overview",
           "sourcePages": [
             456,
             457,
@@ -755,13 +678,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "honda-crf-450-x-2005-2012-584496d2-service--ch22",
-      "title": "23 - Index",
-      "sourcePageStart": 463,
-      "sourcePageEnd": 465,
-      "sections": []
     }
   ],
   "quickReference": [
@@ -769,9 +685,18 @@
       "label": "Maintenance",
       "topics": [
         {
+          "id": "honda-crf-450-x-2005-2012-584496d2-service--ch03-overview",
+          "title": "Maintenance & Periodic Checks Overview",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            70,
+            71
+          ]
+        },
+        {
           "id": "honda-crf-450-x-2005-2012-584496d2-service--ch03-maintenance-maintenance-schedule-05-06",
           "title": "Maintenance Maintenance Schedule ('05, '06)",
-          "chapter": "4 - Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             72,
             73,
@@ -817,23 +742,42 @@
       "topics": [
         {
           "id": "honda-crf-450-x-2005-2012-584496d2-service--ch19-21-wiring-diagram",
-          "title": "21. Wiring Diagram",
-          "chapter": "20 - Lights / Meter / Switches",
+          "title": "Wiring Diagram",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
             453
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Troubleshooting",
+      "topics": [
+        {
+          "id": "honda-crf-450-x-2005-2012-584496d2-service--ch21-overview",
+          "title": "Troubleshooting Overview",
+          "chapter": "Troubleshooting",
+          "sourcePages": [
+            456,
+            457,
+            458,
+            459,
+            460,
+            461
           ]
         }
       ]
     }
   ],
   "stats": {
-    "chapters": 23,
-    "sections": 24,
+    "chapters": 13,
+    "sections": 23,
     "pages": 464,
     "figures": 1111,
     "tables": 65,
     "words": 61147
   },
   "generatedAt": "2026-11-30T20:41:15",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

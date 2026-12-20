@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "ducati-996-1999-2001-173d0031-service--front-matter",
+      "id": "ducati-996-1999-2001-173d0031-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
-      "sourcePageEnd": 29,
+      "sourcePageEnd": 28,
       "sections": [
         {
           "id": "ducati-996-1999-2001-173d0031-service--ch00-front-matter",
-          "title": "Front Matter",
+          "title": "Front Matter Overview",
           "sourcePages": [
             4,
             5,
@@ -52,14 +52,14 @@
       ]
     },
     {
-      "id": "ducati-996-1999-2001-173d0031-service--ch01",
-      "title": "Maintenance",
+      "id": "ducati-996-1999-2001-173d0031-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
       "sourcePageStart": 29,
-      "sourcePageEnd": 45,
+      "sourcePageEnd": 60,
       "sections": [
         {
           "id": "ducati-996-1999-2001-173d0031-service--ch01-overview",
-          "title": "Overview",
+          "title": "Maintenance",
           "sourcePages": [
             29,
             30,
@@ -76,32 +76,12 @@
             41,
             42,
             43,
-            44
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-996-1999-2001-173d0031-service--ch02",
-      "title": "Settings & Adjustments",
-      "sourcePageStart": 45,
-      "sourcePageEnd": 61,
-      "sections": [
-        {
-          "id": "ducati-996-1999-2001-173d0031-service--ch02-overview",
-          "title": "Overview",
-          "sourcePages": [
+            44,
             45,
             46,
             47,
             48,
-            49
-          ]
-        },
-        {
-          "id": "ducati-996-1999-2001-173d0031-service--ch02-oo0000000",
-          "title": "OO0000000",
-          "sourcePages": [
+            49,
             50,
             51,
             52,
@@ -118,14 +98,156 @@
       ]
     },
     {
-      "id": "ducati-996-1999-2001-173d0031-service--ch03",
-      "title": "Frame",
+      "id": "ducati-996-1999-2001-173d0031-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 126,
+      "sourcePageEnd": 222,
+      "sections": [
+        {
+          "id": "ducati-996-1999-2001-173d0031-service--ch04-overview",
+          "title": "Engine Mechanical Overview",
+          "sourcePages": [
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219,
+            220,
+            221,
+            222
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-996-1999-2001-173d0031-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
+      "sourcePageStart": 223,
+      "sourcePageEnd": 239,
+      "sections": [
+        {
+          "id": "ducati-996-1999-2001-173d0031-service--ch05-overview",
+          "title": "Fuel, Air & Exhaust Overview",
+          "sourcePages": [
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-996-1999-2001-173d0031-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
       "sourcePageStart": 61,
-      "sourcePageEnd": 126,
+      "sourcePageEnd": 125,
       "sections": [
         {
           "id": "ducati-996-1999-2001-173d0031-service--ch03-overview",
-          "title": "Overview",
+          "title": "Frame",
           "sourcePages": [
             61,
             62,
@@ -197,168 +319,14 @@
       ]
     },
     {
-      "id": "ducati-996-1999-2001-173d0031-service--ch04",
-      "title": "Engine",
-      "sourcePageStart": 126,
-      "sourcePageEnd": 223,
-      "sections": [
-        {
-          "id": "ducati-996-1999-2001-173d0031-service--ch04-overview",
-          "title": "Overview",
-          "sourcePages": [
-            126,
-            127,
-            128,
-            129,
-            130,
-            131,
-            132,
-            133,
-            134,
-            135,
-            136,
-            137,
-            138,
-            139,
-            140,
-            141,
-            142,
-            143,
-            144,
-            145,
-            146,
-            147,
-            148,
-            149,
-            150,
-            151,
-            152,
-            153,
-            154,
-            155,
-            156,
-            157,
-            158,
-            159,
-            160,
-            161,
-            162,
-            163,
-            164,
-            165,
-            166,
-            167,
-            168,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174,
-            175,
-            176,
-            177,
-            178,
-            179,
-            180,
-            181,
-            182,
-            183,
-            184,
-            185
-          ]
-        },
-        {
-          "id": "ducati-996-1999-2001-173d0031-service--ch04-55-55-25-neutral",
-          "title": "| | 55+-55,25 Neutral",
-          "sourcePages": [
-            186,
-            187,
-            188,
-            189,
-            190,
-            191,
-            192,
-            193,
-            194,
-            195,
-            196,
-            197,
-            198,
-            199,
-            200,
-            201,
-            202,
-            203,
-            204,
-            205,
-            206,
-            207,
-            208,
-            209,
-            210,
-            211,
-            212,
-            213,
-            214,
-            215,
-            216,
-            217,
-            218,
-            219,
-            220,
-            221,
-            222
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-996-1999-2001-173d0031-service--ch05",
-      "title": "Electronic Fuel Injection-ignition System",
-      "sourcePageStart": 223,
-      "sourcePageEnd": 240,
-      "sections": [
-        {
-          "id": "ducati-996-1999-2001-173d0031-service--ch05-overview",
-          "title": "Overview",
-          "sourcePages": [
-            223,
-            224,
-            225,
-            226,
-            227,
-            228,
-            229,
-            230,
-            231,
-            232,
-            233,
-            234,
-            235,
-            236
-          ]
-        },
-        {
-          "id": "ducati-996-1999-2001-173d0031-service--ch05-17-t",
-          "title": "17> T |",
-          "sourcePages": [
-            237,
-            238,
-            239
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-996-1999-2001-173d0031-service--ch06",
+      "id": "ducati-996-1999-2001-173d0031-service--std-electrical-system",
       "title": "Electrical System",
       "sourcePageStart": 240,
-      "sourcePageEnd": 269,
+      "sourcePageEnd": 268,
       "sections": [
         {
           "id": "ducati-996-1999-2001-173d0031-service--ch06-overview",
-          "title": "Overview",
+          "title": "Electrical System Overview",
           "sourcePages": [
             240,
             241,
@@ -373,13 +341,7 @@
             250,
             251,
             252,
-            253
-          ]
-        },
-        {
-          "id": "ducati-996-1999-2001-173d0031-service--ch06-xl-0000",
-          "title": "Xl 0000",
-          "sourcePages": [
+            253,
             254,
             255,
             256,
@@ -400,15 +362,61 @@
       ]
     }
   ],
-  "quickReference": [],
+  "quickReference": [
+    {
+      "label": "Maintenance",
+      "topics": [
+        {
+          "id": "ducati-996-1999-2001-173d0031-service--ch01-overview",
+          "title": "Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60
+          ]
+        }
+      ]
+    }
+  ],
   "stats": {
-    "chapters": 7,
-    "sections": 11,
+    "chapters": 6,
+    "sections": 6,
     "pages": 268,
     "figures": 446,
     "tables": 0,
     "words": 114536
   },
   "generatedAt": "2026-12-19T05:53:09",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

@@ -13,10 +13,10 @@
   },
   "chapters": [
     {
-      "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01",
-      "title": "Beta - 2020-2021 Beta 250 RR & 300 RR Service Manual",
+      "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--std-front-matter",
+      "title": "Front Matter",
       "sourcePageStart": 1,
-      "sourcePageEnd": 123,
+      "sourcePageEnd": 5,
       "sections": [
         {
           "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-race-edition",
@@ -26,15 +26,8 @@
           ]
         },
         {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-workshop-manual",
-          "title": "Workshop Manual",
-          "sourcePages": [
-            1
-          ]
-        },
-        {
           "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-www-betamotor-com",
-          "title": "www.betamotor.com",
+          "title": "Www.Betamotor.Com",
           "sourcePages": [
             2
           ]
@@ -53,7 +46,15 @@
             4,
             5
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--std-specifications",
+      "title": "Specifications & Torque Data",
+      "sourcePageStart": 6,
+      "sourcePageEnd": 120,
+      "sections": [
         {
           "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-engine-technical-specifications",
           "title": "Engine Technical Specifications",
@@ -69,8 +70,52 @@
           ]
         },
         {
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-table-of-engine-components-tightening-torques",
+          "title": "Table of Engine Components Tightening Torques",
+          "sourcePages": [
+            118
+          ]
+        },
+        {
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-table-of-frame-engine-tightening-torques",
+          "title": "Table of Frame / Engine Tightening Torques",
+          "sourcePages": [
+            120
+          ]
+        },
+        {
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-table-of-superstructure-tightening-torques",
+          "title": "Table of Superstructure Tightening Torques",
+          "sourcePages": [
+            120
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
+      "sourcePageStart": 121,
+      "sourcePageEnd": 121,
+      "sections": [
+        {
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-recommended-engine-maintenance",
+          "title": "Recommended Engine Maintenance",
+          "sourcePages": [
+            121
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 8,
+      "sourcePageEnd": 122,
+      "sections": [
+        {
           "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-1-engine-removal-from-vehicle",
-          "title": "1 Engine Removal From Vehicle",
+          "title": "Engine Removal from Vehicle",
           "sourcePages": [
             8,
             9,
@@ -87,96 +132,16 @@
         },
         {
           "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-2-engine-disassembly",
-          "title": "2 Engine Disassembly",
-          "sourcePages": [
-            19
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-clutch-gear-oil-drain",
-          "title": "Clutch/Gear Oil Drain",
-          "sourcePages": [
-            19
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-removal",
-          "title": "Removal",
-          "sourcePages": [
-            19
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-control-rod-and-pin-ion-spacer",
-          "title": "Control Rod and Pin- Ion Spacer",
-          "sourcePages": [
-            19
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-removal-of-piston-cyl-inder-and-head",
-          "title": "Removal of Piston, Cyl- Inder and Head",
-          "sourcePages": [
-            20
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-engine-disassembly",
           "title": "Engine Disassembly",
           "sourcePages": [
+            19,
             20,
             21,
-            22
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-removal-2",
-          "title": "Removal",
-          "sourcePages": [
-            23
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-engine-disassembly-2",
-          "title": "Engine Disassembly",
-          "sourcePages": [
+            22,
             23,
-            24
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-removal-of-electric-ig-nition",
-          "title": "Removal of Electric Ig- Nition",
-          "sourcePages": [
-            25
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-engine-disassembly-3",
-          "title": "Engine Disassembly",
-          "sourcePages": [
+            24,
             25,
-            26
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-removal-3",
-          "title": "Removal",
-          "sourcePages": [
-            27
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-unit-main-gear-cen-trifugal",
-          "title": "Unit, Main Gear, Cen- Trifugal",
-          "sourcePages": [
-            27
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-engine-disassembly-4",
-          "title": "Engine Disassembly",
-          "sourcePages": [
+            26,
             28,
             29,
             30,
@@ -188,60 +153,105 @@
             36,
             37,
             38,
-            39
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-intake-system",
-          "title": "Intake System",
-          "sourcePages": [
-            40
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-engine-disassembly-5",
-          "title": "Engine Disassembly",
-          "sourcePages": [
-            40
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-box-unit-and-internal-gearshift",
-          "title": "Box Unit and Internal Gearshift",
-          "sourcePages": [
-            41
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-engine-disassembly-6",
-          "title": "Engine Disassembly",
-          "sourcePages": [
+            39,
+            40,
             42,
             43,
-            44
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-disassembly-of-parts-from-crankcases",
-          "title": "Disassembly of Parts From Crankcases",
-          "sourcePages": [
-            45
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-engine-disassembly-7",
-          "title": "Engine Disassembly",
-          "sourcePages": [
+            44,
             45,
             46,
             47
           ]
         },
         {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-3-engine-checks-and-assembly",
-          "title": "3 Engine Checks and Assembly",
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-removal-of-piston-cyl-inder-and-head",
+          "title": "Removal of Piston, Cyl- Inder and Head",
           "sourcePages": [
-            48
+            20
+          ]
+        },
+        {
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-removal-of-electric-ig-nition",
+          "title": "Removal of Electric Ig- Nition",
+          "sourcePages": [
+            25
+          ]
+        },
+        {
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-unit-main-gear-cen-trifugal",
+          "title": "Unit, Main Gear, Cen- Trifugal",
+          "sourcePages": [
+            27
+          ]
+        },
+        {
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-disassembly-of-parts-from-crankcases",
+          "title": "Disassembly of Parts from Crankcases",
+          "sourcePages": [
+            45
+          ]
+        },
+        {
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-3-engine-checks-and-assembly",
+          "title": "Engine Checks and Assembly",
+          "sourcePages": [
+            48,
+            49,
+            50,
+            51,
+            52,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107
           ]
         },
         {
@@ -252,24 +262,8 @@
           ]
         },
         {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-engine-checks-and-assembly",
-          "title": "Engine Checks and Assembly",
-          "sourcePages": [
-            49,
-            50,
-            51
-          ]
-        },
-        {
           "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-connecting",
           "title": "Connecting",
-          "sourcePages": [
-            52
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-engine-checks-and-assembly-2",
-          "title": "Engine Checks and Assembly",
           "sourcePages": [
             52
           ]
@@ -289,135 +283,10 @@
           ]
         },
         {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-engine-checks-and-assembly-3",
-          "title": "Engine Checks and Assembly",
-          "sourcePages": [
-            54,
-            55,
-            56,
-            57,
-            58,
-            59,
-            60,
-            61,
-            62
-          ]
-        },
-        {
           "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-closing",
           "title": "Closing",
           "sourcePages": [
             63
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-engine-checks-and-assembly-4",
-          "title": "Engine Checks and Assembly",
-          "sourcePages": [
-            63
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-external-gearshift",
-          "title": "External Gearshift",
-          "sourcePages": [
-            64
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-engine-checks-and-assembly-5",
-          "title": "Engine Checks and Assembly",
-          "sourcePages": [
-            64,
-            65,
-            66
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-kickstarter",
-          "title": "Kickstarter",
-          "sourcePages": [
-            67
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-engine-checks-and-assembly-6",
-          "title": "Engine Checks and Assembly",
-          "sourcePages": [
-            67,
-            68,
-            69
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-mary-gear-and-clutch-unit",
-          "title": "Mary Gear and Clutch Unit",
-          "sourcePages": [
-            70
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-engine-checks-and-assembly-7",
-          "title": "Engine Checks and Assembly",
-          "sourcePages": [
-            71,
-            72,
-            73,
-            74,
-            75,
-            76,
-            77
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-coolant-liquid-pump-and-centrifugal-unit",
-          "title": "Coolant Liquid Pump and Centrifugal Unit",
-          "sourcePages": [
-            78
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-engine-checks-and-assembly-8",
-          "title": "Engine Checks and Assembly",
-          "sourcePages": [
-            78,
-            79,
-            80,
-            81,
-            82,
-            83,
-            84,
-            85
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-electric-ignition-unit",
-          "title": "Electric Ignition Unit",
-          "sourcePages": [
-            86
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-engine-checks-and-assembly-9",
-          "title": "Engine Checks and Assembly",
-          "sourcePages": [
-            86
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-ignition-system",
-          "title": "Ignition System",
-          "sourcePages": [
-            87
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-engine-checks-and-assembly-10",
-          "title": "Engine Checks and Assembly",
-          "sourcePages": [
-            88,
-            89,
-            90
           ]
         },
         {
@@ -428,67 +297,6 @@
           ]
         },
         {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-engine-checks-and-assembly-11",
-          "title": "Engine Checks and Assembly",
-          "sourcePages": [
-            91,
-            92,
-            93,
-            94,
-            95,
-            96,
-            97,
-            98
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-3-12-7-check",
-          "title": "3.12.7 Check",
-          "sourcePages": [
-            99
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-engine-checks-and-assembly-12",
-          "title": "Engine Checks and Assembly",
-          "sourcePages": [
-            99,
-            100,
-            101,
-            102,
-            103
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-3-12-10",
-          "title": "3.12.10",
-          "sourcePages": [
-            104
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-engine-checks-and-assembly-13",
-          "title": "Engine Checks and Assembly",
-          "sourcePages": [
-            104
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-check-of-intake-unit-and-assembly",
-          "title": "Check of Intake Unit and Assembly",
-          "sourcePages": [
-            105
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-engine-checks-and-assembly-14",
-          "title": "Engine Checks and Assembly",
-          "sourcePages": [
-            105,
-            106
-          ]
-        },
-        {
           "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-insertion",
           "title": "Insertion",
           "sourcePages": [
@@ -496,15 +304,8 @@
           ]
         },
         {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-engine-checks-and-assembly-15",
-          "title": "Engine Checks and Assembly",
-          "sourcePages": [
-            107
-          ]
-        },
-        {
           "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-4-engine-reassembly-in-the-vehicle",
-          "title": "4 Engine Reassembly in the Vehicle",
+          "title": "Engine Reassembly in the Vehicle",
           "sourcePages": [
             108,
             109,
@@ -519,52 +320,10 @@
           ]
         },
         {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-table-of-engine-components-tightening-torques",
-          "title": "Table of Engine Components Tightening Torques",
-          "sourcePages": [
-            118
-          ]
-        },
-        {
           "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-table-of-engine-components",
           "title": "Table of Engine Components",
           "sourcePages": [
             118
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-fastening-torques",
-          "title": "Fastening Torques",
-          "sourcePages": [
-            119
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-table-of-frame-engine-tightening-torques",
-          "title": "Table of Frame/Engine Tightening Torques",
-          "sourcePages": [
-            120
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-table-of-frame-engine",
-          "title": "Table of Frame/Engine",
-          "sourcePages": [
-            120
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-table-of-superstructure-tightening-torques",
-          "title": "Table of Superstructure Tightening Torques",
-          "sourcePages": [
-            120
-          ]
-        },
-        {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-recommended-engine-maintenance",
-          "title": "Recommended Engine Maintenance",
-          "sourcePages": [
-            121
           ]
         },
         {
@@ -583,6 +342,115 @@
           ]
         }
       ]
+    },
+    {
+      "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--std-cooling-system",
+      "title": "Cooling System",
+      "sourcePageStart": 78,
+      "sourcePageEnd": 78,
+      "sections": [
+        {
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-coolant-liquid-pump-and-centrifugal-unit",
+          "title": "Coolant Liquid Pump and Centrifugal Unit",
+          "sourcePages": [
+            78
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
+      "sourcePageStart": 40,
+      "sourcePageEnd": 105,
+      "sections": [
+        {
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-intake-system",
+          "title": "Intake System",
+          "sourcePages": [
+            40
+          ]
+        },
+        {
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-check-of-intake-unit-and-assembly",
+          "title": "Check of Intake Unit and Assembly",
+          "sourcePages": [
+            105
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 19,
+      "sourcePageEnd": 70,
+      "sections": [
+        {
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-clutch-gear-oil-drain",
+          "title": "Clutch / Gear Oil Drain",
+          "sourcePages": [
+            19
+          ]
+        },
+        {
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-control-rod-and-pin-ion-spacer",
+          "title": "Control Rod and Pin- Ion Spacer",
+          "sourcePages": [
+            19
+          ]
+        },
+        {
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-box-unit-and-internal-gearshift",
+          "title": "Box Unit and Internal Gearshift",
+          "sourcePages": [
+            41
+          ]
+        },
+        {
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-external-gearshift",
+          "title": "External Gearshift",
+          "sourcePages": [
+            64
+          ]
+        },
+        {
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-kickstarter",
+          "title": "Kickstarter",
+          "sourcePages": [
+            67
+          ]
+        },
+        {
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-mary-gear-and-clutch-unit",
+          "title": "Mary Gear and Clutch Unit",
+          "sourcePages": [
+            70
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 86,
+      "sourcePageEnd": 87,
+      "sections": [
+        {
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-electric-ignition-unit",
+          "title": "Electric Ignition Unit",
+          "sourcePages": [
+            86
+          ]
+        },
+        {
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-ignition-system",
+          "title": "Ignition System",
+          "sourcePages": [
+            87
+          ]
+        }
+      ]
     }
   ],
   "quickReference": [
@@ -592,9 +460,41 @@
         {
           "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-engine-technical-specifications",
           "title": "Engine Technical Specifications",
-          "chapter": "Beta - 2020-2021 Beta 250 RR & 300 RR Service Manual",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             6
+          ]
+        },
+        {
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-special-equipment",
+          "title": "Special Equipment",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            7
+          ]
+        },
+        {
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-table-of-engine-components-tightening-torques",
+          "title": "Table of Engine Components Tightening Torques",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            118
+          ]
+        },
+        {
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-table-of-frame-engine-tightening-torques",
+          "title": "Table of Frame / Engine Tightening Torques",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            120
+          ]
+        },
+        {
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-table-of-superstructure-tightening-torques",
+          "title": "Table of Superstructure Tightening Torques",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            120
           ]
         }
       ]
@@ -605,23 +505,15 @@
         {
           "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-table-of-engine-components-tightening-torques",
           "title": "Table of Engine Components Tightening Torques",
-          "chapter": "Beta - 2020-2021 Beta 250 RR & 300 RR Service Manual",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             118
           ]
         },
         {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-fastening-torques",
-          "title": "Fastening Torques",
-          "chapter": "Beta - 2020-2021 Beta 250 RR & 300 RR Service Manual",
-          "sourcePages": [
-            119
-          ]
-        },
-        {
           "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-table-of-frame-engine-tightening-torques",
-          "title": "Table of Frame/Engine Tightening Torques",
-          "chapter": "Beta - 2020-2021 Beta 250 RR & 300 RR Service Manual",
+          "title": "Table of Frame / Engine Tightening Torques",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             120
           ]
@@ -629,7 +521,7 @@
         {
           "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-table-of-superstructure-tightening-torques",
           "title": "Table of Superstructure Tightening Torques",
-          "chapter": "Beta - 2020-2021 Beta 250 RR & 300 RR Service Manual",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             120
           ]
@@ -640,19 +532,28 @@
       "label": "Fluids & Consumables",
       "topics": [
         {
-          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-clutch-gear-oil-drain",
-          "title": "Clutch/Gear Oil Drain",
-          "chapter": "Beta - 2020-2021 Beta 250 RR & 300 RR Service Manual",
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-recommended-lubricants-and-liquids",
+          "title": "Recommended Lubricants and Liquids",
+          "chapter": "Engine Mechanical",
           "sourcePages": [
-            19
+            121,
+            122
           ]
         },
         {
           "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-coolant-liquid-pump-and-centrifugal-unit",
           "title": "Coolant Liquid Pump and Centrifugal Unit",
-          "chapter": "Beta - 2020-2021 Beta 250 RR & 300 RR Service Manual",
+          "chapter": "Cooling System",
           "sourcePages": [
             78
+          ]
+        },
+        {
+          "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-clutch-gear-oil-drain",
+          "title": "Clutch / Gear Oil Drain",
+          "chapter": "Transmission, Clutch & Final Drive",
+          "sourcePages": [
+            19
           ]
         }
       ]
@@ -663,7 +564,7 @@
         {
           "id": "beta-2020-2021-beta-250-rr-300-rr-5fc39a90-service--ch01-recommended-engine-maintenance",
           "title": "Recommended Engine Maintenance",
-          "chapter": "Beta - 2020-2021 Beta 250 RR & 300 RR Service Manual",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             121
           ]
@@ -672,13 +573,14 @@
     }
   ],
   "stats": {
-    "chapters": 1,
-    "sections": 69,
+    "chapters": 8,
+    "sections": 39,
     "pages": 122,
     "figures": 201,
     "tables": 19,
     "words": 12272
   },
   "generatedAt": "2026-12-01T08:17:22",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

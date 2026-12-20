@@ -13,41 +13,21 @@
   },
   "chapters": [
     {
-      "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--front-matter",
+      "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
-      "sourcePageEnd": 11,
+      "sourcePageEnd": 20,
       "sections": [
         {
           "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch00-front-matter",
-          "title": "Front Matter",
+          "title": "Front Matter Overview",
           "sourcePages": [
             4,
             6,
             7,
             8,
-            9
-          ]
-        },
-        {
-          "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch00-contents",
-          "title": "Contents",
-          "sourcePages": [
-            10
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch01",
-      "title": "gd.pdf",
-      "sourcePageStart": 11,
-      "sourcePageEnd": 21,
-      "sections": [
-        {
-          "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch01-overview",
-          "title": "Overview",
-          "sourcePages": [
+            9,
+            10,
             11
           ]
         },
@@ -70,14 +50,40 @@
       ]
     },
     {
-      "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch02",
-      "title": "a.pdf",
+      "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--std-special-tools",
+      "title": "Special Tools & Consumables",
+      "sourcePageStart": 106,
+      "sourcePageEnd": 110,
+      "sections": [
+        {
+          "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch11-overview",
+          "title": "Special Tools & Consumables Overview",
+          "sourcePages": [
+            106
+          ]
+        },
+        {
+          "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch11-service-tools",
+          "title": "Service Tools",
+          "sourcePages": [
+            106,
+            107,
+            108,
+            109,
+            110
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
       "sourcePageStart": 21,
-      "sourcePageEnd": 27,
+      "sourcePageEnd": 53,
       "sections": [
         {
           "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch02-overview",
-          "title": "Overview",
+          "title": "Engine Lubrication Overview",
           "sourcePages": [
             21
           ]
@@ -91,21 +97,7 @@
             23,
             24,
             25,
-            26
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch03",
-      "title": "b.pdf",
-      "sourcePageStart": 27,
-      "sourcePageEnd": 46,
-      "sections": [
-        {
-          "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch03-overview",
-          "title": "Overview",
-          "sourcePages": [
+            26,
             27,
             28,
             29,
@@ -124,27 +116,13 @@
             42,
             43,
             44,
-            45
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch04",
-      "title": "c.pdf",
-      "sourcePageStart": 46,
-      "sourcePageEnd": 54,
-      "sections": [
-        {
-          "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch04-overview",
-          "title": "Overview",
-          "sourcePages": [
+            45,
             46
           ]
         },
         {
           "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch04-carburetter",
-          "title": "Carburetter",
+          "title": "Carburett",
           "sourcePages": [
             46,
             47,
@@ -159,14 +137,14 @@
       ]
     },
     {
-      "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch05",
-      "title": "d.pdf",
+      "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
       "sourcePageStart": 54,
-      "sourcePageEnd": 66,
+      "sourcePageEnd": 65,
       "sections": [
         {
           "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch05-overview",
-          "title": "Overview",
+          "title": "Frame & Bodywork Overview",
           "sourcePages": [
             54
           ]
@@ -192,14 +170,14 @@
       ]
     },
     {
-      "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch06",
-      "title": "e.pdf",
+      "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--std-suspension",
+      "title": "Suspension",
       "sourcePageStart": 66,
-      "sourcePageEnd": 75,
+      "sourcePageEnd": 74,
       "sections": [
         {
           "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch06-overview",
-          "title": "Overview",
+          "title": "Suspension Overview",
           "sourcePages": [
             66
           ]
@@ -222,14 +200,14 @@
       ]
     },
     {
-      "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch07",
-      "title": "f.pdf",
+      "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--std-wheels-tyres",
+      "title": "Wheels & Tyres",
       "sourcePageStart": 75,
-      "sourcePageEnd": 87,
+      "sourcePageEnd": 86,
       "sections": [
         {
           "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch07-overview",
-          "title": "Overview",
+          "title": "Wheels & Tyres Overview",
           "sourcePages": [
             75
           ]
@@ -255,21 +233,14 @@
       ]
     },
     {
-      "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch08",
-      "title": "g.pdf",
+      "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--std-electrical-system",
+      "title": "Electrical System",
       "sourcePageStart": 87,
-      "sourcePageEnd": 102,
+      "sourcePageEnd": 105,
       "sections": [
         {
           "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch08-overview",
-          "title": "Overview",
-          "sourcePages": [
-            87
-          ]
-        },
-        {
-          "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch08-electrical-system",
-          "title": "Electrical System",
+          "title": "Electrical System Overview",
           "sourcePages": [
             87,
             88,
@@ -285,44 +256,16 @@
             98,
             99,
             100,
-            101
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch09",
-      "title": "h.pdf",
-      "sourcePageStart": 102,
-      "sourcePageEnd": 105,
-      "sections": [
-        {
-          "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch09-overview",
-          "title": "Overview",
-          "sourcePages": [
+            101,
             102,
             103,
-            104
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch10",
-      "title": "j.pdf",
-      "sourcePageStart": 105,
-      "sourcePageEnd": 106,
-      "sections": [
-        {
-          "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch10-overview",
-          "title": "Overview",
-          "sourcePages": [
+            104,
             105
           ]
         },
         {
           "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch10-torque-wrench-settings-dry",
-          "title": "Torque Wrench Settings (dry)",
+          "title": "Torque Wrench Settings (Dry)",
           "sourcePages": [
             105
           ]
@@ -330,40 +273,14 @@
       ]
     },
     {
-      "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch11",
-      "title": "k.pdf",
-      "sourcePageStart": 106,
-      "sourcePageEnd": 111,
-      "sections": [
-        {
-          "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch11-overview",
-          "title": "Overview",
-          "sourcePages": [
-            106
-          ]
-        },
-        {
-          "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch11-service-tools",
-          "title": "Service Tools",
-          "sourcePages": [
-            106,
-            107,
-            108,
-            109,
-            110
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch12",
-      "title": "l.pdf",
+      "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--std-appendix-index",
+      "title": "Appendix & Index",
       "sourcePageStart": 111,
-      "sourcePageEnd": 121,
+      "sourcePageEnd": 120,
       "sections": [
         {
           "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch12-overview",
-          "title": "Overview",
+          "title": "Appendix & Index Overview",
           "sourcePages": [
             111
           ]
@@ -393,8 +310,8 @@
       "topics": [
         {
           "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch10-torque-wrench-settings-dry",
-          "title": "Torque Wrench Settings (dry)",
-          "chapter": "j.pdf",
+          "title": "Torque Wrench Settings (Dry)",
+          "chapter": "Electrical System",
           "sourcePages": [
             105
           ]
@@ -405,9 +322,17 @@
       "label": "Special Tools",
       "topics": [
         {
+          "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch11-overview",
+          "title": "Special Tools & Consumables Overview",
+          "chapter": "Special Tools & Consumables",
+          "sourcePages": [
+            106
+          ]
+        },
+        {
           "id": "bsa-bsa-bantam-d14-4-bb1247d1-service--ch11-service-tools",
           "title": "Service Tools",
-          "chapter": "k.pdf",
+          "chapter": "Special Tools & Consumables",
           "sourcePages": [
             106,
             107,
@@ -420,13 +345,14 @@
     }
   ],
   "stats": {
-    "chapters": 13,
-    "sections": 24,
+    "chapters": 8,
+    "sections": 17,
     "pages": 120,
     "figures": 91,
     "tables": 63,
     "words": 31077
   },
   "generatedAt": "2026-12-01T08:00:54",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "kasea-skyhawk-mini-50-d161de6a-service--ch01",
-      "title": "Kasea Skyhawk Mini 50 Owners Manual",
-      "sourcePageStart": 1,
+      "id": "kasea-skyhawk-mini-50-d161de6a-service--std-general-information",
+      "title": "General Information",
+      "sourcePageStart": 3,
       "sourcePageEnd": 27,
       "sections": [
         {
           "id": "kasea-skyhawk-mini-50-d161de6a-service--ch01-pages-2-13",
-          "title": "Pages 2-13",
+          "title": "General Information Overview",
           "sourcePages": [
             3,
             4,
@@ -33,13 +33,7 @@
             11,
             12,
             13,
-            14
-          ]
-        },
-        {
-          "id": "kasea-skyhawk-mini-50-d161de6a-service--ch01-pages-14-25",
-          "title": "Pages 14-25",
-          "sourcePages": [
+            14,
             15,
             16,
             17,
@@ -51,13 +45,7 @@
             23,
             24,
             25,
-            26
-          ]
-        },
-        {
-          "id": "kasea-skyhawk-mini-50-d161de6a-service--ch01-pages-26-26",
-          "title": "Pages 26-26",
-          "sourcePages": [
+            26,
             27
           ]
         }
@@ -67,12 +55,13 @@
   "quickReference": [],
   "stats": {
     "chapters": 1,
-    "sections": 3,
+    "sections": 1,
     "pages": 26,
     "figures": 50,
     "tables": 1,
     "words": 9236
   },
   "generatedAt": "2026-12-02T23:24:16",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

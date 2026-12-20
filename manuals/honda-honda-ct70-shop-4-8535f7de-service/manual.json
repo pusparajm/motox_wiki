@@ -13,14 +13,29 @@
   },
   "chapters": [
     {
-      "id": "honda-honda-ct70-shop-4-8535f7de-service--ch01",
-      "title": "Classic-honda_ct70_shop_manual_4",
+      "id": "honda-honda-ct70-shop-4-8535f7de-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 34,
+      "sourcePageEnd": 34,
+      "sections": [
+        {
+          "id": "honda-honda-ct70-shop-4-8535f7de-service--ch01-engine-stop-switch",
+          "title": "Engine Stop Switch",
+          "sourcePages": [
+            34
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-honda-ct70-shop-4-8535f7de-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
       "sourcePageStart": 1,
-      "sourcePageEnd": 35,
+      "sourcePageEnd": 33,
       "sections": [
         {
           "id": "honda-honda-ct70-shop-4-8535f7de-service--ch01-overview",
-          "title": "Overview",
+          "title": "Fuel, Air & Exhaust Overview",
           "sourcePages": [
             1,
             2,
@@ -31,22 +46,16 @@
         },
         {
           "id": "honda-honda-ct70-shop-4-8535f7de-service--ch01-al-bolydkin",
-          "title": "(al Bolydkin]",
+          "title": "Al Bolydkin]",
           "sourcePages": [
             6
           ]
         },
         {
           "id": "honda-honda-ct70-shop-4-8535f7de-service--ch01-nunl-jnohs",
-          "title": "Nunl Jnohs &",
+          "title": "Nunl Jnohs",
           "sourcePages": [
-            6
-          ]
-        },
-        {
-          "id": "honda-honda-ct70-shop-4-8535f7de-service--ch01-2-ignition-timing-i-i-i-i-80",
-          "title": "2 * | Ignition Timing I I I I 80",
-          "sourcePages": [
+            6,
             7,
             8,
             9,
@@ -59,13 +68,7 @@
             16,
             17,
             18,
-            19
-          ]
-        },
-        {
-          "id": "honda-honda-ct70-shop-4-8535f7de-service--ch01-insert-the-battery",
-          "title": "(insert the Battery)",
-          "sourcePages": [
+            19,
             20
           ]
         },
@@ -81,7 +84,7 @@
         },
         {
           "id": "honda-honda-ct70-shop-4-8535f7de-service--ch01-9-fuel-system",
-          "title": "9. Fuel System",
+          "title": "Fuel System",
           "sourcePages": [
             25,
             26,
@@ -93,35 +96,15 @@
             32,
             33
           ]
-        },
-        {
-          "id": "honda-honda-ct70-shop-4-8535f7de-service--ch01-speedometer",
-          "title": "Speedometer",
-          "sourcePages": [
-            34
-          ]
-        },
-        {
-          "id": "honda-honda-ct70-shop-4-8535f7de-service--ch01-turn-signal-indicator",
-          "title": "Turn Signal Indicator",
-          "sourcePages": [
-            34
-          ]
-        },
-        {
-          "id": "honda-honda-ct70-shop-4-8535f7de-service--ch01-engine-stop-switch",
-          "title": "Engine Stop Switch",
-          "sourcePages": [
-            34
-          ]
-        },
-        {
-          "id": "honda-honda-ct70-shop-4-8535f7de-service--ch01-front-light-switch",
-          "title": "Front Light Switch",
-          "sourcePages": [
-            34
-          ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "honda-honda-ct70-shop-4-8535f7de-service--std-brakes",
+      "title": "Brakes",
+      "sourcePageStart": 34,
+      "sourcePageEnd": 34,
+      "sections": [
         {
           "id": "honda-honda-ct70-shop-4-8535f7de-service--ch01-rear-stop-light-switch",
           "title": "Rear Stop Light Switch",
@@ -137,17 +120,47 @@
           ]
         }
       ]
+    },
+    {
+      "id": "honda-honda-ct70-shop-4-8535f7de-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 34,
+      "sourcePageEnd": 34,
+      "sections": [
+        {
+          "id": "honda-honda-ct70-shop-4-8535f7de-service--ch01-speedometer",
+          "title": "Speedometer",
+          "sourcePages": [
+            34
+          ]
+        },
+        {
+          "id": "honda-honda-ct70-shop-4-8535f7de-service--ch01-turn-signal-indicator",
+          "title": "Turn Signal Indicat",
+          "sourcePages": [
+            34
+          ]
+        },
+        {
+          "id": "honda-honda-ct70-shop-4-8535f7de-service--ch01-front-light-switch",
+          "title": "Front Light Switch",
+          "sourcePages": [
+            34
+          ]
+        }
+      ]
     }
   ],
   "quickReference": [],
   "stats": {
-    "chapters": 1,
-    "sections": 13,
+    "chapters": 4,
+    "sections": 11,
     "pages": 34,
     "figures": 55,
     "tables": 0,
     "words": 5007
   },
   "generatedAt": "2026-12-02T22:55:55",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

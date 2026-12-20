@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "ducati-996-st4s-2001-21b066eb-service--front-matter",
+      "id": "ducati-996-st4s-2001-21b066eb-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
-      "sourcePageEnd": 13,
+      "sourcePageEnd": 28,
       "sections": [
         {
           "id": "ducati-996-st4s-2001-21b066eb-service--ch00-front-matter",
-          "title": "Front Matter",
+          "title": "Front Matter Overview",
           "sourcePages": [
             4,
             5,
@@ -32,18 +32,10 @@
             11,
             12
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-996-st4s-2001-21b066eb-service--ch01",
-      "title": "Description",
-      "sourcePageStart": 13,
-      "sourcePageEnd": 29,
-      "sections": [
+        },
         {
           "id": "ducati-996-st4s-2001-21b066eb-service--ch01-overview",
-          "title": "Overview",
+          "title": "Description",
           "sourcePages": [
             13,
             14,
@@ -66,14 +58,14 @@
       ]
     },
     {
-      "id": "ducati-996-st4s-2001-21b066eb-service--ch02",
-      "title": "Maintenance",
+      "id": "ducati-996-st4s-2001-21b066eb-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
       "sourcePageStart": 29,
-      "sourcePageEnd": 45,
+      "sourcePageEnd": 60,
       "sections": [
         {
           "id": "ducati-996-st4s-2001-21b066eb-service--ch02-overview",
-          "title": "Overview",
+          "title": "Maintenance",
           "sourcePages": [
             29,
             30,
@@ -92,18 +84,10 @@
             43,
             44
           ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-996-st4s-2001-21b066eb-service--ch03",
-      "title": "Settings and Adjustments",
-      "sourcePageStart": 45,
-      "sourcePageEnd": 61,
-      "sections": [
+        },
         {
           "id": "ducati-996-st4s-2001-21b066eb-service--ch03-overview",
-          "title": "Overview",
+          "title": "Settings and Adjustments",
           "sourcePages": [
             45,
             46,
@@ -126,102 +110,14 @@
       ]
     },
     {
-      "id": "ducati-996-st4s-2001-21b066eb-service--ch04",
-      "title": "Frame",
-      "sourcePageStart": 61,
-      "sourcePageEnd": 135,
-      "sections": [
-        {
-          "id": "ducati-996-st4s-2001-21b066eb-service--ch04-overview",
-          "title": "Overview",
-          "sourcePages": [
-            61,
-            62,
-            63,
-            64,
-            65,
-            66,
-            67,
-            68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76,
-            77,
-            78,
-            79,
-            80,
-            81,
-            82,
-            83,
-            84,
-            85,
-            86,
-            87,
-            88,
-            89,
-            90,
-            91,
-            92,
-            93,
-            94,
-            95,
-            96,
-            97,
-            98,
-            99,
-            100,
-            101,
-            102,
-            103,
-            104,
-            105,
-            106,
-            107,
-            108,
-            109,
-            110,
-            111,
-            112,
-            113,
-            114,
-            115,
-            116,
-            117,
-            118,
-            119,
-            120,
-            121,
-            122,
-            123,
-            124,
-            125,
-            126,
-            127,
-            128,
-            129,
-            130,
-            131,
-            132,
-            133,
-            134
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ducati-996-st4s-2001-21b066eb-service--ch05",
-      "title": "Engine",
+      "id": "ducati-996-st4s-2001-21b066eb-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
       "sourcePageStart": 135,
-      "sourcePageEnd": 227,
+      "sourcePageEnd": 226,
       "sections": [
         {
           "id": "ducati-996-st4s-2001-21b066eb-service--ch05-overview",
-          "title": "Overview",
+          "title": "Engine",
           "sourcePages": [
             135,
             136,
@@ -320,14 +216,14 @@
       ]
     },
     {
-      "id": "ducati-996-st4s-2001-21b066eb-service--ch06",
-      "title": "Electronic fuel injection-ignition system",
+      "id": "ducati-996-st4s-2001-21b066eb-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
       "sourcePageStart": 227,
-      "sourcePageEnd": 239,
+      "sourcePageEnd": 238,
       "sections": [
         {
           "id": "ducati-996-st4s-2001-21b066eb-service--ch06-overview",
-          "title": "Overview",
+          "title": "Fuel, Air & Exhaust Overview",
           "sourcePages": [
             227,
             228,
@@ -336,7 +232,7 @@
         },
         {
           "id": "ducati-996-st4s-2001-21b066eb-service--ch06-pi-f",
-          "title": "Pi:f",
+          "title": "Pi:F",
           "sourcePages": [
             230,
             231,
@@ -352,14 +248,102 @@
       ]
     },
     {
-      "id": "ducati-996-st4s-2001-21b066eb-service--ch07",
+      "id": "ducati-996-st4s-2001-21b066eb-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 61,
+      "sourcePageEnd": 134,
+      "sections": [
+        {
+          "id": "ducati-996-st4s-2001-21b066eb-service--ch04-overview",
+          "title": "Frame",
+          "sourcePages": [
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ducati-996-st4s-2001-21b066eb-service--std-electrical-system",
       "title": "Electrical System",
       "sourcePageStart": 239,
-      "sourcePageEnd": 277,
+      "sourcePageEnd": 276,
       "sections": [
         {
           "id": "ducati-996-st4s-2001-21b066eb-service--ch07-overview",
-          "title": "Overview",
+          "title": "Electrical System Overview",
           "sourcePages": [
             239,
             240,
@@ -386,7 +370,7 @@
         },
         {
           "id": "ducati-996-st4s-2001-21b066eb-service--ch07-ifnoh",
-          "title": "ifNoh",
+          "title": "Ifnoh",
           "sourcePages": [
             260,
             261,
@@ -410,9 +394,61 @@
       ]
     }
   ],
-  "quickReference": [],
+  "quickReference": [
+    {
+      "label": "Maintenance",
+      "topics": [
+        {
+          "id": "ducati-996-st4s-2001-21b066eb-service--ch02-overview",
+          "title": "Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44
+          ]
+        },
+        {
+          "id": "ducati-996-st4s-2001-21b066eb-service--ch03-overview",
+          "title": "Settings and Adjustments",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60
+          ]
+        }
+      ]
+    }
+  ],
   "stats": {
-    "chapters": 8,
+    "chapters": 6,
     "sections": 10,
     "pages": 276,
     "figures": 574,
@@ -420,5 +456,6 @@
     "words": 92908
   },
   "generatedAt": "2026-12-19T08:15:52",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

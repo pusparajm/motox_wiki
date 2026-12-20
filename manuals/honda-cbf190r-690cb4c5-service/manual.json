@@ -13,28 +13,28 @@
   },
   "chapters": [
     {
-      "id": "honda-cbf190r-690cb4c5-service--front-matter",
+      "id": "honda-cbf190r-690cb4c5-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 4,
-      "sourcePageEnd": 28,
+      "sourcePageEnd": 27,
       "sections": [
         {
           "id": "honda-cbf190r-690cb4c5-service--ch00-front-matter",
-          "title": "Front Matter",
+          "title": "Front Matter Overview",
           "sourcePages": [
             4
           ]
         },
         {
           "id": "honda-cbf190r-690cb4c5-service--ch00-how-to-use-this-manual",
-          "title": "How To Use This Manual",
+          "title": "How to Use This Manual",
           "sourcePages": [
             4
           ]
         },
         {
           "id": "honda-cbf190r-690cb4c5-service--ch00-symbols",
-          "title": "Symbols",
+          "title": "Bolts",
           "sourcePages": [
             5
           ]
@@ -77,7 +77,7 @@
         },
         {
           "id": "honda-cbf190r-690cb4c5-service--ch00-torque-value",
-          "title": "Torque Value",
+          "title": "Torque Values",
           "sourcePages": [
             12,
             13,
@@ -120,7 +120,7 @@
         },
         {
           "id": "honda-cbf190r-690cb4c5-service--ch00-2-fuel-engine",
-          "title": "2. Fuel & Engine",
+          "title": "Fuel & Engine",
           "sourcePages": [
             26
           ]
@@ -135,32 +135,47 @@
       ]
     },
     {
-      "id": "honda-cbf190r-690cb4c5-service--ch01",
-      "title": "Chapter 1",
-      "sourcePageStart": 28,
-      "sourcePageEnd": 59,
+      "id": "honda-cbf190r-690cb4c5-service--std-general-information",
+      "title": "General Information",
+      "sourcePageStart": 90,
+      "sourcePageEnd": 110,
       "sections": [
         {
-          "id": "honda-cbf190r-690cb4c5-service--ch01-overview",
-          "title": "Overview",
+          "id": "honda-cbf190r-690cb4c5-service--ch03-overview",
+          "title": "General Information Overview",
           "sourcePages": [
-            28
+            90
           ]
         },
         {
-          "id": "honda-cbf190r-690cb4c5-service--ch01-fuel-supply-test",
-          "title": "Fuel Supply Test",
+          "id": "honda-cbf190r-690cb4c5-service--ch03-pgm-fi-system-location",
+          "title": "Pgm-FI System Location",
           "sourcePages": [
-            28
+            90
           ]
         },
         {
-          "id": "honda-cbf190r-690cb4c5-service--ch01-fuel-pressure-test",
-          "title": "Fuel Pressure Test",
+          "id": "honda-cbf190r-690cb4c5-service--ch03-ignition-system-ignition-system-location",
+          "title": "Ignition System Ignition System Location",
           "sourcePages": [
-            28
+            108
           ]
         },
+        {
+          "id": "honda-cbf190r-690cb4c5-service--ch03-electrical-starter-electrical-starter-system-loc",
+          "title": "Electrical Starter Electrical Starter System Location",
+          "sourcePages": [
+            110
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf190r-690cb4c5-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
+      "sourcePageStart": 28,
+      "sourcePageEnd": 56,
+      "sections": [
         {
           "id": "honda-cbf190r-690cb4c5-service--ch01-fuel-flow-inspection",
           "title": "Fuel Flow Inspection",
@@ -175,20 +190,72 @@
           ]
         },
         {
-          "id": "honda-cbf190r-690cb4c5-service--ch01-ecm-initialization-procedure",
-          "title": "Ecm Initialization Procedure",
+          "id": "honda-cbf190r-690cb4c5-service--ch01-crankshaft-runout-inspection",
+          "title": "Crankshaft Runout Inspection",
           "sourcePages": [
-            35
+            53,
+            54,
+            55,
+            56
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf190r-690cb4c5-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 40,
+      "sourcePageEnd": 49,
+      "sections": [
+        {
+          "id": "honda-cbf190r-690cb4c5-service--ch01-cylinder-head",
+          "title": "Cylinder Head",
+          "sourcePages": [
+            40
           ]
         },
         {
-          "id": "honda-cbf190r-690cb4c5-service--ch01-evap-system",
-          "title": "Evap System",
+          "id": "honda-cbf190r-690cb4c5-service--ch01-valve-clearance",
+          "title": "Valve Clearance",
           "sourcePages": [
-            36,
-            37
+            40,
+            41
           ]
         },
+        {
+          "id": "honda-cbf190r-690cb4c5-service--ch01-camshaft-rocker-arm",
+          "title": "Camshaft / Rocker Arm",
+          "sourcePages": [
+            42,
+            43,
+            44
+          ]
+        },
+        {
+          "id": "honda-cbf190r-690cb4c5-service--ch01-cam-chain-tensioner",
+          "title": "Cam Chain Tensioner",
+          "sourcePages": [
+            45
+          ]
+        },
+        {
+          "id": "honda-cbf190r-690cb4c5-service--ch01-cylinder-piston",
+          "title": "Cylinder / Piston",
+          "sourcePages": [
+            46,
+            47,
+            48,
+            49
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf190r-690cb4c5-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
+      "sourcePageStart": 38,
+      "sourcePageEnd": 39,
+      "sections": [
         {
           "id": "honda-cbf190r-690cb4c5-service--ch01-lubrication-system-system-diagram",
           "title": "Lubrication System System Diagram",
@@ -212,109 +279,63 @@
         },
         {
           "id": "honda-cbf190r-690cb4c5-service--ch01-engine-oil-strainer-screen-oil-pump",
-          "title": "Engine Oil Strainer Screen/Oil Pump",
+          "title": "Engine Oil Strainer Screen / Oil Pump",
           "sourcePages": [
             39
-          ]
-        },
-        {
-          "id": "honda-cbf190r-690cb4c5-service--ch01-cylinder-head",
-          "title": "Cylinder Head",
-          "sourcePages": [
-            40
-          ]
-        },
-        {
-          "id": "honda-cbf190r-690cb4c5-service--ch01-valve-clearance",
-          "title": "Valve Clearance",
-          "sourcePages": [
-            40,
-            41
-          ]
-        },
-        {
-          "id": "honda-cbf190r-690cb4c5-service--ch01-camshaft-rocker-arm",
-          "title": "Camshaft/Rocker Arm",
-          "sourcePages": [
-            42,
-            43,
-            44
-          ]
-        },
-        {
-          "id": "honda-cbf190r-690cb4c5-service--ch01-cam-chain-tensioner",
-          "title": "Cam Chain Tensioner",
-          "sourcePages": [
-            45
-          ]
-        },
-        {
-          "id": "honda-cbf190r-690cb4c5-service--ch01-cylinder-piston",
-          "title": "Cylinder/Piston",
-          "sourcePages": [
-            46,
-            47,
-            48,
-            49
-          ]
-        },
-        {
-          "id": "honda-cbf190r-690cb4c5-service--ch01-alternator-starter-clutch",
-          "title": "Alternator/Starter Clutch",
-          "sourcePages": [
-            50,
-            51,
-            52
-          ]
-        },
-        {
-          "id": "honda-cbf190r-690cb4c5-service--ch01-crankshaft-runout-inspection",
-          "title": "Crankshaft Runout Inspection",
-          "sourcePages": [
-            53,
-            54,
-            55,
-            56
-          ]
-        },
-        {
-          "id": "honda-cbf190r-690cb4c5-service--ch01-3-frame-chassis",
-          "title": "3. Frame & Chassis",
-          "sourcePages": [
-            58
           ]
         }
       ]
     },
     {
-      "id": "honda-cbf190r-690cb4c5-service--ch02",
-      "title": "Chapter 2",
-      "sourcePageStart": 59,
-      "sourcePageEnd": 90,
+      "id": "honda-cbf190r-690cb4c5-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
+      "sourcePageStart": 28,
+      "sourcePageEnd": 37,
       "sections": [
         {
-          "id": "honda-cbf190r-690cb4c5-service--ch02-overview",
-          "title": "Overview",
+          "id": "honda-cbf190r-690cb4c5-service--ch01-overview",
+          "title": "Fuel, Air & Exhaust Overview",
           "sourcePages": [
-            59
+            28
           ]
         },
         {
-          "id": "honda-cbf190r-690cb4c5-service--ch02-body-panels",
-          "title": "Body Panels",
+          "id": "honda-cbf190r-690cb4c5-service--ch01-fuel-supply-test",
+          "title": "Fuel Supply Test",
           "sourcePages": [
-            59,
-            60,
-            61,
-            62,
-            63
+            28
           ]
         },
         {
-          "id": "honda-cbf190r-690cb4c5-service--ch02-front-visor",
-          "title": "Front Visor",
+          "id": "honda-cbf190r-690cb4c5-service--ch01-fuel-pressure-test",
+          "title": "Fuel Pressure Test",
           "sourcePages": [
-            64
+            28
+          ]
+        },
+        {
+          "id": "honda-cbf190r-690cb4c5-service--ch01-evap-system",
+          "title": "EVAP System",
+          "sourcePages": [
+            36,
+            37
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf190r-690cb4c5-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 50,
+      "sourcePageEnd": 68,
+      "sections": [
+        {
+          "id": "honda-cbf190r-690cb4c5-service--ch01-alternator-starter-clutch",
+          "title": "Alternator / Starter Clutch",
+          "sourcePages": [
+            50,
+            51,
+            52
           ]
         },
         {
@@ -338,17 +359,48 @@
           "sourcePages": [
             68
           ]
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf190r-690cb4c5-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 58,
+      "sourcePageEnd": 81,
+      "sections": [
+        {
+          "id": "honda-cbf190r-690cb4c5-service--ch01-3-frame-chassis",
+          "title": "Frame & Chassis",
+          "sourcePages": [
+            58,
+            59,
+            69,
+            79,
+            80,
+            81
+          ]
         },
         {
-          "id": "honda-cbf190r-690cb4c5-service--ch02-frame-chassis",
-          "title": "©) © Frame & Chassis",
+          "id": "honda-cbf190r-690cb4c5-service--ch02-body-panels",
+          "title": "Body Panels",
           "sourcePages": [
-            69
+            59,
+            60,
+            61,
+            62,
+            63
+          ]
+        },
+        {
+          "id": "honda-cbf190r-690cb4c5-service--ch02-front-visor",
+          "title": "Front Vis",
+          "sourcePages": [
+            64
           ]
         },
         {
           "id": "honda-cbf190r-690cb4c5-service--ch02-sidestand",
-          "title": "Sidestand",
+          "title": "Sidest",
           "sourcePages": [
             70,
             71,
@@ -358,7 +410,15 @@
             75,
             76
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf190r-690cb4c5-service--std-steering-controls",
+      "title": "Steering & Controls",
+      "sourcePageStart": 77,
+      "sourcePageEnd": 128,
+      "sections": [
         {
           "id": "honda-cbf190r-690cb4c5-service--ch02-steering-stem",
           "title": "Steering Stem",
@@ -368,14 +428,33 @@
           ]
         },
         {
-          "id": "honda-cbf190r-690cb4c5-service--ch02-frame-chassis-2",
-          "title": "©) © Frame & Chassis",
+          "id": "honda-cbf190r-690cb4c5-service--ch03-handlebar-switch-led-troubleshooting",
+          "title": "Handlebar Switch LED Troubleshooting",
           "sourcePages": [
-            79,
-            80,
-            81
+            119,
+            120,
+            121,
+            122
           ]
         },
+        {
+          "id": "honda-cbf190r-690cb4c5-service--ch03-electrical-component-ignition-switch",
+          "title": "Electrical Component Ignition Switch",
+          "sourcePages": [
+            125,
+            126,
+            127,
+            128
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf190r-690cb4c5-service--std-brakes",
+      "title": "Brakes",
+      "sourcePageStart": 82,
+      "sourcePageEnd": 87,
+      "sections": [
         {
           "id": "honda-cbf190r-690cb4c5-service--ch02-front-brake-brake-fluid-replacement",
           "title": "Front Brake Brake Fluid Replacement",
@@ -388,7 +467,9 @@
           "id": "honda-cbf190r-690cb4c5-service--ch02-brake-caliper",
           "title": "Brake Caliper",
           "sourcePages": [
-            84
+            84,
+            86,
+            87
           ]
         },
         {
@@ -397,104 +478,20 @@
           "sourcePages": [
             85
           ]
-        },
-        {
-          "id": "honda-cbf190r-690cb4c5-service--ch02-brake-caliper-2",
-          "title": "Brake Caliper",
-          "sourcePages": [
-            86,
-            87
-          ]
-        },
-        {
-          "id": "honda-cbf190r-690cb4c5-service--ch02-4-electrical-system",
-          "title": "4. Electrical System",
-          "sourcePages": [
-            88
-          ]
-        },
-        {
-          "id": "honda-cbf190r-690cb4c5-service--ch02-pgm-fi-system",
-          "title": "Pgm-fi System",
-          "sourcePages": [
-            89
-          ]
-        },
-        {
-          "id": "honda-cbf190r-690cb4c5-service--ch02-dtc-code-index",
-          "title": "DTC Code Index",
-          "sourcePages": [
-            89
-          ]
         }
       ]
     },
     {
-      "id": "honda-cbf190r-690cb4c5-service--ch03",
-      "title": "Chapter 3",
-      "sourcePageStart": 90,
-      "sourcePageEnd": 129,
+      "id": "honda-cbf190r-690cb4c5-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 88,
+      "sourcePageEnd": 123,
       "sections": [
         {
-          "id": "honda-cbf190r-690cb4c5-service--ch03-overview",
-          "title": "Overview",
+          "id": "honda-cbf190r-690cb4c5-service--ch02-4-electrical-system",
+          "title": "Electrical System Overview",
           "sourcePages": [
-            90
-          ]
-        },
-        {
-          "id": "honda-cbf190r-690cb4c5-service--ch03-pgm-fi-system-location",
-          "title": "Pgm-fi System Location",
-          "sourcePages": [
-            90
-          ]
-        },
-        {
-          "id": "honda-cbf190r-690cb4c5-service--ch03-pgm-fi-system-diagram",
-          "title": "Pgm-fi System Diagram",
-          "sourcePages": [
-            91
-          ]
-        },
-        {
-          "id": "honda-cbf190r-690cb4c5-service--ch03-dtc-troubleshooting",
-          "title": "DTC Troubleshooting",
-          "sourcePages": [
-            92,
-            93,
-            94,
-            95,
-            96,
-            97,
-            98,
-            99,
-            100,
-            101,
-            102,
-            103,
-            104,
-            105
-          ]
-        },
-        {
-          "id": "honda-cbf190r-690cb4c5-service--ch03-eot-sensor",
-          "title": "Eot Sensor",
-          "sourcePages": [
-            106
-          ]
-        },
-        {
-          "id": "honda-cbf190r-690cb4c5-service--ch03-bank-angle-sensor",
-          "title": "Bank Angle Sensor",
-          "sourcePages": [
-            107
-          ]
-        },
-        {
-          "id": "honda-cbf190r-690cb4c5-service--ch03-ignition-system-ignition-system-location",
-          "title": "Ignition System Ignition System Location",
-          "sourcePages": [
-            108
+            88
           ]
         },
         {
@@ -512,45 +509,15 @@
           ]
         },
         {
-          "id": "honda-cbf190r-690cb4c5-service--ch03-inspection",
-          "title": "Inspection",
-          "sourcePages": [
-            109
-          ]
-        },
-        {
-          "id": "honda-cbf190r-690cb4c5-service--ch03-electrical-starter-electrical-starter-system-loc",
-          "title": "Electrical Starter Electrical Starter System Location",
-          "sourcePages": [
-            110
-          ]
-        },
-        {
-          "id": "honda-cbf190r-690cb4c5-service--ch03-electrical-starter-system-diagram",
-          "title": "Electrical Starter System Diagram",
-          "sourcePages": [
-            110
-          ]
-        },
-        {
-          "id": "honda-cbf190r-690cb4c5-service--ch03-electrical-starter-troubleshooting",
-          "title": "Electrical Starter Troubleshooting",
-          "sourcePages": [
-            111,
-            112,
-            113
-          ]
-        },
-        {
           "id": "honda-cbf190r-690cb4c5-service--ch03-battery-charging-system-battery-charging-system",
-          "title": "Battery/Charging System Battery/Charging System Location",
+          "title": "Battery / Charging System Battery / Charging System Location",
           "sourcePages": [
             114
           ]
         },
         {
           "id": "honda-cbf190r-690cb4c5-service--ch03-battery-charging-system-diagram",
-          "title": "Battery/Charging System Diagram",
+          "title": "Battery / Charging System Diagram",
           "sourcePages": [
             114
           ]
@@ -571,27 +538,112 @@
           ]
         },
         {
+          "id": "honda-cbf190r-690cb4c5-service--ch03-fuel-level-sensor",
+          "title": "Fuel Level Sens",
+          "sourcePages": [
+            123
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf190r-690cb4c5-service--std-diagnostics",
+      "title": "Diagnostics & Fault Codes",
+      "sourcePageStart": 35,
+      "sourcePageEnd": 89,
+      "sections": [
+        {
+          "id": "honda-cbf190r-690cb4c5-service--ch01-ecm-initialization-procedure",
+          "title": "ECM Initialization Procedure",
+          "sourcePages": [
+            35
+          ]
+        },
+        {
+          "id": "honda-cbf190r-690cb4c5-service--ch02-pgm-fi-system",
+          "title": "Pgm-FI System",
+          "sourcePages": [
+            89
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf190r-690cb4c5-service--std-wiring-diagrams",
+      "title": "Wiring Diagrams",
+      "sourcePageStart": 91,
+      "sourcePageEnd": 110,
+      "sections": [
+        {
+          "id": "honda-cbf190r-690cb4c5-service--ch03-pgm-fi-system-diagram",
+          "title": "Pgm-FI System Diagram",
+          "sourcePages": [
+            91
+          ]
+        },
+        {
+          "id": "honda-cbf190r-690cb4c5-service--ch03-electrical-starter-system-diagram",
+          "title": "Electrical Starter System Diagram",
+          "sourcePages": [
+            110
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf190r-690cb4c5-service--std-troubleshooting",
+      "title": "Troubleshooting",
+      "sourcePageStart": 92,
+      "sourcePageEnd": 124,
+      "sections": [
+        {
+          "id": "honda-cbf190r-690cb4c5-service--ch03-dtc-troubleshooting",
+          "title": "Troubleshooting Overview",
+          "sourcePages": [
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105
+          ]
+        },
+        {
+          "id": "honda-cbf190r-690cb4c5-service--ch03-eot-sensor",
+          "title": "Eot Sens",
+          "sourcePages": [
+            106
+          ]
+        },
+        {
+          "id": "honda-cbf190r-690cb4c5-service--ch03-bank-angle-sensor",
+          "title": "Bank Angle Sens",
+          "sourcePages": [
+            107
+          ]
+        },
+        {
+          "id": "honda-cbf190r-690cb4c5-service--ch03-electrical-starter-troubleshooting",
+          "title": "Electrical Starter Troubleshooting",
+          "sourcePages": [
+            111,
+            112,
+            113
+          ]
+        },
+        {
           "id": "honda-cbf190r-690cb4c5-service--ch03-turn-signal-light-troubleshooting",
           "title": "Turn Signal Light Troubleshooting",
           "sourcePages": [
             118
-          ]
-        },
-        {
-          "id": "honda-cbf190r-690cb4c5-service--ch03-handlebar-switch-led-troubleshooting",
-          "title": "Handlebar Switch LED Troubleshooting",
-          "sourcePages": [
-            119,
-            120,
-            121,
-            122
-          ]
-        },
-        {
-          "id": "honda-cbf190r-690cb4c5-service--ch03-fuel-level-sensor",
-          "title": "Fuel Level Sensor",
-          "sourcePages": [
-            123
           ]
         },
         {
@@ -600,15 +652,20 @@
           "sourcePages": [
             124
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "honda-cbf190r-690cb4c5-service--std-appendix-index",
+      "title": "Appendix & Index",
+      "sourcePageStart": 89,
+      "sourcePageEnd": 89,
+      "sections": [
         {
-          "id": "honda-cbf190r-690cb4c5-service--ch03-electrical-component-ignition-switch",
-          "title": "Electrical Component Ignition Switch",
+          "id": "honda-cbf190r-690cb4c5-service--ch02-dtc-code-index",
+          "title": "DTC Code Index",
           "sourcePages": [
-            125,
-            126,
-            127,
-            128
+            89
           ]
         }
       ]
@@ -658,7 +715,7 @@
       "topics": [
         {
           "id": "honda-cbf190r-690cb4c5-service--ch00-torque-value",
-          "title": "Torque Value",
+          "title": "Torque Values",
           "chapter": "Front Matter",
           "sourcePages": [
             12,
@@ -674,7 +731,7 @@
         {
           "id": "honda-cbf190r-690cb4c5-service--ch01-engine-oil-level-check",
           "title": "Engine Oil Level Check",
-          "chapter": "Chapter 1",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             38
           ]
@@ -682,15 +739,15 @@
         {
           "id": "honda-cbf190r-690cb4c5-service--ch01-engine-oil-change",
           "title": "Engine Oil Change",
-          "chapter": "Chapter 1",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             39
           ]
         },
         {
           "id": "honda-cbf190r-690cb4c5-service--ch01-engine-oil-strainer-screen-oil-pump",
-          "title": "Engine Oil Strainer Screen/Oil Pump",
-          "chapter": "Chapter 1",
+          "title": "Engine Oil Strainer Screen / Oil Pump",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             39
           ]
@@ -698,7 +755,7 @@
         {
           "id": "honda-cbf190r-690cb4c5-service--ch02-front-brake-brake-fluid-replacement",
           "title": "Front Brake Brake Fluid Replacement",
-          "chapter": "Chapter 2",
+          "chapter": "Brakes",
           "sourcePages": [
             82,
             83
@@ -720,7 +777,7 @@
         {
           "id": "honda-cbf190r-690cb4c5-service--ch01-fuel-flow-inspection",
           "title": "Fuel Flow Inspection",
-          "chapter": "Chapter 1",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             28,
             29,
@@ -734,20 +791,12 @@
         {
           "id": "honda-cbf190r-690cb4c5-service--ch01-crankshaft-runout-inspection",
           "title": "Crankshaft Runout Inspection",
-          "chapter": "Chapter 1",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             53,
             54,
             55,
             56
-          ]
-        },
-        {
-          "id": "honda-cbf190r-690cb4c5-service--ch03-inspection",
-          "title": "Inspection",
-          "chapter": "Chapter 3",
-          "sourcePages": [
-            109
           ]
         }
       ]
@@ -766,20 +815,73 @@
       ]
     },
     {
-      "label": "DTCs & Diagnostics",
+      "label": "Diagnostics & DTCs",
       "topics": [
         {
-          "id": "honda-cbf190r-690cb4c5-service--ch02-dtc-code-index",
-          "title": "DTC Code Index",
-          "chapter": "Chapter 2",
+          "id": "honda-cbf190r-690cb4c5-service--ch01-ecm-initialization-procedure",
+          "title": "ECM Initialization Procedure",
+          "chapter": "Diagnostics & Fault Codes",
+          "sourcePages": [
+            35
+          ]
+        },
+        {
+          "id": "honda-cbf190r-690cb4c5-service--ch02-pgm-fi-system",
+          "title": "Pgm-FI System",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             89
           ]
         },
         {
+          "id": "honda-cbf190r-690cb4c5-service--ch02-dtc-code-index",
+          "title": "DTC Code Index",
+          "chapter": "Appendix & Index",
+          "sourcePages": [
+            89
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Wiring & Connectors",
+      "topics": [
+        {
+          "id": "honda-cbf190r-690cb4c5-service--ch03-pgm-fi-system-diagram",
+          "title": "Pgm-FI System Diagram",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            91
+          ]
+        },
+        {
+          "id": "honda-cbf190r-690cb4c5-service--ch03-electrical-starter-system-diagram",
+          "title": "Electrical Starter System Diagram",
+          "chapter": "Wiring Diagrams",
+          "sourcePages": [
+            110
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Troubleshooting",
+      "topics": [
+        {
+          "id": "honda-cbf190r-690cb4c5-service--ch03-handlebar-switch-led-troubleshooting",
+          "title": "Handlebar Switch LED Troubleshooting",
+          "chapter": "Steering & Controls",
+          "sourcePages": [
+            119,
+            120,
+            121,
+            122
+          ]
+        },
+        {
           "id": "honda-cbf190r-690cb4c5-service--ch03-dtc-troubleshooting",
-          "title": "DTC Troubleshooting",
-          "chapter": "Chapter 3",
+          "title": "Troubleshooting Overview",
+          "chapter": "Troubleshooting",
           "sourcePages": [
             92,
             93,
@@ -799,58 +901,24 @@
         },
         {
           "id": "honda-cbf190r-690cb4c5-service--ch03-eot-sensor",
-          "title": "Eot Sensor",
-          "chapter": "Chapter 3",
+          "title": "Eot Sens",
+          "chapter": "Troubleshooting",
           "sourcePages": [
             106
           ]
         },
         {
           "id": "honda-cbf190r-690cb4c5-service--ch03-bank-angle-sensor",
-          "title": "Bank Angle Sensor",
-          "chapter": "Chapter 3",
+          "title": "Bank Angle Sens",
+          "chapter": "Troubleshooting",
           "sourcePages": [
             107
           ]
         },
         {
-          "id": "honda-cbf190r-690cb4c5-service--ch03-fuel-level-sensor",
-          "title": "Fuel Level Sensor",
-          "chapter": "Chapter 3",
-          "sourcePages": [
-            123
-          ]
-        }
-      ]
-    },
-    {
-      "label": "Troubleshooting",
-      "topics": [
-        {
-          "id": "honda-cbf190r-690cb4c5-service--ch03-dtc-troubleshooting",
-          "title": "DTC Troubleshooting",
-          "chapter": "Chapter 3",
-          "sourcePages": [
-            92,
-            93,
-            94,
-            95,
-            96,
-            97,
-            98,
-            99,
-            100,
-            101,
-            102,
-            103,
-            104,
-            105
-          ]
-        },
-        {
           "id": "honda-cbf190r-690cb4c5-service--ch03-electrical-starter-troubleshooting",
           "title": "Electrical Starter Troubleshooting",
-          "chapter": "Chapter 3",
+          "chapter": "Troubleshooting",
           "sourcePages": [
             111,
             112,
@@ -860,26 +928,15 @@
         {
           "id": "honda-cbf190r-690cb4c5-service--ch03-turn-signal-light-troubleshooting",
           "title": "Turn Signal Light Troubleshooting",
-          "chapter": "Chapter 3",
+          "chapter": "Troubleshooting",
           "sourcePages": [
             118
           ]
         },
         {
-          "id": "honda-cbf190r-690cb4c5-service--ch03-handlebar-switch-led-troubleshooting",
-          "title": "Handlebar Switch LED Troubleshooting",
-          "chapter": "Chapter 3",
-          "sourcePages": [
-            119,
-            120,
-            121,
-            122
-          ]
-        },
-        {
           "id": "honda-cbf190r-690cb4c5-service--ch03-fuel-meter-troubleshooting",
           "title": "Fuel Meter Troubleshooting",
-          "chapter": "Chapter 3",
+          "chapter": "Troubleshooting",
           "sourcePages": [
             124
           ]
@@ -888,13 +945,14 @@
     }
   ],
   "stats": {
-    "chapters": 4,
-    "sections": 72,
+    "chapters": 15,
+    "sections": 67,
     "pages": 128,
     "figures": 192,
     "tables": 32,
     "words": 7351
   },
   "generatedAt": "2026-12-02T06:23:25",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

@@ -13,14 +13,29 @@
   },
   "chapters": [
     {
-      "id": "honda-magna-vf750c-1994-2001-manua-70718cff-service--ch01",
-      "title": "Honda_750C.Magna_94",
+      "id": "honda-magna-vf750c-1994-2001-manua-70718cff-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 194,
+      "sourcePageEnd": 194,
+      "sections": [
+        {
+          "id": "honda-magna-vf750c-1994-2001-manua-70718cff-service--ch01-o-1-engine-stop-switch",
+          "title": "O (1) Engine Stop Switch",
+          "sourcePages": [
+            194
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-magna-vf750c-1994-2001-manua-70718cff-service--std-steering-controls",
+      "title": "Steering & Controls",
       "sourcePageStart": 1,
-      "sourcePageEnd": 224,
+      "sourcePageEnd": 193,
       "sections": [
         {
           "id": "honda-magna-vf750c-1994-2001-manua-70718cff-service--ch01-overview",
-          "title": "Overview",
+          "title": "Steering & Controls Overview",
           "sourcePages": [
             1,
             2,
@@ -150,13 +165,7 @@
             121,
             122,
             123,
-            124
-          ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2001-manua-70718cff-service--ch01-ns-s-ss",
-          "title": "Ns S \\ Ss",
-          "sourcePages": [
+            124,
             125,
             126,
             127,
@@ -227,17 +236,18 @@
             192,
             193
           ]
-        },
-        {
-          "id": "honda-magna-vf750c-1994-2001-manua-70718cff-service--ch01-o-1-engine-stop-switch",
-          "title": "O (1) Engine Stop Switch",
-          "sourcePages": [
-            194
-          ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "honda-magna-vf750c-1994-2001-manua-70718cff-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 194,
+      "sourcePageEnd": 223,
+      "sections": [
         {
           "id": "honda-magna-vf750c-1994-2001-manua-70718cff-service--ch01-8-neutral-switch-7-side-stand",
-          "title": "(8) Neutral Switch © (7) Side Stand",
+          "title": "Neutral Switch © (7) Side St",
           "sourcePages": [
             194,
             195,
@@ -255,7 +265,7 @@
         },
         {
           "id": "honda-magna-vf750c-1994-2001-manua-70718cff-service--ch01-11-clutch-switch-so",
-          "title": "(11) Clutch Switch So",
+          "title": "Clutch Switch So",
           "sourcePages": [
             206,
             207,
@@ -264,7 +274,7 @@
         },
         {
           "id": "honda-magna-vf750c-1994-2001-manua-70718cff-service--ch01-3-bulb-c",
-          "title": "(3) Bulb C",
+          "title": "Bulb C",
           "sourcePages": [
             209,
             210,
@@ -288,13 +298,14 @@
   ],
   "quickReference": [],
   "stats": {
-    "chapters": 1,
-    "sections": 7,
+    "chapters": 3,
+    "sections": 6,
     "pages": 223,
     "figures": 306,
     "tables": 0,
     "words": 31233
   },
   "generatedAt": "2026-12-02T09:25:21",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

@@ -13,60 +13,11 @@
   },
   "chapters": [
     {
-      "id": "unknown-wild-450-de-taller-200f9f87-service--ch01",
-      "title": "Gas Gas Wild 450 manual de taller",
+      "id": "unknown-wild-450-de-taller-200f9f87-service--std-general-information",
+      "title": "General Information",
       "sourcePageStart": 1,
-      "sourcePageEnd": 65,
+      "sourcePageEnd": 64,
       "sections": [
-        {
-          "id": "unknown-wild-450-de-taller-200f9f87-service--ch01-libretto-uso-e-manutenzione",
-          "title": "Libretto Uso E Manutenzione",
-          "sourcePages": [
-            1
-          ]
-        },
-        {
-          "id": "unknown-wild-450-de-taller-200f9f87-service--ch01-manuel-dentretien",
-          "title": "Manuel D’entretien",
-          "sourcePages": [
-            1
-          ]
-        },
-        {
-          "id": "unknown-wild-450-de-taller-200f9f87-service--ch01-service-manual",
-          "title": "Service Manual",
-          "sourcePages": [
-            1
-          ]
-        },
-        {
-          "id": "unknown-wild-450-de-taller-200f9f87-service--ch01-manual-del-usuario",
-          "title": "Manual Del Usuario",
-          "sourcePages": [
-            1
-          ]
-        },
-        {
-          "id": "unknown-wild-450-de-taller-200f9f87-service--ch01-libretto-uso-e-manutenzione-2",
-          "title": "Libretto Uso E Manutenzione",
-          "sourcePages": [
-            1
-          ]
-        },
-        {
-          "id": "unknown-wild-450-de-taller-200f9f87-service--ch01-manuel-dentretien-2",
-          "title": "Manuel D’entretien",
-          "sourcePages": [
-            1
-          ]
-        },
-        {
-          "id": "unknown-wild-450-de-taller-200f9f87-service--ch01-service-manual-2",
-          "title": "Service Manual",
-          "sourcePages": [
-            1
-          ]
-        },
         {
           "id": "unknown-wild-450-de-taller-200f9f87-service--ch01-manual-del-usuario-2",
           "title": "Manual Del Usuario",
@@ -142,12 +93,13 @@
   "quickReference": [],
   "stats": {
     "chapters": 1,
-    "sections": 8,
+    "sections": 1,
     "pages": 64,
     "figures": 86,
     "tables": 12,
     "words": 12724
   },
   "generatedAt": "2026-12-03T07:47:40",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

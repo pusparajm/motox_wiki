@@ -13,14 +13,14 @@
   },
   "chapters": [
     {
-      "id": "bmw-r51-r61-r66-r71-german-1939-85c148bf-service--ch01",
-      "title": "BMW R51 R61 R66 R71 Service Repair Manual German 1939",
+      "id": "bmw-r51-r61-r66-r71-german-1939-85c148bf-service--std-general-information",
+      "title": "General Information",
       "sourcePageStart": 1,
-      "sourcePageEnd": 26,
+      "sourcePageEnd": 25,
       "sections": [
         {
           "id": "bmw-r51-r61-r66-r71-german-1939-85c148bf-service--ch01-overview",
-          "title": "Overview",
+          "title": "General Information Overview",
           "sourcePages": [
             1
           ]
@@ -68,5 +68,6 @@
     "words": 6307
   },
   "generatedAt": "2026-12-01T07:59:28",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

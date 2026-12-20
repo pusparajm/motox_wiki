@@ -13,21 +13,21 @@
   },
   "chapters": [
     {
-      "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01",
-      "title": "fiddle_ii_50_sym_series",
+      "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--std-front-matter",
+      "title": "Front Matter",
       "sourcePageStart": 1,
-      "sourcePageEnd": 177,
+      "sourcePageEnd": 126,
       "sections": [
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-service-manual",
-          "title": "Service Manual",
+          "title": "Front Matter Overview",
           "sourcePages": [
             1
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-forward",
-          "title": "Sym Forward",
+          "title": "Forward",
           "sourcePages": [
             2
           ]
@@ -41,15 +41,9 @@
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-how-to-use-this-manual-sym",
-          "title": "How to Use This Manual Sym",
+          "title": "How to Use This Manual",
           "sourcePages": [
-            3
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-contents",
-          "title": "Sym Contents",
-          "sourcePages": [
+            3,
             4
           ]
         },
@@ -61,50 +55,84 @@
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-special-tool-sym",
-          "title": "Special Tool Sym",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-12-body-cover",
+          "title": "Cover",
           "sourcePages": [
-            6
+            118,
+            122,
+            124
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-special-tool",
-          "title": "Sym Special Tool",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-12-body-cover-handle-cover",
+          "title": "Cover Handle Cover",
           "sourcePages": [
-            7
+            120
           ]
         },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-front-cover",
+          "title": "Front Cover",
+          "sourcePages": [
+            121
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-under-cover",
+          "title": "Under Cover",
+          "sourcePages": [
+            122
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-12-body-cover-front-center-cover",
+          "title": "Cover Front Center Cover",
+          "sourcePages": [
+            126
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--std-general-information",
+      "title": "General Information",
+      "sourcePageStart": 8,
+      "sourcePageEnd": 106,
+      "sections": [
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-1-general-information-trouble-diagnosis",
-          "title": "Sym 1. General Information/Trouble Diagnosis",
+          "title": "General Information / Trouble Diagnosis",
           "sourcePages": [
-            8
+            8,
+            20,
+            21,
+            22
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-symbols-and-marks",
-          "title": "Symbols and Marks",
+          "title": "Bols and Marks",
           "sourcePages": [
             8
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-1-general-information-trouble-diagnosis-sym-gene",
-          "title": "1. General Information/Trouble Diagnosis Sym General Safety",
+          "title": "General Information / Trouble Diagnosis Sym General Safety",
           "sourcePages": [
             9
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-1-general-information-trouble-diagnosis-serv",
-          "title": "Sym 1. General Information/Trouble Diagnosis Service Precautions",
+          "title": "Service Precautions",
           "sourcePages": [
             10
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-1-general-information-trouble-diagnosis-sym",
-          "title": "1. General Information/Trouble Diagnosis Sym",
+          "title": "General Information / Trouble Diagnosis Sym",
           "sourcePages": [
             11,
             12,
@@ -114,15 +142,8 @@
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-1-general-information-trouble-diagnosis-spec",
-          "title": "Sym 1. General Information/Trouble Diagnosis Specifications",
-          "sourcePages": [
-            16
-          ]
-        },
-        {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-1-general-information-trouble-diagnosis-sym-torq",
-          "title": "1. General Information/Trouble Diagnosis Sym Torque Values (engine)",
+          "title": "General Information / Trouble Diagnosis Sym Torque Values (Engine)",
           "sourcePages": [
             17,
             18
@@ -130,130 +151,133 @@
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-1-general-information-trouble-diagnosis-sym-trou",
-          "title": "1. General Information/Trouble Diagnosis Sym Troubles Diagnosis",
+          "title": "General Information / Trouble Diagnosis Sym Troubles Diagnosis",
           "sourcePages": [
             19
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-1-general-information-trouble-diagnosis-2",
-          "title": "Sym 1. General Information/Trouble Diagnosis",
-          "sourcePages": [
-            20,
-            21,
-            22
-          ]
-        },
-        {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-1-general-information-trouble-diagnosis-sym-lubr",
-          "title": "1. General Information/Trouble Diagnosis Sym Lubrication Points",
+          "title": "General Information / Trouble Diagnosis Sym Lubrication Points",
           "sourcePages": [
             23
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-2-maintenance-information",
-          "title": "Sym 2. Maintenance Information",
-          "sourcePages": [
-            24
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-precautions-in-operation",
           "title": "Precautions in Operation",
           "sourcePages": [
-            24
+            24,
+            106
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-5-removal-of-engine-sym-operational-precautions",
+          "title": "Removal of Engine Sym Operational Precautions",
+          "sourcePages": [
+            58
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-9-final-driving-mechanism-sym-operational-precau",
+          "title": "Final Driving Mechanism Sym Operational Precautions",
+          "sourcePages": [
+            101
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--std-specifications",
+      "title": "Specifications & Torque Data",
+      "sourcePageStart": 16,
+      "sourcePageEnd": 88,
+      "sections": [
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-1-general-information-trouble-diagnosis-spec",
+          "title": "Specifications",
+          "sourcePages": [
+            16,
+            47,
+            88
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-torque-value",
+          "title": "Torque Values",
+          "sourcePages": [
+            47,
+            88
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-tool",
+          "title": "Tool",
+          "sourcePages": [
+            47
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--std-special-tools",
+      "title": "Special Tools & Consumables",
+      "sourcePageStart": 6,
+      "sourcePageEnd": 7,
+      "sections": [
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-special-tool-sym",
+          "title": "Special Tools",
+          "sourcePages": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
+      "sourcePageStart": 24,
+      "sourcePageEnd": 130,
+      "sections": [
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-2-maintenance-information",
+          "title": "Maintenance Information",
+          "sourcePages": [
+            24,
+            32
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-2-maintenance-information-sym-periodical-mainten",
-          "title": "2. Maintenance Information Sym Periodical Maintenance Schedule",
+          "title": "Maintenance Information Sym Periodical Maintenance Schedule",
           "sourcePages": [
             25
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-2-maintenance-information-lubrication-system",
-          "title": "Sym 2. Maintenance Information Lubrication System",
-          "sourcePages": [
-            26
-          ]
-        },
-        {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-2-maintenance-information-sym",
-          "title": "2. Maintenance Information Sym",
+          "title": "Maintenance Information Sym",
           "sourcePages": [
-            27
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-fuel-system",
-          "title": "Fuel System",
-          "sourcePages": [
-            27
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-2-maintenance-information-air-cleaner",
-          "title": "Sym 2. Maintenance Information Air Cleaner",
-          "sourcePages": [
-            28
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-throttle-valve-operation",
-          "title": "Throttle Valve Operation",
-          "sourcePages": [
-            28
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-2-maintenance-information-sym-2",
-          "title": "2. Maintenance Information Sym",
-          "sourcePages": [
-            29
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-valve-clearance-adjustment",
-          "title": "Valve Clearance Adjustment",
-          "sourcePages": [
-            29
+            27,
+            29,
+            35,
+            37
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-2-maintenance-information-valve-clearance-in",
-          "title": "Sym 2. Maintenance Information Valve Clearance Inspection and Adjustment",
-          "sourcePages": [
-            30
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-carburetor-idle-speed-adjustment",
-          "title": "Carburetor Idle Speed Adjustment",
+          "title": "Valve Clearance Inspection and Adjustment",
           "sourcePages": [
             30
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-2-maintenance-information-sym-ignition-system",
-          "title": "2. Maintenance Information Sym Ignition System",
+          "title": "Maintenance Information Sym Ignition System",
           "sourcePages": [
             31
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-spark-plug",
-          "title": "Spark Plug",
-          "sourcePages": [
-            31
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-2-maintenance-information-2",
-          "title": "Sym 2. Maintenance Information",
-          "sourcePages": [
-            32
           ]
         },
         {
@@ -265,359 +289,163 @@
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-2-maintenance-information-sym-steering-system",
-          "title": "2. Maintenance Information Sym Steering System",
+          "title": "Maintenance Information Sym Steering System",
           "sourcePages": [
             33
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-suspension-system",
-          "title": "Suspension System",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-inspection-of-final-driving-mechanism",
+          "title": "Inspection of Final Driving Mechanism",
           "sourcePages": [
-            33
+            102
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-2-maintenance-information-front-disc-brake-s",
-          "title": "Sym 2. Maintenance Information Front Disc Brake System",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-9-final-driving-mechanism-sym",
+          "title": "Final Driving Mechanism Sym",
           "sourcePages": [
-            34
+            103
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-2-maintenance-information-sym-3",
-          "title": "2. Maintenance Information Sym",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-bearing-replacement",
+          "title": "Bearing Replacement",
           "sourcePages": [
-            35
+            103
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-2-maintenance-information-drum-brake-system",
-          "title": "Sym 2. Maintenance Information Drum Brake System",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-9-final-driving-mechanism-2",
+          "title": "Final Driving Mechanism",
           "sourcePages": [
-            36
+            104
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-2-maintenance-information-sym-4",
-          "title": "2. Maintenance Information Sym",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-9-final-driving-mechanism-sym-re-assembly-of-fin",
+          "title": "Final Driving Mechanism Sym Re-Assembly of Final Driving Mechanism",
           "sourcePages": [
-            37
+            105
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-wheel-tire",
-          "title": "Wheel/Tire",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-10-a-c-generator",
+          "title": "A.C. Generat",
           "sourcePages": [
-            37
+            106
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-2-maintenance-information-battery",
-          "title": "Sym 2. Maintenance Information Battery",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-bearing-inspection",
+          "title": "Bearing Inspection",
           "sourcePages": [
-            38
+            115
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-headlight-adjustment",
-          "title": "Headlight Adjustment",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-12-body-cover-sym-maintenance-information",
+          "title": "Body Cover Sym Maintenance Information",
           "sourcePages": [
-            38
+            119
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-3-lubrication-system",
-          "title": "Sym 3. Lubrication System",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-13-brake-maintenance-information",
+          "title": "Brake Maintenance Information",
           "sourcePages": [
-            39
+            130
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 29,
+      "sourcePageEnd": 117,
+      "sections": [
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-mechanism-diagram",
-          "title": "Mechanism Diagram",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-valve-clearance-adjustment",
+          "title": "Valve Clearance Adjustment",
           "sourcePages": [
-            39
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-3-lubrication-system-sym-operational-precautions",
-          "title": "3. Lubrication System Sym Operational Precautions",
-          "sourcePages": [
-            40
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-trouble-diagnosis",
-          "title": "Trouble Diagnosis",
-          "sourcePages": [
-            40
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-3-lubrication-system-engine-oil",
-          "title": "Sym 3. Lubrication System Engine Oil",
-          "sourcePages": [
-            41
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-cleaning-engine-oil-strainer",
-          "title": "Cleaning Engine Oil Strainer",
-          "sourcePages": [
-            41
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-3-lubrication-system-sym-oil-pump",
-          "title": "3. Lubrication System Sym Oil Pump",
-          "sourcePages": [
-            42
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-3-lubrication-system-2",
-          "title": "Sym 3. Lubrication System",
-          "sourcePages": [
-            43
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-3-lubrication-system-sym",
-          "title": "3. Lubrication System Sym",
-          "sourcePages": [
-            44
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-3-lubrication-system-gear-oil",
-          "title": "Sym 3. Lubrication System Gear Oil",
-          "sourcePages": [
-            45
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-4-fuel-system",
-          "title": "Sym 4. Fuel System",
-          "sourcePages": [
-            46
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-4-fuel-system-sym-precautions-in-operation",
-          "title": "4. Fuel System Sym Precautions in Operation",
-          "sourcePages": [
-            47
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-specification",
-          "title": "Specification",
-          "sourcePages": [
-            47
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-torque-value",
-          "title": "Torque value",
-          "sourcePages": [
-            47
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-tool",
-          "title": "Tool",
-          "sourcePages": [
-            47
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-4-fuel-system-trouble-diagnosis",
-          "title": "Sym 4. Fuel System Trouble Diagnosis",
-          "sourcePages": [
-            48
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-4-fuel-system-sym-carburetor-removal",
-          "title": "4. Fuel System Sym Carburetor Removal",
-          "sourcePages": [
-            49
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-4-fuel-system-2",
-          "title": "Sym 4. Fuel System",
-          "sourcePages": [
-            50
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-4-fuel-system-sym-accelerate-pump",
-          "title": "4. Fuel System Sym Accelerate Pump",
-          "sourcePages": [
-            51
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-4-fuel-system-auto-by-starter",
-          "title": "Sym 4. Fuel System Auto By-starter",
-          "sourcePages": [
-            52
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-4-fuel-system-sym-float-chamber",
-          "title": "4. Fuel System Sym Float Chamber",
-          "sourcePages": [
-            53
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-4-fuel-system-3",
-          "title": "Sym 4. Fuel System",
-          "sourcePages": [
-            54
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-installation-of-carburetor",
-          "title": "Installation of Carburetor",
-          "sourcePages": [
-            54
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-idle-speed-adjustment",
-          "title": "Idle Speed Adjustment",
-          "sourcePages": [
-            54
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-4-fuel-system-sym-fuel-tank",
-          "title": "4. Fuel System Sym Fuel Tank",
-          "sourcePages": [
-            55
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-4-fuel-system-air-cleaner",
-          "title": "Sym 4. Fuel System Air Cleaner",
-          "sourcePages": [
-            56
+            29,
+            78
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-5-removal-of-engine",
-          "title": "Sym 5. Removal of Engine",
+          "title": "Removal of Engine",
           "sourcePages": [
-            57
+            57,
+            61
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-mechanism-diagram-2",
           "title": "Mechanism Diagram",
           "sourcePages": [
-            57
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-5-removal-of-engine-sym-operational-precautions",
-          "title": "5. Removal of Engine Sym Operational Precautions",
-          "sourcePages": [
-            58
+            57,
+            65,
+            79,
+            87,
+            100,
+            111
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-5-removal-of-engine-engine-removal",
-          "title": "Sym 5. Removal of Engine Engine Removal",
+          "title": "Engine Removal",
           "sourcePages": [
             59
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-5-removal-of-engine-sym",
-          "title": "5. Removal of Engine Sym",
+          "title": "Removal of Engine Sym",
           "sourcePages": [
             60
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-5-removal-of-engine-2",
-          "title": "Sym 5. Removal of Engine",
-          "sourcePages": [
-            61
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-5-removal-of-engine-sym-removal-of-engine-suspen",
-          "title": "5. Removal of Engine Sym Removal of Engine Suspension Bushing",
-          "sourcePages": [
-            62
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-5-removal-of-engine-engine-suspension-frame",
-          "title": "Sym 5. Removal of Engine Engine Suspension Frame",
-          "sourcePages": [
-            63
-          ]
-        },
-        {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-5-removal-of-engine-sym-installation-of-engine",
-          "title": "5. Removal of Engine Sym Installation of Engine",
+          "title": "Removal of Engine Sym Installation of Engine",
           "sourcePages": [
             64
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-6-cylinder-head-valve",
-          "title": "Sym 6. Cylinder Head/Valve",
+          "title": "Cylinder Head / Valve",
           "sourcePages": [
-            65
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-mechanism-diagram-3",
-          "title": "Mechanism Diagram",
-          "sourcePages": [
-            65
+            65,
+            69,
+            71,
+            73,
+            75
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-6-cylinder-head-valve-sym-precautions-in-operati",
-          "title": "6. Cylinder Head/Valve Sym Precautions in Operation",
+          "title": "Cylinder Head / Valve Sym Precautions in Operation",
           "sourcePages": [
             66
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-6-cylinder-head-valve-trouble-shooting",
-          "title": "Sym 6. Cylinder Head/Valve Trouble Shooting",
-          "sourcePages": [
-            67
-          ]
-        },
-        {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-6-cylinder-head-valve-sym-camshaft-removal",
-          "title": "6. Cylinder Head/Valve Sym Camshaft Removal",
+          "title": "Cylinder Head / Valve Sym Camshaft Removal",
           "sourcePages": [
             68
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-6-cylinder-head-valve-2",
-          "title": "Sym 6. Cylinder Head/Valve",
-          "sourcePages": [
-            69
-          ]
-        },
-        {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-6-cylinder-head-valve-sym",
-          "title": "6. Cylinder Head/Valve Sym",
+          "title": "Cylinder Head / Valve Sym",
           "sourcePages": [
-            70
+            70,
+            76,
+            78
           ]
         },
         {
@@ -625,13 +453,6 @@
           "title": "Cylinder Head Removal",
           "sourcePages": [
             70
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-6-cylinder-head-valve-3",
-          "title": "Sym 6. Cylinder Head/Valve",
-          "sourcePages": [
-            71
           ]
         },
         {
@@ -643,44 +464,23 @@
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-6-cylinder-head-valve-sym-cylinder-head-inspecti",
-          "title": "6. Cylinder Head/Valve Sym Cylinder Head Inspection",
+          "title": "Cylinder Head / Valve Sym Cylinder Head Inspection",
           "sourcePages": [
             72
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-6-cylinder-head-valve-4",
-          "title": "Sym 6. Cylinder Head/Valve",
-          "sourcePages": [
-            73
-          ]
-        },
-        {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-valve-guide-replacement",
-          "title": "Valve guide replacement",
+          "title": "Valve Guide Replacement",
           "sourcePages": [
             73
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-6-cylinder-head-valve-sym-valve-seat-inspection",
-          "title": "6. Cylinder Head/Valve Sym Valve Seat Inspection and Service",
+          "title": "Cylinder Head / Valve Sym Valve Seat Inspection and Service",
           "sourcePages": [
             74
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-6-cylinder-head-valve-5",
-          "title": "Sym 6. Cylinder Head/Valve",
-          "sourcePages": [
-            75
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-6-cylinder-head-valve-sym-2",
-          "title": "6. Cylinder Head/Valve Sym",
-          "sourcePages": [
-            76
           ]
         },
         {
@@ -692,7 +492,7 @@
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-6-cylinder-head-valve-cylinder-head-installa",
-          "title": "Sym 6. Cylinder Head/Valve Cylinder Head Installation",
+          "title": "Cylinder Head Installation",
           "sourcePages": [
             77
           ]
@@ -705,78 +505,51 @@
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-6-cylinder-head-valve-sym-3",
-          "title": "6. Cylinder Head/Valve Sym",
-          "sourcePages": [
-            78
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-valve-clearance-adjustment-2",
-          "title": "Valve Clearance Adjustment",
-          "sourcePages": [
-            78
-          ]
-        },
-        {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-7-cylinder-piston",
-          "title": "Sym 7. Cylinder/Piston",
-          "sourcePages": [
-            79
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-mechanism-diagram-4",
-          "title": "Mechanism Diagram",
+          "title": "Cylinder / Piston",
           "sourcePages": [
             79
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-7-cylinder-piston-sym-precautions-in-operation",
-          "title": "7. Cylinder/Piston Sym Precautions in Operation",
+          "title": "Cylinder / Piston Sym Precautions in Operation",
           "sourcePages": [
             80
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-7-cylinder-piston-cylinder-removal",
-          "title": "Sym 7. Cylinder/Piston Cylinder Removal",
+          "title": "Cylinder / Piston Cylinder Removal",
           "sourcePages": [
             81
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-7-cylinder-piston-sym",
-          "title": "7. Cylinder/Piston Sym",
+          "title": "Cylinder / Piston Sym",
           "sourcePages": [
-            82
+            82,
+            84
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-7-cylinder-piston-piston-removal",
-          "title": "Sym 7. Cylinder/Piston Piston Removal",
+          "title": "Cylinder / Piston Piston Removal",
           "sourcePages": [
             83
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-7-cylinder-piston-sym-2",
-          "title": "7. Cylinder/Piston Sym",
-          "sourcePages": [
-            84
-          ]
-        },
-        {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-7-cylinder-piston-piston-ring-installation",
-          "title": "Sym 7. Cylinder/Piston Piston Ring Installation",
+          "title": "Cylinder / Piston Piston Ring Installation",
           "sourcePages": [
             85
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-7-cylinder-piston-sym-piston-installation",
-          "title": "7. Cylinder/Piston Sym Piston Installation",
+          "title": "Cylinder / Piston Sym Piston Installation",
           "sourcePages": [
             86
           ]
@@ -789,36 +562,8 @@
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-mechanism-diagram-5",
-          "title": "Mechanism Diagram",
-          "sourcePages": [
-            87
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-specification-2",
-          "title": "Specification",
-          "sourcePages": [
-            88
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-torque-value-2",
-          "title": "Torque value",
-          "sourcePages": [
-            88
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-trouble-diagnosis-2",
-          "title": "Trouble Diagnosis",
-          "sourcePages": [
-            88
-          ]
-        },
-        {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-installation-of-the-left-crankcase-cover",
-          "title": "Installation of the left crankcase cover",
+          "title": "Installation of the Left Crankcase Cover",
           "sourcePages": [
             89
           ]
@@ -826,13 +571,6 @@
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-driving-belt",
           "title": "Driving Belt",
-          "sourcePages": [
-            90
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-inspection",
-          "title": "Inspection",
           "sourcePages": [
             90,
             91
@@ -847,16 +585,10 @@
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-assembly-installation",
-          "title": "Assembly/Installation",
+          "title": "Assembly / Installation",
           "sourcePages": [
             93,
-            94
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-inspection-2",
-          "title": "Inspection",
-          "sourcePages": [
+            94,
             95,
             96,
             97,
@@ -866,100 +598,9 @@
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-9-final-driving-mechanism",
-          "title": "Sym 9. Final Driving Mechanism",
+          "title": "Final Driving Mechanism",
           "sourcePages": [
             100
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-mechanism-diagram-6",
-          "title": "Mechanism Diagram",
-          "sourcePages": [
-            100
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-9-final-driving-mechanism-sym-operational-precau",
-          "title": "9. Final Driving Mechanism Sym Operational Precautions",
-          "sourcePages": [
-            101
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-trouble-diagnosis-3",
-          "title": "Trouble Diagnosis",
-          "sourcePages": [
-            101
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-9-final-driving-mechanism-disassembly-of-fin",
-          "title": "Sym 9. Final Driving Mechanism Disassembly of Final Driving Mechanism",
-          "sourcePages": [
-            102
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-inspection-of-final-driving-mechanism",
-          "title": "Inspection of Final Driving Mechanism",
-          "sourcePages": [
-            102
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-9-final-driving-mechanism-sym",
-          "title": "9. Final Driving Mechanism Sym",
-          "sourcePages": [
-            103
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-bearing-replacement",
-          "title": "Bearing Replacement",
-          "sourcePages": [
-            103
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-9-final-driving-mechanism-2",
-          "title": "Sym 9. Final Driving Mechanism",
-          "sourcePages": [
-            104
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-9-final-driving-mechanism-sym-re-assembly-of-fin",
-          "title": "9. Final Driving Mechanism Sym Re-assembly of Final Driving Mechanism",
-          "sourcePages": [
-            105
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-10-a-c-generator",
-          "title": "Sym 10. A.C. Generator",
-          "sourcePages": [
-            106
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-precautions-in-operation-2",
-          "title": "Precautions in Operation",
-          "sourcePages": [
-            106
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-10-a-c-generator-starting-clutch-sym",
-          "title": "10. A.C. Generator/Starting Clutch Sym",
-          "sourcePages": [
-            107
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-10-a-c-generator-2",
-          "title": "Sym 10. A.C. Generator",
-          "sourcePages": [
-            108
           ]
         },
         {
@@ -971,184 +612,238 @@
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-10-a-c-generator-starting-clutch-sym-right-crank",
-          "title": "10. A.C. Generator/Starting Clutch Sym Right Crankcase Cover Installation",
+          "title": "A.C. Generator / Starting Clutch Sym Right Crankcase Cover Installation",
           "sourcePages": [
             109
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-mounted-coil-set-installation",
-          "title": "Mounted Coil Set Installation",
-          "sourcePages": [
-            109
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-flywheel-installation",
-          "title": "Flywheel Installation",
-          "sourcePages": [
-            109
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-10-a-c-generator-3",
-          "title": "Sym 10. A.C. Generator",
-          "sourcePages": [
-            110
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-11-crankcase-crankshaft",
-          "title": "Sym 11. Crankcase/Crankshaft",
+          "title": "Crankcase / Crankshaft",
           "sourcePages": [
-            111
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-mechanism-diagram-7",
-          "title": "Mechanism Diagram",
-          "sourcePages": [
-            111
+            111,
+            117
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-11-crankcase-crankshaft-sym-operational-precauti",
-          "title": "11. Crankcase/Crankshaft Sym Operational Precautions",
-          "sourcePages": [
-            112
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-trouble-diagnosis-4",
-          "title": "Trouble Diagnosis",
+          "title": "Crankcase / Crankshaft Sym Operational Precautions",
           "sourcePages": [
             112
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-11-crankcase-crankshaft-disassembly-of-crank",
-          "title": "Sym 11. Crankcase/Crankshaft Disassembly of Crankcase",
+          "title": "Crankcase / Crankshaft Disassembly of Crankcase",
           "sourcePages": [
             113
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-11-crankcase-crankshaft-sym",
-          "title": "11. Crankcase/Crankshaft Sym",
+          "title": "Crankcase / Crankshaft Sym",
           "sourcePages": [
             114
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-11-crankcase-crankshaft-crankshaft-inspectio",
-          "title": "Sym 11. Crankcase/Crankshaft Crankshaft Inspection",
-          "sourcePages": [
-            115
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-bearing-inspection",
-          "title": "Bearing Inspection",
+          "title": "Crankcase / Crankshaft Crankshaft Inspection",
           "sourcePages": [
             115
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-11-crankcase-crankshaft-sym-assembly-of-crankcas",
-          "title": "11. Crankcase/Crankshaft Sym Assembly of Crankcase",
+          "title": "Crankcase / Crankshaft Sym Assembly of Crankcase",
           "sourcePages": [
             116
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
+      "sourcePageStart": 26,
+      "sourcePageEnd": 45,
+      "sections": [
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-11-crankcase-crankshaft-2",
-          "title": "Sym 11. Crankcase/Crankshaft",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-2-maintenance-information-lubrication-system",
+          "title": "Lubrication System",
           "sourcePages": [
-            117
+            26,
+            39,
+            43
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-12-body-cover",
-          "title": "Sym 12. Body Cover",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-mechanism-diagram",
+          "title": "Mechanism Diagram",
           "sourcePages": [
-            118
+            39
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-12-body-cover-sym-maintenance-information",
-          "title": "12. Body Cover Sym Maintenance Information",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-3-lubrication-system-sym-operational-precautions",
+          "title": "Lubrication System Sym Operational Precautions",
           "sourcePages": [
-            119
+            40
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-12-body-cover-handle-cover",
-          "title": "Sym 12. Body Cover Handle Cover",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-3-lubrication-system-engine-oil",
+          "title": "Engine Oil",
           "sourcePages": [
-            120
+            41
           ]
         },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-cleaning-engine-oil-strainer",
+          "title": "Cleaning Engine Oil Strainer",
+          "sourcePages": [
+            41
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-3-lubrication-system-sym-oil-pump",
+          "title": "Lubrication System Sym Oil Pump",
+          "sourcePages": [
+            42
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-3-lubrication-system-sym",
+          "title": "Lubrication System Sym",
+          "sourcePages": [
+            44
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-3-lubrication-system-gear-oil",
+          "title": "Gear Oil",
+          "sourcePages": [
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
+      "sourcePageStart": 27,
+      "sourcePageEnd": 56,
+      "sections": [
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-fuel-system",
+          "title": "Fuel System",
+          "sourcePages": [
+            27,
+            46,
+            50,
+            54
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-2-maintenance-information-air-cleaner",
+          "title": "Air Cleaner",
+          "sourcePages": [
+            28,
+            56
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-throttle-valve-operation",
+          "title": "Throttle Valve Operation",
+          "sourcePages": [
+            28
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-carburetor-idle-speed-adjustment",
+          "title": "Carburettor Idle Speed Adjustment",
+          "sourcePages": [
+            30
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-4-fuel-system-sym-precautions-in-operation",
+          "title": "Fuel System Sym Precautions in Operation",
+          "sourcePages": [
+            47
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-4-fuel-system-sym-carburetor-removal",
+          "title": "Fuel System Sym Carburettor Removal",
+          "sourcePages": [
+            49
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-4-fuel-system-sym-accelerate-pump",
+          "title": "Fuel System Sym Accelerate Pump",
+          "sourcePages": [
+            51
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-4-fuel-system-sym-float-chamber",
+          "title": "Fuel System Sym Float Chamber",
+          "sourcePages": [
+            53
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-installation-of-carburetor",
+          "title": "Installation of Carburett",
+          "sourcePages": [
+            54
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-idle-speed-adjustment",
+          "title": "Idle Speed Adjustment",
+          "sourcePages": [
+            54
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-4-fuel-system-sym-fuel-tank",
+          "title": "Fuel System Sym Fuel Tank",
+          "sourcePages": [
+            55
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 121,
+      "sourcePageEnd": 176,
+      "sections": [
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-12-body-cover-sym",
-          "title": "12. Body Cover Sym",
+          "title": "Body Cover Sym",
           "sourcePages": [
-            121
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-front-cover",
-          "title": "Front Cover",
-          "sourcePages": [
-            121
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-12-body-cover-2",
-          "title": "Sym 12. Body Cover",
-          "sourcePages": [
-            122
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-under-cover",
-          "title": "Under Cover",
-          "sourcePages": [
-            122
+            121,
+            125,
+            127
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-12-body-cover-sym-front-inner-box",
-          "title": "12. Body Cover Sym Front Inner Box",
+          "title": "Body Cover Sym Front Inner Box",
           "sourcePages": [
             123
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-12-body-cover-3",
-          "title": "Sym 12. Body Cover",
-          "sourcePages": [
-            124
-          ]
-        },
-        {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-body-cover-rear-fender",
-          "title": "Body Cover/Rear Fender",
+          "title": "Body Cover / Rear Fender",
           "sourcePages": [
             124
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-12-body-cover-sym-2",
-          "title": "12. Body Cover Sym",
-          "sourcePages": [
-            125
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-12-body-cover-front-center-cover",
-          "title": "Sym 12. Body Cover Front Center Cover",
-          "sourcePages": [
-            126
           ]
         },
         {
@@ -1166,45 +861,215 @@
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-12-body-cover-sym-3",
-          "title": "12. Body Cover Sym",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-frame-earth",
+          "title": "Frame Earth",
           "sourcePages": [
-            127
+            176
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--std-suspension",
+      "title": "Suspension",
+      "sourcePageStart": 33,
+      "sourcePageEnd": 153,
+      "sections": [
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-suspension-system",
+          "title": "Suspension System",
+          "sourcePages": [
+            33
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-5-removal-of-engine-sym-removal-of-engine-suspen",
+          "title": "Removal of Engine Sym Removal of Engine Suspension Bushing",
+          "sourcePages": [
+            62
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-5-removal-of-engine-engine-suspension-frame",
+          "title": "Engine Suspension Frame",
+          "sourcePages": [
+            63
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-14-steering-front-wheel-front-shock-absorber",
+          "title": "Steering / Front Wheel / Front Shock Absorber",
+          "sourcePages": [
+            141,
+            149
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-mechanism-diagram-8",
+          "title": "Mechanism Diagram",
+          "sourcePages": [
+            141
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-14-steering-front-wheel-front-shock-absorber-sym",
+          "title": "Steering / Front Wheel / Front Shock Absorber Sym Precautions in Operation",
+          "sourcePages": [
+            142
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-14-steering-front-wheel-front-shock-absorber-2",
+          "title": "Steering / Front Wheel / Front Shock Absorber Steering Handle",
+          "sourcePages": [
+            143
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-14-steering-front-wheel-front-shock-absorber-sym-2",
+          "title": "Steering / Front Wheel / Front Shock Absorber Sym",
+          "sourcePages": [
+            144
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-14-steering-front-wheel-front-shock-absorber-3",
+          "title": "Steering / Front Wheel / Front Shock Absorber Inspection",
+          "sourcePages": [
+            145,
+            146,
+            147
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-14-steering-front-wheel-front-shock-absorber-sym-3",
+          "title": "Steering / Front Wheel / Front Shock Absorber Sym Front Shock Absorber",
+          "sourcePages": [
+            148
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-15-rear-wheel-rear-shock-absorber",
+          "title": "Rear Wheel / Rear Shock Absorber",
+          "sourcePages": [
+            150
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-15-rear-wheel-rear-shock-absorber-sym-precaution",
+          "title": "Rear Wheel / Rear Shock Absorber Sym Precautions in Operation",
+          "sourcePages": [
+            151
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-15-rear-wheel-rear-shock-absorber-exhaust-mu",
+          "title": "Rear Wheel / Rear Shock Absorber Exhaust Muffler",
+          "sourcePages": [
+            152
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-15-rear-wheel-rear-shock-absorber-sym-rear-shock",
+          "title": "Rear Wheel / Rear Shock Absorber Sym Rear Shock Absorber",
+          "sourcePages": [
+            153
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--std-steering-controls",
+      "title": "Steering & Controls",
+      "sourcePageStart": 148,
+      "sourcePageEnd": 148,
+      "sections": [
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-front-fork-steering-column",
+          "title": "Front Fork / Steering Column",
+          "sourcePages": [
+            148
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--std-wheels-tyres",
+      "title": "Wheels & Tyres",
+      "sourcePageStart": 37,
+      "sourcePageEnd": 144,
+      "sections": [
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-wheel-tire",
+          "title": "Wheel / Tyre",
+          "sourcePages": [
+            37
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-flywheel-installation",
+          "title": "Wheel Installation",
+          "sourcePages": [
+            109
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-10-a-c-generator-3",
+          "title": "A.C. Generat",
+          "sourcePages": [
+            110
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-front-wheel",
+          "title": "Front Wheel",
+          "sourcePages": [
+            144
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--std-brakes",
+      "title": "Brakes",
+      "sourcePageStart": 34,
+      "sourcePageEnd": 140,
+      "sections": [
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-2-maintenance-information-front-disc-brake-s",
+          "title": "Front Disc Brake System",
+          "sourcePages": [
+            34
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-2-maintenance-information-drum-brake-system",
+          "title": "Drum Brake System",
+          "sourcePages": [
+            36
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-13-brake",
-          "title": "Sym 13. Brake",
+          "title": "Brakes Overview",
           "sourcePages": [
-            128
+            128,
+            136,
+            140
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-mechanism-diagram-front-disk-brake-system",
-          "title": "MECHANISM DIAGRAM Front Disk Brake System",
+          "title": "Mechanism Diagram Front Disk Brake System",
           "sourcePages": [
             128
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-13-brake-sym-rear-drum-brake-system",
-          "title": "13. BRAKE SYM Rear Drum Brake System",
+          "title": "Brake Sym Rear Drum Brake System",
           "sourcePages": [
             129
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-13-brake-maintenance-information",
-          "title": "Sym 13. Brake Maintenance Information",
-          "sourcePages": [
-            130
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-13-brake-sym-trouble-diagnosis-disk-brake",
-          "title": "13. Brake Sym Trouble Diagnosis Disk Brake",
-          "sourcePages": [
-            131
           ]
         },
         {
@@ -1216,35 +1081,37 @@
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-13-brake-hydraulic-brake-system-inspection",
-          "title": "Sym 13. Brake Hydraulic Brake System Inspection",
+          "title": "Brake Hydraulic Brake System Inspection",
           "sourcePages": [
             132
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-13-brake-sym",
-          "title": "13. Brake Sym",
+          "title": "Brake Sym",
           "sourcePages": [
-            133
+            133,
+            137,
+            139
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-brake-fluid-replacement-air-bleed",
-          "title": "Brake Fluid Replacement/ Air-bleed",
+          "title": "Brake Fluid Replacement / Air-Bleed",
           "sourcePages": [
             133
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-13-brake-brake-caliper",
-          "title": "Sym 13. Brake Brake Caliper",
+          "title": "Brake Brake Caliper",
           "sourcePages": [
             134
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-13-brake-sym-brake-disk",
-          "title": "13. Brake Sym Brake Disk",
+          "title": "Brake Sym Brake Disk",
           "sourcePages": [
             135
           ]
@@ -1257,38 +1124,17 @@
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-13-brake-2",
-          "title": "Sym 13. Brake",
-          "sourcePages": [
-            136
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-13-brake-sym-2",
-          "title": "13. Brake Sym",
-          "sourcePages": [
-            137
-          ]
-        },
-        {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-13-brake-drum-brake-drum-brake-drum",
-          "title": "SYM 13. BRAKE DRUM BRAKE-DRUM Brake Drum",
+          "title": "Brake Drum Brake-Drum Brake Drum",
           "sourcePages": [
             138
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-brake-pad",
-          "title": "Brake Pad",
+          "title": "Brake Pads",
           "sourcePages": [
             138
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-13-brake-sym-3",
-          "title": "13. Brake Sym",
-          "sourcePages": [
-            139
           ]
         },
         {
@@ -1297,173 +1143,112 @@
           "sourcePages": [
             139
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 31,
+      "sourcePageEnd": 176,
+      "sections": [
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-13-brake-3",
-          "title": "Sym 13. Brake",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-spark-plug",
+          "title": "Spark Plug",
           "sourcePages": [
-            140
+            31
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-14-steering-front-wheel-front-shock-absorber",
-          "title": "Sym 14. Steering/Front Wheel/Front Shock Absorber",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-2-maintenance-information-battery",
+          "title": "Battery",
           "sourcePages": [
-            141
+            38
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-mechanism-diagram-8",
-          "title": "Mechanism Diagram",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-headlight-adjustment",
+          "title": "Headlight Adjustment",
           "sourcePages": [
-            141
+            38
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-14-steering-front-wheel-front-shock-absorber-sym",
-          "title": "14. Steering/Front Wheel/Front Shock Absorber Sym Precautions in Operation",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-4-fuel-system-auto-by-starter",
+          "title": "Auto by-Starter",
           "sourcePages": [
-            142
+            52
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-trouble-diagnosis-5",
-          "title": "Trouble Diagnosis",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-10-a-c-generator-starting-clutch-sym",
+          "title": "A.C. Generator / Starting Clutch Sym",
           "sourcePages": [
-            142
+            107
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-14-steering-front-wheel-front-shock-absorber-2",
-          "title": "Sym 14. Steering/Front Wheel/Front Shock Absorber Steering Handle",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-10-a-c-generator-2",
+          "title": "A.C. Generat",
           "sourcePages": [
-            143
+            108
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-14-steering-front-wheel-front-shock-absorber-sym-2",
-          "title": "14. Steering/Front Wheel/Front Shock Absorber Sym",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-mounted-coil-set-installation",
+          "title": "Mounted Coil Set Installation",
           "sourcePages": [
-            144
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-front-wheel",
-          "title": "Front Wheel",
-          "sourcePages": [
-            144
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-14-steering-front-wheel-front-shock-absorber-3",
-          "title": "SYM 14. STEERING/FRONT WHEEL/FRONT SHOCK ABSORBER Inspection",
-          "sourcePages": [
-            145,
-            146,
-            147
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-14-steering-front-wheel-front-shock-absorber-sym-3",
-          "title": "14. Steering/Front Wheel/Front Shock Absorber Sym Front Shock Absorber",
-          "sourcePages": [
-            148
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-front-fork-steering-column",
-          "title": "Front Fork/Steering Column",
-          "sourcePages": [
-            148
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-14-steering-front-wheel-front-shock-absorber-4",
-          "title": "Sym 14. Steering/Front Wheel/Front Shock Absorber",
-          "sourcePages": [
-            149
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-15-rear-wheel-rear-shock-absorber",
-          "title": "Sym 15. Rear Wheel/Rear Shock Absorber",
-          "sourcePages": [
-            150
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-15-rear-wheel-rear-shock-absorber-sym-precaution",
-          "title": "15. Rear Wheel/Rear Shock Absorber Sym Precautions in Operation",
-          "sourcePages": [
-            151
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-trouble-diagnosis-6",
-          "title": "Trouble Diagnosis",
-          "sourcePages": [
-            151
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-15-rear-wheel-rear-shock-absorber-exhaust-mu",
-          "title": "Sym 15. Rear Wheel/Rear Shock Absorber Exhaust Muffler",
-          "sourcePages": [
-            152
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-15-rear-wheel-rear-shock-absorber-sym-rear-shock",
-          "title": "15. Rear Wheel/Rear Shock Absorber Sym Rear Shock Absorber",
-          "sourcePages": [
-            153
+            109
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-16-electrical-equipment",
-          "title": "Sym 16. Electrical Equipment",
+          "title": "Electrical Equipment",
           "sourcePages": [
-            154
+            154,
+            169,
+            171,
+            174
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-16-electrical-equipment-sym-precautions-in-opera",
-          "title": "16. Electrical Equipment Sym Precautions in Operation",
+          "title": "Electrical Equipment Sym Precautions in Operation",
           "sourcePages": [
             155
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-16-electrical-equipment-specification",
-          "title": "SYM 16. ELECTRICAL EQUIPMENT Specification",
+          "title": "Electrical Equipment Specification",
           "sourcePages": [
             156
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-16-electrical-equipment-sym-trouble-diagnosis",
-          "title": "16. Electrical Equipment Sym Trouble Diagnosis",
+          "title": "Electrical Equipment Sym Trouble Diagnosis",
           "sourcePages": [
             157
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-16-electrical-equipment-charging-system",
-          "title": "Sym 16. Electrical Equipment Charging System",
+          "title": "Electrical Equipment Charging System",
           "sourcePages": [
             158
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-16-electrical-equipment-sym-battery",
-          "title": "16. ELECTRICAL EQUIPMENT SYM Battery",
+          "title": "Electrical Equipment Sym Battery",
           "sourcePages": [
             159
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-16-electrical-equipment-voltage-check",
-          "title": "SYM 16. ELECTRICAL EQUIPMENT Voltage Check",
+          "title": "Electrical Equipment Voltage Check",
           "sourcePages": [
             160
           ]
@@ -1484,119 +1269,98 @@
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-16-electrical-equipment-sym-charging-voltage-cur",
-          "title": "16. ELECTRICAL EQUIPMENT SYM Charging Voltage/Current Inspection",
+          "title": "Electrical Equipment Sym Charging Voltage / Current Inspection",
           "sourcePages": [
             161
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-16-electrical-equipment-voltage-regulator-in",
-          "title": "Sym 16. Electrical Equipment Voltage Regulator Inspection",
+          "title": "Electrical Equipment Voltage Regulator Inspection",
           "sourcePages": [
             162
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-16-electrical-equipment-sym-alternator-charging",
-          "title": "16. ELECTRICAL EQUIPMENT SYM Alternator charging coil",
+          "title": "Electrical Equipment Sym Alternator Charging Coil",
           "sourcePages": [
             163
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-resistor-check",
-          "title": "Resistor check",
+          "title": "Resistor Check",
           "sourcePages": [
             163
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-16-electrical-equipment-ignition-system",
-          "title": "Sym 16. Electrical Equipment Ignition System",
+          "title": "Electrical Equipment Ignition System",
           "sourcePages": [
             164
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-16-electrical-equipment-ignition-coil",
-          "title": "16. ELECTRICAL EQUIPMENT Ignition coil",
+          "title": "Electrical Equipment Ignition Coil",
           "sourcePages": [
             165
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-16-electrical-equipment-secondary-coil",
-          "title": "SYM 16. ELECTRICAL EQUIPMENT Secondary coil",
+          "title": "Electrical Equipment Secondary Coil",
           "sourcePages": [
             166
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-pulse-generator",
-          "title": "Pulse generator",
+          "title": "Pulse Generat",
           "sourcePages": [
             166
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-16-electrical-equipment-starting-system",
-          "title": "16. Electrical Equipment Starting System",
+          "title": "Electrical Equipment Starting System",
           "sourcePages": [
             167
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-16-electrical-equipment-starting-motor-remov",
-          "title": "SYM 16. ELECTRICAL EQUIPMENT Starting Motor Removal",
+          "title": "Electrical Equipment Starting Motor Removal",
           "sourcePages": [
             168
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-16-electrical-equipment",
-          "title": "16. Electrical Equipment",
-          "sourcePages": [
-            169
-          ]
-        },
-        {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-16-electrical-equipment-light-bulbs",
-          "title": "Sym 16. Electrical Equipment Light/Bulbs",
+          "title": "Electrical Equipment Light / Bulbs",
           "sourcePages": [
             170
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-16-electrical-equipment-2",
-          "title": "16. Electrical Equipment",
-          "sourcePages": [
-            171
-          ]
-        },
-        {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-16-electrical-equipment-main-switch-horn",
-          "title": "Sym 16. Electrical Equipment Main Switch/Horn",
+          "title": "Electrical Equipment Main Switch / Horn",
           "sourcePages": [
             172
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-16-electrical-equipment-handle-switch",
-          "title": "16. ELECTRICAL EQUIPMENT Handle switch",
+          "title": "Electrical Equipment Handle Switch",
           "sourcePages": [
             173
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-16-electrical-equipment-2",
-          "title": "Sym 16. Electrical Equipment",
-          "sourcePages": [
-            174
-          ]
-        },
-        {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-16-electrical-equipment-fuel-unit",
-          "title": "16. Electrical Equipment Fuel Unit",
+          "title": "Electrical Equipment Fuel Unit",
           "sourcePages": [
             175
           ]
@@ -1621,12 +1385,49 @@
           "sourcePages": [
             176
           ]
+        }
+      ]
+    },
+    {
+      "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--std-diagnostics",
+      "title": "Diagnostics & Fault Codes",
+      "sourcePageStart": 131,
+      "sourcePageEnd": 131,
+      "sections": [
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-13-brake-sym-trouble-diagnosis-disk-brake",
+          "title": "Brake Sym Trouble Diagnosis Disk Brake",
+          "sourcePages": [
+            131
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--std-troubleshooting",
+      "title": "Troubleshooting",
+      "sourcePageStart": 40,
+      "sourcePageEnd": 151,
+      "sections": [
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-trouble-diagnosis",
+          "title": "Troubleshooting Overview",
+          "sourcePages": [
+            40,
+            48,
+            67,
+            88,
+            101,
+            112,
+            142,
+            151
+          ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-frame-earth",
-          "title": "Frame Earth",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-9-final-driving-mechanism-disassembly-of-fin",
+          "title": "Final Driving Mechanism Disassembly of Final Driving Mechanism",
           "sourcePages": [
-            176
+            102
           ]
         }
       ]
@@ -1638,32 +1439,35 @@
       "topics": [
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-1-general-information-trouble-diagnosis-spec",
-          "title": "Sym 1. General Information/Trouble Diagnosis Specifications",
-          "chapter": "fiddle_ii_50_sym_series",
+          "title": "Specifications",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
-            16
+            16,
+            47,
+            88
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-specification",
-          "title": "Specification",
-          "chapter": "fiddle_ii_50_sym_series",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-torque-value",
+          "title": "Torque Values",
+          "chapter": "Specifications & Torque Data",
+          "sourcePages": [
+            47,
+            88
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-tool",
+          "title": "Tool",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
             47
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-specification-2",
-          "title": "Specification",
-          "chapter": "fiddle_ii_50_sym_series",
-          "sourcePages": [
-            88
-          ]
-        },
-        {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-16-electrical-equipment-specification",
-          "title": "SYM 16. ELECTRICAL EQUIPMENT Specification",
-          "chapter": "fiddle_ii_50_sym_series",
+          "title": "Electrical Equipment Specification",
+          "chapter": "Electrical System",
           "sourcePages": [
             156
           ]
@@ -1675,8 +1479,8 @@
       "topics": [
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-1-general-information-trouble-diagnosis-sym-torq",
-          "title": "1. General Information/Trouble Diagnosis Sym Torque Values (engine)",
-          "chapter": "fiddle_ii_50_sym_series",
+          "title": "General Information / Trouble Diagnosis Sym Torque Values (Engine)",
+          "chapter": "General Information",
           "sourcePages": [
             17,
             18
@@ -1684,17 +1488,10 @@
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-torque-value",
-          "title": "Torque value",
-          "chapter": "fiddle_ii_50_sym_series",
+          "title": "Torque Values",
+          "chapter": "Specifications & Torque Data",
           "sourcePages": [
-            47
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-torque-value-2",
-          "title": "Torque value",
-          "chapter": "fiddle_ii_50_sym_series",
-          "sourcePages": [
+            47,
             88
           ]
         }
@@ -1705,8 +1502,8 @@
       "topics": [
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-3-lubrication-system-engine-oil",
-          "title": "Sym 3. Lubrication System Engine Oil",
-          "chapter": "fiddle_ii_50_sym_series",
+          "title": "Engine Oil",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             41
           ]
@@ -1714,63 +1511,63 @@
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-cleaning-engine-oil-strainer",
           "title": "Cleaning Engine Oil Strainer",
-          "chapter": "fiddle_ii_50_sym_series",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             41
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-3-lubrication-system-sym-oil-pump",
-          "title": "3. Lubrication System Sym Oil Pump",
-          "chapter": "fiddle_ii_50_sym_series",
+          "title": "Lubrication System Sym Oil Pump",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             42
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-3-lubrication-system-gear-oil",
-          "title": "Sym 3. Lubrication System Gear Oil",
-          "chapter": "fiddle_ii_50_sym_series",
+          "title": "Gear Oil",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             45
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-mounted-coil-set-installation",
-          "title": "Mounted Coil Set Installation",
-          "chapter": "fiddle_ii_50_sym_series",
-          "sourcePages": [
-            109
-          ]
-        },
-        {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-brake-fluid-replacement-air-bleed",
-          "title": "Brake Fluid Replacement/ Air-bleed",
-          "chapter": "fiddle_ii_50_sym_series",
+          "title": "Brake Fluid Replacement / Air-Bleed",
+          "chapter": "Brakes",
           "sourcePages": [
             133
           ]
         },
         {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-mounted-coil-set-installation",
+          "title": "Mounted Coil Set Installation",
+          "chapter": "Electrical System",
+          "sourcePages": [
+            109
+          ]
+        },
+        {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-16-electrical-equipment-sym-alternator-charging",
-          "title": "16. ELECTRICAL EQUIPMENT SYM Alternator charging coil",
-          "chapter": "fiddle_ii_50_sym_series",
+          "title": "Electrical Equipment Sym Alternator Charging Coil",
+          "chapter": "Electrical System",
           "sourcePages": [
             163
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-16-electrical-equipment-ignition-coil",
-          "title": "16. ELECTRICAL EQUIPMENT Ignition coil",
-          "chapter": "fiddle_ii_50_sym_series",
+          "title": "Electrical Equipment Ignition Coil",
+          "chapter": "Electrical System",
           "sourcePages": [
             165
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-16-electrical-equipment-secondary-coil",
-          "title": "SYM 16. ELECTRICAL EQUIPMENT Secondary coil",
-          "chapter": "fiddle_ii_50_sym_series",
+          "title": "Electrical Equipment Secondary Coil",
+          "chapter": "Electrical System",
           "sourcePages": [
             166
           ]
@@ -1782,98 +1579,102 @@
       "topics": [
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-2-maintenance-information",
-          "title": "Sym 2. Maintenance Information",
-          "chapter": "fiddle_ii_50_sym_series",
+          "title": "Maintenance Information",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            24
+            24,
+            32
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-2-maintenance-information-sym-periodical-mainten",
-          "title": "2. Maintenance Information Sym Periodical Maintenance Schedule",
-          "chapter": "fiddle_ii_50_sym_series",
+          "title": "Maintenance Information Sym Periodical Maintenance Schedule",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             25
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-2-maintenance-information-lubrication-system",
-          "title": "Sym 2. Maintenance Information Lubrication System",
-          "chapter": "fiddle_ii_50_sym_series",
-          "sourcePages": [
-            26
-          ]
-        },
-        {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-2-maintenance-information-sym",
-          "title": "2. Maintenance Information Sym",
-          "chapter": "fiddle_ii_50_sym_series",
+          "title": "Maintenance Information Sym",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            27
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-2-maintenance-information-air-cleaner",
-          "title": "Sym 2. Maintenance Information Air Cleaner",
-          "chapter": "fiddle_ii_50_sym_series",
-          "sourcePages": [
-            28
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-2-maintenance-information-sym-2",
-          "title": "2. Maintenance Information Sym",
-          "chapter": "fiddle_ii_50_sym_series",
-          "sourcePages": [
-            29
+            27,
+            29,
+            35,
+            37
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-2-maintenance-information-valve-clearance-in",
-          "title": "Sym 2. Maintenance Information Valve Clearance Inspection and Adjustment",
-          "chapter": "fiddle_ii_50_sym_series",
+          "title": "Valve Clearance Inspection and Adjustment",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             30
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-2-maintenance-information-sym-ignition-system",
-          "title": "2. Maintenance Information Sym Ignition System",
-          "chapter": "fiddle_ii_50_sym_series",
+          "title": "Maintenance Information Sym Ignition System",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             31
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-2-maintenance-information-2",
-          "title": "Sym 2. Maintenance Information",
-          "chapter": "fiddle_ii_50_sym_series",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-driving-system",
+          "title": "Driving System",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             32
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-2-maintenance-information-sym-steering-system",
-          "title": "2. Maintenance Information Sym Steering System",
-          "chapter": "fiddle_ii_50_sym_series",
+          "title": "Maintenance Information Sym Steering System",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             33
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-2-maintenance-information-front-disc-brake-s",
-          "title": "Sym 2. Maintenance Information Front Disc Brake System",
-          "chapter": "fiddle_ii_50_sym_series",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-inspection-of-final-driving-mechanism",
+          "title": "Inspection of Final Driving Mechanism",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            34
+            102
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-2-maintenance-information-sym-3",
-          "title": "2. Maintenance Information Sym",
-          "chapter": "fiddle_ii_50_sym_series",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-9-final-driving-mechanism-sym",
+          "title": "Final Driving Mechanism Sym",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            35
+            103
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-bearing-replacement",
+          "title": "Bearing Replacement",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            103
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-9-final-driving-mechanism-2",
+          "title": "Final Driving Mechanism",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            104
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-9-final-driving-mechanism-sym-re-assembly-of-fin",
+          "title": "Final Driving Mechanism Sym Re-Assembly of Final Driving Mechanism",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            105
           ]
         }
       ]
@@ -1883,61 +1684,41 @@
       "topics": [
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-special-tool-sym",
-          "title": "Special Tool Sym",
-          "chapter": "fiddle_ii_50_sym_series",
+          "title": "Special Tools",
+          "chapter": "Special Tools & Consumables",
           "sourcePages": [
-            6
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-special-tool",
-          "title": "Sym Special Tool",
-          "chapter": "fiddle_ii_50_sym_series",
-          "sourcePages": [
+            6,
             7
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-tool",
-          "title": "Tool",
-          "chapter": "fiddle_ii_50_sym_series",
-          "sourcePages": [
-            47
           ]
         }
       ]
     },
     {
-      "label": "DTCs & Diagnostics",
+      "label": "Diagnostics & DTCs",
       "topics": [
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-1-general-information-trouble-diagnosis",
-          "title": "Sym 1. General Information/Trouble Diagnosis",
-          "chapter": "fiddle_ii_50_sym_series",
+          "title": "General Information / Trouble Diagnosis",
+          "chapter": "General Information",
           "sourcePages": [
-            8
+            8,
+            20,
+            21,
+            22
           ]
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-1-general-information-trouble-diagnosis-sym-gene",
-          "title": "1. General Information/Trouble Diagnosis Sym General Safety",
-          "chapter": "fiddle_ii_50_sym_series",
+          "title": "General Information / Trouble Diagnosis Sym General Safety",
+          "chapter": "General Information",
           "sourcePages": [
             9
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-1-general-information-trouble-diagnosis-serv",
-          "title": "Sym 1. General Information/Trouble Diagnosis Service Precautions",
-          "chapter": "fiddle_ii_50_sym_series",
-          "sourcePages": [
-            10
-          ]
-        },
-        {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-1-general-information-trouble-diagnosis-sym",
-          "title": "1. General Information/Trouble Diagnosis Sym",
-          "chapter": "fiddle_ii_50_sym_series",
+          "title": "General Information / Trouble Diagnosis Sym",
+          "chapter": "General Information",
           "sourcePages": [
             11,
             12,
@@ -1947,17 +1728,9 @@
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-1-general-information-trouble-diagnosis-spec",
-          "title": "Sym 1. General Information/Trouble Diagnosis Specifications",
-          "chapter": "fiddle_ii_50_sym_series",
-          "sourcePages": [
-            16
-          ]
-        },
-        {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-1-general-information-trouble-diagnosis-sym-torq",
-          "title": "1. General Information/Trouble Diagnosis Sym Torque Values (engine)",
-          "chapter": "fiddle_ii_50_sym_series",
+          "title": "General Information / Trouble Diagnosis Sym Torque Values (Engine)",
+          "chapter": "General Information",
           "sourcePages": [
             17,
             18
@@ -1965,65 +1738,76 @@
         },
         {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-1-general-information-trouble-diagnosis-sym-trou",
-          "title": "1. General Information/Trouble Diagnosis Sym Troubles Diagnosis",
-          "chapter": "fiddle_ii_50_sym_series",
+          "title": "General Information / Trouble Diagnosis Sym Troubles Diagnosis",
+          "chapter": "General Information",
           "sourcePages": [
             19
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-1-general-information-trouble-diagnosis-2",
-          "title": "Sym 1. General Information/Trouble Diagnosis",
-          "chapter": "fiddle_ii_50_sym_series",
-          "sourcePages": [
-            20,
-            21,
-            22
-          ]
-        },
-        {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-1-general-information-trouble-diagnosis-sym-lubr",
-          "title": "1. General Information/Trouble Diagnosis Sym Lubrication Points",
-          "chapter": "fiddle_ii_50_sym_series",
+          "title": "General Information / Trouble Diagnosis Sym Lubrication Points",
+          "chapter": "General Information",
           "sourcePages": [
             23
           ]
         },
         {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-16-electrical-equipment-sym-trouble-diagnosis",
+          "title": "Electrical Equipment Sym Trouble Diagnosis",
+          "chapter": "Electrical System",
+          "sourcePages": [
+            157
+          ]
+        },
+        {
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-13-brake-sym-trouble-diagnosis-disk-brake",
+          "title": "Brake Sym Trouble Diagnosis Disk Brake",
+          "chapter": "Diagnostics & Fault Codes",
+          "sourcePages": [
+            131
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Troubleshooting",
+      "topics": [
+        {
           "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-trouble-diagnosis",
-          "title": "Trouble Diagnosis",
-          "chapter": "fiddle_ii_50_sym_series",
+          "title": "Troubleshooting Overview",
+          "chapter": "Troubleshooting",
           "sourcePages": [
-            40
+            40,
+            48,
+            67,
+            88,
+            101,
+            112,
+            142,
+            151
           ]
         },
         {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-4-fuel-system-trouble-diagnosis",
-          "title": "Sym 4. Fuel System Trouble Diagnosis",
-          "chapter": "fiddle_ii_50_sym_series",
+          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-sym-9-final-driving-mechanism-disassembly-of-fin",
+          "title": "Final Driving Mechanism Disassembly of Final Driving Mechanism",
+          "chapter": "Troubleshooting",
           "sourcePages": [
-            48
-          ]
-        },
-        {
-          "id": "sym-fiddle-ii-50-sym-series-87f571a9-service--ch01-trouble-diagnosis-2",
-          "title": "Trouble Diagnosis",
-          "chapter": "fiddle_ii_50_sym_series",
-          "sourcePages": [
-            88
+            102
           ]
         }
       ]
     }
   ],
   "stats": {
-    "chapters": 1,
-    "sections": 228,
+    "chapters": 16,
+    "sections": 175,
     "pages": 176,
     "figures": 477,
     "tables": 27,
     "words": 24827
   },
   "generatedAt": "2026-12-03T03:57:23",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }

@@ -13,28 +13,28 @@
   },
   "chapters": [
     {
-      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--front-matter",
+      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--std-front-matter",
       "title": "Front Matter",
       "sourcePageStart": 5,
-      "sourcePageEnd": 73,
+      "sourcePageEnd": 71,
       "sections": [
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch00-front-matter",
-          "title": "Front Matter",
+          "title": "Front Matter Overview",
           "sourcePages": [
             5
           ]
         },
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch00-how-to-use-this-manual",
-          "title": "How To Use This Manual",
+          "title": "How to Use This Manual",
           "sourcePages": [
             5
           ]
         },
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch00-symbols",
-          "title": "Symbols",
+          "title": "Bolts",
           "sourcePages": [
             6,
             7
@@ -42,7 +42,7 @@
         },
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch00-1-general-information",
-          "title": "1. General Information",
+          "title": "General Information",
           "sourcePages": [
             9
           ]
@@ -132,14 +132,14 @@
         },
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch00-optional-parts-18-model",
-          "title": "OPTIONAL PARTS ('18 model)",
+          "title": "Optional Parts ('18 Model)",
           "sourcePages": [
             65
           ]
         },
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch00-optional-parts-after-18-models",
-          "title": "OPTIONAL PARTS (After '18 models)",
+          "title": "Optional Parts (after '18 Models)",
           "sourcePages": [
             66,
             67
@@ -158,124 +158,14 @@
       ]
     },
     {
-      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch01",
-      "title": "Frame/Body Panels/Exhaust System",
-      "sourcePageStart": 73,
-      "sourcePageEnd": 93,
-      "sections": [
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch01-overview",
-          "title": "Overview",
-          "sourcePages": [
-            74
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch01-service-information",
-          "title": "Service Information",
-          "sourcePages": [
-            74
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch01-troubleshooting",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            74
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch01-body-panel-locations",
-          "title": "Body Panel Locations",
-          "sourcePages": [
-            74,
-            75
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch01-radiator-shroud",
-          "title": "Radiator Shroud",
-          "sourcePages": [
-            76
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch01-side-cover-air-cleaner-housing-cover",
-          "title": "Side Cover/Air Cleaner Housing Cover",
-          "sourcePages": [
-            76
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch01-front-number-plate",
-          "title": "Front Number Plate",
-          "sourcePages": [
-            77
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch01-front-fender",
-          "title": "Front Fender",
-          "sourcePages": [
-            77
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch01-rear-fender",
-          "title": "Rear Fender",
-          "sourcePages": [
-            78
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch01-drive-sprocket-cover",
-          "title": "Drive Sprocket Cover",
-          "sourcePages": [
-            79,
-            80
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch01-rear-frame",
-          "title": "Rear Frame",
-          "sourcePages": [
-            81,
-            82
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch01-sidestand-crf250rx",
-          "title": "Sidestand (CRF250RX)",
-          "sourcePages": [
-            83,
-            84,
-            85,
-            86,
-            87,
-            88,
-            89,
-            90,
-            91
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch02",
-      "title": "Maintenance",
-      "sourcePageStart": 93,
-      "sourcePageEnd": 127,
+      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--std-maintenance",
+      "title": "Maintenance & Periodic Checks",
+      "sourcePageStart": 94,
+      "sourcePageEnd": 126,
       "sections": [
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch02-overview",
-          "title": "Overview",
-          "sourcePages": [
-            94
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch02-service-information",
-          "title": "Service Information",
+          "title": "Maintenance & Periodic Checks Overview",
           "sourcePages": [
             94
           ]
@@ -410,7 +300,7 @@
         },
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch02-drive-driven-sprocket",
-          "title": "Drive/Driven Sprocket",
+          "title": "Drive / Driven Sprocket",
           "sourcePages": [
             117
           ]
@@ -459,7 +349,7 @@
         },
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch02-swingarm-shock-linkage",
-          "title": "Swingarm/Shock Linkage",
+          "title": "Swingarm / Shock Linkage",
           "sourcePages": [
             124
           ]
@@ -473,7 +363,7 @@
         },
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch02-wheels-tires",
-          "title": "Wheels/Tires",
+          "title": "Wheels / Tyres",
           "sourcePages": [
             125
           ]
@@ -495,259 +385,367 @@
       ]
     },
     {
-      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03",
-      "title": "Pgm-fi System",
-      "sourcePageStart": 127,
-      "sourcePageEnd": 161,
+      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--std-engine-mechanical",
+      "title": "Engine Mechanical",
+      "sourcePageStart": 232,
+      "sourcePageEnd": 473,
       "sections": [
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-overview",
-          "title": "Overview",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09-overview",
+          "title": "Engine Mechanical Overview",
           "sourcePages": [
-            128
+            232,
+            233
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-service-information",
-          "title": "Service Information",
-          "sourcePages": [
-            128
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-pgm-fi-system-location",
-          "title": "Pgm-fi System Location",
-          "sourcePages": [
-            129,
-            130
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-pgm-fi-system-diagram",
-          "title": "Pgm-fi System Diagram",
-          "sourcePages": [
-            131,
-            132,
-            133
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-pgm-fi-troubleshooting-information",
-          "title": "Pgm-fi Troubleshooting Information",
-          "sourcePages": [
-            134,
-            135,
-            136,
-            137
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-pgm-fi-symptom-troubleshooting",
-          "title": "Pgm-fi Symptom Troubleshooting",
-          "sourcePages": [
-            138
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-dtcindex",
-          "title": "Dtcindex",
-          "sourcePages": [
-            139,
-            140
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-dtc-troubleshooting",
-          "title": "DTC Troubleshooting",
-          "sourcePages": [
-            141,
-            142,
-            143,
-            144,
-            145,
-            146,
-            147,
-            148,
-            149,
-            150,
-            151,
-            152
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-mil-circuit-inspection",
-          "title": "Mil Circuit Inspection",
-          "sourcePages": [
-            153,
-            154
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-map-sensor",
-          "title": "Map Sensor",
-          "sourcePages": [
-            155
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-ect-sensor",
-          "title": "Ect Sensor",
-          "sourcePages": [
-            155
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-iat-sensor",
-          "title": "Iat Sensor",
-          "sourcePages": [
-            156
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-gear-position-sensor-after-1-9-model",
-          "title": "GEAR POSITION SENSOR (After '1 9 model)",
-          "sourcePages": [
-            157,
-            158,
-            159
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch04",
-      "title": "Ignition System",
-      "sourcePageStart": 161,
-      "sourcePageEnd": 169,
-      "sections": [
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch04-5-1gnition-system",
-          "title": "5.1GNITION System",
-          "sourcePages": [
-            161
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch04-service-information",
-          "title": "Service Information",
-          "sourcePages": [
-            162
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch04-troubleshooting",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09-troubleshooting",
           "title": "Troubleshooting",
           "sourcePages": [
-            163
+            234,
+            264,
+            265,
+            310
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch04-component-location",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09-component-location",
           "title": "Component Location",
           "sourcePages": [
-            164
+            235,
+            311,
+            335,
+            336
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch04-system-diagram",
-          "title": "System Diagram",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09-cylinder-compression-test",
+          "title": "Cylinder Compression Test",
           "sourcePages": [
-            165,
-            166,
-            167
+            236
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch04-ignition-coil",
-          "title": "Ignition Coil",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09-cylinder-head-cover",
+          "title": "Cylinder Head Cover",
           "sourcePages": [
-            168
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch05",
-      "title": "Electric Starter",
-      "sourcePageStart": 169,
-      "sourcePageEnd": 183,
-      "sections": [
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch05-overview",
-          "title": "Overview",
-          "sourcePages": [
-            170
+            236,
+            237
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch05-service-information",
-          "title": "Service Information",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09-camshaft",
+          "title": "Camshaft",
           "sourcePages": [
-            170
+            238,
+            239,
+            240,
+            241,
+            242,
+            243
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch05-troubleshooting",
-          "title": "Troubleshooting",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09-decompressor-system",
+          "title": "Decompressor System",
           "sourcePages": [
-            171
+            244,
+            245
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch05-component-location",
-          "title": "Component Location",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09-rocker-arm",
+          "title": "Rocker Arm",
           "sourcePages": [
-            171
+            246,
+            247,
+            248
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch05-system-diagram",
-          "title": "System Diagram",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09-cylinder-head",
+          "title": "Cylinder Head",
           "sourcePages": [
-            172,
-            173
+            249,
+            250,
+            251,
+            252,
+            253
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch05-starter-motor",
-          "title": "Starter Motor",
-          "sourcePages": [
-            174,
-            175
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch05-i-notice-i",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09-i-notice-i",
           "title": "I Notice I",
           "sourcePages": [
-            176,
-            177
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch05-starter-relay-switch",
-          "title": "Starter Relay Switch",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09-cam-chain-tensioner",
+          "title": "Cam Chain Tensioner",
           "sourcePages": [
-            178,
-            179
+            261,
+            262,
+            264
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch05-starter-main-relay",
-          "title": "Starter/Main Relay",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch10-cylinder-piston",
+          "title": "Cylinder / Piston",
           "sourcePages": [
-            180,
-            181,
-            182
+            266,
+            267,
+            268,
+            269,
+            308,
+            309
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch13-reed-valve",
+          "title": "Reed Valve",
+          "sourcePages": [
+            312
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch13-balancer-driven-gear-balancer-shaft",
+          "title": "Balancer Driven Gear / Balancer Shaft",
+          "sourcePages": [
+            312,
+            313
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch13-primary-drive-gear",
+          "title": "Primary Drive Gear",
+          "sourcePages": [
+            314,
+            315
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch13-crankcase",
+          "title": "Crankcase",
+          "sourcePages": [
+            316,
+            317,
+            318
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch13-transmission",
+          "title": "Transmission",
+          "sourcePages": [
+            319,
+            320,
+            321,
+            322,
+            323
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch13-crankshaft",
+          "title": "Crankshaft",
+          "sourcePages": [
+            324
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch13-crankcase-bearing-oil-seal-replacement",
+          "title": "Crankcase Bearing / Oil Seal Replacement",
+          "sourcePages": [
+            325,
+            326,
+            327,
+            328,
+            329,
+            330,
+            331,
+            332
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch14-15-engine-removauinst-alla-tion",
+          "title": "Engine Removal / Installation",
+          "sourcePages": [
+            333,
+            334
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch14-engine-removal",
+          "title": "Engine Removal",
+          "sourcePages": [
+            337,
+            338,
+            339
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch14-engine-installation",
+          "title": "Engine Installation",
+          "sourcePages": [
+            340,
+            341,
+            342,
+            343,
+            344
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch19-engine-stop-engine-mode-select-switch",
+          "title": "Engine Stop / Engine Mode Select Switch",
+          "sourcePages": [
+            467,
+            468,
+            469,
+            470,
+            471,
+            472,
+            473
           ]
         }
       ]
     },
     {
-      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch06",
-      "title": "Fuel System",
-      "sourcePageStart": 183,
-      "sourcePageEnd": 211,
+      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--std-engine-lubrication",
+      "title": "Engine Lubrication",
+      "sourcePageStart": 212,
+      "sourcePageEnd": 218,
+      "sections": [
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch07-overview",
+          "title": "Engine Lubrication Overview",
+          "sourcePages": [
+            212
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch07-troubleshooting",
+          "title": "Troubleshooting",
+          "sourcePages": [
+            212
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch07-lubrication-system-diagram",
+          "title": "Lubrication System Diagram",
+          "sourcePages": [
+            213
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch07-oil-pump",
+          "title": "Oil Pump",
+          "sourcePages": [
+            214,
+            215,
+            216
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch07-pressure-relief-valve",
+          "title": "Pressure Relief Valve",
+          "sourcePages": [
+            217
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch07-oil-filter-screen",
+          "title": "Oil Filter Screen",
+          "sourcePages": [
+            217
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch07-piston-jet",
+          "title": "Piston Jet",
+          "sourcePages": [
+            218
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--std-cooling-system",
+      "title": "Cooling System",
+      "sourcePageStart": 221,
+      "sourcePageEnd": 229,
+      "sections": [
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch08-overview",
+          "title": "Cooling System Overview",
+          "sourcePages": [
+            221
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch08-troubleshooting",
+          "title": "Troubleshooting",
+          "sourcePages": [
+            221
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch08-system-flow-pattern",
+          "title": "System Flow Pattern",
+          "sourcePages": [
+            222
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch08-system-testing",
+          "title": "System Testing",
+          "sourcePages": [
+            223
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch08-i-notice-i",
+          "title": "I Notice I",
+          "sourcePages": [
+            223
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch08-coolant-replacement",
+          "title": "Coolant Replacement",
+          "sourcePages": [
+            223
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch08-radiator",
+          "title": "Radiator",
+          "sourcePages": [
+            224
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch08-water-pump",
+          "title": "Water Pump",
+          "sourcePages": [
+            225,
+            226,
+            227,
+            228,
+            229
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--std-fuel-air-exhaust",
+      "title": "Fuel, Air & Exhaust",
+      "sourcePageStart": 184,
+      "sourcePageEnd": 210,
       "sections": [
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch06-fuel-system-service-information-general",
@@ -829,7 +827,7 @@
         },
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch06-fuel-injector",
-          "title": "Fuel Injector",
+          "title": "Fuel Injection",
           "sourcePages": [
             208,
             209
@@ -845,324 +843,77 @@
       ]
     },
     {
-      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch07",
-      "title": "Lubrication System",
-      "sourcePageStart": 211,
-      "sourcePageEnd": 219,
+      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--std-transmission-final-drive",
+      "title": "Transmission, Clutch & Final Drive",
+      "sourcePageStart": 170,
+      "sourcePageEnd": 306,
       "sections": [
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch07-overview",
-          "title": "Overview",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch05-overview",
+          "title": "Transmission, Clutch & Final Drive Overview",
           "sourcePages": [
-            212
+            170
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch07-service-information",
-          "title": "Service Information",
-          "sourcePages": [
-            212
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch07-troubleshooting",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch05-troubleshooting",
           "title": "Troubleshooting",
           "sourcePages": [
-            212
+            171,
+            273,
+            294,
+            295,
+            296
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch07-lubrication-system-diagram",
-          "title": "Lubrication System Diagram",
-          "sourcePages": [
-            213
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch07-oil-pump",
-          "title": "Oil Pump",
-          "sourcePages": [
-            214,
-            215,
-            216
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch07-pressure-relief-valve",
-          "title": "Pressure Relief Valve",
-          "sourcePages": [
-            217
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch07-oil-filter-screen",
-          "title": "Oil Filter Screen",
-          "sourcePages": [
-            217
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch07-piston-jet",
-          "title": "Piston Jet",
-          "sourcePages": [
-            218
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch08",
-      "title": "Cooling System",
-      "sourcePageStart": 219,
-      "sourcePageEnd": 231,
-      "sections": [
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch08-overview",
-          "title": "Overview",
-          "sourcePages": [
-            221
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch08-troubleshooting",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            221
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch08-system-flow-pattern",
-          "title": "System Flow Pattern",
-          "sourcePages": [
-            222
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch08-system-testing",
-          "title": "System Testing",
-          "sourcePages": [
-            223
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch08-i-notice-i",
-          "title": "I Notice I",
-          "sourcePages": [
-            223
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch08-coolant-replacement",
-          "title": "Coolant Replacement",
-          "sourcePages": [
-            223
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch08-radiator",
-          "title": "Radiator",
-          "sourcePages": [
-            224
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch08-water-pump",
-          "title": "Water Pump",
-          "sourcePages": [
-            225,
-            226,
-            227,
-            228,
-            229
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09",
-      "title": "Cylinder Head/Valves/Cam Chain Tensioner",
-      "sourcePageStart": 231,
-      "sourcePageEnd": 263,
-      "sections": [
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09-overview",
-          "title": "Overview",
-          "sourcePages": [
-            232
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09-service-information",
-          "title": "Service Information",
-          "sourcePages": [
-            232,
-            233
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09-troubleshooting",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            234
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09-component-location",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch05-component-location",
           "title": "Component Location",
           "sourcePages": [
-            235
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09-cylinder-compression-test",
-          "title": "Cylinder Compression Test",
-          "sourcePages": [
-            236
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09-cylinder-head-cover",
-          "title": "Cylinder Head Cover",
-          "sourcePages": [
-            236,
-            237
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09-camshaft",
-          "title": "Camshaft",
-          "sourcePages": [
-            238,
-            239,
-            240,
-            241,
-            242,
-            243
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09-decompressor-system",
-          "title": "Decompressor System",
-          "sourcePages": [
-            244,
-            245
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09-rocker-arm",
-          "title": "Rocker Arm",
-          "sourcePages": [
-            246,
-            247,
-            248
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09-cylinder-head",
-          "title": "Cylinder Head",
-          "sourcePages": [
-            249,
-            250,
-            251,
-            252,
-            253
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09-i-notice-i",
-          "title": "I Notice I",
-          "sourcePages": [
-            254,
-            255,
-            256,
-            257,
-            258,
-            259,
-            260
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09-cam-chain-tensioner",
-          "title": "Cam Chain Tensioner",
-          "sourcePages": [
-            261,
-            262
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch10",
-      "title": "Cylinder/Piston",
-      "sourcePageStart": 263,
-      "sourcePageEnd": 271,
-      "sections": [
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch10-overview",
-          "title": "Overview",
-          "sourcePages": [
-            264
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch10-service-information",
-          "title": "Service Information",
-          "sourcePages": [
-            264
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch10-troubleshooting",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            264,
-            265
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch10-cylinder-piston",
-          "title": "Cylinder/Piston",
-          "sourcePages": [
-            266,
-            267,
-            268,
-            269
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch11",
-      "title": "Clutch/Gearshift Linkage",
-      "sourcePageStart": 271,
-      "sourcePageEnd": 293,
-      "sections": [
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch11-overview",
-          "title": "Overview",
-          "sourcePages": [
-            272
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch11-service-information",
-          "title": "Service Information",
-          "sourcePages": [
-            272
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch11-troubleshooting",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            273
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch11-component-location",
-          "title": "Component Location",
-          "sourcePages": [
+            171,
             274
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch05-system-diagram",
+          "title": "System Diagram",
+          "sourcePages": [
+            172,
+            173
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch05-starter-motor",
+          "title": "Starter Mot",
+          "sourcePages": [
+            174,
+            175
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch05-i-notice-i",
+          "title": "I Notice I",
+          "sourcePages": [
+            176,
+            177
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch05-starter-relay-switch",
+          "title": "Starter Relay Switch",
+          "sourcePages": [
+            178,
+            179
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch05-starter-main-relay",
+          "title": "Starter / Main Relay",
+          "sourcePages": [
+            180,
+            181,
+            182,
+            272
           ]
         },
         {
@@ -1191,38 +942,8 @@
             288,
             289,
             290,
-            291
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch12",
-      "title": "Alternator/Starter Clutch",
-      "sourcePageStart": 293,
-      "sourcePageEnd": 307,
-      "sections": [
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch12-overview",
-          "title": "Overview",
-          "sourcePages": [
+            291,
             294
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch12-service-information",
-          "title": "Service Information",
-          "sourcePages": [
-            294
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch12-troubleshooting",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            294,
-            295,
-            296
           ]
         },
         {
@@ -1248,19 +969,13 @@
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch12-starter-clutch",
           "title": "Starter Clutch",
           "sourcePages": [
-            304
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch12-l1a",
-          "title": "L1a",
-          "sourcePages": [
+            304,
             305
           ]
         },
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch12-st-ator-ckp-sensor",
-          "title": "St Ator/Ckp Sensor",
+          "title": "St Ator / Ckp Sens",
           "sourcePages": [
             306
           ]
@@ -1268,172 +983,110 @@
       ]
     },
     {
-      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch13",
-      "title": "Crankcase/Crankshaft/Transmission/Balancer",
-      "sourcePageStart": 307,
-      "sourcePageEnd": 333,
+      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--std-frame-bodywork",
+      "title": "Frame & Bodywork",
+      "sourcePageStart": 74,
+      "sourcePageEnd": 91,
       "sections": [
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch13-overview",
-          "title": "Overview",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch01-overview",
+          "title": "Frame & Bodywork Overview",
           "sourcePages": [
-            308
+            74
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch13-service-information",
-          "title": "Service Information",
-          "sourcePages": [
-            308,
-            309
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch13-troubleshooting",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch01-troubleshooting",
           "title": "Troubleshooting",
           "sourcePages": [
-            310
+            74
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch13-component-location",
-          "title": "Component Location",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch01-body-panel-locations",
+          "title": "Body Panel Locations",
           "sourcePages": [
-            311
+            74,
+            75
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch13-reed-valve",
-          "title": "Reed Valve",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch01-radiator-shroud",
+          "title": "Radiator Shroud",
           "sourcePages": [
-            312
+            76
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch13-balancer-driven-gear-balancer-shaft",
-          "title": "Balancer Driven Gear/Balancer Shaft",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch01-side-cover-air-cleaner-housing-cover",
+          "title": "Side Cover / Air Cleaner Housing Cover",
           "sourcePages": [
-            312,
-            313
+            76
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch13-primary-drive-gear",
-          "title": "Primary Drive Gear",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch01-front-number-plate",
+          "title": "Front Number Plate",
           "sourcePages": [
-            314,
-            315
+            77
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch13-crankcase",
-          "title": "Crankcase",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch01-front-fender",
+          "title": "Front Fender",
           "sourcePages": [
-            316,
-            317,
-            318
+            77
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch13-transmission",
-          "title": "Transmission",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch01-rear-fender",
+          "title": "Rear Fender",
           "sourcePages": [
-            319,
-            320,
-            321,
-            322,
-            323
+            78
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch13-crankshaft",
-          "title": "Crankshaft",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch01-drive-sprocket-cover",
+          "title": "Drive Sprocket Cover",
           "sourcePages": [
-            324
+            79,
+            80
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch13-crankcase-bearing-oil-seal-replacement",
-          "title": "Crankcase Bearing/Oil Seal Replacement",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch01-rear-frame",
+          "title": "Rear Frame",
           "sourcePages": [
-            325,
-            326,
-            327,
-            328,
-            329,
-            330,
-            331,
-            332
+            81,
+            82
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch01-sidestand-crf250rx",
+          "title": "Sidestand (CRF250RX)",
+          "sourcePages": [
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91
           ]
         }
       ]
     },
     {
-      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch14",
-      "title": "Engine Removal/Installation",
-      "sourcePageStart": 333,
-      "sourcePageEnd": 345,
-      "sections": [
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch14-15-engine-removauinst-alla-tion",
-          "title": "15. Engine Removauinst Alla Tion",
-          "sourcePages": [
-            333
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch14-service-information",
-          "title": "Service Information",
-          "sourcePages": [
-            334
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch14-component-location",
-          "title": "Component Location",
-          "sourcePages": [
-            335,
-            336
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch14-engine-removal",
-          "title": "Engine Removal",
-          "sourcePages": [
-            337,
-            338,
-            339
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch14-engine-installation",
-          "title": "Engine Installation",
-          "sourcePages": [
-            340,
-            341,
-            342,
-            343,
-            344
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch15",
-      "title": "Front Wheel/Suspension/Steering",
-      "sourcePageStart": 345,
-      "sourcePageEnd": 391,
+      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--std-wheels-tyres",
+      "title": "Wheels & Tyres",
+      "sourcePageStart": 346,
+      "sourcePageEnd": 430,
       "sections": [
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch15-overview",
-          "title": "Overview",
-          "sourcePages": [
-            346
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch15-service-information",
-          "title": "Service Information",
+          "title": "Wheels & Tyres Overview",
           "sourcePages": [
             346,
             347
@@ -1443,14 +1096,17 @@
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch15-troubleshooting",
           "title": "Troubleshooting",
           "sourcePages": [
-            348
+            348,
+            394
           ]
         },
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch15-component-location",
           "title": "Component Location",
           "sourcePages": [
-            349
+            349,
+            395,
+            396
           ]
         },
         {
@@ -1487,7 +1143,23 @@
           "title": "I Notice I",
           "sourcePages": [
             373,
-            374
+            374,
+            402,
+            403,
+            404,
+            405,
+            406,
+            407,
+            408,
+            409,
+            410,
+            411,
+            412,
+            413,
+            414,
+            415,
+            416,
+            417
           ]
         },
         {
@@ -1520,45 +1192,9 @@
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch15-clutch-lever",
           "title": "Clutch Lever",
           "sourcePages": [
-            389
-          ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch16",
-      "title": "Rear Wheel/Suspension",
-      "sourcePageStart": 391,
-      "sourcePageEnd": 431,
-      "sections": [
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch16-overview",
-          "title": "Overview",
-          "sourcePages": [
-            392
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch16-service-information",
-          "title": "Service Information",
-          "sourcePages": [
+            389,
             392,
             393
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch16-troubleshooting",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            394
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch16-component-location",
-          "title": "Component Location",
-          "sourcePages": [
-            395,
-            396
           ]
         },
         {
@@ -1579,28 +1215,6 @@
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch16-i-notice-i",
-          "title": "I Notice I",
-          "sourcePages": [
-            402,
-            403,
-            404,
-            405,
-            406,
-            407,
-            408,
-            409,
-            410,
-            411,
-            412,
-            413,
-            414,
-            415,
-            416,
-            417
-          ]
-        },
-        {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch16-shock-linkage",
           "title": "Shock Linkage",
           "sourcePages": [
@@ -1615,7 +1229,7 @@
         },
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch16-drive-chain-guide-drive-chain-guide-slider",
-          "title": "Drive Chain Guide/Drive Chain Guide Slider",
+          "title": "Drive Chain Guide / Drive Chain Guide Slider",
           "sourcePages": [
             425
           ]
@@ -1634,21 +1248,14 @@
       ]
     },
     {
-      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch17",
-      "title": "Hydraulic Brake",
-      "sourcePageStart": 431,
-      "sourcePageEnd": 453,
+      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--std-brakes",
+      "title": "Brakes",
+      "sourcePageStart": 432,
+      "sourcePageEnd": 451,
       "sections": [
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch17-overview",
-          "title": "Overview",
-          "sourcePages": [
-            432
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch17-service-information",
-          "title": "Service Information",
+          "title": "Brakes Overview",
           "sourcePages": [
             432
           ]
@@ -1677,7 +1284,7 @@
         },
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch17-brake-fluid-replacement-air-bleeding",
-          "title": "Brake Fluid Replacement/Air Bleeding",
+          "title": "Brake Fluid Replacement / Air Bleeding",
           "sourcePages": [
             435,
             436,
@@ -1686,7 +1293,7 @@
         },
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch17-brake-pads-disc",
-          "title": "Brake Pads/Disc",
+          "title": "Brake Pads / Disc",
           "sourcePages": [
             438,
             439,
@@ -1737,22 +1344,33 @@
       ]
     },
     {
-      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch18",
-      "title": "Battery/Charging System",
-      "sourcePageStart": 453,
-      "sourcePageEnd": 465,
+      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--std-electrical-system",
+      "title": "Electrical System",
+      "sourcePageStart": 161,
+      "sourcePageEnd": 480,
       "sections": [
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch18-overview",
-          "title": "Overview",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch04-5-1gnition-system",
+          "title": "Ignition System",
           "sourcePages": [
-            454
+            161,
+            162
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch18-service-information",
-          "title": "Service Information",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch04-component-location",
+          "title": "Component Location",
           "sourcePages": [
+            164,
+            457,
+            466
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch04-ignition-coil",
+          "title": "Ignition Coil",
+          "sourcePages": [
+            168,
             454
           ]
         },
@@ -1761,28 +1379,6 @@
           "title": "Notice I",
           "sourcePages": [
             454
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch18-troubleshooting",
-          "title": "Troubleshooting",
-          "sourcePages": [
-            455,
-            456
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch18-component-location",
-          "title": "Component Location",
-          "sourcePages": [
-            457
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch18-system-diagram",
-          "title": "System Diagram",
-          "sourcePages": [
-            458
           ]
         },
         {
@@ -1795,54 +1391,18 @@
         },
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch18-regula-tor-rectifier",
-          "title": "Regula Tor/Rectifier",
+          "title": "Regula Tor / Rectifier",
           "sourcePages": [
             461,
             462,
             463
           ]
-        }
-      ]
-    },
-    {
-      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch19",
-      "title": "Switches",
-      "sourcePageStart": 465,
-      "sourcePageEnd": 481,
-      "sections": [
+        },
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch19-switches-service-information-general",
           "title": "Switches Service Information General",
           "sourcePages": [
             466
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch19-component-location",
-          "title": "Component Location",
-          "sourcePages": [
-            466
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch19-engine-stop-engine-mode-select-switch",
-          "title": "Engine Stop/Engine Mode Select Switch",
-          "sourcePages": [
-            467,
-            468,
-            469,
-            470,
-            471,
-            472,
-            473
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch19-launch-control-system-after-18-models",
-          "title": "LAUNCH CONTROL SYSTEM (After '18 models)",
-          "sourcePages": [
-            474,
-            475
           ]
         },
         {
@@ -1865,21 +1425,170 @@
       ]
     },
     {
-      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch20",
-      "title": "Wiring Diagrams",
-      "sourcePageStart": 481,
-      "sourcePageEnd": 485,
-      "sections": []
+      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--std-diagnostics",
+      "title": "Diagnostics & Fault Codes",
+      "sourcePageStart": 128,
+      "sourcePageEnd": 475,
+      "sections": [
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-overview",
+          "title": "Diagnostics & Fault Codes Overview",
+          "sourcePages": [
+            128
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-pgm-fi-system-location",
+          "title": "Pgm-FI System Location",
+          "sourcePages": [
+            129,
+            130
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-pgm-fi-system-diagram",
+          "title": "Pgm-FI System Diagram",
+          "sourcePages": [
+            131,
+            132,
+            133
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-pgm-fi-troubleshooting-information",
+          "title": "Pgm-FI Troubleshooting Information",
+          "sourcePages": [
+            134,
+            135,
+            136,
+            137
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-pgm-fi-symptom-troubleshooting",
+          "title": "Pgm-FI Symptom Troubleshooting",
+          "sourcePages": [
+            138
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-dtcindex",
+          "title": "Dtcindex",
+          "sourcePages": [
+            139,
+            140
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-dtc-troubleshooting",
+          "title": "Troubleshooting",
+          "sourcePages": [
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-mil-circuit-inspection",
+          "title": "Mil Circuit Inspection",
+          "sourcePages": [
+            153,
+            154
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-map-sensor",
+          "title": "MAP Sens",
+          "sourcePages": [
+            155
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-ect-sensor",
+          "title": "Ect Sens",
+          "sourcePages": [
+            155
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-iat-sensor",
+          "title": "Iat Sens",
+          "sourcePages": [
+            156
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-gear-position-sensor-after-1-9-model",
+          "title": "Gear Position Sensor (after '1 9 Model)",
+          "sourcePages": [
+            157,
+            158,
+            159
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch19-launch-control-system-after-18-models",
+          "title": "Launch Control System (after '18 Models)",
+          "sourcePages": [
+            474,
+            475
+          ]
+        }
+      ]
     },
     {
-      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch21",
-      "title": "Index",
-      "sourcePageStart": 485,
-      "sourcePageEnd": 489,
+      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--std-wiring-diagrams",
+      "title": "Wiring Diagrams",
+      "sourcePageStart": 165,
+      "sourcePageEnd": 458,
+      "sections": [
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch04-system-diagram",
+          "title": "System Diagram",
+          "sourcePages": [
+            165,
+            166,
+            167,
+            458
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--std-troubleshooting",
+      "title": "Troubleshooting",
+      "sourcePageStart": 163,
+      "sourcePageEnd": 456,
+      "sections": [
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch04-troubleshooting",
+          "title": "Troubleshooting Overview",
+          "sourcePages": [
+            163,
+            455,
+            456
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--std-appendix-index",
+      "title": "Appendix & Index",
+      "sourcePageStart": 488,
+      "sourcePageEnd": 488,
       "sections": [
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch21-overview",
-          "title": "Overview",
+          "title": "Index",
           "sourcePages": [
             488
           ]
@@ -1925,6 +1634,14 @@
             27,
             28
           ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch02-nuts-bolts-fasteners",
+          "title": "Nuts, Bolts, Fasteners",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            124
+          ]
         }
       ]
     },
@@ -1934,7 +1651,7 @@
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch02-engine-oil-filter",
           "title": "Engine Oil Filter",
-          "chapter": "Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             108
           ]
@@ -1942,7 +1659,7 @@
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch02-radiator-coolant",
           "title": "Radiator Coolant",
-          "chapter": "Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             109
           ]
@@ -1950,23 +1667,30 @@
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch02-brake-fluid",
           "title": "Brake Fluid",
-          "chapter": "Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             118
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch04-ignition-coil",
-          "title": "Ignition Coil",
-          "chapter": "Ignition System",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch13-crankcase-bearing-oil-seal-replacement",
+          "title": "Crankcase Bearing / Oil Seal Replacement",
+          "chapter": "Engine Mechanical",
           "sourcePages": [
-            168
+            325,
+            326,
+            327,
+            328,
+            329,
+            330,
+            331,
+            332
           ]
         },
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch07-oil-pump",
           "title": "Oil Pump",
-          "chapter": "Lubrication System",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             214,
             215,
@@ -1976,7 +1700,7 @@
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch07-oil-filter-screen",
           "title": "Oil Filter Screen",
-          "chapter": "Lubrication System",
+          "chapter": "Engine Lubrication",
           "sourcePages": [
             217
           ]
@@ -1990,28 +1714,22 @@
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch13-crankcase-bearing-oil-seal-replacement",
-          "title": "Crankcase Bearing/Oil Seal Replacement",
-          "chapter": "Crankcase/Crankshaft/Transmission/Balancer",
-          "sourcePages": [
-            325,
-            326,
-            327,
-            328,
-            329,
-            330,
-            331,
-            332
-          ]
-        },
-        {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch17-brake-fluid-replacement-air-bleeding",
-          "title": "Brake Fluid Replacement/Air Bleeding",
-          "chapter": "Hydraulic Brake",
+          "title": "Brake Fluid Replacement / Air Bleeding",
+          "chapter": "Brakes",
           "sourcePages": [
             435,
             436,
             437
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch04-ignition-coil",
+          "title": "Ignition Coil",
+          "chapter": "Electrical System",
+          "sourcePages": [
+            168,
+            454
           ]
         }
       ]
@@ -2020,32 +1738,161 @@
       "label": "Maintenance",
       "topics": [
         {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch02-overview",
+          "title": "Maintenance & Periodic Checks Overview",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            94
+          ]
+        },
+        {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch02-maintenance-schedule",
           "title": "Maintenance Schedule",
-          "chapter": "Maintenance",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             95,
             96
           ]
         },
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-mil-circuit-inspection",
-          "title": "Mil Circuit Inspection",
-          "chapter": "Pgm-fi System",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch02-additional-items-requiring-frequent-replacement",
+          "title": "Additional Items Requiring Frequent Replacement",
+          "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
-            153,
-            154
+            97
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch02-fuel-line",
+          "title": "Fuel Line",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            98,
+            99
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch02-throttle-operation",
+          "title": "Throttle Operation",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            100
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch02-air-cleaner",
+          "title": "Air Cleaner",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            101
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch02-crankcase-breather",
+          "title": "Crankcase Breather",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            102
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch02-spark-plug",
+          "title": "Spark Plug",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            103
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch02-valve-clearance",
+          "title": "Valve Clearance",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            104,
+            105,
+            106,
+            107
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch02-engine-oil-filter",
+          "title": "Engine Oil Filter",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            108
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch02-engine-idle-speed",
+          "title": "Engine Idle Speed",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            109
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch02-radiator-coolant",
+          "title": "Radiator Coolant",
+          "chapter": "Maintenance & Periodic Checks",
+          "sourcePages": [
+            109
           ]
         }
       ]
     },
     {
-      "label": "DTCs & Diagnostics",
+      "label": "Diagnostics & DTCs",
       "topics": [
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-overview",
+          "title": "Diagnostics & Fault Codes Overview",
+          "chapter": "Diagnostics & Fault Codes",
+          "sourcePages": [
+            128
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-pgm-fi-system-location",
+          "title": "Pgm-FI System Location",
+          "chapter": "Diagnostics & Fault Codes",
+          "sourcePages": [
+            129,
+            130
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-pgm-fi-system-diagram",
+          "title": "Pgm-FI System Diagram",
+          "chapter": "Diagnostics & Fault Codes",
+          "sourcePages": [
+            131,
+            132,
+            133
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-pgm-fi-troubleshooting-information",
+          "title": "Pgm-FI Troubleshooting Information",
+          "chapter": "Diagnostics & Fault Codes",
+          "sourcePages": [
+            134,
+            135,
+            136,
+            137
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-pgm-fi-symptom-troubleshooting",
+          "title": "Pgm-FI Symptom Troubleshooting",
+          "chapter": "Diagnostics & Fault Codes",
+          "sourcePages": [
+            138
+          ]
+        },
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-dtcindex",
           "title": "Dtcindex",
-          "chapter": "Pgm-fi System",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             139,
             140
@@ -2053,8 +1900,8 @@
         },
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-dtc-troubleshooting",
-          "title": "DTC Troubleshooting",
-          "chapter": "Pgm-fi System",
+          "title": "Troubleshooting",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             141,
             142,
@@ -2071,45 +1918,62 @@
           ]
         },
         {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-mil-circuit-inspection",
+          "title": "Mil Circuit Inspection",
+          "chapter": "Diagnostics & Fault Codes",
+          "sourcePages": [
+            153,
+            154
+          ]
+        },
+        {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-map-sensor",
-          "title": "Map Sensor",
-          "chapter": "Pgm-fi System",
+          "title": "MAP Sens",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             155
           ]
         },
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-ect-sensor",
-          "title": "Ect Sensor",
-          "chapter": "Pgm-fi System",
+          "title": "Ect Sens",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             155
           ]
         },
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-iat-sensor",
-          "title": "Iat Sensor",
-          "chapter": "Pgm-fi System",
+          "title": "Iat Sens",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             156
           ]
         },
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-gear-position-sensor-after-1-9-model",
-          "title": "GEAR POSITION SENSOR (After '1 9 model)",
-          "chapter": "Pgm-fi System",
+          "title": "Gear Position Sensor (after '1 9 Model)",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             157,
             158,
             159
           ]
-        },
+        }
+      ]
+    },
+    {
+      "label": "Wiring & Connectors",
+      "topics": [
         {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch12-st-ator-ckp-sensor",
-          "title": "St Ator/Ckp Sensor",
-          "chapter": "Alternator/Starter Clutch",
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch04-system-diagram",
+          "title": "System Diagram",
+          "chapter": "Wiring Diagrams",
           "sourcePages": [
-            306
+            165,
+            166,
+            167,
+            458
           ]
         }
       ]
@@ -2118,17 +1982,81 @@
       "label": "Troubleshooting",
       "topics": [
         {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09-troubleshooting",
+          "title": "Troubleshooting",
+          "chapter": "Engine Mechanical",
+          "sourcePages": [
+            234,
+            264,
+            265,
+            310
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch07-troubleshooting",
+          "title": "Troubleshooting",
+          "chapter": "Engine Lubrication",
+          "sourcePages": [
+            212
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch08-troubleshooting",
+          "title": "Troubleshooting",
+          "chapter": "Cooling System",
+          "sourcePages": [
+            221
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch06-troubleshooting",
+          "title": "Troubleshooting",
+          "chapter": "Fuel, Air & Exhaust",
+          "sourcePages": [
+            185
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch05-troubleshooting",
+          "title": "Troubleshooting",
+          "chapter": "Transmission, Clutch & Final Drive",
+          "sourcePages": [
+            171,
+            273,
+            294,
+            295,
+            296
+          ]
+        },
+        {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch01-troubleshooting",
           "title": "Troubleshooting",
-          "chapter": "Frame/Body Panels/Exhaust System",
+          "chapter": "Frame & Bodywork",
           "sourcePages": [
             74
           ]
         },
         {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch15-troubleshooting",
+          "title": "Troubleshooting",
+          "chapter": "Wheels & Tyres",
+          "sourcePages": [
+            348,
+            394
+          ]
+        },
+        {
+          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch17-troubleshooting",
+          "title": "Troubleshooting",
+          "chapter": "Brakes",
+          "sourcePages": [
+            432
+          ]
+        },
+        {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-pgm-fi-troubleshooting-information",
-          "title": "Pgm-fi Troubleshooting Information",
-          "chapter": "Pgm-fi System",
+          "title": "Pgm-FI Troubleshooting Information",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             134,
             135,
@@ -2138,16 +2066,16 @@
         },
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-pgm-fi-symptom-troubleshooting",
-          "title": "Pgm-fi Symptom Troubleshooting",
-          "chapter": "Pgm-fi System",
+          "title": "Pgm-FI Symptom Troubleshooting",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             138
           ]
         },
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch03-dtc-troubleshooting",
-          "title": "DTC Troubleshooting",
-          "chapter": "Pgm-fi System",
+          "title": "Troubleshooting",
+          "chapter": "Diagnostics & Fault Codes",
           "sourcePages": [
             141,
             142,
@@ -2165,80 +2093,26 @@
         },
         {
           "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch04-troubleshooting",
-          "title": "Troubleshooting",
-          "chapter": "Ignition System",
+          "title": "Troubleshooting Overview",
+          "chapter": "Troubleshooting",
           "sourcePages": [
-            163
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch05-troubleshooting",
-          "title": "Troubleshooting",
-          "chapter": "Electric Starter",
-          "sourcePages": [
-            171
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch06-troubleshooting",
-          "title": "Troubleshooting",
-          "chapter": "Fuel System",
-          "sourcePages": [
-            185
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch07-troubleshooting",
-          "title": "Troubleshooting",
-          "chapter": "Lubrication System",
-          "sourcePages": [
-            212
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch08-troubleshooting",
-          "title": "Troubleshooting",
-          "chapter": "Cooling System",
-          "sourcePages": [
-            221
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch09-troubleshooting",
-          "title": "Troubleshooting",
-          "chapter": "Cylinder Head/Valves/Cam Chain Tensioner",
-          "sourcePages": [
-            234
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch10-troubleshooting",
-          "title": "Troubleshooting",
-          "chapter": "Cylinder/Piston",
-          "sourcePages": [
-            264,
-            265
-          ]
-        },
-        {
-          "id": "honda-crf250r-2018-2021-crf250-1-668c5eb6-service--ch11-troubleshooting",
-          "title": "Troubleshooting",
-          "chapter": "Clutch/Gearshift Linkage",
-          "sourcePages": [
-            273
+            163,
+            455,
+            456
           ]
         }
       ]
     }
   ],
   "stats": {
-    "chapters": 22,
-    "sections": 202,
+    "chapters": 15,
+    "sections": 165,
     "pages": 488,
     "figures": 1024,
     "tables": 72,
     "words": 67841
   },
   "generatedAt": "2026-12-19T12:17:50",
-  "generator": "docforge-wiki-export"
+  "generator": "docforge-wiki-export",
+  "templateVersion": "1.0"
 }
