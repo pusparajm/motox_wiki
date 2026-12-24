@@ -326,6 +326,19 @@
   margin-bottom: 0.75rem;
 }
 
+.service-manual .section ul,
+.service-manual .section ol {
+  padding-left: 1.35rem;
+}
+
+.service-manual .section ul {
+  list-style: disc;
+}
+
+.service-manual .section ol {
+  list-style: decimal;
+}
+
 .service-manual li + li {
   margin-top: 0.25rem;
 }
@@ -349,6 +362,7 @@
 .service-manual .caution,
 .service-manual .danger,
 .service-manual .note,
+.service-manual .notice,
 .service-manual .tip,
 .service-manual-important,
 .service-manual-warning,
@@ -366,13 +380,35 @@
 .service-manual .caution-title,
 .service-manual .danger-title,
 .service-manual .note-title,
-.service-manual .tip-title {
+.service-manual .tip-title,
+.service-manual .callout-label {
   display: block;
   margin-bottom: 0.2rem;
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.03em;
   text-transform: uppercase;
+}
+
+.service-manual .callout-label {
+  display: inline-block;
+  margin-right: 0.35rem;
+  margin-bottom: 0;
+}
+
+.service-manual .callout > ul,
+.service-manual .callout > ol {
+  margin: 0.45rem 0 0.1rem;
+  padding-left: 1.2rem;
+}
+
+.service-manual .callout.spec {
+  margin: 0.85rem 0;
+  padding: 0.6rem 0.85rem;
+  border: 1px solid var(--service-manual-border);
+  border-left: 4px solid var(--service-manual-muted);
+  border-radius: var(--service-manual-radius);
+  background: color-mix(in srgb, var(--service-manual-muted) 6%, transparent);
 }
 
 .service-manual .warning,
@@ -388,7 +424,8 @@
   background: rgba(185, 28, 28, 0.07);
 }
 
-.service-manual .note {
+.service-manual .note,
+.service-manual .notice {
   border-left-color: #1d4ed8;
   background: rgba(29, 78, 216, 0.06);
 }
