@@ -233,6 +233,10 @@ Each `manuals/<manual-id>/manual.json` must contain:
 - Every quick-reference topic `id` must exist in `chapters[].sections[].id`.
 - Run `python3 scripts/build-service-manuals.py` after reformatting so that
   `index.html`, `data/search-index.json`, and `sitemap-manuals.xml` are rebuilt.
+- Do not add a metadata summary card block (`Manufacturer`, `Model`, `Years`,
+  `Language`, `Edition`, `Source`, `Coverage`) to the reader or manual body.
+  `manual.json` keeps this data for search, structured data and maintenance,
+  but the reader page starts directly with chapters after its title header.
 
 ---
 

@@ -32,8 +32,8 @@ LANGUAGE_TAGS = {
 }
 RELATIONS = {"primary", "shared", "variant"}
 RELATION_RANK = {"primary": 0, "shared": 1, "variant": 2}
-SITE_CSS_VERSION = 14
-SERVICE_MANUAL_CSS_VERSION = 11
+SITE_CSS_VERSION = 15
+SERVICE_MANUAL_CSS_VERSION = 12
 DEFAULT_OG_IMAGE = "https://motoxref.com/images/og-default.png"
 TITLE_MAX = 60
 DESC_MAX = 155
@@ -714,22 +714,6 @@ def render_footer(footer_text: str) -> str:
   </footer>"""
 
 
-def render_metadata(manual: Manual) -> str:
-    metadata = manual.metadata
-    fields = [
-        ("Manufacturer", esc(metadata["manufacturer"])),
-        ("Model", esc(metadata["model"])),
-        ("Years", esc(display_value(metadata["years"]))),
-        ("Language", esc(metadata["language"])),
-        ("Edition", esc(metadata["edition"])),
-        ("Source", source_html(metadata["source"])),
-        ("Coverage", esc(display_value(metadata["coverage"]))),
-    ]
-    return '<dl class="service-manual-metadata">' + "".join(
-        f"<div><dt>{label}</dt><dd>{value}</dd></div>" for label, value in fields if value
-    ) + "</dl>"
-
-
 def render_quick_reference(manual: Manual) -> str:
     groups = []
     for group in manual.metadata.get("quickReference") or []:
@@ -871,7 +855,6 @@ def render_manual_page(
             <h1 class="service-manual-title">{esc(display_title)}</h1>
             <p class="service-manual-subtitle">{esc(metadata["manufacturer"])} {esc(metadata["model"])} · {esc(display_value(metadata["years"]))}</p>
           </header>
-          {render_metadata(manual)}
           {content}
         </article>
       </div>

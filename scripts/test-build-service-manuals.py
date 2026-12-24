@@ -159,7 +159,9 @@ class ServiceManualBuildTests(unittest.TestCase):
         self.assertIn('href="../../index.html"', page)
         self.assertIn('class="service-manual service-manual-body"', page)
         self.assertIn("Demo Service Manual", page)
-        self.assertIn("Third edition", page)
+        self.assertNotIn("service-manual-metadata", page)
+        self.assertNotIn("Third edition", page)
+        self.assertNotIn("<dt>Manufacturer</dt>", page)
         self.assertIn("Source p. 12", page)
         self.assertIn('href="#demo-manual--section-oil"', page)
         self.assertIn('class="service-manual-quick-reference"', page)
@@ -224,7 +226,9 @@ class ServiceManualBuildTests(unittest.TestCase):
         builder.build(self.root)
         page = (self.root / "manuals" / "demo-manual" / "index.html").read_text(encoding="utf-8")
         self.assertIn('<html lang="mul"', page)
-        self.assertIn("Multilingual", page)
+        self.assertIn('"inLanguage":"mul"', page)
+        self.assertNotIn("service-manual-metadata", page)
+        self.assertNotIn("Multilingual", page)
 
     def test_unassociated_motorcycle_gets_in_progress_section(self) -> None:
         page = self.root / "motorcycle" / "no-manual.html"
