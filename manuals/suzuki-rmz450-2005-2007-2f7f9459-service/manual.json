@@ -46,7 +46,7 @@
         },
         {
           "id": "suzuki-rmz450-2005-2007-2f7f9459-service--ch00-in-running-in",
-          "title": "In (Running-in)",
+          "title": "Break-in (Running-in)",
           "sourcePages": [
             12
           ]
@@ -93,7 +93,7 @@
         },
         {
           "id": "suzuki-rmz450-2005-2007-2f7f9459-service--ch01-periodic-maintenance-gine-coolant-replenishment",
-          "title": "Periodic Maintenance Gine Coolant Replenishment",
+          "title": "Engine Coolant Replenishment",
           "sourcePages": [
             27,
             28,
@@ -162,7 +162,7 @@
         },
         {
           "id": "suzuki-rmz450-2005-2007-2f7f9459-service--ch03-ncvr-13383",
-          "title": "*Ncvr 13383",
+          "title": "None : Optional Parts",
           "sourcePages": [
             69,
             70,
@@ -195,7 +195,7 @@
       "sections": [
         {
           "id": "suzuki-rmz450-2005-2007-2f7f9459-service--ch04-engine-removal-and-installation",
-          "title": "Engine Removal / Installation",
+          "title": "Engine Removal and Installation",
           "sourcePages": [
             82,
             83,
@@ -428,7 +428,7 @@
       "sections": [
         {
           "id": "suzuki-rmz450-2005-2007-2f7f9459-service--ch16-fork-and-steering",
-          "title": "Fork and Steering",
+          "title": "Front Fork and Steering",
           "sourcePages": [
             234,
             235,
@@ -647,7 +647,7 @@
         },
         {
           "id": "suzuki-rmz450-2005-2007-2f7f9459-service--ch01-periodic-maintenance-gine-coolant-replenishment",
-          "title": "Periodic Maintenance Gine Coolant Replenishment",
+          "title": "Engine Coolant Replenishment",
           "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             27,
@@ -727,7 +727,7 @@
         },
         {
           "id": "suzuki-rmz450-2005-2007-2f7f9459-service--ch01-periodic-maintenance-gine-coolant-replenishment",
-          "title": "Periodic Maintenance Gine Coolant Replenishment",
+          "title": "Engine Coolant Replenishment",
           "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             27,
@@ -802,7 +802,7 @@
         },
         {
           "id": "suzuki-rmz450-2005-2007-2f7f9459-service--ch03-ncvr-13383",
-          "title": "*Ncvr 13383",
+          "title": "None : Optional Parts",
           "chapter": "Maintenance & Periodic Checks",
           "sourcePages": [
             69,
@@ -858,9 +858,9 @@
     "chapters": 12,
     "sections": 35,
     "pages": 308,
-    "figures": 727,
+    "figures": 760,
     "tables": 0,
-    "words": 41102
+    "words": 42064
   },
   "generatedAt": "2026-12-03T07:09:42",
   "generator": "docforge-wiki-export",

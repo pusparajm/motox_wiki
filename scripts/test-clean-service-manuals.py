@@ -77,6 +77,24 @@ class ServiceManualCleanupTests(unittest.TestCase):
         self.assertIn('<ol class="steps"><li>Carefully loosen all four mounting bolts securing the motor.</li></ol>', transformed)
         self.assertIn("1.A.W. sensor reading remains unchanged.", transformed)
 
+    def test_page_furniture_dehyphenation_pipes_and_callout_continuation(self) -> None:
+        fixture = (
+            '<section class="section" id="s"><h2 class="section-title">Safety</h2>'
+            '<p>1-4 GENERAL INFORMATION</p>'
+            '<p>The machine can be hazard- ous when running.</p>'
+            '<p>* Check the oil level.</p>'
+            '<p>| CAUTION</p>'
+            '<p>| When starting the engine, remove</p>'
+            '<p>|_ the side stand.</p></section>'
+        )
+        transformed, _report = cleaner.transform_manual(fixture)
+        self.assertEqual(cleaner.validate_preservation(fixture, transformed), [])
+        self.assertNotIn("1-4 GENERAL INFORMATION", transformed)
+        self.assertIn("hazardous", transformed)
+        self.assertIn('<ul class="steps"><li>Check the oil level.</li></ul>', transformed)
+        self.assertIn("When starting the engine, remove the side stand.", transformed)
+        self.assertIn('class="callout caution"', transformed)
+
     def test_transform_is_idempotent(self) -> None:
         once, _report = cleaner.transform_manual(FIXTURE, max_passes=1)
         twice, second_report = cleaner.transform_manual(once, max_passes=2)

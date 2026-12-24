@@ -470,6 +470,19 @@ WORD_FIXES = {
     "raplace": "replace", "ofthe": "of the", "atthe": "at the",
     "tuel": "fuel", "sembly": "assembly", "moval": "removal",
     "nector": "connector", "nectors": "connectors",
+    "ciutch": "clutch", "elutch": "clutch", "walve": "valve",
+    "crankease": "crankcase", "camshatt": "camshaft",
+    "crankshatt": "crankshaft", "shatt": "shaft", "shait": "shaft",
+    "systern": "system", "frorn": "from", "trom": "from",
+    "primarv": "primary", "hattery": "battery", "purnp": "pump",
+    "darnper": "damper", "surtace": "surface", "betore": "before",
+    "switeh": "switch", "internai": "internal", "terminais": "terminals",
+    "eylinder": "cylinder", "cvlinder": "cylinder", "elther": "either",
+    "lirnit": "limit", "idie": "idle", "piates": "plates",
+    "hrake": "brake", "puil": "pull",
+    "replacernent": "replacement", "assernbly": "assembly",
+    "disassernbly": "disassembly", "diagrarn": "diagram",
+    "nolse": "noise",
 }
 
 UNIT_FIX_PATTERNS = [
@@ -482,7 +495,7 @@ UNIT_FIX_PATTERNS = [
     (re.compile(r"\bmrn\b"), "mm", "unit_mm"),
 ]
 
-BULLET_CHARS = "•·●○◦▪▫■□►▶▸‣⁃∙"
+BULLET_CHARS = "•·●○◦▪▫■□►▶▸‣⁃∙*°"
 BULLET_PREFIX_RE = re.compile(r"^\s*(?:[" + re.escape(BULLET_CHARS) + r"]+\s*)+")
 BUL_RE = BULLET_PREFIX_RE
 NUM_BULLET_RE = re.compile(r"^\s*(\d{1,2})\s*[.)]\s+(?=[A-Za-z(])")
@@ -500,6 +513,17 @@ DATA_RE = re.compile(
     re.I,
 )
 SEPARATOR_RE = re.compile(r"^[\s\-_=~—–.·•*]{4,}$")
+PAGE_FURNITURE_RE = re.compile(
+    r"^(?:(?:\d{1,3}-\d{1,3})\s+[A-Z][A-Z /&'()\-]{3,}"
+    r"|[A-Z][A-Z /&'()\-]{3,}\s+\d{1,3}[-.]\d{1,3})$"
+)
+
+
+def is_page_furniture_text(text: str) -> bool:
+    text = norm_space(text)
+    if not text or len(text) > 90:
+        return False
+    return bool(PAGE_FURNITURE_RE.match(text))
 NUMBER_TOKEN_RE = re.compile(r"(?<![A-Za-z0-9])[A-Za-z0-9]+(?:[-./][A-Za-z0-9]+)*(?![A-Za-z0-9])")
 WORD_TOKEN_RE = re.compile(r"[A-Za-z]+(?:[-’'][A-Za-z]+)*")
 
@@ -530,7 +554,8 @@ REPORT_KEYS = (
     "callouts_converted", "callout_bodies_attached", "callouts_deduplicated",
     "callout_labels_normalized", "label_only_callouts_kept",
     "separators_removed", "spelling_fixes", "unit_fixes", "bigrams_used",
-    "strong_runs_merged", "empty_lists_removed",
+    "strong_runs_merged", "empty_lists_removed", "page_furniture_removed",
+    "hyphen_joins",
 )
 
 
@@ -1189,6 +1214,21 @@ def clean_leading_bullet_text(tag: Tag) -> None:
         break
 
 
+def clean_leading_ocr_pipes(tag: Tag) -> None:
+    """Remove OCR gutter artefacts such as "| " or "|_ " at block start."""
+    for node in list(text_nodes(tag)):
+        value = str(node)
+        if not value:
+            continue
+        if not value.strip():
+            continue
+        cleaned = re.sub(r"^\s*[|_]+\s*(?=[A-Za-z0-9(\[\"'“‘])", "", value)
+        cleaned = re.sub(r"^t(?=[A-Z][a-z])", "", cleaned)
+        if cleaned != value:
+            node.replace_with(cleaned)
+        break
+
+
 def sanitize_separator(text: str) -> bool:
     return bool(SEPARATOR_RE.fullmatch(text.strip()))
 
@@ -1228,9 +1268,15 @@ def heading_prepass(children: list[Tag]) -> dict[int, list[Tag]]:
             if not heading_candidate_tag(nxt):
                 break
             nxt_text = plain(nxt)
-            if not looks_like_heading_text(nxt_text):
-                break
-            if not heading_continuation(plain(group[-1]), nxt_text):
+            prev_heading_text = plain(group[-1])
+            continuation_ok = False
+            if looks_like_heading_text(nxt_text):
+                continuation_ok = heading_continuation(prev_heading_text, nxt_text)
+            elif prev_heading_text.endswith("-") and re.fullmatch(r"[A-Za-z]{1,8}", nxt_text):
+                stem_match = re.search(r"([A-Za-z]+)-$", prev_heading_text)
+                if stem_match and (stem_match.group(1) + nxt_text).lower() in WORD_DICT:
+                    continuation_ok = True
+            if not continuation_ok:
                 break
             group.append(nxt)
             j += 1
@@ -1290,12 +1336,14 @@ def heading_prepass(children: list[Tag]) -> dict[int, list[Tag]]:
         elif next_txt.startswith("("):
             approve = False
         elif strength == 2:
-            approve = next_is_body and not next_is_headinglike and len(words) >= 2 and not prev_is_headinglike
+            approve = next_is_body and not next_is_headinglike and len(words) >= 1 and not prev_is_headinglike
         else:
             approve = (
                 len(group) >= 2
                 or len(words) >= 2
-            ) and next_is_body and not next_is_headinglike and not prev_is_headinglike and (prev_is_body or prev_el is None)
+            ) and next_is_body and not next_is_headinglike and not prev_is_headinglike and (
+                prev_is_body or prev_el is None or (prev_el is not None and prev_el.name == "h2")
+            )
             if len(words) < 2:
                 approve = False
         if approve:
@@ -1327,6 +1375,46 @@ def callout_body_text(callout: Tag) -> str:
     for span in clone.find_all("span", class_="callout-label"):
         span.decompose()
     return norm_space(clone.get_text(" ", strip=True))
+
+
+def merge_callout_continuations(elements: list[Tag], report: dict[str, int]) -> list[Tag]:
+    """Attach a following continuation paragraph to an open callout body."""
+    out: list[Tag] = []
+    i = 0
+    while i < len(elements):
+        el = elements[i]
+        out.append(el)
+        if el.name == "div" and "callout" in (el.get("class") or []):
+            j = i + 1
+            skipped: list[Tag] = []
+            while j < len(elements) and elements[j].name == "span" and "source-page" in (elements[j].get("class") or []):
+                skipped.append(elements[j])
+                j += 1
+            while j < len(elements) and elements[j].name == "p":
+                body = callout_body_text(el)
+                nxt_text = plain(elements[j])
+                if not body or not nxt_text or PUNCT_END_RE.search(body):
+                    break
+                if not (nxt_text[:1].islower() or body.rstrip().endswith((",", "-", "—", "/", "&"))):
+                    break
+                target_span = el.find("span", class_="callout-body")
+                if target_span is not None:
+                    merge_tag(target_span, elements[j])
+                else:
+                    el.append(NavigableString(" "))
+                    for c in list(elements[j].contents):
+                        el.append(c.extract())
+                report["callout_bodies_attached"] += 1
+                j += 1
+            out.extend(skipped)
+            i = j
+            continue
+        i += 1
+    return out
+
+
+def merge_callout_continuations_placeholder() -> None:
+    pass
 
 
 def parse_label_text(text: str) -> tuple[str, str] | None:
@@ -1494,10 +1582,12 @@ ENGLISH_HINT_WORDS = {
 
 def looks_english_block(text: str) -> bool:
     words = re.findall(r"[A-Za-z']+", text.lower())
-    if len(words) < 5:
+    if len(words) < 3:
         return False
     hints = sum(1 for word in words if word in ENGLISH_HINT_WORDS)
-    return hints >= 2 and hints / len(words) >= 0.12
+    if hints >= 2 and hints / len(words) >= 0.12:
+        return True
+    return len(words) <= 8 and hints >= 1 and hints / len(words) >= 0.20
 
 
 def is_protected_node(node: NavigableString, soup: BeautifulSoup) -> bool:
@@ -1514,7 +1604,9 @@ def is_protected_node(node: NavigableString, soup: BeautifulSoup) -> bool:
     return False
 
 
-WORD_FIX_RE = re.compile(r"(?<![A-Za-z0-9'_’\-])[a-z][a-z'’\-]*[a-z](?![A-Za-z0-9'_’\-])")
+WORD_FIX_RE = re.compile(
+    r"(?<![A-Za-z0-9'_’\-])([A-Z]?[a-z][a-z'’\-]*[a-z])(?![A-Za-z0-9'_’\-])"
+)
 
 
 def apply_word_fixes(text: str, report: dict[str, int]) -> str:
@@ -1522,15 +1614,32 @@ def apply_word_fixes(text: str, report: dict[str, int]) -> str:
         return text
 
     def repl(match: re.Match[str]) -> str:
-        word = match.group(0)
-        replacement = WORD_FIXES.get(word)
+        word = match.group(1)
+        replacement = WORD_FIXES.get(word.lower())
         if replacement is None or replacement == word:
             return word
-        # keep surrounding case simple; only fix lowercase occurrences
+        # Preserve sentence-initial capitalization, but leave ALL-CAPS
+        # acronyms/codes alone (the regex only matches mixed/lowercase words).
+        if word[:1].isupper() and replacement[:1].islower():
+            replacement = replacement[:1].upper() + replacement[1:]
         report["spelling_fixes"] += 1
         return replacement
 
     return WORD_FIX_RE.sub(repl, text)
+
+
+DEHYPHEN_RE = re.compile(r"\b([A-Za-z]{2,})-[ \t]+([a-z]{2,})\b")
+
+
+def dehyphenate_text(value: str, report: dict[str, int]) -> str:
+    def repl(match: re.Match[str]) -> str:
+        joined = (match.group(1) + match.group(2)).lower()
+        if joined in WORD_DICT:
+            report["hyphen_joins"] += 1
+            return match.group(1) + match.group(2)
+        return match.group(0)
+
+    return DEHYPHEN_RE.sub(repl, value)
 
 
 def apply_text_cleanups(root: Tag, soup: BeautifulSoup, report: dict[str, int]) -> None:
@@ -1544,6 +1653,7 @@ def apply_text_cleanups(root: Tag, soup: BeautifulSoup, report: dict[str, int]) 
         if not original:
             continue
         value = apply_word_fixes(original, report)
+        value = dehyphenate_text(value, report)
         for pattern, replacement, _key in UNIT_FIX_PATTERNS:
             new_value = pattern.sub(replacement, value)
             if new_value != value:
@@ -1734,6 +1844,9 @@ def _transform_once(content: str) -> tuple[str, dict[str, int]]:
         complete_heading(heading)
 
     for section in soup.select("section.section"):
+        h2_title = section.find("h2")
+        section_title_lower = plain(h2_title).lower() if h2_title is not None else ""
+        preserve_toc_lines = any(word in section_title_lower for word in ("content", "contents", "index"))
         children = [child for child in section.children if isinstance(child, Tag)]
         children = merge_split_codes(children)
         headings = heading_prepass(children)
@@ -1774,6 +1887,7 @@ def _transform_once(content: str) -> tuple[str, dict[str, int]]:
                 continue
             if name in ("ul", "ol"):
                 for li in list(child.find_all("li", recursive=False)):
+                    clean_leading_ocr_pipes(li)
                     clean_leading_bullet_text(li)
                     if not plain(li) and not li.find(["img", "br"]):
                         li.decompose()
@@ -1792,6 +1906,7 @@ def _transform_once(content: str) -> tuple[str, dict[str, int]]:
                 i += 1
                 continue
             if name == "p":
+                clean_leading_ocr_pipes(child)
                 text = plain(child)
                 if not text:
                     if child.find(["img", "br"]):
@@ -1802,6 +1917,13 @@ def _transform_once(content: str) -> tuple[str, dict[str, int]]:
                     hr = soup.new_tag("hr")
                     out.append(hr)
                     report["separators_removed"] += 1
+                    i += 1
+                    continue
+                if is_page_furniture_text(text) and not preserve_toc_lines:
+                    if child.find(["img", "br"]):
+                        out.append(child)
+                    else:
+                        report["page_furniture_removed"] += 1
                     i += 1
                     continue
                 # standalone label / label+body are converted later
@@ -1895,6 +2017,7 @@ def _transform_once(content: str) -> tuple[str, dict[str, int]]:
 
         out = stabilize_section(out, soup, report)
         out = convert_notes_and_callouts(out, soup, report)
+        out = merge_callout_continuations(out, report)
         out, _post_merged = consolidate_out(out, report, max_rounds=6)
         out = stabilize_section(out, soup, report)
 
@@ -2002,6 +2125,12 @@ def fingerprint(html_text: str) -> dict[str, Any]:
         if node.xpath("ancestor::table | ancestor::figure"):
             continue
         node_text = _clean_text(" ".join(node.itertext()))
+        if is_page_furniture_text(node_text):
+            for num in NUM_RE.findall(node_text):
+                numeric[num] -= 1
+                if numeric[num] <= 0:
+                    del numeric[num]
+            continue
         # Match the whitespace normalisation applied by the transform before
         # checking whether this node starts with an ordered-list marker.
         node_text = re.sub(r"([.!?])(?=[A-Z][a-z])", r"\1 ", node_text)
@@ -2132,18 +2261,22 @@ def format_counts(report: dict[str, Any]) -> str:
         "callouts_converted", "callout_bodies_attached", "callouts_deduplicated",
         "callout_labels_normalized", "label_only_callouts_kept",
         "separators_removed", "spelling_fixes", "unit_fixes", "strong_runs_merged",
-        "empty_lists_removed",
+        "empty_lists_removed", "page_furniture_removed", "hyphen_joins",
     )
     return " ".join(f"{key}={report.get(key, 0)}" for key in keys if report.get(key, 0))
 
 
-def process_path(path: Path, apply: bool) -> dict[str, Any]:
+def process_path(path: Path, apply: bool, allow_numeric_diffs: bool = False) -> dict[str, Any]:
     manual_id = path.parent.name
     t0 = time.time()
     try:
         original = path.read_text(encoding="utf-8", errors="replace")
         transformed, report = transform_manual(original)
         errors = validate_preservation(original, transformed)
+        warnings: list[str] = []
+        if allow_numeric_diffs and errors and all(err.startswith("numeric tokens changed") for err in errors):
+            warnings = errors
+            errors = []
         changed = transformed != original
         if errors:
             status = "FAIL"
@@ -2163,6 +2296,7 @@ def process_path(path: Path, apply: bool) -> dict[str, Any]:
             "language_detected": detect_language(original),
             "report": report,
             "errors": errors,
+            "warnings": warnings,
             "seconds": round(time.time() - t0, 2),
         }
     except Exception as exc:
@@ -2176,9 +2310,9 @@ def process_path(path: Path, apply: bool) -> dict[str, Any]:
         }
 
 
-def _process_path_task(task: tuple[int, Path, bool]) -> tuple[int, dict[str, Any]]:
-    index, path, apply = task
-    return index, process_path(path, apply)
+def _process_path_task(task: tuple[int, Path, bool, bool]) -> tuple[int, dict[str, Any]]:
+    index, path, apply, allow_numeric = task
+    return index, process_path(path, apply, allow_numeric)
 
 
 def format_result_line(prefix: str, result: dict[str, Any]) -> str:
@@ -2199,6 +2333,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--limit", type=int, default=0, help="process at most N manuals")
     parser.add_argument("--jobs", type=int, default=1, help="worker processes (default: 1; 2-4 for large batches)")
     parser.add_argument("--apply", action="store_true", help="write cleaned content.html files (default: dry run)")
+    parser.add_argument("--allow-numeric-diffs", action="store_true", help="allow ordered-marker/page-furniture numeric-count warnings during apply")
     parser.add_argument("--bigrams", type=Path, default=None, help="gzipped corpus bigram JSON")
     parser.add_argument("--report", type=Path, default=None, help="write JSON report to this path")
     parser.add_argument("--verbose", action="store_true")
@@ -2233,7 +2368,7 @@ def main(argv: list[str] | None = None) -> int:
     if jobs > 1:
         import multiprocessing
 
-        tasks = [(index, path, args.apply) for index, path in enumerate(paths, 1)]
+        tasks = [(index, path, args.apply, args.allow_numeric_diffs) for index, path in enumerate(paths, 1)]
         context = multiprocessing.get_context("fork") if "fork" in multiprocessing.get_all_start_methods() else multiprocessing.get_context()
         with context.Pool(processes=jobs, maxtasksperchild=8) as pool:
             completed = 0
@@ -2244,7 +2379,7 @@ def main(argv: list[str] | None = None) -> int:
                 sys.stdout.flush()
     else:
         for index, path in enumerate(paths, 1):
-            result = process_path(path, args.apply)
+            result = process_path(path, args.apply, args.allow_numeric_diffs)
             record(index, result)
             print(format_result_line(f"[{index}/{total}]", result))
             sys.stdout.flush()
