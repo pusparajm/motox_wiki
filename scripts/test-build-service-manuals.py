@@ -105,7 +105,10 @@ class ServiceManualBuildTests(unittest.TestCase):
         model.parent.mkdir(parents=True)
         model.write_text(
             '<!DOCTYPE html><html><head><link rel="stylesheet" href="../css/site.min.css?v=12"></head>'
-            '<body><main><article><h1>Demo bike</h1></article></main></body></html>\n',
+            '<body><main><article class="model-content">\n'
+            '      <h2 class="section-heading">Specifications</h2>\n'
+            '      <div class="spec-section-grid"></div>\n'
+            '    </article></main></body></html>\n',
             encoding="utf-8",
         )
         write_json(self.root / "data" / "wiki-associations.json", {
@@ -180,6 +183,9 @@ class ServiceManualBuildTests(unittest.TestCase):
         self.assertEqual(model.count("data-service-manual-links"), 1)
         self.assertIn('href="../manuals/demo-manual/index.html"', model)
         self.assertIn('class="service-manual-links related-section"', model)
+        specs_heading = '<h2 class="section-heading">Specifications</h2>'
+        self.assertIn(specs_heading, model)
+        self.assertLess(model.index("data-service-manual-links"), model.index(specs_heading))
         self.assertIn(f'href="../css/site.min.css?v={builder.SITE_CSS_VERSION}"', model)
         self.assertNotIn('css/site.min.css?v=12', model)
         self.assertNotIn("In progress", model)
@@ -235,7 +241,9 @@ class ServiceManualBuildTests(unittest.TestCase):
         page.parent.mkdir(parents=True, exist_ok=True)
         page.write_text(
             '<!DOCTYPE html><html><head><link rel="stylesheet" href="../css/site.min.css?v=12"></head>'
-            '<body><main><article><h1>No manual bike</h1></article></main></body></html>\n',
+            '<body><main><article class="model-content">\n'
+            '      <h2 class="section-heading">Specifications</h2>\n'
+            '    </article></main></body></html>\n',
             encoding="utf-8",
         )
         builder.build(self.root)
@@ -245,10 +253,33 @@ class ServiceManualBuildTests(unittest.TestCase):
         self.assertIn('<h2 class="related-title">Service manuals</h2>', model)
         self.assertIn('<p class="service-manual-progress">In progress</p>', model)
         self.assertNotIn("data-service-manual-id", model)
+        specs_heading = '<h2 class="section-heading">Specifications</h2>'
+        self.assertLess(model.index("data-service-manual-links"), model.index(specs_heading))
         self.assertIn(f'href="../css/site.min.css?v={builder.SITE_CSS_VERSION}"', model)
         before = page.read_bytes()
         builder.build(self.root)
         self.assertEqual(before, page.read_bytes())
+
+    def test_existing_bottom_manual_links_move_before_specifications(self) -> None:
+        self.add_manual()
+        page = self.root / "motorcycle" / "demo-bike.html"
+        text = page.read_text(encoding="utf-8")
+        old_section = (
+            '      <section class="service-manual-links related-section" data-service-manual-links>\n'
+            '        <h2 class="related-title">Service manuals</h2>\n'
+            '        <p class="service-manual-progress">In progress</p>\n'
+            '      </section>\n'
+        )
+        text = text.replace("    </article>", old_section + "    </article>")
+        page.write_text(text, encoding="utf-8")
+        builder.build(self.root)
+        model = page.read_text(encoding="utf-8")
+        self.assertEqual(model.count("data-service-manual-links"), 1)
+        self.assertLess(
+            model.index("data-service-manual-links"),
+            model.index('<h2 class="section-heading">Specifications</h2>'),
+        )
+        self.assertIn('href="../manuals/demo-manual/index.html"', model)
 
     def test_missing_manual_package_is_skipped(self) -> None:
         self.add_manual()

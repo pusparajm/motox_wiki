@@ -96,6 +96,10 @@ MANUAL_SECTION_PATTERN = re.compile(
     r"^[ \t]*<section\b(?=[^>]*\bdata-service-manual-links(?=[\s=>]))[^>]*>.*?</section\s*>[ \t]*(?:\r?\n)?",
     re.IGNORECASE | re.DOTALL | re.MULTILINE,
 )
+SPECIFICATIONS_HEADING_PATTERN = re.compile(
+    r"^[ \t]*<h2\b[^>]*>\s*Specifications\s*</h2\s*>",
+    re.IGNORECASE | re.MULTILINE,
+)
 
 
 class BuildError(ValueError):
@@ -1004,7 +1008,9 @@ def inject_manual_links(root: Path, groups: dict[str, list[tuple[Manual, Associa
         if items:
             linked_pages += 1
         updated = bust_site_css_cache(MANUAL_SECTION_PATTERN.sub("", original))
-        insertion = re.search(r"^[ \t]*</article\s*>", updated, re.IGNORECASE | re.MULTILINE)
+        insertion = SPECIFICATIONS_HEADING_PATTERN.search(updated)
+        if insertion is None:
+            insertion = re.search(r"^[ \t]*</article\s*>", updated, re.IGNORECASE | re.MULTILINE)
         if insertion is None:
             insertion = re.search(r"^[ \t]*</main\s*>", updated, re.IGNORECASE | re.MULTILINE)
         if insertion is None:

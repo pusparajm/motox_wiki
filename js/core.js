@@ -689,13 +689,13 @@ const MotoX = (() => {
             ${renderHeroStats(bike)}
           </div>
           ${adTop ? `<div class="${mx('ad-slot')}">${adTop}</div>` : ''}
+          ${serviceManualLinks}
           <h2 class="${mx('section-heading')}">Specifications</h2>
           ${sectionHtml}
           ${adInArticle ? `<div class="${mx('ad-slot')}">${adInArticle}</div>` : ''}
           ${customHtml}
           ${renderBikeFaq(bike)}
           ${renderRelatedGuides(bike)}
-          ${serviceManualLinks}
           ${adBottom ? `<div class="${mx('ad-slot')}">${adBottom}</div>` : ''}
           ${(bike.sections?.service || bike.sections?.engine_oil || serviceManualLinks) ? '' : `<p class="${mx('data-note')} ${mx('service-pending')}">Service data for this model is still being compiled. Use the owner's or workshop manual for oil capacity, fluid grades and torque values.</p>`}
           <p class="${mx('data-note')}">Specifications are manufacturer-claimed and can vary by model year and market. Always confirm service limits and torque values against the owner's or workshop manual before working on your motorcycle.</p>
