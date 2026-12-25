@@ -482,7 +482,10 @@ WORD_FIXES = {
     "hrake": "brake", "puil": "pull",
     "replacernent": "replacement", "assernbly": "assembly",
     "disassernbly": "disassembly", "diagrarn": "diagram",
-    "nolse": "noise",
+    "nolse": "noise", "fiemove": "remove", "threadiocker": "threadlocker",
+    "rernoval": "removal", "guageon": "gudgeon", "throtile": "throttle",
+    "aajusting": "adjusting", "fita": "fit a", "spindie": "spindle",
+    "nippie": "nipple",
 }
 
 UNIT_FIX_PATTERNS = [
@@ -498,6 +501,82 @@ UNIT_FIX_PATTERNS = [
     (re.compile(r"\bmrn\b"), "mm", "unit_mm"),
 ]
 
+BILINGUAL_WORD_FIXES = {
+    "miantenere": "mantenere",
+    "delia": "della",
+    "liguido": "liquido",
+    "scintilie": "scintille",
+    "contenrtore": "contenitore",
+    "conaition": "condition",
+    "controtlare": "controllare",
+    "spigoli": "spigoli",
+    "puleggie": "pulegge",
+    "motocicio": "motociclo",
+    "controlio": "controllo",
+    "guamizione": "guarnizione",
+    "fimuovere": "rimuovere",
+    "aimontaggio": "rimontaggio",
+    "aimontare": "rimontare",
+    "prescritia": "prescritta",
+    "fievisione": "revisione",
+    "rosettà": "rosetta",
+    "bielia": "biella",
+    "molia": "molla",
+    "folie": "folle",
+    "cartelie": "cartelle",
+    "shilare": "sfilare",
+    "cavalietto": "cavalletto",
+    "forcelia": "forcella",
+    "forcelione": "forcellone",
+    "selia": "sella",
+    "telaro": "telaio",
+    "racordo": "raccordo",
+    "posizinato": "posizionato",
+    "raffreddanento": "raffreddamento",
+    "eleitroventola": "elettroventola",
+    "bilanceri": "bilancieri",
+    "bilancere": "bilanciere",
+    "delie": "delle",
+    "laterai": "laterali",
+    "rimuoverl": "rimuoverlo",
+    "rimuoverlì": "rimuoverlo",
+    "eccesive": "eccessive",
+    "eccesivo": "eccessivo",
+    "esiccamento": "essiccamento",
+    "segulto": "seguito",
+    "elberino": "alberino",
+    "sovrapressione": "sovrappressione",
+}
+
+ITALIAN_WORD_HINTS = {
+    "il", "lo", "la", "i", "gli", "le", "un", "uno", "una", "di", "del",
+    "dello", "della", "dei", "degli", "delle", "che", "non", "per", "con",
+    "sono", "essere", "questo", "questa", "questi", "queste", "come",
+    "alla", "alle", "nel", "nella", "sul", "sulla", "tra", "fra", "quando",
+    "deve", "devono", "verificare", "controllare", "rimuovere", "installare",
+    "serrare", "olio", "motore", "vite", "dado", "guarnizione", "olio",
+    "frizione", "impianto", "livello", "liquido", "spurgo", "serbatoio",
+    "coperchio", "lato", "testa", "posteriore", "anteriore", "semicarter",
+    "rasamento", "rosetta", "ingranaggio", "collettore", "scarico",
+    "aspirazione", "distribuzione", "cinghia", "puleggia", "pulegge",
+    "collare", "molle", "molla", "girante", "tenuta", "meccanica",
+    "coperchio", "specchietti", "retrovisori", "carene", "interruttore",
+    "frizione", "impianto", "pompa", "valvola", "raccordo", "tubazione",
+    "supporto", "particolare", "particolari", "operazione", "operazioni",
+    "smontaggio", "rimontaggio", "sostituzione", "controllo", "verifica",
+}
+
+
+def looks_italian_block(text: str) -> bool:
+    lower = text.lower()
+    if any(ch in lower for ch in "àèéìòù"):
+        return True
+    words = re.findall(r"[a-z']+", lower)
+    if not words:
+        return False
+    hints = sum(1 for word in words if word in ITALIAN_WORD_HINTS)
+    return hints >= 1 and (len(words) <= 6 or hints / len(words) >= 0.12)
+
 PROSE_FIX_PATTERNS = [
     (re.compile(r"\bnotto\b"), "not to"),
     (re.compile(r"\bcarefulnotto\b", re.I), lambda m: "Careful not to" if m.group(0)[:1].isupper() else "careful not to"),
@@ -510,6 +589,13 @@ PROSE_FIX_PATTERNS = [
     (re.compile(r"\bAcontaminated\b"), "A contaminated"),
     (re.compile(r"\bcylclearance\b", re.I), "cylinder clearance"),
     (re.compile(r"\bCylclearance\b"), "Cylinder clearance"),
+    (re.compile(r"\bM 40x7,5\b"), "M 40x1,5"),
+    (re.compile(r"\bM 15x71\b"), "M 15x1"),
+    (re.compile(r"\bM 14x15\b"), "M 14x1,5"),
+    (re.compile(r"\bM 16x[ÎI],5\b"), "M 16x1,5"),
+    (re.compile(r"\b13758\b"), "1375B"),
+    (re.compile(r"\bLOCKS oppure\b"), "LOCK 5 oppure"),
+    (re.compile(r"Tolleranza \+5%"), "Tolleranza ±5%"),
 ]
 
 BULLET_CHARS = "•·●○◦▪▫■□►▶▸‣⁃∙*°"
@@ -1275,10 +1361,11 @@ def clean_leading_ocr_pipes(tag: Tag) -> None:
             continue
         if not value.strip():
             continue
-        cleaned = re.sub(r"^\s*[|_]+\s*(?=[A-Za-z0-9(\[\"'“‘])", "", value)
+        cleaned = re.sub(r"^\s*[|_.]+\s*(?=[A-Za-z0-9(\[\"'“‘])", "", value)
         cleaned = re.sub(r"^\\[()]+\s*", "", cleaned)
+        cleaned = re.sub(r"^[“‘]+(?=[A-Za-z0-9])", "", cleaned)
         cleaned = re.sub(r"^t(?=[A-Z][a-z])", "", cleaned)
-        cleaned = re.sub(r"^(?:[e¢©®°]\s*)+(?=[A-Z0-9])", "", cleaned)
+        cleaned = re.sub(r"^(?:[e¢©®°@+]\s*)+(?=[A-Z0-9])", "", cleaned)
         if cleaned != value:
             node.replace_with(cleaned)
         break
@@ -1635,6 +1722,41 @@ ENGLISH_HINT_WORDS = {
 }
 
 
+ITALIAN_HINTS = {
+    "il", "lo", "la", "i", "gli", "le", "un", "uno", "una", "di", "del", "dello",
+    "della", "dei", "degli", "delle", "che", "non", "per", "con", "sono", "essere",
+    "questo", "questa", "questi", "queste", "come", "alla", "alle", "nel", "nella",
+    "sul", "sulla", "tra", "fra", "quando", "deve", "devono", "verificare",
+    "controllare", "rimuovere", "installare", "serrare", "olio", "motore", "vite",
+    "dado", "guarnizione", "della", "dell", "l'", "un'", "più", "può", "già",
+    "senza", "dopo", "prima", "durante", "tutta", "tutto", "sempre", "circa",
+    "valvola", "frizione", "impianto", "livello", "liquido", "spurgo", "serbatoio",
+}
+ENGLISH_LANGUAGE_HINTS = {
+    "the", "and", "of", "to", "in", "is", "for", "with", "on", "that", "this",
+    "be", "are", "as", "by", "or", "from", "at", "an", "it", "not", "if", "you",
+    "can", "will", "has", "have", "was", "were", "which", "when", "remove",
+    "install", "check", "tighten", "loosen", "engine", "bolt", "screw", "valve",
+    "oil", "must", "should", "may", "use", "using", "used", "into", "then", "than",
+    "there", "their", "these", "those", "also", "only", "all", "any", "each",
+    "other", "more", "most", "some", "such", "but", "so", "no", "before", "after",
+    "during", "while", "where", "how", "what", "who", "its", "this", "they",
+}
+
+
+def language_hint(text: str) -> str:
+    words = re.findall(r"[a-zàèéìòù']+", text.lower())
+    if len(words) < 4:
+        return ""
+    it = sum(1 for word in words if word in ITALIAN_HINTS)
+    en = sum(1 for word in words if word in ENGLISH_LANGUAGE_HINTS)
+    if it >= 2 and it > en + 1:
+        return "it"
+    if en >= 2 and en > it + 1:
+        return "en"
+    return ""
+
+
 def looks_english_block(text: str) -> bool:
     words = re.findall(r"[A-Za-z']+", text.lower())
     if len(words) < 3:
@@ -1670,7 +1792,9 @@ WORD_FIX_RE = re.compile(
 
 def apply_word_fixes(text: str, report: dict[str, int]) -> str:
     if not looks_english_block(text):
-        return text
+        tokens = re.findall(r"[A-Za-z]+", text)
+        if len(tokens) > 8 or not any(tok.lower() in WORD_FIXES for tok in tokens):
+            return text
 
     def repl(match: re.Match[str]) -> str:
         word = match.group(1)
@@ -1701,6 +1825,28 @@ def dehyphenate_text(value: str, report: dict[str, int]) -> str:
     return DEHYPHEN_RE.sub(repl, value)
 
 
+BILINGUAL_FIX_RE = re.compile(
+    r"(?<![A-Za-z0-9À-ÿ])([A-Za-zÀ-ÿ]+)(?![A-Za-z0-9À-ÿ])"
+)
+
+
+def apply_bilingual_word_fixes(text: str, report: dict[str, int]) -> str:
+    def repl(match: re.Match[str]) -> str:
+        word = match.group(1)
+        word_lower = word.lower()
+        if word_lower == "folie" and not looks_italian_block(text):
+            return word
+        replacement = BILINGUAL_WORD_FIXES.get(word_lower)
+        if not replacement or replacement == word_lower:
+            return word
+        if word[:1].isupper():
+            replacement = replacement[:1].upper() + replacement[1:]
+        report["spelling_fixes"] += 1
+        return replacement
+
+    return BILINGUAL_FIX_RE.sub(repl, text)
+
+
 def apply_text_cleanups(root: Tag, soup: BeautifulSoup, report: dict[str, int]) -> None:
     # Unit confusions are safe across prose, but leave tables/figures untouched.
     for node in list(root.find_all(string=True)):
@@ -1711,7 +1857,8 @@ def apply_text_cleanups(root: Tag, soup: BeautifulSoup, report: dict[str, int]) 
         original = str(node)
         if not original:
             continue
-        value = apply_word_fixes(original, report)
+        value = apply_bilingual_word_fixes(original, report)
+        value = apply_word_fixes(value, report)
         value = dehyphenate_text(value, report)
         for pattern, replacement in PROSE_FIX_PATTERNS:
             new_value = pattern.sub(replacement, value)
@@ -1902,6 +2049,42 @@ def merge_split_codes(children: list[Tag]) -> list[Tag]:
 JUNK_HEADING_RE = re.compile(
     r"\b\d{1,2}-\d{1,3}\s*$|\.{3,}|[=|©®@]|[“”]|^[^A-Za-z0-9(\"']"
 )
+SECTION_HEADER_RE = re.compile(r"^(?:sezione\s*/\s*-?\s*section|section\s*/\s*sezione)\b", re.I)
+
+
+def is_ocr_junk_paragraph(text: str) -> bool:
+    text = norm_space(text)
+    if not text:
+        return True
+    if (
+        len(text) <= 3
+        and text.upper() not in {"NO", "ON", "UP", "OFF", "YES", "ABS", "ECU", "FI", "US", "EU"}
+        and re.fullmatch(r"[A-Za-z0-9]{1,3}", text)
+        and not text.isdigit()
+    ):
+        return True
+    alpha = sum(1 for ch in text if ch.isalpha())
+    if len(text) <= 40 and not any(ch.isdigit() for ch in text) and alpha / max(1, len(text)) < 0.5:
+        return True
+    if re.search(r"[|\\{}=~^_]", text) and len(text) <= 28 and len(text.split()) <= 4:
+        return True
+    tokens = re.findall(r"[A-Za-zÀ-ÿ]+", text)
+    if (
+        len(text) <= 8
+        and len(tokens) <= 3
+        and any(len(tok) == 1 for tok in tokens)
+        and not any(len(tok) >= 4 for tok in tokens)
+    ):
+        return True
+    if (
+        text.islower()
+        and not any(ch.isdigit() for ch in text)
+        and 2 <= len(tokens) <= 5
+        and sum(1 for tok in tokens if len(tok) == 1) >= 2
+        and max(len(tok) for tok in tokens) <= 4
+    ):
+        return True
+    return False
 
 
 def demote_junk_headings(soup: BeautifulSoup, report: dict[str, int]) -> None:
@@ -1909,7 +2092,17 @@ def demote_junk_headings(soup: BeautifulSoup, report: dict[str, int]) -> None:
         text = plain(heading)
         if not text:
             continue
-        if JUNK_HEADING_RE.search(text) or len(text) > 120 or (len(text) <= 2 and re.fullmatch(r"[A-Za-z0-9 &/.-]+", text)):
+        short_caps_noise = bool(re.fullmatch(r"(?:[A-Z]{1,4}\s+)+[A-Z]{1,4}", text))
+        if short_caps_noise and text not in {"CAN BUS"}:
+            # OCR debris such as "OD SD" or "A NOAA" at scan edges.
+            heading.decompose()
+            report["headings_demoted"] += 1
+            continue
+        if (
+            JUNK_HEADING_RE.search(text)
+            or len(text) > 120
+            or (len(text) <= 2 and re.fullmatch(r"[A-Za-z0-9 &/.-]+", text))
+        ):
             cleaned = re.sub(r"^[\s•·●○◦▪▫■□►▶▸‣⁃∙*°\-—–]+", "", text).strip()
             if cleaned and cleaned != text:
                 heading.clear()
@@ -2072,10 +2265,18 @@ def _transform_once(content: str) -> tuple[str, dict[str, int]]:
                         out.append(child)
                     i += 1
                     continue
+                if is_ocr_junk_paragraph(text):
+                    report["separators_removed"] += 1
+                    i += 1
+                    continue
                 if sanitize_separator(text) and len(text) >= 4:
                     hr = soup.new_tag("hr")
                     out.append(hr)
                     report["separators_removed"] += 1
+                    i += 1
+                    continue
+                if SECTION_HEADER_RE.match(text):
+                    report["page_furniture_removed"] += 1
                     i += 1
                     continue
                 if is_page_furniture_for_chapter(text, chapter_title) and not preserve_toc_lines:
@@ -2138,6 +2339,10 @@ def _transform_once(content: str) -> tuple[str, dict[str, int]]:
                         open_found += 1
                     if open_found > 3:
                         break
+                    prev_lang = language_hint(target_text)
+                    next_lang = language_hint(text)
+                    if prev_lang and next_lang and prev_lang != next_lang:
+                        continue
                     score = score_continuation(target_text, text, target_node, child, immediate=(len(candidates) == 0 and prev is out[-1]))
                     if score > 0:
                         candidates.append((score, prev, target_node, target_text))
@@ -2320,6 +2525,11 @@ def fingerprint(html_text: str) -> dict[str, Any]:
     }
 
 
+APPROVED_TECH_CODE_FIXES = {
+    "13758": "1375B",  # Three Bond 1375B sealant OCR misread
+}
+
+
 def validate_preservation(original: str, transformed: str) -> list[str]:
     errors: list[str] = []
     try:
@@ -2366,6 +2576,10 @@ def validate_preservation(original: str, transformed: str) -> list[str]:
                 (digits := re.findall(r"\d+", code))
                 and all(after["raw_numbers"][d] >= count for d in digits)
             )
+            and not (
+                code in APPROVED_TECH_CODE_FIXES
+                and after["codes"].get(APPROVED_TECH_CODE_FIXES[code], 0) >= count
+            )
         }
         real_added = {
             code: count
@@ -2374,11 +2588,12 @@ def validate_preservation(original: str, transformed: str) -> list[str]:
                 (digits := re.findall(r"\d+", code))
                 and all(before["raw_numbers"][d] >= count for d in digits)
             )
+            and code not in APPROVED_TECH_CODE_FIXES.values()
         }
         if real_lost or real_added:
             errors.append(
                 "technical codes changed; "
-                f"lost={dict(real_lost.most_common(5))} added={dict(real_added.most_common(5))}"
+                f"lost={dict(list(real_lost.items())[:5])} added={dict(list(real_added.items())[:5])}"
             )
     return errors
 

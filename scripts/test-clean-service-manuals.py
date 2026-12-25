@@ -140,6 +140,26 @@ class ServiceManualCleanupTests(unittest.TestCase):
         self.assertNotIn("x.010.800", transformed)
         self.assertNotIn("88713.1079", transformed)
 
+    def test_bilingual_ocr_fixes_and_technical_patterns(self) -> None:
+        fixture = (
+            '<section class="section" id="s"><h2 class="section-title">Specifications</h2>'
+            '<p>Rimuovere le puleggie e la guamizione.</p>'
+            '<p>Controlio pressione olio motore.</p>'
+            '<p>Cappellotto sfiato olio M 40x7,5 40.</p>'
+            '<p>Nipplo filtro olio M 16xÎ,5 42 THREE BOND 13758.</p>'
+            '<p>st op a. i</p></section>'
+        )
+        transformed, _report = cleaner.transform_manual(fixture)
+        errors = cleaner.validate_preservation(fixture, transformed)
+        self.assertTrue(all(err.startswith("numeric tokens changed") for err in errors), errors)
+        self.assertIn("pulegge", transformed)
+        self.assertIn("guarnizione", transformed)
+        self.assertIn("Controllo pressione olio motore", transformed)
+        self.assertIn("Cappellotto sfiato olio M 40x1,5 40", transformed)
+        self.assertIn("M 16x1,5", transformed)
+        self.assertIn("1375B", transformed)
+        self.assertNotIn("st op a. i", transformed)
+
     def test_split_part_number_code_is_rejoined(self) -> None:
         fixture = (
             '<section class="section" id="s">'

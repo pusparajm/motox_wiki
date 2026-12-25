@@ -63,6 +63,22 @@ TITLE_ALLOW = {
     "washers", "pin", "pins", "clip", "clips", "circlip", "circlips",
     "tool", "tools", "torque", "specification", "specifications", "data",
 }
+CURATED_SECTION_TITLES = {
+    "ducati-998-s-2002-be38f4c5-service": {
+        "ch01-overview": "General Summary & Index",
+        "ch01-generalita": "General Information",
+        "ch01-informazioni-sul": "Model-Specific Information",
+        "ch01-caratteristiche-tecniche": "Specifications",
+        "ch01-use-and-maintenance": "Use and Maintenance",
+        "ch01-vestizione": "Fairing",
+        "ch01-comandi-disposizione": "Controls - Devices",
+        "ch01-coolant-radiator": "Cooling System",
+        "ch01-mobile-mobile-27": "Engine Overhaul & Diagnostics",
+        "ch01-imipianto-di-alimentazione": "General Information, Maintenance & Chassis",
+        "ch01-breather-t": "Fuel & Injection Systems",
+    },
+}
+
 SMALL_WORDS = {"and", "or", "of", "the", "to", "for", "in", "on", "with", "at", "by", "from", "a", "an", "as"}
 ACRONYMS = {"abs", "ac", "dc", "ecu", "efi", "dfi", "dtc", "led", "tci", "cdi", "imu", "can", "cvt", "dct", "ohv", "dohc", "sohc", "rpm", "ps", "uk", "us", "usa", "eu", "vin", "zx", "rr", "yz", "atv", "tps", "map"}
 
@@ -339,6 +355,7 @@ def extract_reference(pdf: Path, manual_id: str, work_root: Path, args: argparse
         figure_dpi=args.figure_dpi,
         workers=args.workers,
         force_ocr=bool(args.force_ocr),
+        ocr_language=args.ocr_language,
     )
     started = time.time()
     pages, meta = extract_pdf(str(input_pdf), str(work), cfg, resume=args.resume)
@@ -821,6 +838,13 @@ def refine_manual(
                 nodes.append(p)
         new_section_nodes[info["id"]] = nodes
 
+    curated_titles = CURATED_SECTION_TITLES.get(manual_id, {})
+    if curated_titles:
+        for info in ordered_sections:
+            suffix = info["id"].rsplit("--", 1)[-1]
+            if suffix in curated_titles and info["title"] != curated_titles[suffix]:
+                new_section_titles[info["id"]] = curated_titles[suffix]
+
     # Build the new content HTML: update section bodies and titles.
     new_soup = BeautifulSoup(original, "html.parser")
     for info in ordered_sections:
@@ -967,6 +991,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--work-root", type=Path, default=Path("/tmp/opencode/pdf_refine"))
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--ocr-dpi", type=int, default=140)
+    ap.add_argument("--ocr-language", default="eng", help="Tesseract language(s), e.g. ita+eng")
     ap.add_argument("--figure-dpi", type=int, default=150)
     ap.add_argument("--resume", action="store_true", help="reuse cached extracted pages/figures")
     ap.add_argument("--no-copy", action="store_true", help="read PDF directly instead of copying it to work cache")
