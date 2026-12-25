@@ -1,0 +1,1405 @@
+{
+  "id": "yamaha-2021-2022-mt-07-ef502c5f-service",
+  "title": "Yamaha 2021-2022 MT-07 Service Manual",
+  "manufacturer": "Yamaha",
+  "model": "MT-07",
+  "years": "2018–Present",
+  "language": "English",
+  "edition": "",
+  "source": "MT07 21-22.pdf",
+  "coverage": {
+    "years": "2021–2022",
+    "motorcycleId": "yamaha-mt-07-2018"
+  },
+  "chapters": [
+    {
+      "id": "yamaha-2021-2022-mt-07-ef502c5f-service--front-matter",
+      "title": "Front Matter",
+      "sourcePageStart": 4,
+      "sourcePageEnd": 23,
+      "sections": [
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch00-how-to-use-this-manual",
+          "title": "How to Use This Manual",
+          "sourcePages": [
+            4
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch00-symbols",
+          "title": "Symbols",
+          "sourcePages": [
+            5
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch00-general-information",
+          "title": "General Information",
+          "sourcePages": [
+            9
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch00-features",
+          "title": "Features",
+          "sourcePages": [
+            11
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch00-features-2",
+          "title": "Features",
+          "sourcePages": [
+            11
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch00-features-3",
+          "title": "Features",
+          "sourcePages": [
+            12
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch00-features-4",
+          "title": "Features",
+          "sourcePages": [
+            13
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch00-features-5",
+          "title": "Features",
+          "sourcePages": [
+            14
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch00-special-tools",
+          "title": "Special Tools",
+          "sourcePages": [
+            15
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch00-special-tools-2",
+          "title": "Special Tools",
+          "sourcePages": [
+            15
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch00-special-tools-3",
+          "title": "Special Tools",
+          "sourcePages": [
+            18
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch00-special-tools-4",
+          "title": "Special Tools",
+          "sourcePages": [
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch01",
+      "title": "Specifications",
+      "sourcePageStart": 23,
+      "sourcePageEnd": 75,
+      "sections": [
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch01-general-specifications",
+          "title": "General Specifications",
+          "sourcePages": [
+            24
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch01-engine-specifications",
+          "title": "Engine Specifications",
+          "sourcePages": [
+            25,
+            26,
+            27,
+            28
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch01-chassis-specifications",
+          "title": "Chassis Specifications",
+          "sourcePages": [
+            29,
+            30
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch01-electrical-specifications",
+          "title": "Electrical Specifications",
+          "sourcePages": [
+            31,
+            32
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch01-tightening-torques",
+          "title": "Tightening Torques",
+          "sourcePages": [
+            33,
+            34
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch01-cable-routing",
+          "title": "Cable Routing",
+          "sourcePages": [
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch02",
+      "title": "Periodic Checks and Adjustments",
+      "sourcePageStart": 75,
+      "sourcePageEnd": 105,
+      "sections": [
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch02-periodic-maintenance",
+          "title": "Periodic Maintenance",
+          "sourcePages": [
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch03",
+      "title": "Chassis",
+      "sourcePageStart": 105,
+      "sourcePageEnd": 213,
+      "sections": [
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch03-general-chassis-1",
+          "title": "General Chassis (1)",
+          "sourcePages": [
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch03-front-wheel",
+          "title": "Front Wheel",
+          "sourcePages": [
+            127,
+            128,
+            129,
+            130,
+            131,
+            132
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch03-rear-wheel",
+          "title": "Rear Wheel",
+          "sourcePages": [
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch03-front-brake",
+          "title": "Front Brake",
+          "sourcePages": [
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch03-rear-brake",
+          "title": "Rear Brake",
+          "sourcePages": [
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch03-abs-anti-lock-brake-system",
+          "title": "ABS (anti-lock Brake System)",
+          "sourcePages": [
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch03-handlebar",
+          "title": "Handlebar",
+          "sourcePages": [
+            175,
+            176,
+            177,
+            178,
+            179
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch03-front-fork",
+          "title": "Front Fork",
+          "sourcePages": [
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch03-steering-head",
+          "title": "Steering Head",
+          "sourcePages": [
+            190,
+            191,
+            192,
+            193
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch03-rear-shock-absorber-assembly",
+          "title": "Rear Shock Absorber Assembly",
+          "sourcePages": [
+            194,
+            195,
+            196,
+            197,
+            198
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch03-swingarm",
+          "title": "Swingarm",
+          "sourcePages": [
+            199,
+            200,
+            201,
+            202,
+            203,
+            204
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch03-chain-drive",
+          "title": "Chain Drive",
+          "sourcePages": [
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch04",
+      "title": "Engine",
+      "sourcePageStart": 213,
+      "sourcePageEnd": 319,
+      "sections": [
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch04-lubrication-system-chart-and-diagrams",
+          "title": "Lubrication System Chart and Diagrams",
+          "sourcePages": [
+            216,
+            217,
+            218,
+            219,
+            220,
+            221,
+            222
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch04-engine-inspection",
+          "title": "Engine Inspection",
+          "sourcePages": [
+            223,
+            224
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch04-engine-removal",
+          "title": "Engine Removal",
+          "sourcePages": [
+            225,
+            226,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch04-camshafts",
+          "title": "Camshafts",
+          "sourcePages": [
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch04-cylinder-head",
+          "title": "Cylinder Head",
+          "sourcePages": [
+            246,
+            247,
+            248,
+            249,
+            250,
+            251
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch04-valves-and-valve-springs",
+          "title": "Valves and Valve Springs",
+          "sourcePages": [
+            252,
+            253,
+            254,
+            255,
+            256,
+            257
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch04-generator-and-starter-clutch",
+          "title": "Generator and Starter Clutch",
+          "sourcePages": [
+            258,
+            259,
+            260,
+            261,
+            262,
+            263
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch04-electric-starter",
+          "title": "Electric Starter",
+          "sourcePages": [
+            264,
+            265,
+            266,
+            267,
+            268,
+            269,
+            270,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch04-shift-shaft",
+          "title": "Shift Shaft",
+          "sourcePages": [
+            278,
+            279,
+            280
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch04-oil-pump",
+          "title": "Oil Pump",
+          "sourcePages": [
+            281,
+            282,
+            283,
+            284
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch04-oil-pan",
+          "title": "Oil Pan",
+          "sourcePages": [
+            285,
+            286
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch04-crankcase",
+          "title": "Crankcase",
+          "sourcePages": [
+            287,
+            288,
+            289,
+            290,
+            291
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch04-connecting-rods-and-pistons",
+          "title": "Connecting Rods and Pistons",
+          "sourcePages": [
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch04-crankshaft-and-balancer-shaft",
+          "title": "Crankshaft and Balancer Shaft",
+          "sourcePages": [
+            304,
+            305,
+            306,
+            307,
+            308,
+            309
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch04-transmission",
+          "title": "Transmission",
+          "sourcePages": [
+            310,
+            311,
+            312,
+            313,
+            314,
+            315,
+            316,
+            317
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch05",
+      "title": "Cooling System",
+      "sourcePageStart": 319,
+      "sourcePageEnd": 335,
+      "sections": [
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch05-cooling-system-diagrams",
+          "title": "Cooling System Diagrams",
+          "sourcePages": [
+            320
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch05-radiator",
+          "title": "Radiator",
+          "sourcePages": [
+            321,
+            322,
+            323,
+            324
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch05-oil-cooler",
+          "title": "Oil Cooler",
+          "sourcePages": [
+            325,
+            326,
+            327
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch05-thermostat",
+          "title": "Thermostat",
+          "sourcePages": [
+            328,
+            329
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch05-water-pump",
+          "title": "Water Pump",
+          "sourcePages": [
+            330,
+            331,
+            332,
+            333,
+            334
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch06",
+      "title": "Fuel System",
+      "sourcePageStart": 335,
+      "sourcePageEnd": 353,
+      "sections": [
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch06-fuel-tank",
+          "title": "Fuel Tank",
+          "sourcePages": [
+            336,
+            337,
+            338,
+            339,
+            340,
+            341
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch06-air-filter",
+          "title": "Air Filter",
+          "sourcePages": [
+            342,
+            343
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch06-throttle-bodies",
+          "title": "Throttle Bodies",
+          "sourcePages": [
+            344,
+            345,
+            346,
+            347,
+            348,
+            349,
+            350,
+            351,
+            352
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch07",
+      "title": "Electrical System",
+      "sourcePageStart": 353,
+      "sourcePageEnd": 403,
+      "sections": [
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch07-overview",
+          "title": "Overview",
+          "sourcePages": [
+            356
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch07-ignition-system",
+          "title": "Ignition System",
+          "sourcePages": [
+            357,
+            358,
+            359,
+            360
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch07-as20073",
+          "title": "AS20073",
+          "sourcePages": [
+            362
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch07-electric-starting-system",
+          "title": "Electric Starting System",
+          "sourcePages": [
+            363,
+            364,
+            365,
+            366
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch07-charging-system",
+          "title": "Charging System",
+          "sourcePages": [
+            367,
+            368,
+            370
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch07-lighting-system",
+          "title": "Lighting System",
+          "sourcePages": [
+            371,
+            372,
+            373
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch07-as30500",
+          "title": "AS30500",
+          "sourcePages": [
+            374
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch07-signaling-system",
+          "title": "Signaling System",
+          "sourcePages": [
+            375,
+            376,
+            377,
+            378,
+            379,
+            380,
+            382
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch07-cooling-system",
+          "title": "Cooling System",
+          "sourcePages": [
+            383,
+            384,
+            386
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch07-fuel-pump-system",
+          "title": "Fuel Pump System",
+          "sourcePages": [
+            387,
+            388
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch07-electrical-components",
+          "title": "Electrical Components",
+          "sourcePages": [
+            389,
+            390,
+            391,
+            392,
+            393,
+            394,
+            395,
+            396,
+            397,
+            398,
+            399,
+            400,
+            401,
+            402
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08",
+      "title": "Self Diagnostic",
+      "sourcePageStart": 403,
+      "sourcePageEnd": 583,
+      "sections": [
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08-self-diagnostic-function",
+          "title": "Self-diagnostic Function",
+          "sourcePages": [
+            408,
+            409,
+            410
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08-system-diagram",
+          "title": "System Diagram",
+          "sourcePages": [
+            412,
+            413,
+            414,
+            415
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08-fuel-injection-system",
+          "title": "Fuel Injection System",
+          "sourcePages": [
+            417,
+            418,
+            419
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08-abs-anti-lock-brake-system",
+          "title": "ABS (Anti-lock Brake System)",
+          "sourcePages": [
+            420,
+            421,
+            422,
+            423,
+            424,
+            425,
+            426,
+            427,
+            428,
+            429
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08-self-diagnostic-function-and-diagnostic-code-tab",
+          "title": "Self-diagnostic Function and Diagnostic Code Table",
+          "sourcePages": [
+            430,
+            431,
+            432,
+            433,
+            434,
+            435,
+            436,
+            437,
+            438,
+            439,
+            440,
+            441,
+            442,
+            443,
+            444,
+            445,
+            446,
+            447
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08-event-code-table",
+          "title": "Event Code Table",
+          "sourcePages": [
+            448,
+            449
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08-30event",
+          "title": "30EVENT",
+          "sourcePages": [
+            450
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08-70event",
+          "title": "70EVENT",
+          "sourcePages": [
+            451,
+            452,
+            453,
+            454,
+            455
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08-p00d1-p2195",
+          "title": "P00D1, P2195",
+          "sourcePages": [
+            456,
+            457,
+            458,
+            459
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08-p0107-p0108",
+          "title": "P0107, P0108",
+          "sourcePages": [
+            460,
+            461,
+            462,
+            463
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08-p0112-p0113",
+          "title": "P0112, P0113",
+          "sourcePages": [
+            464,
+            465,
+            466,
+            467
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08-p0117-p0118",
+          "title": "P0117, P0118",
+          "sourcePages": [
+            468,
+            469,
+            470,
+            471
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08-p0122-p0123",
+          "title": "P0122, P0123",
+          "sourcePages": [
+            472,
+            473,
+            474,
+            475,
+            476,
+            477,
+            478,
+            479,
+            480,
+            481,
+            482,
+            483,
+            484,
+            485,
+            486,
+            487,
+            488,
+            489,
+            490,
+            491,
+            492,
+            493,
+            494,
+            495,
+            496,
+            497,
+            498,
+            499,
+            500,
+            501,
+            502,
+            503,
+            504,
+            505,
+            506,
+            507,
+            508,
+            509,
+            510,
+            511,
+            512,
+            513,
+            514
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08-p0560-p0563",
+          "title": "P0560, P0563",
+          "sourcePages": [
+            515,
+            516,
+            517,
+            518,
+            519,
+            520,
+            521,
+            522,
+            523,
+            524,
+            525,
+            526,
+            527,
+            528,
+            529,
+            530,
+            531,
+            532,
+            533,
+            534,
+            535,
+            536,
+            537,
+            538,
+            539,
+            540,
+            541
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08-p1604-p1605",
+          "title": "P1604, P1605",
+          "sourcePages": [
+            542,
+            543,
+            544
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08-u0155-or-err",
+          "title": "U0155 or Err",
+          "sourcePages": [
+            545,
+            546,
+            547
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08-11-25abs",
+          "title": "11, 25ABS",
+          "sourcePages": [
+            548,
+            549
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08-13-26abs",
+          "title": "13, 26ABS",
+          "sourcePages": [
+            550
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08-14-27abs",
+          "title": "14, 27ABS",
+          "sourcePages": [
+            551,
+            552,
+            553,
+            554,
+            555
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08-17-45abs",
+          "title": "17, 45ABS",
+          "sourcePages": [
+            556
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08-18-46abs",
+          "title": "18, 46ABS",
+          "sourcePages": [
+            557,
+            558,
+            559,
+            560,
+            561,
+            562,
+            563,
+            564,
+            565,
+            566,
+            567
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08-42-47abs",
+          "title": "42, 47ABS",
+          "sourcePages": [
+            568,
+            569,
+            570
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08-51-52abs",
+          "title": "51, 52ABS",
+          "sourcePages": [
+            571,
+            572,
+            573,
+            574,
+            575,
+            576,
+            577,
+            578,
+            579,
+            580,
+            581
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch09",
+      "title": "Wiring Diagram",
+      "sourcePageStart": 583,
+      "sourcePageEnd": 587,
+      "sections": [
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch09-overview",
+          "title": "Overview",
+          "sourcePages": [
+            583
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch09-yamaha",
+          "title": "@ Yamaha",
+          "sourcePages": [
+            584,
+            585,
+            586
+          ]
+        }
+      ]
+    }
+  ],
+  "quickReference": [
+    {
+      "label": "Specifications",
+      "topics": [
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch01-general-specifications",
+          "title": "General Specifications",
+          "chapter": "Specifications",
+          "sourcePages": [
+            24
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch01-engine-specifications",
+          "title": "Engine Specifications",
+          "chapter": "Specifications",
+          "sourcePages": [
+            25,
+            26,
+            27,
+            28
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch01-chassis-specifications",
+          "title": "Chassis Specifications",
+          "chapter": "Specifications",
+          "sourcePages": [
+            29,
+            30
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch01-electrical-specifications",
+          "title": "Electrical Specifications",
+          "chapter": "Specifications",
+          "sourcePages": [
+            31,
+            32
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Torque & Tightening",
+      "topics": [
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch01-tightening-torques",
+          "title": "Tightening Torques",
+          "chapter": "Specifications",
+          "sourcePages": [
+            33,
+            34
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Fluids & Consumables",
+      "topics": [
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch04-oil-pump",
+          "title": "Oil Pump",
+          "chapter": "Engine",
+          "sourcePages": [
+            281,
+            282,
+            283,
+            284
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch04-oil-pan",
+          "title": "Oil Pan",
+          "chapter": "Engine",
+          "sourcePages": [
+            285,
+            286
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch05-oil-cooler",
+          "title": "Oil Cooler",
+          "chapter": "Cooling System",
+          "sourcePages": [
+            325,
+            326,
+            327
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Maintenance",
+      "topics": [
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch02-periodic-maintenance",
+          "title": "Periodic Maintenance",
+          "chapter": "Periodic Checks and Adjustments",
+          "sourcePages": [
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch04-engine-inspection",
+          "title": "Engine Inspection",
+          "chapter": "Engine",
+          "sourcePages": [
+            223,
+            224
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Special Tools",
+      "topics": [
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch00-special-tools",
+          "title": "Special Tools",
+          "chapter": "Front Matter",
+          "sourcePages": [
+            15
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch00-special-tools-2",
+          "title": "Special Tools",
+          "chapter": "Front Matter",
+          "sourcePages": [
+            15
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch00-special-tools-3",
+          "title": "Special Tools",
+          "chapter": "Front Matter",
+          "sourcePages": [
+            18
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch00-special-tools-4",
+          "title": "Special Tools",
+          "chapter": "Front Matter",
+          "sourcePages": [
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "label": "DTCs & Diagnostics",
+      "topics": [
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08-self-diagnostic-function",
+          "title": "Self-diagnostic Function",
+          "chapter": "Self Diagnostic",
+          "sourcePages": [
+            408,
+            409,
+            410
+          ]
+        },
+        {
+          "id": "yamaha-2021-2022-mt-07-ef502c5f-service--ch08-self-diagnostic-function-and-diagnostic-code-tab",
+          "title": "Self-diagnostic Function and Diagnostic Code Table",
+          "chapter": "Self Diagnostic",
+          "sourcePages": [
+            430,
+            431,
+            432,
+            433,
+            434,
+            435,
+            436,
+            437,
+            438,
+            439,
+            440,
+            441,
+            442,
+            443,
+            444,
+            445,
+            446,
+            447
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "chapters": 10,
+    "sections": 90,
+    "pages": 586,
+    "figures": 586,
+    "tables": 131,
+    "words": 82821
+  },
+  "generatedAt": "2026-12-25T08:01:09",
+  "generator": "docforge-wiki-export"
+}
