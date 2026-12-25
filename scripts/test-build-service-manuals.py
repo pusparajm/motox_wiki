@@ -154,6 +154,15 @@ class ServiceManualBuildTests(unittest.TestCase):
 
         result = builder.build(self.root)
         self.assertEqual(result, {"manuals": 1, "motorcycles": 1, "searchEntries": 4})
+        index = (self.root / "manuals" / "index.html").read_text(encoding="utf-8")
+        self.assertIn("data-manual-index-search", index)
+        self.assertIn("Total manuals", index)
+        self.assertIn("Missing manuals", index)
+        self.assertIn("Manuals by company", index)
+        self.assertIn('data-brand-filter="Example Manufacturer"', index)
+        self.assertIn('data-manufacturer="Example Manufacturer"', index)
+        self.assertIn("data-manual-card", index)
+        self.assertIn("data-manual-index-count", index)
         page = (self.root / "manuals" / "demo-manual" / "index.html").read_text(encoding="utf-8")
         self.assertIn(f'href="../../css/site.min.css?v={builder.SITE_CSS_VERSION}"', page)
         self.assertIn(

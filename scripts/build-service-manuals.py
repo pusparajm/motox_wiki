@@ -33,7 +33,7 @@ LANGUAGE_TAGS = {
 RELATIONS = {"primary", "shared", "variant"}
 RELATION_RANK = {"primary": 0, "shared": 1, "variant": 2}
 SITE_CSS_VERSION = 15
-SERVICE_MANUAL_CSS_VERSION = 13
+SERVICE_MANUAL_CSS_VERSION = 14
 DEFAULT_OG_IMAGE = "https://motoxref.com/images/og-default.png"
 TITLE_MAX = 60
 DESC_MAX = 155
@@ -883,36 +883,164 @@ def render_manual_page(
     )
 
 
+MANUAL_INDEX_SCRIPT = r"""<script>
+  (() => {
+    const root = document.querySelector('[data-manual-index]');
+    if (!root) return;
+    const cards = Array.from(root.querySelectorAll('[data-manual-card]'));
+    const search = root.querySelector('[data-manual-index-search]');
+    const buttons = Array.from(root.querySelectorAll('[data-manual-brand-button]'));
+    const count = root.querySelector('[data-manual-index-count]');
+    const empty = root.querySelector('[data-manual-index-empty]');
+    if (!cards.length) return;
+    let activeBrand = '';
+    const normalize = (value) => String(value || '')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase();
+    const apply = () => {
+      const tokens = normalize(search ? search.value : '').split(/\s+/).filter(Boolean);
+      let shown = 0;
+      cards.forEach((card) => {
+        const brandOk = !activeBrand || card.dataset.manufacturer === activeBrand;
+        const haystack = normalize(card.dataset.search || '');
+        const searchOk = tokens.every((token) => haystack.includes(token));
+        const visible = brandOk && searchOk;
+        card.hidden = !visible;
+        if (visible) shown += 1;
+      });
+      buttons.forEach((button) => {
+        const selected = (button.dataset.brandFilter || '') === activeBrand;
+        button.classList.toggle('is-active', selected);
+        button.setAttribute('aria-pressed', selected ? 'true' : 'false');
+      });
+      if (count) {
+        count.textContent = shown === cards.length
+          ? `Showing all ${cards.length.toLocaleString()} manuals`
+          : `Showing ${shown.toLocaleString()} of ${cards.length.toLocaleString()} manuals`;
+      }
+      if (empty) empty.hidden = shown !== 0;
+    };
+    buttons.forEach((button) => {
+      button.addEventListener('click', () => {
+        activeBrand = button.dataset.brandFilter || '';
+        apply();
+      });
+    });
+    if (search) search.addEventListener('input', apply);
+    apply();
+  })();
+</script>"""
+
+
+def manual_search_blob(metadata: dict[str, Any]) -> str:
+    parts = [
+        metadata.get("manufacturer"),
+        metadata.get("model"),
+        display_manual_title(metadata),
+        metadata.get("years"),
+        metadata.get("edition"),
+        metadata.get("language"),
+    ]
+    return re.sub(r"\s+", " ", " ".join(str(p) for p in parts if p)).strip()
+
+
 def render_manuals_index(
     manuals: list[Manual],
+    associations: list[Association],
     site_title: str,
     footer_text: str,
     base_url: str,
+    root: Path,
 ) -> str:
     canonical = f"{base_url}manuals/"
+    manufacturers: Counter[str] = Counter()
     cards = []
     for manual in manuals:
         metadata = manual.metadata
+        manufacturer = str(metadata.get("manufacturer") or "Unknown").strip() or "Unknown"
+        manufacturers[manufacturer] += 1
         coverage = display_value(metadata["coverage"])
-        cards.append(f"""          <a class="service-manual-card" href="{quote(manual.id)}/index.html">
-            <span class="service-manual-card-manufacturer">{esc(metadata["manufacturer"])}</span>
+        search_blob = manual_search_blob(metadata)
+        cards.append(f"""          <a class="service-manual-card" href="{quote(manual.id)}/index.html" data-manual-card data-manufacturer="{esc(manufacturer)}" data-search="{esc(search_blob)}">
+            <span class="service-manual-card-manufacturer">{esc(manufacturer)}</span>
             <span class="service-manual-card-title">{esc(display_manual_title(metadata))}</span>
             <span class="service-manual-card-meta">{esc(metadata["model"])} · {esc(display_value(metadata["years"]))}{f' · {esc(metadata["edition"])}' if metadata["edition"] else ''}</span>
             <span class="service-manual-card-coverage">{esc(coverage)}</span>
           </a>""")
+
+    model_payload = read_json(root / "data" / "motorcycles-index.json", {"motorcycles": []})
+    model_items = model_payload.get("motorcycles") if isinstance(model_payload, dict) else []
+    model_ids = {
+        str(item.get("id")) for item in (model_items or [])
+        if isinstance(item, dict) and item.get("id")
+    }
+    manual_ids = {manual.id for manual in manuals}
+    linked_model_ids = {
+        association.motorcycle_id for association in associations
+        if association.manual_id in manual_ids
+    }
+    missing_manuals = max(0, len(model_ids - linked_model_ids))
+    manual_count = len(manuals)
+    manufacturer_count = len(manufacturers)
+
+    stats = (
+        '<div class="service-manual-index-stats" role="list" aria-label="Service manual library statistics">'
+        f'<div class="service-manual-stat" role="listitem"><strong>{manual_count:,}</strong><span>Total manuals</span></div>'
+        f'<div class="service-manual-stat" role="listitem"><strong>{manufacturer_count:,}</strong><span>Manufacturers</span></div>'
+        f'<div class="service-manual-stat" role="listitem"><strong>{missing_manuals:,}</strong><span>Missing manuals</span></div>'
+        '</div>'
+    )
+
+    brand_buttons = [
+        f'<button type="button" class="service-manual-brand-button is-active" data-manual-brand-button data-brand-filter="" aria-pressed="true">All <span>{manual_count:,}</span></button>'
+    ]
+    for manufacturer, count in sorted(manufacturers.items(), key=lambda item: (-item[1], item[0].casefold())):
+        brand_buttons.append(
+            f'<button type="button" class="service-manual-brand-button" data-manual-brand-button '
+            f'data-brand-filter="{esc(manufacturer)}" aria-pressed="false">{esc(manufacturer)} <span>{count:,}</span></button>'
+        )
+    brand_filter = (
+        '<div class="service-manual-brand-filter">'
+        '<span class="service-manual-brand-filter-label">Manuals by company</span>'
+        '<div class="service-manual-brand-buttons" role="group" aria-label="Filter manuals by company">'
+        + "".join(brand_buttons)
+        + '</div></div>'
+    )
+
     if cards:
-        library = '<div class="service-manual-index-grid">' + "\n".join(cards) + "</div>"
+        library = (
+            '<div class="service-manual-index-toolbar"><span data-manual-index-count>Showing all '
+            f'{manual_count:,} manuals</span></div>'
+            '<div class="service-manual-index-grid" data-manual-index-grid>'
+            + "\n".join(cards)
+            + '</div>'
+            '<p class="service-manual-index-empty" data-manual-index-empty hidden>'
+            'No manuals match your search. Try another model or brand, or clear the filters.</p>'
+        )
     else:
-        library = '<div class="empty-state"><p>No service manuals have been published yet.</p><p><a href="../index.html">Browse motorcycle specifications</a>.</p></div>'
+        library = (
+            '<div class="empty-state"><p>No service manuals have been published yet.</p>'
+            '<p><a href="../index.html">Browse motorcycle specifications</a>.</p></div>'
+        )
 
     description = "Browse published motorcycle service manuals on MotoX Wiki."
-    main = f"""  <main class="container service-manual-page">
+    main = f"""  <main class="container service-manual-page service-manual-index-page" data-manual-index>
     <article class="service-manual service-manual-body">
-      <nav class="service-manual-breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> / Service manuals</nav>
-      <header>
-        <p class="service-manual-kicker">Technical reference</p>
-        <h1 class="service-manual-title">Service Manuals</h1>
-        <p class="service-manual-index-intro">Read published workshop manuals by manufacturer and model. Each manual includes a contents sidebar, in-manual search, figures, and source-page references.</p>
+      <header class="service-manual-index-header">
+        <div class="service-manual-index-topline">
+          <nav class="service-manual-breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> / Service manuals</nav>
+          <form class="service-manual-index-search" role="search" onsubmit="return false">
+            <label class="sr-only" for="service-manual-index-search">Search manuals by model or brand</label>
+            <input id="service-manual-index-search" type="search" placeholder="Search model or brand…" autocomplete="off" enterkeyhint="search" data-manual-index-search>
+          </form>
+        </div>
+        <div class="service-manual-index-heading">
+          <h1 class="service-manual-title">Service Manuals</h1>
+          <p class="service-manual-index-intro">Workshop manuals by brand and model.</p>
+        </div>
+        {stats}
+        {brand_filter}
       </header>
       {library}
     </article>
@@ -939,9 +1067,8 @@ def render_manuals_index(
         header=render_header(site_title, "../"),
         main=main,
         footer=render_footer(footer_text),
-        scripts="",
+        scripts=MANUAL_INDEX_SCRIPT,
     )
-
 
 def association_sort_key(association: Association) -> tuple[int, int, str]:
     return association.order, RELATION_RANK[association.relation], association.id
@@ -1179,7 +1306,7 @@ def build(root: Path = ROOT) -> dict[str, int]:
         )
     write_text_if_changed(
         root / "manuals" / "index.html",
-        render_manuals_index(manuals, site_title, footer_text, base_url),
+        render_manuals_index(manuals, associations, site_title, footer_text, base_url, root),
     )
 
     linked_pages = inject_manual_links(root, groups)
