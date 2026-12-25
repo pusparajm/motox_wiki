@@ -1,0 +1,1540 @@
+{
+  "id": "yamaha-2023-2024-mt-07-7b8f7038-service",
+  "title": "Yamaha 2023-2024 MT-07 Service Manual",
+  "manufacturer": "Yamaha",
+  "model": "MT-07",
+  "years": "2018–Present",
+  "language": "English",
+  "edition": "",
+  "source": "MT07 23-24.pdf",
+  "coverage": {
+    "years": "2023–2024",
+    "motorcycleId": "yamaha-mt-07-2018"
+  },
+  "chapters": [
+    {
+      "id": "yamaha-2023-2024-mt-07-7b8f7038-service--front-matter",
+      "title": "Front Matter",
+      "sourcePageStart": 4,
+      "sourcePageEnd": 25,
+      "sections": [
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-how-to-use-this-manual",
+          "title": "How to Use This Manual",
+          "sourcePages": [
+            4
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-symbols",
+          "title": "Symbols",
+          "sourcePages": [
+            5
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-table-of-contents",
+          "title": "Table of Contents",
+          "sourcePages": [
+            7
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-general-information",
+          "title": "General Information",
+          "sourcePages": [
+            7
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-specifications-periodic-checks-and-adjustments-c",
+          "title": "Specifications Periodic Checks and Adjustments Chassis",
+          "sourcePages": [
+            7
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-cooling-system",
+          "title": "Cooling System",
+          "sourcePages": [
+            7
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-fuel-system",
+          "title": "Fuel System",
+          "sourcePages": [
+            7
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-electrical-system",
+          "title": "Electrical System",
+          "sourcePages": [
+            7
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-self-diagnostic",
+          "title": "Self Diagnostic",
+          "sourcePages": [
+            7
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-general-information-2",
+          "title": "General Information",
+          "sourcePages": [
+            9
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-identification",
+          "title": "Identification",
+          "sourcePages": [
+            10
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-identification-2",
+          "title": "Identification",
+          "sourcePages": [
+            10
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-features",
+          "title": "Features",
+          "sourcePages": [
+            11
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-features-2",
+          "title": "Features",
+          "sourcePages": [
+            11
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-features-3",
+          "title": "Features",
+          "sourcePages": [
+            12
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-features-4",
+          "title": "Features",
+          "sourcePages": [
+            13
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-features-5",
+          "title": "Features",
+          "sourcePages": [
+            14
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-features-6",
+          "title": "Features",
+          "sourcePages": [
+            15
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-features-7",
+          "title": "Features",
+          "sourcePages": [
+            16
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-features-8",
+          "title": "Features",
+          "sourcePages": [
+            17
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-special-tools",
+          "title": "Special Tools",
+          "sourcePages": [
+            18
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-special-tools-2",
+          "title": "Special Tools",
+          "sourcePages": [
+            18
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-special-tools-3",
+          "title": "Special Tools",
+          "sourcePages": [
+            19
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-special-tools-4",
+          "title": "Special Tools",
+          "sourcePages": [
+            21
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-special-tools-5",
+          "title": "Special Tools",
+          "sourcePages": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch01",
+      "title": "Specifications",
+      "sourcePageStart": 25,
+      "sourcePageEnd": 77,
+      "sections": [
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch01-general-specifications",
+          "title": "General Specifications",
+          "sourcePages": [
+            26
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch01-engine-specifications",
+          "title": "Engine Specifications",
+          "sourcePages": [
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch01-chassis-specifications",
+          "title": "Chassis Specifications",
+          "sourcePages": [
+            31,
+            32
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch01-electrical-specifications",
+          "title": "Electrical Specifications",
+          "sourcePages": [
+            33,
+            34
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch01-tightening-torques",
+          "title": "Tightening Torques",
+          "sourcePages": [
+            35,
+            36
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch01-cable-routing",
+          "title": "Cable Routing",
+          "sourcePages": [
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch02",
+      "title": "Periodic Checks and Adjustments",
+      "sourcePageStart": 77,
+      "sourcePageEnd": 107,
+      "sections": [
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch02-periodic-maintenance",
+          "title": "Periodic Maintenance",
+          "sourcePages": [
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch03",
+      "title": "Chassis",
+      "sourcePageStart": 107,
+      "sourcePageEnd": 215,
+      "sections": [
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch03-general-chassis-1",
+          "title": "General Chassis (1)",
+          "sourcePages": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch03-front-wheel",
+          "title": "Front Wheel",
+          "sourcePages": [
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch03-rear-wheel",
+          "title": "Rear Wheel",
+          "sourcePages": [
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch03-front-brake",
+          "title": "Front Brake",
+          "sourcePages": [
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch03-rear-brake",
+          "title": "Rear Brake",
+          "sourcePages": [
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch03-abs-anti-lock-brake-system",
+          "title": "ABS (anti-lock Brake System)",
+          "sourcePages": [
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch03-handlebar",
+          "title": "Handlebar",
+          "sourcePages": [
+            177,
+            178,
+            179,
+            180,
+            181
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch03-front-fork",
+          "title": "Front Fork",
+          "sourcePages": [
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            190,
+            191
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch03-steering-head",
+          "title": "Steering Head",
+          "sourcePages": [
+            192,
+            193,
+            194,
+            195
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch03-rear-shock-absorber-assembly",
+          "title": "Rear Shock Absorber Assembly",
+          "sourcePages": [
+            196,
+            197,
+            198,
+            199,
+            200
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch03-swingarm",
+          "title": "Swingarm",
+          "sourcePages": [
+            201,
+            202,
+            203,
+            204,
+            205,
+            206
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch03-chain-drive",
+          "title": "Chain Drive",
+          "sourcePages": [
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            213
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch04",
+      "title": "Engine",
+      "sourcePageStart": 215,
+      "sourcePageEnd": 321,
+      "sections": [
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch04-lubrication-system-chart-and-diagrams",
+          "title": "Lubrication System Chart and Diagrams",
+          "sourcePages": [
+            218,
+            219,
+            220,
+            221,
+            222,
+            223,
+            224
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch04-engine-inspection",
+          "title": "Engine Inspection",
+          "sourcePages": [
+            225,
+            226
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch04-engine-removal",
+          "title": "Engine Removal",
+          "sourcePages": [
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233,
+            234
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch04-camshafts",
+          "title": "Camshafts",
+          "sourcePages": [
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch04-cylinder-head",
+          "title": "Cylinder Head",
+          "sourcePages": [
+            248,
+            249,
+            250,
+            251,
+            252,
+            253
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch04-valves-and-valve-springs",
+          "title": "Valves and Valve Springs",
+          "sourcePages": [
+            254,
+            255,
+            256,
+            257,
+            258,
+            259
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch04-generator-and-starter-clutch",
+          "title": "Generator and Starter Clutch",
+          "sourcePages": [
+            260,
+            261,
+            262,
+            263,
+            264,
+            265
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch04-electric-starter",
+          "title": "Electric Starter",
+          "sourcePages": [
+            266,
+            267,
+            268,
+            269,
+            270,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch04-shift-shaft",
+          "title": "Shift Shaft",
+          "sourcePages": [
+            280,
+            281,
+            282
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch04-oil-pump",
+          "title": "Oil Pump",
+          "sourcePages": [
+            283,
+            284,
+            285,
+            286
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch04-oil-pan",
+          "title": "Oil Pan",
+          "sourcePages": [
+            287,
+            288
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch04-crankcase",
+          "title": "Crankcase",
+          "sourcePages": [
+            289,
+            290,
+            291,
+            292,
+            293
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch04-connecting-rods-and-pistons",
+          "title": "Connecting Rods and Pistons",
+          "sourcePages": [
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303,
+            304,
+            305
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch04-crankshaft-and-balancer-shaft",
+          "title": "Crankshaft and Balancer Shaft",
+          "sourcePages": [
+            306,
+            307,
+            308,
+            309,
+            310,
+            311
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch04-transmission",
+          "title": "Transmission",
+          "sourcePages": [
+            312,
+            313,
+            314,
+            315,
+            316,
+            317,
+            318,
+            319
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch05",
+      "title": "Cooling System",
+      "sourcePageStart": 321,
+      "sourcePageEnd": 337,
+      "sections": [
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch05-cooling-system-diagrams",
+          "title": "Cooling System Diagrams",
+          "sourcePages": [
+            322
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch05-radiator",
+          "title": "Radiator",
+          "sourcePages": [
+            323,
+            324,
+            325,
+            326
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch05-oil-cooler",
+          "title": "Oil Cooler",
+          "sourcePages": [
+            327,
+            328,
+            329
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch05-thermostat",
+          "title": "Thermostat",
+          "sourcePages": [
+            330,
+            331
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch05-water-pump",
+          "title": "Water Pump",
+          "sourcePages": [
+            332,
+            333,
+            334,
+            335,
+            336
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch06",
+      "title": "Fuel System",
+      "sourcePageStart": 337,
+      "sourcePageEnd": 357,
+      "sections": [
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch06-fuel-tank",
+          "title": "Fuel Tank",
+          "sourcePages": [
+            338,
+            339,
+            340,
+            341,
+            342,
+            343
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch06-air-filter",
+          "title": "Air Filter",
+          "sourcePages": [
+            344,
+            345
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch06-throttle-bodies",
+          "title": "Throttle Bodies",
+          "sourcePages": [
+            346,
+            347,
+            348,
+            349,
+            350,
+            351,
+            352,
+            353,
+            354,
+            355
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch07",
+      "title": "Electrical System",
+      "sourcePageStart": 357,
+      "sourcePageEnd": 411,
+      "sections": [
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch07-ignition-system",
+          "title": "Ignition System",
+          "sourcePages": [
+            360,
+            361,
+            362,
+            363,
+            364
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch07-electric-starting-system",
+          "title": "Electric Starting System",
+          "sourcePages": [
+            366,
+            367,
+            368,
+            369,
+            370,
+            372
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch07-charging-system",
+          "title": "Charging System",
+          "sourcePages": [
+            373,
+            374
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch07-lighting-system",
+          "title": "Lighting System",
+          "sourcePages": [
+            376,
+            377,
+            378,
+            379
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch07-signaling-system",
+          "title": "Signaling System",
+          "sourcePages": [
+            380,
+            381,
+            382,
+            383,
+            384,
+            385,
+            386
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch07-cooling-system",
+          "title": "Cooling System",
+          "sourcePages": [
+            388,
+            389,
+            390,
+            391
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch07-fuel-pump-system",
+          "title": "Fuel Pump System",
+          "sourcePages": [
+            392,
+            393,
+            394,
+            395
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch07-electrical-components",
+          "title": "Electrical Components",
+          "sourcePages": [
+            396,
+            397,
+            398,
+            399,
+            400,
+            401,
+            402,
+            403,
+            404,
+            405,
+            406,
+            407,
+            408,
+            409,
+            410
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08",
+      "title": "Self Diagnostic",
+      "sourcePageStart": 411,
+      "sourcePageEnd": 603,
+      "sections": [
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08-self-diagnostic-function",
+          "title": "Self-diagnostic Function",
+          "sourcePages": [
+            416,
+            417,
+            418,
+            419
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08-system-diagram",
+          "title": "System Diagram",
+          "sourcePages": [
+            420,
+            421,
+            422,
+            423
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08-fuel-injection-system",
+          "title": "Fuel Injection System",
+          "sourcePages": [
+            424,
+            425,
+            426,
+            427
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08-abs-anti-lock-brake-system",
+          "title": "ABS (Anti-lock Brake System)",
+          "sourcePages": [
+            428,
+            429,
+            430,
+            431,
+            432,
+            433,
+            434,
+            435,
+            436,
+            437,
+            438
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08-self-diagnostic-function-and-diagnostic-code-tab",
+          "title": "Self-diagnostic Function and Diagnostic Code Table",
+          "sourcePages": [
+            439,
+            440,
+            441,
+            442,
+            443,
+            444,
+            445,
+            446,
+            447,
+            448,
+            449,
+            450,
+            451,
+            452,
+            453,
+            454,
+            455,
+            456,
+            457,
+            458,
+            459,
+            460,
+            461
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08-event-code-table",
+          "title": "Event Code Table",
+          "sourcePages": [
+            462,
+            463
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08-30event",
+          "title": "30EVENT",
+          "sourcePages": [
+            464,
+            465
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08-70event",
+          "title": "70EVENT",
+          "sourcePages": [
+            466,
+            467,
+            468,
+            469,
+            470
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08-p00d1-p2195",
+          "title": "P00D1, P2195",
+          "sourcePages": [
+            471,
+            472,
+            473,
+            474
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08-p0107-p0108",
+          "title": "P0107, P0108",
+          "sourcePages": [
+            475,
+            476,
+            477,
+            478
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08-p0112-p0113",
+          "title": "P0112, P0113",
+          "sourcePages": [
+            479,
+            480,
+            481,
+            482
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08-p0117-p0118",
+          "title": "P0117, P0118",
+          "sourcePages": [
+            483,
+            484,
+            485,
+            486
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08-p0122-p0123",
+          "title": "P0122, P0123",
+          "sourcePages": [
+            487,
+            488,
+            489,
+            490,
+            491,
+            492,
+            493,
+            494,
+            495,
+            496,
+            497,
+            498,
+            499,
+            500,
+            501,
+            502,
+            503,
+            504,
+            505,
+            506,
+            507,
+            508,
+            509,
+            510,
+            511,
+            512,
+            513,
+            514,
+            515,
+            516,
+            517,
+            518,
+            519,
+            520,
+            521,
+            522,
+            523,
+            524,
+            525,
+            526,
+            527,
+            528,
+            529
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08-p0560-p0563",
+          "title": "P0560, P0563",
+          "sourcePages": [
+            530,
+            531,
+            532,
+            533,
+            534,
+            535,
+            536,
+            537,
+            538,
+            539,
+            540,
+            541,
+            542,
+            543,
+            544,
+            545,
+            546,
+            547,
+            548,
+            549,
+            550,
+            551,
+            552,
+            553,
+            554,
+            555,
+            556,
+            557
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08-p1604-p1605",
+          "title": "P1604, P1605",
+          "sourcePages": [
+            558,
+            559,
+            560
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08-u0155-or-err",
+          "title": "U0155 or Err",
+          "sourcePages": [
+            561,
+            562,
+            563
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08-11-25abs",
+          "title": "11, 25ABS",
+          "sourcePages": [
+            564,
+            565
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08-13-26abs",
+          "title": "13, 26ABS",
+          "sourcePages": [
+            566,
+            567
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08-14-27abs",
+          "title": "14, 27ABS",
+          "sourcePages": [
+            568,
+            569,
+            570,
+            571,
+            572,
+            573
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08-17-45abs",
+          "title": "17, 45ABS",
+          "sourcePages": [
+            574,
+            575
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08-18-46abs",
+          "title": "18, 46ABS",
+          "sourcePages": [
+            576,
+            577,
+            578,
+            579,
+            580,
+            581,
+            582,
+            583,
+            584,
+            585,
+            586,
+            587,
+            588
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08-42-47abs",
+          "title": "42, 47ABS",
+          "sourcePages": [
+            589,
+            590,
+            591
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08-51-52abs",
+          "title": "51, 52ABS",
+          "sourcePages": [
+            592,
+            593,
+            594,
+            595,
+            596,
+            597,
+            598,
+            599,
+            600,
+            601,
+            602
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch09",
+      "title": "Wiring Diagram",
+      "sourcePageStart": 603,
+      "sourcePageEnd": 609,
+      "sections": [
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch09-overview",
+          "title": "Overview",
+          "sourcePages": [
+            603
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch09-yamaha",
+          "title": "@ Yamaha",
+          "sourcePages": [
+            606,
+            607,
+            608
+          ]
+        }
+      ]
+    }
+  ],
+  "quickReference": [
+    {
+      "label": "Specifications",
+      "topics": [
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-specifications-periodic-checks-and-adjustments-c",
+          "title": "Specifications Periodic Checks and Adjustments Chassis",
+          "chapter": "Front Matter",
+          "sourcePages": [
+            7
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch01-general-specifications",
+          "title": "General Specifications",
+          "chapter": "Specifications",
+          "sourcePages": [
+            26
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch01-engine-specifications",
+          "title": "Engine Specifications",
+          "chapter": "Specifications",
+          "sourcePages": [
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch01-chassis-specifications",
+          "title": "Chassis Specifications",
+          "chapter": "Specifications",
+          "sourcePages": [
+            31,
+            32
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch01-electrical-specifications",
+          "title": "Electrical Specifications",
+          "chapter": "Specifications",
+          "sourcePages": [
+            33,
+            34
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Torque & Tightening",
+      "topics": [
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch01-tightening-torques",
+          "title": "Tightening Torques",
+          "chapter": "Specifications",
+          "sourcePages": [
+            35,
+            36
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Fluids & Consumables",
+      "topics": [
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch04-oil-pump",
+          "title": "Oil Pump",
+          "chapter": "Engine",
+          "sourcePages": [
+            283,
+            284,
+            285,
+            286
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch04-oil-pan",
+          "title": "Oil Pan",
+          "chapter": "Engine",
+          "sourcePages": [
+            287,
+            288
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch05-oil-cooler",
+          "title": "Oil Cooler",
+          "chapter": "Cooling System",
+          "sourcePages": [
+            327,
+            328,
+            329
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Maintenance",
+      "topics": [
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-specifications-periodic-checks-and-adjustments-c",
+          "title": "Specifications Periodic Checks and Adjustments Chassis",
+          "chapter": "Front Matter",
+          "sourcePages": [
+            7
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch02-periodic-maintenance",
+          "title": "Periodic Maintenance",
+          "chapter": "Periodic Checks and Adjustments",
+          "sourcePages": [
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch04-engine-inspection",
+          "title": "Engine Inspection",
+          "chapter": "Engine",
+          "sourcePages": [
+            225,
+            226
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Special Tools",
+      "topics": [
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-special-tools",
+          "title": "Special Tools",
+          "chapter": "Front Matter",
+          "sourcePages": [
+            18
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-special-tools-2",
+          "title": "Special Tools",
+          "chapter": "Front Matter",
+          "sourcePages": [
+            18
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-special-tools-3",
+          "title": "Special Tools",
+          "chapter": "Front Matter",
+          "sourcePages": [
+            19
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-special-tools-4",
+          "title": "Special Tools",
+          "chapter": "Front Matter",
+          "sourcePages": [
+            21
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-special-tools-5",
+          "title": "Special Tools",
+          "chapter": "Front Matter",
+          "sourcePages": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "label": "DTCs & Diagnostics",
+      "topics": [
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch00-self-diagnostic",
+          "title": "Self Diagnostic",
+          "chapter": "Front Matter",
+          "sourcePages": [
+            7
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08-self-diagnostic-function",
+          "title": "Self-diagnostic Function",
+          "chapter": "Self Diagnostic",
+          "sourcePages": [
+            416,
+            417,
+            418,
+            419
+          ]
+        },
+        {
+          "id": "yamaha-2023-2024-mt-07-7b8f7038-service--ch08-self-diagnostic-function-and-diagnostic-code-tab",
+          "title": "Self-diagnostic Function and Diagnostic Code Table",
+          "chapter": "Self Diagnostic",
+          "sourcePages": [
+            439,
+            440,
+            441,
+            442,
+            443,
+            444,
+            445,
+            446,
+            447,
+            448,
+            449,
+            450,
+            451,
+            452,
+            453,
+            454,
+            455,
+            456,
+            457,
+            458,
+            459,
+            460,
+            461
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "chapters": 10,
+    "sections": 100,
+    "pages": 608,
+    "figures": 605,
+    "tables": 161,
+    "words": 85809
+  },
+  "generatedAt": "2026-12-25T08:02:31",
+  "generator": "docforge-wiki-export"
+}
