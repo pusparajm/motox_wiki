@@ -187,6 +187,58 @@ def clean_legacy_title(title: str) -> str | None:
     return decoded
 
 
+def clean_malformed_title(title: str) -> str | None:
+    """Conservative cleanup for obviously malformed section titles."""
+    original = norm_text(title)
+    if not original:
+        return None
+    t = original
+    # Keep an explicit leading make/region tag such as [RT].
+    tag = ""
+    m = re.match(r"^(\[[A-Z0-9 /-]{1,12}\])\s*(.*)$", t)
+    if m:
+        tag, t = m.group(1) + " ", m.group(2)
+    t = re.sub(r'^[\s\\/|()\[\]{}@©®™"\'“”‘’~*+=_\-—–.,:;]+', "", t).strip()
+    t = re.sub(r"\s*\\\s*[@&]?\s*", " / ", t)
+    t = re.sub(r"\s*[@©®™]\s*", " ", t)
+    t = re.sub(r"\s*={2,}\s*", " / ", t)
+    t = re.sub(r"\s*[-–—]{2,}\s*", " / ", t)
+    t = re.sub(r"\s*[\]\[]\s*", " ", t)
+    t = re.sub(r"\s+([,.;:])", r"\1", t)
+    t = re.sub(r"^[\s/|:,;.\-]+", "", t).strip()
+    t = t.strip()
+    if not t or not re.search(r"[A-Za-z]", t):
+        return None
+    # Remove a trailing unmatched quote / stray single-character symbol.
+    t = re.sub(r'\s+["\'“”‘’`]+$', "", t).strip()
+    t = re.sub(r"\s+[a-zA-Z]$", "", t).strip()
+    if t == original:
+        return None
+    if not t:
+        return None
+    # Avoid returning a fragment that is too short to be a title.
+    if len(t) < 3:
+        return None
+    return tag + t
+
+
+def title_looks_clean(value: str) -> bool:
+    if not value or re.search(r"[\x00-\x1f\x7f-\x9f]", value):
+        return False
+    words = re.findall(r"[A-Za-z]{2,}", value)
+    if not words:
+        return False
+    if not any(len(w) >= 4 for w in words):
+        return False
+    unknown = [
+        w for w in words
+        if w.lower() not in DICT_WORDS
+        and w.lower() not in TITLE_ALLOW
+        and not (w.isupper() and len(w) <= 5)
+    ]
+    return not unknown
+
+
 def build_pdf_index(pdf_dir: Path, manual_map: dict[str, dict[str, Any]]) -> dict[str, list[Path]]:
     index: dict[str, list[Path]] = {}
     roots = [pdf_dir]
@@ -412,6 +464,10 @@ TITLE_OCR_FIXES = {
     "specilcations": "Specifications",
     "specifcations": "Specifications",
     "specifications": "Specifications",
+    "boltwasher": "Bolt / Washer",
+    "outerrace": "Outer Race",
+    "alternat": "Alternator",
+    "gine": "Engine",
 }
 
 
@@ -420,8 +476,16 @@ def format_title_from_element(text: str) -> str:
     cleaned = re.sub(r"^[_\W]+", "", norm_text(cleaned)).strip()
     # Strip leading chapter/topic numbers (template headings do not keep them).
     cleaned = re.sub(r"^\d{1,2}\s*[.)]\s*", "", cleaned).strip()
+    if cleaned.isupper():
+        cleaned = re.sub(r"^\d{1,2}\s+(?=[A-Z][A-Za-z])", "", cleaned).strip()
     for wrong, right in TITLE_OCR_FIXES.items():
         cleaned = re.sub(r"\b" + re.escape(wrong) + r"\b", right, cleaned, flags=re.I)
+    # Remove unmatched quote/bracket debris around OCR section headings.
+    cleaned = cleaned.strip(" _|\t")
+    if cleaned.count('"') % 2 == 1 and cleaned.endswith('"'):
+        cleaned = cleaned[:-1].rstrip()
+    if cleaned.startswith(("“", "”", "'", "‘", "’")) and (cleaned.count("“") + cleaned.count("”")) % 2 == 1:
+        cleaned = cleaned[1:].lstrip()
     if cleaned.isupper():
         return title_case(cleaned)
     return cleaned
@@ -544,7 +608,13 @@ def refine_manual(
                 for x in sec_dom.find_all(recursive=False)
                 if isinstance(x, Tag) and x.name != "h2" and "source-page" not in (x.get("class") or [])
             )
+            old_headings = set()
+            for h in sec_dom.find_all(["h3", "h4"]):
+                ht = norm_text(h.get_text(" ", strip=True))
+                if ht and len(ht) <= 100:
+                    old_headings.add(norm_key(ht))
             info = {
+                "old_headings": old_headings,
                 "id": sid,
                 "dom": sec_dom,
                 "h2": h2,
@@ -625,7 +695,7 @@ def refine_manual(
                             old_tokens = set(re.findall(r"[a-z]+", info["title"].lower()))
                             new_tokens = set(re.findall(r"[a-z]+", cand_title.lower()))
                             leg_tokens = legacy_title_tokens(info["title"])
-                            if cand_title and (old_tokens & new_tokens or leg_tokens & new_tokens):
+                            if cand_title and title_looks_clean(cand_title) and (old_tokens & new_tokens or leg_tokens & new_tokens):
                                 new_section_titles[info["id"]] = cand_title
                                 title_consumed = True
                         if title_consumed:
@@ -645,18 +715,27 @@ def refine_manual(
                     pass
                 elif old_key and old_key == new_key:
                     title_consumed = True
-                elif title_needs_fix(info["title"]) and (old_tokens & new_tokens or leg_tokens & new_tokens):
+                elif title_needs_fix(info["title"]) and title_looks_clean(cand_title) and (old_tokens & new_tokens or leg_tokens & new_tokens):
                     new_section_titles[info["id"]] = cand_title
                     title_consumed = True
-                elif new_key and old_tokens and old_tokens <= new_tokens and len(new_tokens) > len(old_tokens):
+                elif title_needs_fix(info["title"]) and title_looks_clean(cand_title) and new_key and old_tokens and old_tokens <= new_tokens and len(new_tokens) > len(old_tokens):
                     new_section_titles[info["id"]] = cand_title
                     title_consumed = True
                 elif title_needs_fix(info["title"]):
                     fallback = clean_legacy_title(info["title"])
-                    if fallback and norm_key(fallback) != old_key:
+                    if not fallback:
+                        fallback = clean_malformed_title(info["title"])
+                    if fallback and title_looks_clean(fallback) and norm_key(fallback) != old_key:
                         new_section_titles[info["id"]] = fallback
             if title_consumed and first_idx is not None:
                 els = els[:first_idx] + els[first_idx + 1:]
+            elif title_needs_fix(info["title"]) and info["id"] not in new_section_titles:
+                fallback = clean_legacy_title(info["title"])
+                if not fallback:
+                    fallback = clean_malformed_title(info["title"])
+                old_key = norm_key(info["title"])
+                if fallback and title_looks_clean(fallback) and norm_key(fallback) != old_key:
+                    new_section_titles[info["id"]] = fallback
         if not els:
             # Nothing extracted for this section; keep original content as fallback.
             new_section_nodes[info["id"]] = None
@@ -713,7 +792,12 @@ def refine_manual(
                     for child in list(body_frag.contents):
                         div.append(child)
                 nodes.append(div)
-            elif kind == "heading":
+            elif kind == "heading" or (
+                kind not in ("list", "figure", "table")
+                and len(element_text(el)) <= 90
+                and norm_key(element_text(el)) in info.get("old_headings", set())
+                and not re.search(r"[.,;]$", element_text(el))
+            ):
                 h3 = soup.new_tag("h3")
                 inner = BeautifulSoup(el.get("html") or plain_html(element_text(el)), "html.parser")
                 for child in list(inner.contents):

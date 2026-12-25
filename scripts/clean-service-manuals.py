@@ -488,11 +488,28 @@ WORD_FIXES = {
 UNIT_FIX_PATTERNS = [
     (re.compile(r"\bIbf(?=[-·.\s]?(?:ft|in)\b)"), "lbf", "unit_lbf_prefix"),
     (re.compile(r"(?<![A-Za-z])Ib(?=[-·](?:ft|in|lbs)\b)"), "lb", "unit_lb_prefix"),
+    (re.compile(r"(?<![A-Za-z])bf-ft\b"), "lbf-ft", "unit_bf_ft"),
     (re.compile(r"\bIbf(?=\b)"), "lbf", "unit_lbf"),
     (re.compile(r"(?<![A-Za-z])Ib(?=[-·])"), "lb", "unit_lb"),
     (re.compile(r"\bIbs\b"), "lbs", "unit_lbs"),
     (re.compile(r"\bN['’]m\b"), "N·m", "unit_Nm"),
+    (re.compile(r"\bPGM-Fl\b"), "PGM-FI", "unit_pgmfi"),
+    (re.compile(r"\bPGM-Fi\b"), "PGM-FI", "unit_pgmfi2"),
     (re.compile(r"\bmrn\b"), "mm", "unit_mm"),
+]
+
+PROSE_FIX_PATTERNS = [
+    (re.compile(r"\bnotto\b"), "not to"),
+    (re.compile(r"\bcarefulnotto\b", re.I), lambda m: "Careful not to" if m.group(0)[:1].isupper() else "careful not to"),
+    (re.compile(r"\badjustmentis\b", re.I), lambda m: "adjustment is" if not m.group(0)[:1].isupper() else "Adjustment is"),
+    (re.compile(r"\bforeach\b", re.I), lambda m: "for each" if not m.group(0)[:1].isupper() else "For each"),
+    (re.compile(r"\bItis\b"), "It is"),
+    (re.compile(r"\bnotnecessary\b", re.I), lambda m: "not necessary" if not m.group(0)[:1].isupper() else "Not necessary"),
+    (re.compile(r"\binyour\b", re.I), lambda m: "in your" if not m.group(0)[:1].isupper() else "In your"),
+    (re.compile(r"\bwitha\b", re.I), lambda m: "with a" if not m.group(0)[:1].isupper() else "With a"),
+    (re.compile(r"\bAcontaminated\b"), "A contaminated"),
+    (re.compile(r"\bcylclearance\b", re.I), "cylinder clearance"),
+    (re.compile(r"\bCylclearance\b"), "Cylinder clearance"),
 ]
 
 BULLET_CHARS = "•·●○◦▪▫■□►▶▸‣⁃∙*°"
@@ -524,6 +541,42 @@ def is_page_furniture_text(text: str) -> bool:
     if not text or len(text) > 90:
         return False
     return bool(PAGE_FURNITURE_RE.match(text))
+
+
+FURNITURE_STOPWORDS = {"AND", "OR", "THE", "OF", "FOR", "TO", "IN", "A", "AN", "SECTION", "CHAPTER"}
+
+
+def furniture_title_words(text: str) -> set[str]:
+    m = re.match(r"^(\d{1,3}-\d{1,3})\s+(.+)$", text)
+    if m:
+        title = m.group(2)
+    else:
+        m = re.match(r"^(.+?)\s+(\d{1,2}[-.]\d{1,3})$", text)
+        if not m:
+            return set()
+        title = m.group(1)
+    return {w for w in re.findall(r"[A-Z]{2,}", title.upper()) if w not in FURNITURE_STOPWORDS}
+
+
+def is_page_furniture_for_chapter(text: str, chapter_title: str) -> bool:
+    """Only drop a header-like line when its title matches its chapter.
+
+    A line such as "MODEL IDENTIFICATION 1-3" is a TOC/index entry, not a
+    running header; dropping all uppercase page-number lines erased genuine
+    TOC contents from rebuilt manuals.
+    """
+    if not is_page_furniture_text(text):
+        return False
+    title_words = furniture_title_words(norm_space(text))
+    chapter_words = {
+        w for w in re.findall(r"[A-Z]{2,}", (chapter_title or "").upper())
+        if w not in FURNITURE_STOPWORDS
+    }
+    if not title_words:
+        return False
+    if not chapter_words:
+        return True
+    return title_words <= chapter_words
 NUMBER_TOKEN_RE = re.compile(r"(?<![A-Za-z0-9])[A-Za-z0-9]+(?:[-./][A-Za-z0-9]+)*(?![A-Za-z0-9])")
 WORD_TOKEN_RE = re.compile(r"[A-Za-z]+(?:[-’'][A-Za-z]+)*")
 
@@ -555,7 +608,7 @@ REPORT_KEYS = (
     "callout_labels_normalized", "label_only_callouts_kept",
     "separators_removed", "spelling_fixes", "unit_fixes", "bigrams_used",
     "strong_runs_merged", "empty_lists_removed", "page_furniture_removed",
-    "hyphen_joins",
+    "hyphen_joins", "headings_demoted",
 )
 
 
@@ -1223,7 +1276,9 @@ def clean_leading_ocr_pipes(tag: Tag) -> None:
         if not value.strip():
             continue
         cleaned = re.sub(r"^\s*[|_]+\s*(?=[A-Za-z0-9(\[\"'“‘])", "", value)
+        cleaned = re.sub(r"^\\[()]+\s*", "", cleaned)
         cleaned = re.sub(r"^t(?=[A-Z][a-z])", "", cleaned)
+        cleaned = re.sub(r"^(?:[e¢©®°]\s*)+(?=[A-Z0-9])", "", cleaned)
         if cleaned != value:
             node.replace_with(cleaned)
         break
@@ -1593,8 +1648,12 @@ def looks_english_block(text: str) -> bool:
 def is_protected_node(node: NavigableString, soup: BeautifulSoup) -> bool:
     parent = node.parent
     while parent is not None and isinstance(parent, Tag):
-        if parent.name in ("table", "figure", "script", "style", "code", "pre"):
+        if parent.name in ("figcaption", "script", "style", "code", "pre"):
             return True
+        if parent.name == "figure":
+            classes = parent.get("class") or []
+            if "table-figure" not in classes:
+                return True
         classes = parent.get("class") or []
         if "source-page" in classes or "callout-label" in classes:
             return True
@@ -1654,6 +1713,11 @@ def apply_text_cleanups(root: Tag, soup: BeautifulSoup, report: dict[str, int]) 
             continue
         value = apply_word_fixes(original, report)
         value = dehyphenate_text(value, report)
+        for pattern, replacement in PROSE_FIX_PATTERNS:
+            new_value = pattern.sub(replacement, value)
+            if new_value != value:
+                report["spelling_fixes"] += 1
+                value = new_value
         for pattern, replacement, _key in UNIT_FIX_PATTERNS:
             new_value = pattern.sub(replacement, value)
             if new_value != value:
@@ -1835,20 +1899,115 @@ def merge_split_codes(children: list[Tag]) -> list[Tag]:
     return out
 
 
+JUNK_HEADING_RE = re.compile(
+    r"\b\d{1,2}-\d{1,3}\s*$|\.{3,}|[=|©®@]|[“”]|^[^A-Za-z0-9(\"']"
+)
+
+
+def demote_junk_headings(soup: BeautifulSoup, report: dict[str, int]) -> None:
+    for heading in list(soup.select("section.section h3, section.section h4")):
+        text = plain(heading)
+        if not text:
+            continue
+        if JUNK_HEADING_RE.search(text) or len(text) > 120 or (len(text) <= 2 and re.fullmatch(r"[A-Za-z0-9 &/.-]+", text)):
+            cleaned = re.sub(r"^[\s•·●○◦▪▫■□►▶▸‣⁃∙*°\-—–]+", "", text).strip()
+            if cleaned and cleaned != text:
+                heading.clear()
+                heading.append(cleaned)
+            heading.name = "p"
+            report["headings_demoted"] += 1
+
+
+def merge_hyphenated_fragments(children: list[Tag], report: dict[str, int]) -> list[Tag]:
+    """Join a trailing line-end hyphen with the following lowercase fragment.
+
+    OCR/manual layouts can place an illustration between the two halves of a
+    word; keep the figure in place and pull the continuation text back into the
+    paragraph before it when the joined word is a known word.
+    """
+    i = 0
+    while i < len(children):
+        el = children[i]
+        if el.name not in ("p", "li"):
+            i += 1
+            continue
+        text = plain(el)
+        if not text.endswith("-") or len(text) < 3:
+            i += 1
+            continue
+        m = re.search(r"([A-Za-z]{2,})-$", text)
+        if not m:
+            i += 1
+            continue
+        j = i + 1
+        while j < len(children) and children[j].name in ("figure", "span"):
+            j += 1
+        if j >= len(children):
+            i += 1
+            continue
+        nxt = children[j]
+        if nxt.name not in ("p", "li"):
+            i += 1
+            continue
+        nxt_text = plain(nxt)
+        m2 = re.match(r"^([a-z]{1,12})(.*)$", nxt_text, re.S)
+        if not m2:
+            i += 1
+            continue
+        joined = (m.group(1) + m2.group(1)).lower()
+        if joined not in WORD_DICT:
+            i += 1
+            continue
+        last = last_text_node(el)
+        first = first_text_node(nxt)
+        if last is None or first is None:
+            i += 1
+            continue
+        last_val = re.sub(r"-\s*$", "", str(last))
+        first_val = str(first)
+        mm = re.match(r"^(\s*)([a-z]{1,12})(.*)$", first_val, re.S)
+        if not mm:
+            i += 1
+            continue
+        last.replace_with(last_val + mm.group(2))
+        remainder = mm.group(3)
+        if remainder:
+            first.replace_with(remainder)
+        else:
+            first.extract()
+        # Append any remaining content of nxt to el, preserving inline tags.
+        if nxt.contents:
+            if last_text_node(el) is not None and not str(last_text_node(el)).endswith((" ", "\n", "\t")):
+                # remainder usually starts with a space/punctuation; add one if needed
+                if remainder and not remainder[:1].isspace() and remainder[:1] not in ".,;:!?)]}":
+                    el.append(NavigableString(" "))
+            for child in list(nxt.contents):
+                el.append(child.extract())
+        nxt.decompose()
+        children.pop(j)
+        report["hyphen_joins"] += 1
+        # leave i on the merged paragraph to allow a second continuation check
+    return children
+
+
 def _transform_once(content: str) -> tuple[str, dict[str, int]]:
     report = {key: 0 for key in REPORT_KEYS}
     soup = BeautifulSoup(content, "html.parser")
     report["strong_runs_merged"] = adjacent_strongs(soup)
     normalize_inline_whitespace(soup)
     for heading in soup.find_all("h3"):
+        clean_leading_ocr_pipes(heading)
         complete_heading(heading)
 
     for section in soup.select("section.section"):
         h2_title = section.find("h2")
         section_title_lower = plain(h2_title).lower() if h2_title is not None else ""
         preserve_toc_lines = any(word in section_title_lower for word in ("content", "contents", "index"))
+        chapter_dom = section.find_parent("section", class_="chapter")
+        chapter_title = plain(chapter_dom.find("h1")) if chapter_dom is not None and chapter_dom.find("h1") is not None else ""
         children = [child for child in section.children if isinstance(child, Tag)]
         children = merge_split_codes(children)
+        children = merge_hyphenated_fragments(children, report)
         headings = heading_prepass(children)
         out: list[Tag] = []
         i = 0
@@ -1919,7 +2078,7 @@ def _transform_once(content: str) -> tuple[str, dict[str, int]]:
                     report["separators_removed"] += 1
                     i += 1
                     continue
-                if is_page_furniture_text(text) and not preserve_toc_lines:
+                if is_page_furniture_for_chapter(text, chapter_title) and not preserve_toc_lines:
                     if child.find(["img", "br"]):
                         out.append(child)
                     else:
@@ -2047,6 +2206,7 @@ def _transform_once(content: str) -> tuple[str, dict[str, int]]:
     apply_text_cleanups(soup, soup, report)
     normalize_inline_whitespace(soup)
     trim_section_edges(soup)
+    demote_junk_headings(soup, report)
     return str(soup), report
 
 
@@ -2125,7 +2285,9 @@ def fingerprint(html_text: str) -> dict[str, Any]:
         if node.xpath("ancestor::table | ancestor::figure"):
             continue
         node_text = _clean_text(" ".join(node.itertext()))
-        if is_page_furniture_text(node_text):
+        chapter_nodes = node.xpath('ancestor::section[contains(concat(" ", normalize-space(@class), " "), " chapter ")][1]')
+        chapter_title = _clean_text(" ".join(chapter_nodes[0].xpath('.//header//h1//text() | ./h1//text()'))) if chapter_nodes else ""
+        if is_page_furniture_for_chapter(node_text, chapter_title):
             for num in NUM_RE.findall(node_text):
                 numeric[num] -= 1
                 if numeric[num] <= 0:
@@ -2167,10 +2329,25 @@ def validate_preservation(original: str, transformed: str) -> list[str]:
         return [f"fingerprint failed: {exc}"]
     for key in (
         "sections", "section_titles", "source_pages", "imgs",
-        "figure_captions", "table_texts", "table_cells", "ids", "links",
+        "figure_captions", "table_cells", "ids", "links",
     ):
         if before[key] != after[key]:
             errors.append(f"{key} changed")
+    if len(before["table_texts"]) != len(after["table_texts"]):
+        errors.append("table_texts changed")
+    else:
+        # Safe spelling/unit corrections inside table cells can alter the text
+        # (e.g. Ibf -> lbf, N'm -> N·m) while numeric/code preservation is
+        # checked separately.  Guard against accidental cell/table loss by
+        # requiring the character volume to stay essentially unchanged.
+        for btext, atext in zip(before["table_texts"], after["table_texts"]):
+            if btext != atext:
+                if not btext and atext:
+                    errors.append("table_texts changed")
+                    break
+                if abs(len(btext) - len(atext)) > max(4, int(len(btext) * 0.06)):
+                    errors.append("table_texts changed")
+                    break
     if before["numeric"] != after["numeric"]:
         lost = before["numeric"] - after["numeric"]
         added = after["numeric"] - before["numeric"]

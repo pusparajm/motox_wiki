@@ -16,7 +16,7 @@ sys.modules[SPEC.name] = cleaner
 SPEC.loader.exec_module(cleaner)
 
 
-FIXTURE = """<section class="chapter" data-chapter="0" id="demo--chapter"><header class="chapter-head"><div class="chapter-kicker">Reference</div><h1>Front Matter</h1></header><section class="section" id="demo--front-matter"><h2 class="section-title">Front Matter Overview</h2><span class="source-page" data-source="p. 4, p. 5">p. 4, p. 5</span><figure class="doc-figure"><img alt="Diagram" src="assets/figures/p0004_f01.jpg" width="640" height="480"/><figcaption>Figure 0.1 · p. 4</figcaption></figure><p><strong>REMOVAL AND</strong></p><p><strong>INSTALLATION</strong></p><p>Use only genuine replacement parts and</p><p>the specified procedures.</p><p>1. Remove the cover.</p><p>2. Install the new cover.</p><p>• Check the oil level.</p><p>NOTE:</p><p>Use only clean brake fiuid.</p><p>Torque 20 N'm.</p><table><thead><tr><th>Fastener</th><th>Torque</th></tr></thead><tbody><tr><td>Drain plug</td><td>20 N'm</td></tr></tbody></table><div class="warning"><strong>Warning:</strong> Hot oil can burn.</div></section></section>"""
+FIXTURE = """<section class="chapter" data-chapter="0" id="demo--chapter"><header class="chapter-head"><div class="chapter-kicker">Reference</div><h1>General Information</h1></header><section class="section" id="demo--front-matter"><h2 class="section-title">Front Matter Overview</h2><span class="source-page" data-source="p. 4, p. 5">p. 4, p. 5</span><figure class="doc-figure"><img alt="Diagram" src="assets/figures/p0004_f01.jpg" width="640" height="480"/><figcaption>Figure 0.1 · p. 4</figcaption></figure><p><strong>REMOVAL AND</strong></p><p><strong>INSTALLATION</strong></p><p>Use only genuine replacement parts and</p><p>the specified procedures.</p><p>1. Remove the cover.</p><p>2. Install the new cover.</p><p>• Check the oil level.</p><p>NOTE:</p><p>Use only clean brake fiuid.</p><p>Torque 20 N'm.</p><table><thead><tr><th>Fastener</th><th>Torque</th></tr></thead><tbody><tr><td>Drain plug</td><td>20 N'm</td></tr></tbody></table><div class="warning"><strong>Warning:</strong> Hot oil can burn.</div></section></section>"""
 
 
 class ServiceManualCleanupTests(unittest.TestCase):
@@ -35,7 +35,7 @@ class ServiceManualCleanupTests(unittest.TestCase):
         self.assertNotIn("Torque 20 N'm.", transformed)
         self.assertIn("brake fluid", transformed)
         self.assertGreater(report["headings_promoted"], 0)
-        self.assertEqual(report["unit_fixes"], 1)
+        self.assertEqual(report["unit_fixes"], 2)
 
     def test_headings_lists_callouts_and_paragraph_flow(self) -> None:
         transformed, _report = cleaner.transform_manual(FIXTURE)
@@ -94,6 +94,19 @@ class ServiceManualCleanupTests(unittest.TestCase):
         self.assertIn('<ul class="steps"><li>Check the oil level.</li></ul>', transformed)
         self.assertIn("When starting the engine, remove the side stand.", transformed)
         self.assertIn('class="callout caution"', transformed)
+
+    def test_toc_entries_like_page_headers_are_preserved(self) -> None:
+        fixture = (
+            '<section class="chapter" data-chapter="0" id="demo--chapter">'
+            '<header class="chapter-head"><h1>General Information</h1></header>'
+            '<section class="section" id="s"><h2 class="section-title">General Information</h2>'
+            '<p>MODEL IDENTIFICATION 1-3</p>'
+            '<p>GENERAL INFORMATION 1-4</p></section></section>'
+        )
+        transformed, _report = cleaner.transform_manual(fixture)
+        self.assertEqual(cleaner.validate_preservation(fixture, transformed), [])
+        self.assertIn("MODEL IDENTIFICATION 1-3", transformed)
+        self.assertNotIn("GENERAL INFORMATION 1-4", transformed)
 
     def test_transform_is_idempotent(self) -> None:
         once, _report = cleaner.transform_manual(FIXTURE, max_passes=1)

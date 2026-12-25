@@ -101,7 +101,12 @@ Known failure modes to check first when a page looks wrong:
 | OCR errors high on scanned pages | old `ocr_dpi=300` made Tesseract misread glyphs on some scans; `clean.py` deleted short lines such as `ING` / `W` | `ocr_dpi` defaults to 140; short-line deletion relaxed; re-run extraction for bad manuals |
 | Mixed English/Italian paragraphs | original scanned two-column extraction + heuristic bigram deinterleaving | rebuild from PDF with the refiner; do not trust bigram guesswork for two-language manuals |
 | Missing/short heading (`PRECAUTIONS FOR SERVIC-`) | upstream OCR lost the continuation line | page extraction + heading completion (`SERVIC- -> SERVICING`) and cleanup heading promotion |
-| Garbled section titles in TOC (`Las Wihs`, `Fofsbm*Ogpsnbujpo`) | old OCR / a broken PDF font map became permanent section titles | refiner decodes legacy code-31 font titles, updates titles from clean PDF headings while keeping section IDs; quick-reference titles are updated too |
+| Garbled section titles in TOC (`Las Wihs`, `Fofsbm*Ogpsnbujpo`, `\) Siphon Hose`, `© (18) 2") Injectors`) | old OCR / a broken PDF font map became permanent section titles | refiner decodes legacy code-31 font titles, updates titles from clean PDF headings, cleans obvious title debris, or use a curated title override for a heavily garbled scanned manual; keep section IDs |
+| Scanned specification tables flattened into paragraphs | scanned PDFs have no text layer, so PyMuPDF table detection finds nothing | `docforge.extract` now runs OpenCV ruled-grid detection on OCR pages (`extract_ocr_tables`), maps Tesseract word boxes into cells, emits real `<table class="doc-table">` HTML with row/column spans, and removes those OCR lines from body text |
+| OCR headings missing or noisy | Tesseract reports point sizes relative to scan DPI, so absolute size thresholds miss headings; all-caps diagram/TOC labels get promoted by mistake | `extract.py` marks short all-caps lines larger than the page's median body size as OCR headings, skipping TOC/diagram/table fragments; cleanup demotes remaining junk headings and preserves chapter TOC entries |
+| Broken line-end words around figures (`ele-` … figure … `ment`) | OCR/column layout splits a word across an illustration that sits in the text flow | cleanup merges hyphenated fragments across figures when the joined word is in the dictionary; keeps the figure in place |
+| TOC entries deleted as page furniture (`MODEL IDENTIFICATION 1-3`) | broad regex treated any uppercase title + page number as a running header | cleanup only drops a header-like line when its title words match the current chapter heading (`is_page_furniture_for_chapter`) |
+| OCR unit/spelling errors in table cells (`Ibf-ft`, `N'm`, `Ibs`, `PGM-Fl`) | cleanup skipped everything inside `<figure>` including `table-figure` tables | safe unit/spelling patterns now apply inside table cells; preservation validation allows text-equivalent corrections while still checking table structure, numeric tokens and technical codes |
 | Strange text like `Fofsbm*Ogpsnbujpo` / `\x01` / `*UFN` | some HTML-exported PDFs use a 1-byte font map where every character is ASCII-31 (space becomes `0x01`, `General` becomes `(FOFSBM`) | `docforge.extract` detects the control-character ratio and decodes the text layer by shifting bytes `1..95` up by 31 (`decode_shifted_text`), preserving exact fonts/bboxes/tables instead of re-OCR; `force_ocr` remains available for genuinely bad scans |
 | Tables stay in a foreign/garbled encoding | table extraction used `tab.extract()` raw while lines were decoded / or tables were extracted from a corrupt text layer | table cells are decoded with the same `decode_shifted_text`; `force_ocr` skips raw-text table extraction and lets OCR lines reconstruct the content |
 | Procedure step numbers reset after a NOTE/figure | Tesseract makes each list line its own block; OCR list markers were stripped and separate `<ol>` blocks restarted at 1 | docforge preserves the original number as `<li value="N">`; grouped/separate ordered lists keep their printed step numbers |
@@ -180,7 +185,8 @@ What the refiner does per manual:
    - paragraphs -> `<p>`;
    - lists -> `<ul class="steps">` / `<ol class="steps">`;
    - warnings/cautions/notes -> `<div class="callout ...">`;
-   - tables -> `<figure class="table-figure">` with table + caption;
+   - OCR ruled-grid tables -> `<figure class="table-figure">` with table + caption
+    (OpenCV line detection + Tesseract word boxes);
    - figures -> `<figure class="doc-figure">` with cropped webp image +
      caption using the PDF printed page label.
 6. Runs `clean-service-manuals.py` on the new HTML (callout labels, list
@@ -381,6 +387,14 @@ Examples rebuilt from their PDFs as of this revision:
 - `unknown-gy6-50cc-38044e8e-service`
 - `kasea-skyhawk-mini-50-d161de6a-service` (low-quality scan; OCR improves
   some pages but the source scan itself is rough)
+- `honda-cbr1000rr-2008-b1c7d96d-service` (reported example; scanned; OCR at
+  300 DPI, ruled-grid specification tables, curated section-title repair,
+  symbol-table cleanup, page-furniture/TOC separation)
+- `honda-common-84365149-service`
+- `honda-vfr-750f-90-96-785843c5-service`
+- `suzuki-rmx-250-1989-1998-49dc0ccf-service`
+- `aprilia-pegaso-655-95-engine-2a46c10d-service`
+- `honda-cb250rs-mc02-model-b8cb2c52-service`
 
 For the remaining manuals:
 
